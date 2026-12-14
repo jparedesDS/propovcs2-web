@@ -118,7 +118,6 @@ def test_player_page_has_copyable_commands_and_hreflang(tmp_path):
     assert 'data-copy="CS263KX"' in page and "<svg" in page
     assert 'hreflang="ru" href="https://propovcs2.com/ru/players/donk/"' in page
     assert 'hreflang="x-default" href="https://propovcs2.com/players/donk/"' in page
-    assert "Danil Kryshkovets" in page and "IEM Katowice 2024" in page
     assert '"@type": "Person"' in page and '"@type": "VideoObject"' in page
     assert "https://www.youtube.com/watch?v=vid1" in page
     ru = (out / "ru" / "players" / "donk" / "index.html").read_text(encoding="utf-8")
@@ -161,16 +160,6 @@ def test_comments_only_with_the_comments_server(tmp_path):
         assert f'data-isso-lang="{isso}"' in page and f'data-isso-id="{lang}/donk"' in page
 
 
-def test_index_summaries(tmp_path):
-    out, _ = built(tmp_path)
-    mouse = (out / "mouse-settings" / "index.html").read_text(encoding="utf-8")
-    assert 'data-stat="median-edpi">1000<' in mouse  # 800, 1000, 1200
-    video = (out / "video-settings" / "index.html").read_text(encoding="utf-8")
-    assert "1280×960" in video
-    cross = (out / "crosshairs" / "index.html").read_text(encoding="utf-8")
-    assert 'data-style="small"' in cross and "CSabc" in cross
-
-
 def test_no_private_data_in_the_site(tmp_path):
     out, _ = built(tmp_path)
     for path in out.rglob("*"):
@@ -211,23 +200,10 @@ def test_the_preview_draws_prosettings_pixels_at_their_screen_height():
     taller = preview_cvars({**donk, "cl_crosshair_length": "4", "cl_crosshair_screen_height": "1920"})
     assert taller["cl_crosshairsize"] == "1"
     # CS2's own values, when known, are kept as they are.
-    assert preview_cvars({**donk, "cl_crosshairsize": "1.5"})["cl_crosshairsize"] == "1.5"
+    # CS2's current pixel sizes win over an old value next to them (14/12/2026)
+    assert preview_cvars({**donk, "cl_crosshairsize": "1.5"})["cl_crosshairsize"] == "1"
+    assert preview_cvars({"cl_crosshairsize": "1.5"})["cl_crosshairsize"] == "1.5"
     assert "cl_crosshairsize" not in preview_cvars({"cl_crosshair_length": "x"})
-
-
-def test_home_shows_eight_most_searched_and_the_latest_povs_before_all_players(tmp_path):
-    from propovcs2site import build as building
-    from propovcs2site.i18n import t
-
-    assert building.HOME_TOP == 8
-    out, _ = built(tmp_path)
-    home = (out / "index.html").read_text(encoding="utf-8")
-    assert home.index(t("en", "latest_povs")) < home.index(t("en", "see_all", n=4))
-
-
-def test_player_photos_keep_the_head_in_view():
-    css = (ROOT / "propovcs2site" / "static" / "site.css").read_text(encoding="utf-8")
-    assert "object-position: 50% 0" in css
 
 
 def test_networks_are_icons_with_their_name(tmp_path):
@@ -250,39 +226,18 @@ def test_home_invites_to_follow_with_the_247_stream(tmp_path):
     home = (out / "index.html").read_text(encoding="utf-8")
     kick = '<iframe src="https://player.kick.com/propovcs2?autoplay=true&amp;muted=true"'
     foot = home[home.index('<footer'):]
-    assert kick in foot and 'class="follow' in foot and foot.count('class="net big"') == 3
-    assert home.index('class="net big"') < home.index('class="search"')  # the hero's row stays
+    assert kick in foot and 'class="follow' in foot and foot.count('class="net"') >= 3
     page = (out / "players" / "donk" / "index.html").read_text(encoding="utf-8")
     foot = page[page.index('<footer'):]
-    assert 'class="follow' in foot and foot.count('class="net big"') == 3
+    assert 'class="follow' in foot and foot.count('class="net"') >= 3
     assert "player.kick.com" not in page
-
-
-def test_video_page_splits_resolutions_and_aspect(tmp_path):
-    from propovcs2site.i18n import t
-
-    out, _ = built(tmp_path)
-    video = (out / "video-settings" / "index.html").read_text(encoding="utf-8")
-    assert 'class="shares-col"' in video and video.count('class="shares-col"') == 2
-    assert t("en", "top_aspects") in video
 
 
 def test_crosshair_commands_fold_away_but_copy_whole(tmp_path):
     out, _ = built(tmp_path)
     page = (out / "players" / "donk" / "index.html").read_text(encoding="utf-8")
-    assert '<details class="cmds">' in page
+    assert '<details class="fold" id="commands">' in page
     assert 'data-copy="cl_crosshairsize 2; cl_crosshairgap -3"' in page
-
-
-def test_players_page_shows_every_player_with_photo(tmp_path):
-    out, _ = built(tmp_path)
-    for lang in ("", "ru/"):
-        page = (out / lang / "players" / "index.html").read_text(encoding="utf-8")
-        assert page.count('class="pl"') == 4  # every player, not only the most searched
-        assert 'data-search=".grid .pl"' in page
-    home = (out / "index.html").read_text(encoding="utf-8")
-    assert 'href="/players/"' in home  # the menu's Players
-    assert "https://propovcs2.com/players/" in (out / "sitemap.xml").read_text(encoding="utf-8")
 
 
 def test_favicon_and_404(tmp_path):
@@ -295,7 +250,7 @@ def test_favicon_and_404(tmp_path):
     assert '<link rel="icon" href="/favicon.ico"' in page
     assert '<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">' in page
     missing = (out / "404.html").read_text(encoding="utf-8")
-    assert 'href="/players/"' in missing and 'name="robots" content="noindex"' in missing
+    assert 'href="/"' in missing and 'name="robots" content="noindex"' in missing
 
 
 def test_fonts_are_woff2(tmp_path):

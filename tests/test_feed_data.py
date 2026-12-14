@@ -203,3 +203,26 @@ def test_socials_only_https():
     data = collected(donk={"prosettings": {"checked_at": 1.0, "settings": {}, "cvars": {}, "gear": {},
                                            "socials": {"x": "javascript:x", "twitch": "https://t.tv/d"}}})
     assert page(load_feed(feed(), data), "donk").socials == {"twitch": "https://t.tv/d"}
+
+
+def test_current_crosshair_names_win_over_the_old_ones():
+    from propovcs2site.data import CROSSHAIR, clean_cvars, preview_cvars
+
+    cvars = {"cl_crosshair_length": "2", "cl_crosshair_thickness": "2", "cl_crosshair_gap": "1",
+             "cl_crosshairsize": "100.000", "cl_crosshairthickness": "1", "cl_crosshairgap": "-3",
+             "cl_crosshair_screen_height": "960"}
+    commands = dict(clean_cvars(cvars, CROSSHAIR))
+    assert "cl_crosshairsize" not in commands and "cl_crosshairgap" not in commands
+    assert commands["cl_crosshair_length"] == "2"
+    view = preview_cvars(cvars)
+    assert view["cl_crosshairsize"] == "1" and view["cl_crosshairgap"] == "-2"  # from the pixels
+    old_only = {"cl_crosshairsize": "1.5", "cl_crosshairgap": "-3"}
+    assert dict(clean_cvars(old_only, CROSSHAIR)) == old_only  # rows with only the old names keep them
+
+
+def test_small_tiles_zoom_in():
+    from propovcs2site.crosshair import crosshair_svg
+
+    small = crosshair_svg({"cl_crosshairsize": "1", "cl_crosshairthickness": "1", "cl_crosshairgap": "-2"}, 30, 12)
+    widths = [float(w) for w in __import__("re").findall(r'width="([0-9.]+)" height', small)[1:]]
+    assert max(widths) >= 4  # an arm is visible at 30 px

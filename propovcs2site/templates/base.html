@@ -27,36 +27,39 @@
 </head>
 <body>
 <header class="top">
-  <a class="wm" href="{{ prefix }}/"><span class="slab"><span>PRO POV</span></span><span class="cs2">CS2</span></a>
-  <nav>
-    <a href="{{ prefix }}/players/">{{ t('nav_players') }}</a>
-    <a href="{{ prefix }}/crosshairs/">{{ t('nav_crosshairs') }}</a>
-    <a href="{{ prefix }}/mouse-settings/">{{ t('nav_mouse') }}</a>
-    <a href="{{ prefix }}/video-settings/">{{ t('nav_video') }}</a>
-    <a href="{{ prefix }}/teams/">{{ t('nav_teams') }}</a>
-    <a href="{{ prefix }}/gear/">{{ t('nav_gear') }}</a>
-    <a href="{{ prefix }}/compare/">{{ t('nav_compare') }}</a>
-  </nav>
-  <details class="langs">
-    <summary aria-label="{{ t('language') }}">🌐 {{ lang_names[lang] }}</summary>
-    <div>
-    {% for other in langs %}
-      <a href="{{ ('' if other == 'en' else '/' ~ other) }}/{{ path }}" hreflang="{{ html_lang[other] }}">{{ lang_names[other] }}</a>
-    {% endfor %}
-    </div>
-  </details>
+  <div class="top-in">
+    <a class="wm" href="{{ prefix }}/"><span class="slab"><span>PRO POV</span></span><span class="cs2">CS2</span></a>
+    <nav>
+      <a href="{{ prefix }}/"{% if nav == 'players' %} class="on"{% endif %}>{{ t('nav_players') }}</a>
+      <a href="{{ prefix }}/crosshairs/"{% if nav == 'crosshairs' %} class="on"{% endif %}>{{ t('nav_crosshairs') }}</a>
+      <a href="{{ prefix }}/gear/"{% if nav == 'gear' %} class="on"{% endif %}>{{ t('nav_gear') }}</a>
+      <a href="{{ prefix }}/videos/"{% if nav == 'videos' %} class="on"{% endif %}>{{ t('nav_videos') }}</a>
+    </nav>
+    <details class="langs">
+      <summary aria-label="{{ t('language') }}">{{ lang.upper()[:2] }} ▾</summary>
+      <div>
+      {% for other in langs %}
+        <a href="{{ ('' if other == 'en' else '/' ~ other) }}/{{ path }}" hreflang="{{ html_lang[other] }}">{{ lang_names[other] }}</a>
+      {% endfor %}
+      </div>
+    </details>
+    <a class="yt" href="{{ channel }}" rel="noopener">▶ <span class="t">YouTube</span></a>
+    <button type="button" class="menu" aria-label="Menu" data-menu>☰</button>
+  </div>
+  <div class="bands"></div>
 </header>
 <main>
 {% block main %}{% endblock %}
 </main>
+{% block bar %}{% endblock %}
 <footer class="foot">
-  <div class="bands"><i></i><i></i><i></i></div>
   {% import "_macros.html" as mm with context %}
-  <section class="follow box">
-    <div class="follow-text">
+  <div class="foot-in">
+  <section class="follow">
+    <div>
       <h2>{{ t('follow_title') }}</h2>
       <p>{{ t('follow_text') }}</p>
-      <div class="socials left">{% for s in socials %}{{ mm.net(s, t, True) }}{% endfor %}</div>
+      <div class="socials">{% for s in socials %}{{ mm.net(s) }}{% endfor %}</div>
     </div>
     {% if show_live and kick_embed %}
     <div class="live"><span class="live-dot">● LIVE 24/7</span><iframe src="{{ kick_embed }}" title="{{ t('watch_live') }}" allow="autoplay; fullscreen" allowfullscreen></iframe></div>
@@ -67,7 +70,8 @@
     {% endif %}
   </section>
   <p class="small">{{ t('footer') }} {{ t('affiliate_note') }}</p>
-  <p class="small">{{ t('source_settings') }} · {{ t('source_hltv') }} · <a href="{{ '/es/privacy/' if lang == 'es' else '/privacy/' }}">{{ t('privacy') }}</a>{% if ga_id %} · <a href="#" data-consent-reset>Cookies</a>{% endif %}</p>
+  <p class="small">{{ t('source_settings') }} · <a href="{{ '/es/privacy/' if lang == 'es' else '/privacy/' }}">{{ t('privacy') }}</a>{% if ga_id %} · <a href="#" data-consent-reset>Cookies</a>{% endif %}</p>
+  </div>
 </footer>
 {% if ga_id %}
 <div id="consent" hidden data-ga="{{ ga_id }}" role="dialog" aria-label="Cookies">

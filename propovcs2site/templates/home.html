@@ -1,58 +1,63 @@
 {% extends "base.html" %}
-{% import "_macros.html" as m with context %}
-{% import "_changes.html" as ch with context %}
+{% import "_macros.html" as mm with context %}
 {% block title %}{{ t('title_home') }}{% endblock %}
 {% block description %}{{ t('desc_home', n=totals.players) }}{% endblock %}
-{% set show_live = True %}
+{% block head %}<script type="application/ld+json">{{ json_ld({"@context": "https://schema.org", "@type": "WebSite", "name": "Pro POV CS2", "url": canonical}) | safe }}</script>{% endblock %}
 {% block main %}
+<p class="crumb"><a href="{{ prefix }}/">{{ t('home') }}</a> / {{ t('nav_players') }}</p>
 <section class="hero">
-  <h1>{{ t('home_title') }}</h1>
-  <p>{{ t('home_subtitle') }}</p>
-  <div class="stats">
-    <div><b>{{ totals.povs }}</b>{{ t('stat_povs') }}</div>
-    <div><b>{{ totals.players }}</b>{{ t('stat_players') }}</div>
-    <div><b>{{ '{:,}'.format(totals.views) }}</b>{{ t('stat_views') }}</div>
-    <div><b>{{ socials | length }}</b>{{ t('stat_networks') }}</div>
+  <div>
+    <h1>{{ t('home_title') }}</h1>
+    <p class="lead">{{ t('home_subtitle') }}</p>
+    <div class="stats"><div><b>{{ totals.players }}</b><span>{{ t('stat_players') | upper }}</span></div><div><b>{{ teams | length }}</b><span>{{ t('stat_teams') | upper }}</span></div><div><b>{{ totals.povs }}</b><span>{{ t('stat_povs') | upper }}</span></div></div>
+    <div class="btns"><a class="pv big" href="{{ channel }}" rel="noopener"><span class="tri"></span>{{ t('watch_povs') }}</a><a class="cp big" href="{{ prefix }}/crosshairs/">{{ t('nav_crosshairs') }} ↗</a></div>
   </div>
-  <div class="socials">{% for s in socials %}{{ m.net(s, t, True) }}{% endfor %}</div>
-  <form action="{{ prefix }}/players/" method="get" role="search"><input class="search" type="search" name="q" placeholder="{{ t('search_placeholder') }}" aria-label="{{ t('search_placeholder') }}"></form>
+  {% if daily %}
+  <div class="daily">
+    <div class="label">⌖ {{ t('daily_crosshair') }}</div>
+    <div class="in">{{ mm.tile(daily.crosshair_view, 'm') }}<div><a href="{{ prefix }}/players/{{ daily.slug }}/"><b>{{ daily.name }}</b></a><small>{{ daily.team }}</small>{% if daily.crosshair_code %}<code>{{ daily.crosshair_code }}</code>{% endif %}</div></div>
+    <div class="foot2">{{ mm.copy_button(daily.crosshair_code, t('copy_code')) }}{% if daily_pov %}<a href="https://www.youtube.com/watch?v={{ daily_pov.youtube_id }}" rel="noopener">{{ t('seen_in') }} ▶</a>{% endif %}</div>
+  </div>
+  {% endif %}
 </section>
 
-{% if daily %}
-<section class="daily box">
-  <h2><span class="ico">🎯</span> <span>{{ t('daily_crosshair') }}</span></h2>
-  <div class="xh">
-    <div class="xh-view">{{ crosshair_svg(daily.crosshair_view) | safe }}</div>
-    <div class="xh-code">
-      <p>{{ t('daily_text', name=daily.name) }}</p>
-      {% if daily.crosshair_code %}<code>{{ daily.crosshair_code }}</code><button type="button" class="copy" data-copy="{{ daily.crosshair_code }}">📋 {{ t('copy_code') }}</button>{% endif %}
-      <a href="{{ prefix }}/players/{{ daily.slug }}/">{{ t('all_settings_of', name=daily.name) }} →</a>
+<section class="panel" data-players>
+  <div class="filters">
+    <input type="text" data-q placeholder="⌕ {{ t('search_placeholder') }}" aria-label="{{ t('search_placeholder') }}">
+    <select data-team-pick aria-label="{{ t('team') }}"><option value="">{{ t('all_teams') }}</option>{% for team in teams if team.name %}<option value="{{ team.name }}">{{ team.name }}</option>{% endfor %}</select>
+    <select data-country-pick aria-label="{{ t('country') }}"><option value="">{{ t('all_countries') }}</option>{% for c in countries %}<option value="{{ country_iso(c) }}">{{ country_name(c, lang) }}</option>{% endfor %}</select>
+  </div>
+  <div class="meta"><span><span data-count>{{ totals.players }}</span> {{ t('stat_players') }}</span><label><input type="checkbox" data-with-pov> {{ t('with_povs') }}</label></div>
+  <div class="sortbar"><span>{{ t('sort_by') }}</span><button type="button" class="on" data-sort="team">{{ t('team') }}</button><button type="button" data-sort="player">{{ t('player') }}</button><button type="button" data-sort="country">{{ t('country') }}</button><button type="button" data-sort="povs">{{ t('most_povs') }}</button><button type="button" data-sort="last">{{ t('last_pov') }}</button></div>
+  <div class="teams">
+  {% for team in teams %}
+    <div class="tcard">
+      <div class="thead">{{ mm.team_logo(team.logo, team.name) }}{{ mm.team_band(team.name) }}<span class="n">{{ team.pov_count }} POV</span></div>
+      <div class="bands"></div>
+      {% for p in team.players %}
+      <div class="row" data-name="{{ p.name | lower }}" data-team="{{ p.team }}" data-country="{{ country_iso(p.country) }}" data-country-name="{{ country_name(p.country, lang) | lower }}" data-povs="{{ p.pov_count }}" data-last="{{ p.last_pov | int }}">
+        <a href="{{ prefix }}/players/{{ p.slug }}/" aria-label="{{ p.name }}">{{ mm.tile(p.crosshair_view, 's') }}</a>
+        <div class="who"><a href="{{ prefix }}/players/{{ p.slug }}/"><b>{{ p.name }} {{ mm.flag(p.country) }}</b></a><small>{% if p.last_pov %}POV · {{ p.last_pov | human(lang) }}{% else %}{{ t('no_pov_yet') }}{% endif %}</small></div>
+        <span class="ctry">{{ mm.flag(p.country) }}{{ country_name(p.country, lang) }}</span>
+        {% if p.pov_count %}{{ mm.pov_button(p) }}{% else %}<span></span>{% endif %}
+        {% if p.crosshair_code %}{{ mm.copy_button(p.crosshair_code, t('copy')) }}{% else %}<span></span>{% endif %}
+        <a class="go" href="{{ prefix }}/players/{{ p.slug }}/" aria-label="{{ p.name }}">›</a>
+      </div>
+      {% endfor %}
     </div>
-  </div>
-</section>
-{% endif %}
-
-<section>
-  <h2>{{ t('most_searched') }}</h2>
-  <div class="grid">
-  {% for p in top %}
-    <a class="pl" href="{{ prefix }}/players/{{ p.slug }}/">{{ m.photo(p, photos, 'thumb') }}<b>{{ p.name }}</b>{% if p.team %}<small>{{ p.team }}</small>{% endif %}</a>
   {% endfor %}
   </div>
 </section>
 
-{% if videos %}
-<section>
-  <h2>{{ t('latest_povs') }}</h2>
-  <div class="povs">{% for v in videos %}{{ m.pov(v) }}{% endfor %}</div>
-</section>
+{% if changes %}
+<h2>{{ t('recent_changes') }}</h2>
+<div class="chs">
+{% for c in changes[:4] %}
+  <div class="ch"><div class="d">{{ c.at | human(lang) }}</div>{% if c.slug %}<a href="{{ prefix }}/players/{{ c.slug }}/"><b>{{ c.name }}</b></a>{% else %}<b>{{ c.name }}</b>{% endif %}<span class="k">{{ t(change_labels.get(c.key, c.key)) }}</span><p><s>{{ c.old }}</s> → {{ c.new }}</p></div>
+{% endfor %}
+</div>
 {% endif %}
 
-<section class="box">
-  <h2><span class="ico">🔄</span> <span>{{ t('latest_changes') }}</span></h2>
-  {% if changes %}{{ ch.rows(changes[:5], t, prefix) }}{% else %}<p>{{ t('no_changes') }}</p>{% endif %}
-  <p class="more"><a href="{{ prefix }}/changes/">{{ t('see_changes') }} →</a></p>
-</section>
-
-<p class="more"><a class="cta-more" href="{{ prefix }}/players/">{{ t('see_all', n=players | length) }} →</a></p>
+<div class="cta"><div><b>{{ t('subscribe_title') }}</b><p>{{ t('subscribe_text') }}</p></div><a class="yt" href="{{ channel }}?sub_confirmation=1" rel="noopener">▶ {{ t('subscribe_button') }}</a></div>
 {% endblock %}
+{% block bar %}<div class="bar"><a class="pv" href="{{ channel }}" rel="noopener"><span class="tri"></span>{{ t('watch_povs') }}</a><a class="cp" href="#" data-focus-search>⌕ {{ t('search') }}</a></div>{% endblock %}

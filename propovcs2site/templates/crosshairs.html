@@ -1,23 +1,15 @@
 {% extends "base.html" %}
+{% import "_macros.html" as mm with context %}
 {% block title %}{{ t('title_crosshairs', n=shown | length) }}{% endblock %}
 {% block description %}{{ t('desc_crosshairs', n=shown | length) }}{% endblock %}
 {% block main %}
-<section class="hero small">
-  <h1>{{ t('nav_crosshairs') }}</h1>
-  <p>{{ t('desc_crosshairs', n=shown | length) }}</p>
-  <div class="filters" data-filter=".xcards .xcard">
-    <button type="button" class="on" data-value="">{{ t('all') }}</button>
-    {% for style in ['dot', 'small', 'classic', 'large'] %}{% if figures.styles.get(style) %}<button type="button" data-value="{{ style }}">{{ t('style_' ~ style) }} <small>{{ figures.styles[style] }}</small></button>{% endif %}{% endfor %}
-  </div>
-</section>
-<div class="xcards">
+<p class="crumb"><a href="{{ prefix }}/">{{ t('home') }}</a> / {{ t('nav_crosshairs') }}</p>
+<h1>{{ t('nav_crosshairs') }}</h1>
+<p class="lead">{{ t('desc_crosshairs', n=shown | length) }}</p>
+<div class="sortbar" data-filter=".xcard" style="border-radius:12px;margin-bottom:14px"><button type="button" class="on" data-value="">{{ t('all') }}</button>{% for style in ['dot', 'small', 'classic', 'large'] %}{% if figures.styles.get(style) %}<button type="button" data-value="{{ style }}">{{ t('style_' ~ style) }} {{ figures.styles[style] }}</button>{% endif %}{% endfor %}</div>
+<div class="xgrid">
 {% for p in shown %}
-  {% set cv = p.crosshair_view %}
-  <div class="xcard" data-style="{{ crosshair_style(cv) if p.crosshair else '' }}">
-    <div class="xh-view">{{ crosshair_svg(cv) | safe }}</div>
-    <a href="{{ prefix }}/players/{{ p.slug }}/"><b>{{ p.name }}</b>{% if p.team %} <small>{{ p.team }}</small>{% endif %}</a>
-    {% if p.crosshair_code %}<button type="button" class="copy" data-copy="{{ p.crosshair_code }}" title="{{ p.crosshair_code }}">📋 {{ t('copy_code') }}</button>{% endif %}
-  </div>
+  <div class="xcard" data-style="{{ crosshair_style(p.crosshair_view) if p.crosshair else '' }}">{{ mm.tile(p.crosshair_view, 'm') }}<a href="{{ prefix }}/players/{{ p.slug }}/">{{ p.name }}</a><small>{{ p.team }}</small>{{ mm.copy_button(p.crosshair_code, t('copy')) }}</div>
 {% endfor %}
 </div>
 {% endblock %}

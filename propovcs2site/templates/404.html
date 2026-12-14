@@ -1,11 +1,9 @@
 {% extends "base.html" %}
 {% block title %}Page not found | Pro POV CS2{% endblock %}
-{% block description %}{{ t('desc_home', n=totals.players) }}{% endblock %}
+{% block description %}Pro POV CS2{% endblock %}
 {% block head %}<meta name="robots" content="noindex">{% endblock %}
 {% block main %}
-<section class="hero">
-  <h1>404</h1>
-  <p>This page does not exist (any more). The pros' settings are one click away:</p>
-  <p class="more"><a class="cta-more" href="/players/">{{ t('nav_players') }} →</a></p>
-</section>
+<h1 style="margin-top:30px">404</h1>
+<p class="lead">This page does not exist (any more). The pros' settings are one click away.</p>
+<p><a class="pv big" href="/">{{ t('nav_players') }} →</a></p>
 {% endblock %}
