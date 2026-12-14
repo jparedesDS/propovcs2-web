@@ -233,3 +233,15 @@ def test_phone_settings_boxes_one_per_row():
     phone = css[css.index("@media (max-width: 560px)"):]
     assert ".grid4 { grid-template-columns: minmax(0, 1fr)" in phone[:phone.index("\n}")]
     assert "overflow-wrap: anywhere" not in css[css.index(".kv b"):css.index("\n", css.index(".kv b"))]
+
+
+def test_players_json_indexes_every_page(tmp_path):
+    from datetime import UTC, datetime
+
+    out = build(tmp_path)
+    index = json.loads(read(out, "players.json"))
+    assert index["players"]["donk"] == "/players/donk/"
+    pages = [p for p in (out / "players").iterdir() if (p / "index.html").is_file()]
+    assert len(index["players"]) == len(pages)
+    made = datetime.fromisoformat(index["generated_at"])
+    assert abs((datetime.now(UTC) - made).total_seconds()) < 60
