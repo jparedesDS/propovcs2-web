@@ -1,0 +1,420 @@
+"""Render the website into a folder: every page in every language, the
+sitemap, robots.txt, CNAME and the assets (cs2pov.site; `cs2pov site build`).
+
+The pages are written to a sibling temporary folder and swapped in at the
+end, so a failed build never leaves half a site behind."""
+
+from __future__ import annotations
+
+import json
+import re
+import shutil
+import statistics
+from collections import Counter
+from datetime import UTC, datetime
+from pathlib import Path
+from urllib.parse import quote_plus
+
+from jinja2 import Environment, FileSystemLoader, select_autoescape
+
+from propovcs2site import i18n
+from propovcs2site.compat import SiteConfig
+from propovcs2site.crosshair import crosshair_style, crosshair_svg
+from propovcs2site.data import PlayerPage, SiteData, console_line, teams
+
+HERE = Path(__file__).resolve().parent
+GEAR_ICONS = {"Mouse": "🖱️", "Keyboard": "⌨️", "Monitor": "🖥️", "Headset": "🎧",
+              "Mousepad": "🧽", "Earphones": "🎵", "Chair": "🪑"}
+TROPHY_ICONS = {"event": "🏆", "top20": "⭐", "mvp": "🥇"}
+# A settings change's key (cs2pov.roster.CHANGED_SETTINGS/CHANGED_GEAR) -> its label key.
+CHANGE_LABELS = {"Zoom Sensitivity": "ZoomSensitivity", "Resolution": "resolution",
+                 "Aspect Ratio": "aspect", "Scaling Mode": "scaling"}
+HOME_TOP = 8  # players in "Most searched"
+GEAR_KINDS = ["Mouse", "Mousepad", "Monitor", "Keyboard", "Headset"]  # the gear page's order
+GEAR_TOP = 10  # products per kind on the gear page
+# Colours at the end of a product's name: the same model in another colour
+# counts as the same on the gear page ("Superlight 2 Black" and "... White").
+COLOURS = {"black", "white", "magenta", "cyan", "pink", "red", "blue", "purple", "green",
+           "yellow", "grey", "gray", "orange", "silver", "gold"}
+
+
+def amazon_link(product: str, tag: str) -> str:
+    """An Amazon search for the product, with the Associates tag when set."""
+    link = f"https://www.amazon.com/s?k={quote_plus(product)}"
+    return f"{link}&tag={quote_plus(tag)}" if tag else link
+
+
+def _number(text: str) -> float | None:
+    try:
+        return float(str(text).replace(",", ".").strip())
+    except ValueError:
+        return None
+
+
+def _fmt(value: float) -> str:
+    return f"{value:.0f}" if abs(value - round(value)) < 1e-9 else f"{value:.2f}".rstrip("0")
+
+
+CHANNEL = "https://www.youtube.com/@Pro.POV.CS2"
+# The networks by their host: (key, name, brand colour). Icons: Simple Icons (CC0).
+NETWORKS = [("youtube.com", "youtube", "YouTube", "#FF0000"),
+            ("tiktok.com", "tiktok", "TikTok", "#FFFFFF"),
+            ("instagram.com", "instagram", "Instagram", "#E4405F"),
+            ("x.com", "x", "X", "#FFFFFF"), ("twitter.com", "x", "X", "#FFFFFF"),
+            ("twitch.tv", "twitch", "Twitch", "#9146FF"), ("kick.com", "kick", "Kick", "#53FC18")]
+
+
+def _icon(key: str) -> str:
+    """A network's icon as inline SVG drawn in the text colour; "" when unknown."""
+    path = HERE / "static" / "icons" / f"{key}.svg"
+    if not path.is_file():
+        return ""
+    svg = re.sub(r"<title>.*?</title>", "", path.read_text(encoding="utf-8"))
+    return svg.replace("<svg ", '<svg aria-hidden="true" fill="currentColor" ', 1)
+
+
+def _socials(links: list[str], domain: str = "") -> list[dict]:
+    """The channel, then youtube.links' "🎵 TikTok: https://..." lines, as
+    buttons with the network's icon; never the site itself (`domain`: its
+    line in the descriptions, 13/11/2026)."""
+    lines = list(links)
+    if not any("youtube.com" in line for line in lines):
+        lines.insert(0, f"YouTube: {CHANNEL}")
+    found = []
+    for line in lines:
+        label, _, url = line.partition(": ")
+        url = url.strip()
+        if not url.startswith("http"):
+            continue
+        host = re.sub(r"^https?://(www\.)?", "", url).split("/")[0]
+        if domain and host == domain:
+            continue
+        net = next((n for n in NETWORKS if host.endswith(n[0])), None)
+        name = net[2] if net else re.sub(r"[^\w\s.]", "", label.replace("(24/7)", "")).strip()
+        found.append({"key": net[1] if net else "", "label": name, "url": url,
+                      "colour": net[3] if net else "", "always": "24/7" in label,
+                      "icon": _icon(net[1]) if net else ""})
+    return found
+
+
+def _channel(socials: list[dict], key: str) -> str:
+    """The channel name of a network's link ("propovcs2"), or ""."""
+    found = next((s for s in socials if s["key"] == key), None)
+    return found["url"].rstrip("/").rsplit("/", 1)[-1] if found else ""
+
+
+def _json_ld(data: object) -> str:
+    return json.dumps(data, ensure_ascii=False, indent=1).replace("</", "<\\/")
+
+
+def summaries(players: list[PlayerPage]) -> dict:
+    """The index pages' figures: eDPI, DPI, mice, resolutions, crosshair styles."""
+    edpis = [v for p in players if (v := _number(p.mouse.get("eDPI", ""))) is not None]
+    dpis = Counter(p.mouse["DPI"] for p in players if p.mouse.get("DPI"))
+    mice = Counter(p.gear["Mouse"] for p in players if p.gear.get("Mouse"))
+    video = [dict(p.video) for p in players if p.video]
+    resolutions = Counter(v["resolution"] for v in video if v.get("resolution"))
+    aspects = Counter(v["aspect"] for v in video if v.get("aspect"))
+    styles = Counter(crosshair_style(p.crosshair_view) for p in players if p.crosshair)
+
+    def shares(counter: Counter, total: int) -> list[tuple[str, int, int]]:
+        return [(name, n, round(100 * n / total)) for name, n in counter.most_common(5)]
+
+    return {
+        "median_edpi": _fmt(statistics.median(edpis)) if edpis else "",
+        "mean_edpi": _fmt(round(statistics.fmean(edpis))) if edpis else "",
+        "top_dpi": dpis.most_common(1)[0][0] if dpis else "",
+        "top_mice": mice.most_common(3),
+        "resolutions": shares(resolutions, len(video)) if video else [],
+        "aspects": shares(aspects, len(video)) if video else [],
+        "styles": dict(styles),
+    }
+
+
+def gear_model(product: str) -> str:
+    """The product without the colour words at its end (COLOURS); the name as
+    it is when nothing else would be left."""
+    words = product.split()
+    while len(words) > 1 and words[-1].casefold() in COLOURS:
+        words.pop()
+    return " ".join(words)
+
+
+def gear_summary(players: list[PlayerPage]) -> list[tuple[str, list[dict]]]:
+    """(kind, products) for each kind of gear someone lists, in GEAR_KINDS
+    order; each product the pros using it, the most used first: {"product",
+    "n", "pct" (of the pros listing that kind), "players" (most searched first)}."""
+    found = []
+    for kind in GEAR_KINDS:
+        users: dict[str, list[PlayerPage]] = {}
+        for player in players:
+            product = gear_model(player.gear.get(kind, "").strip())
+            if product:
+                users.setdefault(product, []).append(player)
+        total = sum(len(same) for same in users.values())
+        if not total:
+            continue
+        ranked = sorted(users.items(), key=lambda item: (-len(item[1]), item[0].casefold()))
+        found.append((kind, [{"product": product, "n": len(same),
+                              "pct": round(100 * len(same) / total),
+                              "players": sorted(same, key=lambda p: (-p.demand, p.name))}
+                             for product, same in ranked[:GEAR_TOP]]))
+    return found
+
+
+def compare_data(players: list[PlayerPage], pictures: dict[str, str], t, amazon) -> list[dict]:
+    """What the compare page's script shows of each pro, in `t`'s language:
+    slug, name, team, picture, crosshair code, (label, value) rows and gear
+    (label, product, Amazon link)."""
+    return [{"s": p.slug, "n": p.name, "t": p.team, "ph": pictures.get(p.slug, ""),
+             "x": p.crosshair_code,
+             "rows": [[t(k), v] for k, v in p.mouse.items()] + [[t(k), v] for k, v in p.video],
+             "g": [[t(kind), product, amazon(product)] for kind, product in p.gear.items()]}
+            for p in players]
+
+
+class _Site:
+    def __init__(self, data: SiteData, cfg: SiteConfig, out: Path, links: list[str]) -> None:
+        self.data, self.cfg, self.out = data, cfg, out
+        self.base = f"https://{cfg.domain}"
+        self.langs = [lang for lang in cfg.languages if lang in i18n.LANGS] or ["en"]
+        self.socials = _socials(links, cfg.domain)
+        # The 24/7 stream on the home page: Kick's player plays at once, muted;
+        # Twitch's (without Kick) waits for a click.
+        kick, twitch = _channel(self.socials, "kick"), _channel(self.socials, "twitch")
+        self.kick_embed = f"https://player.kick.com/{kick}?autoplay=true&muted=true" if kick else ""
+        self.twitch_embed = (f"https://player.twitch.tv/?channel={twitch}&parent={cfg.domain}"
+                             f"&parent=www.{cfg.domain}&muted=true" if twitch else "")
+        self.written: list[str] = []
+        self.env = Environment(loader=FileSystemLoader(HERE / "templates"),
+                               autoescape=select_autoescape(["html", "xml"]),
+                               trim_blocks=True, lstrip_blocks=True)
+        self.env.globals.update(
+            amazon_link=lambda product: amazon_link(product, cfg.amazon_tag),
+            console_line=console_line, crosshair_svg=crosshair_svg,
+            crosshair_style=crosshair_style, gear_icons=GEAR_ICONS,
+            trophy_icons=TROPHY_ICONS, json_ld=_json_ld, lang_names=i18n.LANG_NAMES,
+            html_lang=i18n.HTML_LANG, comments_url=(cfg.comments_url.rstrip("/") + "/") if cfg.comments_url else "",
+            isso_lang=i18n.ISSO_LANG,
+            analytics_token=cfg.analytics_token, ga_id=cfg.ga_id)
+        self.env.globals["dict"] = dict
+        self.env.globals["change_labels"] = CHANGE_LABELS
+        self.env.filters["day"] = lambda when: (
+            datetime.fromtimestamp(when, UTC).date().isoformat() if when else "")
+        self.env.filters["isodate"] = lambda when: (
+            datetime.fromtimestamp(when, UTC).isoformat(timespec="seconds") if when else "")
+
+    def url(self, lang: str, path: str) -> str:
+        return f"{self.base}{i18n.prefix(lang)}/{path}"
+
+    def write(self, rel: str, text: str) -> None:
+        target = self.out / rel
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(text, encoding="utf-8")
+        self.written.append(rel)
+
+    def page(self, template: str, lang: str, path: str, rel: str = "",
+             only: list[str] | None = None, **context) -> None:
+        def t(key: str, **values) -> str:
+            return i18n.t(lang, key, **values)
+
+        alternates = [(i18n.HTML_LANG[other], self.url(other, path))
+                      for other in (only or self.langs)]  # only the versions there are
+        html = self.env.get_template(template).render(
+            lang=lang, t=t, prefix=i18n.prefix(lang), path=path, canonical=self.url(lang, path),
+            alternates=alternates, default_url=self.url("en", path), langs=only or self.langs,
+            socials=self.socials, totals=self.data.totals, twitch_embed=self.twitch_embed, kick_embed=self.kick_embed,
+            **context)
+        rel = rel or f"{i18n.prefix(lang).lstrip('/')}/{path}index.html".lstrip("/")
+        self.write(rel, html)
+
+    def assets(self, fonts_dir: Path) -> dict[str, str]:
+        """CSS, JS, fonts, the share image and the players' photos; each
+        player's photo path on the site."""
+        assets = self.out / "assets"
+        (assets / "fonts").mkdir(parents=True, exist_ok=True)
+        for name in ("site.css", "site.js"):
+            shutil.copyfile(HERE / "static" / name, assets / name)
+            self.written.append(f"assets/{name}")
+        fonts = HERE / "static" / "fonts"  # WOFF2 of branding/source/fonts (a third the size)
+        for font in sorted(fonts.glob("*.woff2")) + sorted(fonts.glob("OFL*.txt")):
+            shutil.copyfile(font, assets / "fonts" / font.name)
+            self.written.append(f"assets/fonts/{font.name}")
+        logo = fonts_dir.parents[1] / "avatar-800.png"
+        if logo.is_file():
+            self.icons(logo)
+        share = fonts_dir.parents[1] / "social-preview-1600x800.png"
+        if share.is_file():
+            shutil.copyfile(share, assets / "og.png")
+            self.written.append("assets/og.png")
+        photos = {}
+        for player in self.data.players:
+            source = Path(player.photo) if player.photo else None
+            if source is None or not source.is_file():
+                continue
+            rel = f"assets/players/{player.slug}{source.suffix.lower() or '.jpg'}"
+            (self.out / rel).parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(source, self.out / rel)
+            self.written.append(rel)
+            photos[player.slug] = "/" + rel
+        return photos
+
+    def team_logos(self, players: list[PlayerPage], photos: dict[str, str],
+                   folder: Path | None) -> dict[str, str]:
+        """Slug -> the team's logo on the site, for each player with no photo
+        whose team has one in the laptop's logos folder (cs2pov.video.logos)."""
+        from propovcs2site.compat import logo_file
+
+        found: dict[str, str] = {}
+        for player in players:
+            if player.slug in photos or not player.team.strip() or folder is None:
+                continue
+            source = logo_file(folder, player.team)
+            if not source.is_file():
+                continue
+            rel = f"assets/teams/{source.name}"
+            if not (self.out / rel).is_file():
+                (self.out / rel).parent.mkdir(parents=True, exist_ok=True)
+                shutil.copyfile(source, self.out / rel)
+                self.written.append(rel)
+            found[player.slug] = "/" + rel
+        return found
+
+    def trophies(self, players: list[PlayerPage], folder: Path | None) -> set[str]:
+        """The trophy pictures the pages use, copied from the laptop's folder."""
+        kept = set()
+        wanted = {t.get("file") for p in players for t in p.hltv.get("trophies", [])}
+        for name in sorted(w for w in wanted if w):
+            source = folder / name if folder else None
+            if source is None or not source.is_file():
+                continue
+            target = self.out / "assets" / "trophies" / name
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(source, target)
+            self.written.append(f"assets/trophies/{name}")
+            kept.add(name)
+        return kept
+
+    def icons(self, logo: Path) -> None:
+        """favicon.ico (the yellow disc, round) and the phone icons, from the avatar."""
+        from PIL import Image, ImageDraw
+
+        square = Image.open(logo).convert("RGBA")
+        mask = Image.new("L", square.size, 0)
+        ImageDraw.Draw(mask).ellipse((0, 0, *square.size), fill=255)
+        disc = square.copy()
+        disc.putalpha(mask)
+        disc.resize((48, 48), Image.LANCZOS).save(self.out / "favicon.ico",
+                                                  sizes=[(16, 16), (32, 32), (48, 48)])
+        disc.resize((192, 192), Image.LANCZOS).save(self.out / "assets" / "icon-192.png")
+        square.convert("RGB").resize((180, 180), Image.LANCZOS).save(
+            self.out / "assets" / "apple-touch-icon.png")
+        self.written += ["favicon.ico", "assets/icon-192.png", "assets/apple-touch-icon.png"]
+
+    def sitemap(self, paths: list[str], single: list[str] = ()) -> None:
+        """Every page in every language, and `single` site paths (one language each)."""
+        rows = [f"<url><loc>{self.base}/{path}</loc></url>" for path in single]
+        for path in paths:
+            links = "".join(f'<xhtml:link rel="alternate" hreflang="{i18n.HTML_LANG[o]}" '
+                            f'href="{self.url(o, path)}"/>' for o in self.langs)
+            for lang in self.langs:
+                rows.append(f"<url><loc>{self.url(lang, path)}</loc>{links}</url>")
+        self.write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n'
+                   '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+                   'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + "\n".join(rows)
+                   + "\n</urlset>\n")
+        self.write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {self.base}/sitemap.xml\n")
+        self.write("CNAME", self.cfg.domain + "\n")
+        self.write("README.md", README.format(domain=self.cfg.domain))
+
+
+# The repo's README: written with the site, because publishing replaces every
+# file in the Pages repo with the built ones.
+README = """# Pro POV CS2: website
+
+Source of [{domain}](https://{domain}/), the website of the
+[Pro POV CS2](https://www.youtube.com/@Pro.POV.CS2) channel: crosshair codes,
+sensitivity, video settings and gear of CS2 pros, ready to copy, and their POVs.
+
+Every file here is generated: `cs2pov site build` writes the site and
+`cs2pov site publish` pushes it to this repo, which GitHub Pages serves.
+Changes made by hand are replaced on the next publish.
+
+## ❤️ Support
+
+If the site is useful to you, you can support my work on Ko-fi or Buy Me a Coffee ☕
+
+<a href="https://ko-fi.com/jparedesds" target="_blank"><img src="https://storage.ko-fi.com/cdn/kofi2.png?v=6" alt="Support me on Ko-fi" width="222"/></a> <a href="https://buymeacoffee.com/jparedesds" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" width="200"/></a>
+
+---
+
+<div align="center">
+  <sub>Built and maintained by <a href="https://jparedesds.com/">jparedesDS.com</a> · <a href="https://huggingface.co/jparedesDS">Hugging Face</a> · <a href="https://github.com/jparedesDS">GitHub</a></sub>
+</div>
+"""
+
+
+def build(data: SiteData, cfg: SiteConfig, out: Path, fonts_dir: Path,
+          links: list[str] | tuple[str, ...] = (), trophies_dir: Path | None = None,
+          logos_dir: Path | None = None) -> list[str]:
+    """Write the whole site into `out` (replaced as a whole); the site-relative
+    paths written. `links`: youtube.links, the networks' buttons."""
+    out = Path(out)
+    work = out.with_name(out.name + ".building")
+    shutil.rmtree(work, ignore_errors=True)
+    work.mkdir(parents=True)
+    site = _Site(data, cfg, work, list(links))
+    photos = site.assets(fonts_dir)
+    logos = site.team_logos(data.players, photos, logos_dir)
+    site.env.globals["team_logos"] = logos
+    trophies = site.trophies(data.players, trophies_dir)
+    figures = summaries(data.players)
+    players = data.players
+    team_list = teams(players)
+    daily = next((p for p in players if p.slug == data.daily), None) if data.daily else None
+    paths = ["", "players/", "crosshairs/", "mouse-settings/", "video-settings/", "teams/",
+             "changes/", "compare/", "gear/"]
+    gear = gear_summary(players)
+    pictures = {**logos, **photos}
+    amazon = site.env.globals["amazon_link"]
+    for lang in site.langs:
+        common = {"photos": photos, "players": players, "trophy_files": trophies,
+                  "changes": data.changes}
+        site.page("home.html", lang, "", top=players[:HOME_TOP], videos=data.videos,
+                  daily=daily, **common)
+        site.page("teams.html", lang, "teams/", team_list=team_list, **common)
+        for team in team_list:
+            site.page("team.html", lang, f"teams/{team.slug}/", team=team, **common)
+        site.page("changes.html", lang, "changes/", **common)
+        site.page("compare.html", lang, "compare/", compare=compare_data(
+            players, pictures, lambda key, lang=lang: i18n.t(lang, key), amazon), **common)
+        site.page("gear.html", lang, "gear/", gear=gear, **common)
+        site.page("players.html", lang, "players/", **common)
+        site.page("crosshairs.html", lang, "crosshairs/", figures=figures,
+                  shown=[p for p in players if p.crosshair_code or p.crosshair], **common)
+        site.page("mouse.html", lang, "mouse-settings/", figures=figures,
+                  shown=[p for p in players if p.mouse], **common)
+        site.page("video.html", lang, "video-settings/", figures=figures,
+                  shown=[p for p in players if p.video], **common)
+        for player in players:
+            fetched = player.hltv.get("fetched_at")
+            site.page("player.html", lang, f"players/{player.slug}/", p=player,
+                      updated=(datetime.fromtimestamp(fetched, UTC).date().isoformat()
+                               if fetched else ""), **common)
+    paths += [f"players/{p.slug}/" for p in players]
+    paths += [f"teams/{team.slug}/" for team in team_list]
+    site.page("404.html", "en", "", rel="404.html", photos=photos, players=players)
+    privacy = ["privacy/"] + (["es/privacy/"] if "es" in site.langs else [])
+    for path in privacy:  # English, and Spanish (the owner's): other languages link to English
+        site.page("privacy.html", "es" if path.startswith("es/") else "en", "privacy/",
+                  rel=path + "index.html", only=[p[:2] if p != "privacy/" else "en"
+                                                  for p in privacy],
+                  photos=photos, players=players)
+    site.sitemap(paths, single=privacy)
+    shutil.rmtree(out, ignore_errors=True)
+    try:
+        work.replace(out)
+    except OSError:  # Windows: the folder is open somewhere (a local server): copy
+        shutil.copytree(work, out, dirs_exist_ok=True)
+        shutil.rmtree(work, ignore_errors=True)
+    return site.written
