@@ -9,6 +9,11 @@ from propovcs2site.data import VALUE, PlayerPage
 SOURCES = {"demo": "a match demo", "cybershoke": "cybershoke.net", "prosettings": "prosettings.net"}
 
 
+def _flat(text: str) -> str:
+    """A header field on one line: a name or code never starts a command line."""
+    return " ".join(str(text).split())
+
+
 def _line(kind: str, when: str) -> str:
     return f"{SOURCES.get(kind, kind)}{', ' + when if when else ''}"
 
@@ -16,9 +21,9 @@ def _line(kind: str, when: str) -> str:
 def cfg_text(page: PlayerPage, site: str, when: str, code_when: str = "",
              commands_when: str = "") -> str:
     """The file's text. `site` is https://<domain>; the dates are already formatted."""
-    lines = [f"// {page.name}: CS2 config from propovcs2.com ({site}/players/{page.slug}/), {when}"]
+    lines = [f"// {_flat(page.name)}: CS2 config from propovcs2.com ({site}/players/{page.slug}/), {when}"]
     if page.crosshair_code:
-        lines.append(f"// Crosshair code ({_line(page.code_source[0], code_when)}): {page.crosshair_code}")
+        lines.append(f"// Crosshair code ({_line(page.code_source[0], code_when)}): {_flat(page.crosshair_code)}")
     if page.crosshair or page.viewmodel:
         lines.append(f"// Commands: {_line(page.commands_source[0], commands_when)}")
     pairs = [*page.crosshair, *page.viewmodel]

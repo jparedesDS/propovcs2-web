@@ -12,19 +12,19 @@
     <div class="ids">{% if p.country %}<span>{{ mm.flag(p.country) }} {{ country_name(p.country, lang) }}</span>{% endif %}{% if p.team %}<span>{{ mm.team_logo(p.team_logo, p.team) }} {{ mm.team_band(p.team) }}</span>{% endif %}</div>
     <p class="lead">{{ t('player_lead', name=p.name) }}</p>
     <div class="btns">{{ mm.pov_button(p, True) }}{{ mm.copy_button(p.crosshair_code, t('copy_code'), True) }}</div>
-    {% if p.crosshair_code or p.crosshair %}<p class="src">{% if p.crosshair_code %}{{ t('code_label') }}: {{ mm.source(*p.code_source) }}{% endif %}{% if p.crosshair %} · {{ t('commands_label') }}: {{ mm.source(*p.commands_source) }}{% endif %}{% if updated %} · {{ t('updated', date=updated | human(lang)) }}{% endif %}</p>{% endif %}
+    {% set bits = [] %}{% if p.crosshair_code %}{% set _ = bits.append(t('code_label') ~ ': ' ~ mm.source(*p.code_source)) %}{% endif %}{% if p.crosshair %}{% set _ = bits.append(t('commands_label') ~ ': ' ~ mm.source(*p.commands_source)) %}{% endif %}{% if updated %}{% set _ = bits.append(t('updated', date=updated | human(lang))) %}{% endif %}{% if bits %}<p class="src">{{ bits | join(' · ') }}</p>{% endif %}
   </div>
   <div class="info">
     {% if p.team %}<div><span>{{ t('team') }}</span><b>{{ p.team }}</b></div>{% endif %}
     {% if p.country %}<div><span>{{ t('country') }}</span><b>{{ mm.flag(p.country) }} {{ country_name(p.country, lang) }}</b></div>{% endif %}
     {% if p.gear.get('Mouse') %}<div><span>{{ t('Mouse') }}</span><b>{{ p.gear['Mouse'] }}</b></div>{% endif %}
     <div><span>{{ t('povs_on_channel') }}</span><b>{{ p.pov_count }}</b></div>
-    {% if p.socials or p.steam %}<div class="soc">{% for key, url in p.socials.items() if key != 'steam' %}<a href="{{ url }}" rel="noopener nofollow" target="_blank" title="{{ key }}">{{ {'x': '𝕏', 'instagram': 'IG', 'twitch': 'TW', 'youtube': 'YT', 'kick': 'K', 'tiktok': 'TT'}.get(key, key[:2] | upper) }}</a>{% endfor %}{% if p.steam %}<a href="{{ p.steam }}" rel="noopener nofollow" target="_blank" title="Steam">ST</a>{% endif %}</div>{% endif %}
+    {% if p.socials or p.steam %}<div class="soc">{% for key, url in p.socials.items() if key != 'steam' %}<a href="{{ url }}" rel="noopener nofollow" target="_blank" title="{{ key | capitalize }}" aria-label="{{ key | capitalize }}">{{ icon(key) | safe or key[:2] | upper }}</a>{% endfor %}{% if p.steam %}<a href="{{ p.steam }}" rel="noopener nofollow" target="_blank" title="Steam" aria-label="Steam">{{ icon('steam') | safe }}</a>{% endif %}</div>{% endif %}
   </div>
 </section>
-<nav class="tabs"><a href="#settings">{{ t('tab_settings') }}</a>{% if p.povs %}<a href="#povs">{{ t('their_povs') }}</a>{% endif %}{% if p.crosshair or p.crosshair_code %}<a href="#commands">{{ t('commands') }}</a>{% endif %}{% if p.gear %}<a href="#gear">{{ t('gear') }}</a>{% endif %}<a href="#mates">{{ t('teammates') }}</a>{% if comments_url %}<a href="#comments">{{ t('comments') }}</a>{% endif %}</nav>
+{% set has_boxes = p.mouse or p.crosshair or p.crosshair_code or p.viewmodel or p.video %}<nav class="tabs">{% if has_boxes %}<a href="#settings">{{ t('tab_settings') }}</a>{% endif %}{% if p.crosshair or p.crosshair_code or p.viewmodel %}<a href="#commands">{{ t('commands') }}</a>{% endif %}{% if p.povs %}<a href="#povs">{{ t('their_povs') }}</a>{% endif %}{% if p.gear %}<a href="#gear">{{ t('gear') }}</a>{% endif %}{% if p.team %}<a href="#mates">{{ t('teammates') }}</a>{% endif %}{% if comments_url %}<a href="#comments">{{ t('comments') }}</a>{% endif %}</nav>
 
-<section class="grid4" id="settings">
+{% if has_boxes %}<section class="grid4" id="settings">
   {% if p.mouse %}
   <div class="box"><h3>{{ t('mouse') | upper }}</h3><div class="big">{{ p.mouse.get('Sensitivity', '–') }}</div><div class="cap">{{ t('sensitivity') }}</div>
     <div class="kv">{% for k in ['DPI', 'eDPI', 'Hz', 'Zoom Sensitivity', 'Windows Sensitivity'] if p.mouse.get(k) %}<div>{{ t(k) }}<b>{{ p.mouse[k] }}</b></div>{% endfor %}{% if cm360(p) %}<div>cm/360°<b>{{ cm360(p) }}</b></div>{% endif %}</div></div>
@@ -44,7 +44,21 @@
   <div class="box"><h3>{{ t('video') | upper }}</h3><div class="mon">{{ (vd.get('aspect', '') .split(' ')[0]) or '–' }}</div>
     <div class="kv two">{% for k, v in p.video if k != 'aspect' %}<div>{{ t(k) }}<b>{{ v }}</b></div>{% endfor %}</div></div>
   {% endif %}
-</section>
+</section>{% endif %}
+
+
+
+{% if p.crosshair or p.crosshair_code or p.viewmodel %}
+<h2 id="commands">{{ t('commands') }} <small>{{ t('import_code') }}</small></h2>
+<div class="cmds">
+  {% if p.crosshair_code %}<div class="cmd"><b>{{ t('crosshair_code') }}</b><code>{{ p.crosshair_code }}</code>{{ mm.copy_button(p.crosshair_code, t('copy')) }}</div>{% endif %}
+  {% if p.crosshair %}<div class="cmd"><b>{{ t('crosshair') }}</b><code>{{ console_line(p.crosshair) }}</code>{{ mm.copy_button(console_line(p.crosshair), t('copy')) }}</div>{% endif %}
+  {% if p.viewmodel %}<div class="cmd"><b>Viewmodel</b><code>{{ console_line(p.viewmodel) }}</code>{{ mm.copy_button(console_line(p.viewmodel), t('copy')) }}</div>{% endif %}
+  {% if p.mouse.get('Sensitivity') %}{% set sens = 'sensitivity ' ~ p.mouse['Sensitivity'] ~ ('; zoom_sensitivity_ratio ' ~ p.mouse['Zoom Sensitivity'] if p.mouse.get('Zoom Sensitivity') else '') %}<div class="cmd"><b>{{ t('sensitivity') }}</b><code>{{ sens }}</code>{{ mm.copy_button(sens, t('copy')) }}</div>{% endif %}
+  <p class="from">{% if p.crosshair_code %}{{ t('code_label') }}: {{ mm.source(*p.code_source) }}. {% endif %}{% if p.crosshair %}{{ t('commands_label') }}: {{ mm.source(*p.commands_source) }}. {% endif %}</p>
+</div>
+<p><a class="cp big dl" href="/players/{{ p.slug }}/{{ p.slug }}.cfg" download>⬇ {{ t('download_cfg') }}</a></p>
+{% endif %}
 
 {% if p.povs %}
 <section class="povs" id="povs">
@@ -52,17 +66,6 @@
   <div class="vids">{% for v in p.povs[:6] %}{{ mm.vid(v, True) }}{% endfor %}</div>
   <div class="nets">{% for s in socials %}<a href="{{ s.url }}" rel="noopener" target="_blank">{{ s.label }}</a>{% endfor %}</div>
 </section>
-{% endif %}
-
-{% if p.crosshair or p.crosshair_code or p.viewmodel %}
-<details class="fold" id="commands"><summary>{{ t('show_commands') }}</summary>
-  {% if p.crosshair_code %}<div class="cmd"><b>{{ t('crosshair_code') }}</b><code>{{ p.crosshair_code }}</code>{{ mm.copy_button(p.crosshair_code, t('copy')) }}</div>{% endif %}
-  {% if p.crosshair %}<div class="cmd"><b>{{ t('crosshair') }}</b><code>{{ console_line(p.crosshair) }}</code>{{ mm.copy_button(console_line(p.crosshair), t('copy')) }}</div>{% endif %}
-  {% if p.viewmodel %}<div class="cmd"><b>Viewmodel</b><code>{{ console_line(p.viewmodel) }}</code>{{ mm.copy_button(console_line(p.viewmodel), t('copy')) }}</div>{% endif %}
-  {% if p.mouse.get('Sensitivity') %}{% set sens = 'sensitivity ' ~ p.mouse['Sensitivity'] ~ ('; zoom_sensitivity_ratio ' ~ p.mouse['Zoom Sensitivity'] if p.mouse.get('Zoom Sensitivity') else '') %}<div class="cmd"><b>{{ t('sensitivity') }}</b><code>{{ sens }}</code>{{ mm.copy_button(sens, t('copy')) }}</div>{% endif %}
-  <p class="from">{% if p.crosshair_code %}{{ t('code_label') }}: {{ mm.source(*p.code_source) }}. {% endif %}{% if p.crosshair %}{{ t('commands_label') }}: {{ mm.source(*p.commands_source) }}. {% endif %}{{ t('import_code') }}</p>
-</details>
-<p><a class="cp big dl" href="/players/{{ p.slug }}/{{ p.slug }}.cfg" download>⬇ {{ t('download_cfg') }}</a></p>
 {% endif %}
 
 {% if p.previous_crosshairs %}
@@ -77,15 +80,15 @@
 {% endif %}
 
 <div class="two">
-  <div><h2 id="mates">{{ t('teammates') }}{% if p.team %} <small>{{ p.team }}</small>{% endif %}</h2>
-    <div class="list">{% for m in players if m.team and m.team == p.team and m.slug != p.slug %}<div class="mate"><a href="{{ prefix }}/players/{{ m.slug }}/" aria-label="{{ m.name }}">{{ mm.tile(m.crosshair_view, 's') }}</a><a href="{{ prefix }}/players/{{ m.slug }}/">{{ m.name }}</a>{% if m.pov_count %}{{ mm.pov_button(m) }}{% else %}<span class="nopov">{{ t('no_pov_yet') }}</span>{% endif %}</div>{% else %}<p class="dim">–</p>{% endfor %}</div></div>
+  {% if p.team %}<div><h2 id="mates">{{ t('teammates') }}{% if p.team %} <small>{{ p.team }}</small>{% endif %}</h2>
+    <div class="list">{% for m in players if m.team and m.team == p.team and m.slug != p.slug %}<div class="mate"><a href="{{ prefix }}/players/{{ m.slug }}/" aria-label="{{ m.name }}">{{ mm.tile(m.crosshair_view, 's') }}</a><a href="{{ prefix }}/players/{{ m.slug }}/">{{ m.name }}</a>{% if m.pov_count %}{{ mm.pov_button(m) }}{% else %}<span class="nopov">{{ t('no_pov_yet') }}</span>{% endif %}</div>{% else %}<p class="dim">–</p>{% endfor %}</div></div>{% endif %}
   <div><h2>{{ t('recent_changes') }}</h2>
     <div class="list"><ul class="changes">{% for c in p.changes[:6] %}<li><span class="d">{{ c.at | human(lang) }}</span><b>{{ t(change_labels.get(c.key, c.key)) }}</b> <s>{{ c.old }}</s> → {{ c.new }}</li>{% else %}<li class="dim">{{ t('no_changes') }}</li>{% endfor %}</ul></div></div>
 </div>
 
 {% if comments_url %}
 <h2 id="comments">{{ t('comments') }}</h2>
-<div class="comments"><script data-isso="{{ comments_url }}" data-isso-lang="{{ isso_lang[lang] }}" data-isso-require-author="true" src="{{ comments_url }}js/embed.min.js" defer></script><section id="isso-thread" data-isso-id="{{ lang }}/{{ p.slug }}" data-title="{{ p.name }}"></section></div>
+<div class="comments"><script data-isso="{{ comments_url }}" data-isso-lang="{{ isso_lang[lang] }}" data-isso-vote="false" data-isso-gravatar="false" data-isso-max-comments-top="20" data-isso-reply-notifications="false" src="{{ comments_url }}js/embed.min.js" defer></script><section id="isso-thread" data-isso-id="{{ lang }}/{{ p.slug }}" data-title="{{ p.name }}"></section></div>
 {% endif %}
 {% endblock %}
 {% block bar %}<div class="bar">{% if p.pov_count %}{{ mm.pov_button(p) }}{% else %}<a class="pv" href="{{ channel }}" rel="noopener"><span class="tri"></span>POV</a>{% endif %}{% if p.crosshair_code %}{{ mm.copy_button(p.crosshair_code, t('copy_crosshair')) }}{% endif %}</div>{% endblock %}

@@ -3,6 +3,8 @@ and its style for the crosshairs page's filter."""
 
 from __future__ import annotations
 
+import math
+
 # cl_crosshaircolor 0-4: CS2's presets; 5: cl_crosshaircolor_r/g/b.
 PRESETS = {0: (255, 0, 0), 1: (0, 255, 0), 2: (255, 255, 0), 3: (0, 0, 255), 4: (0, 255, 255)}
 DEFAULTS = {"cl_crosshairsize": 5.0, "cl_crosshairthickness": 0.5, "cl_crosshairgap": 1.0,
@@ -12,9 +14,10 @@ DEFAULTS = {"cl_crosshairsize": 5.0, "cl_crosshairthickness": 0.5, "cl_crosshair
 
 def _num(cvars: dict[str, str], key: str) -> float:
     try:
-        return float(str(cvars.get(key, "")).strip())
+        value = float(str(cvars.get(key, "")).strip())
     except ValueError:
         return DEFAULTS.get(key, 0.0)
+    return value if math.isfinite(value) else DEFAULTS.get(key, 0.0)  # "nan" and "inf" pass VALUE
 
 
 def _colour(cvars: dict[str, str]) -> str:

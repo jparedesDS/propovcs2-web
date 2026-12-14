@@ -43,6 +43,7 @@
       {% endfor %}
       </div>
     </details>
+    <span class="topnets">{% for s in socials if s.key and s.key != 'youtube' and s.icon %}<a class="topnet" href="{{ s.url }}" rel="noopener" target="_blank" aria-label="{{ s.label }}" title="{{ s.label }}">{{ s.icon | safe }}</a>{% endfor %}</span>
     <a class="yt" href="{{ channel }}" rel="noopener">▶ <span class="t">YouTube</span></a>
     <button type="button" class="menu" aria-label="Menu" data-menu>☰</button>
   </div>

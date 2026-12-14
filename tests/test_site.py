@@ -233,10 +233,10 @@ def test_home_invites_to_follow_with_the_247_stream(tmp_path):
     assert "player.kick.com" not in page
 
 
-def test_crosshair_commands_fold_away_but_copy_whole(tmp_path):
+def test_crosshair_commands_are_shown_and_copy_whole(tmp_path):
     out, _ = built(tmp_path)
     page = (out / "players" / "donk" / "index.html").read_text(encoding="utf-8")
-    assert '<details class="fold" id="commands">' in page
+    assert '<h2 id="commands">' in page  # shown, not folded (the owner, 14/12)
     assert 'data-copy="cl_crosshairsize 2; cl_crosshairgap -3"' in page
 
 

@@ -27,7 +27,7 @@ GEAR_ICONS = {"Mouse": "🖱️", "Keyboard": "⌨️", "Monitor": "🖥️", "H
               "Mousepad": "🧽", "Earphones": "🎵", "Chair": "🪑"}
 TROPHY_ICONS = {"event": "🏆", "top20": "⭐", "mvp": "🥇"}
 # A settings change's key (cs2pov.roster.CHANGED_SETTINGS/CHANGED_GEAR) -> its label key.
-CHANGE_LABELS = {"Zoom Sensitivity": "ZoomSensitivity", "Resolution": "resolution",
+CHANGE_LABELS = {"Zoom Sensitivity": "Zoom Sensitivity", "Resolution": "resolution",
                  "Aspect Ratio": "aspect", "Scaling Mode": "scaling"}
 HOME_TOP = 8  # players in "Most searched"
 GEAR_KINDS = ["Mouse", "Mousepad", "Monitor", "Keyboard", "Headset"]  # the gear page's order
@@ -259,6 +259,7 @@ class _Site:
                                 channel=next((s["url"] for s in self.socials if s["key"] == "youtube"),
                                              CHANNEL))
         self.env.filters["human"] = human_date
+        self.env.globals["icon"] = _icon
         self.env.globals.update(player_ld=player_ld, cm360=cm360, site_base=self.base,
                                 change_labels=CHANGE_LABELS)
         self.env.globals["change_labels"] = CHANGE_LABELS
