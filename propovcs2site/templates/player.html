@@ -11,7 +11,7 @@
     <h1>{{ p.name }}</h1>
     <div class="ids">{% if p.country %}<span>{{ mm.flag(p.country) }} {{ country_name(p.country, lang) }}</span>{% endif %}{% if p.team %}<span>{{ mm.team_logo(p.team_logo, p.team) }} {{ mm.team_band(p.team) }}</span>{% endif %}</div>
     <p class="lead">{{ t('player_lead', name=p.name) }}</p>
-    <div class="btns">{{ mm.pov_button(p, True) }}{{ mm.copy_button(p.crosshair_code, t('copy_code'), True) }}</div>
+    <div class="btns">{{ mm.pov_button(p, True) }}{{ mm.copy_button(p.crosshair_code, t('copy_code'), True) }}{% if p.crosshair or p.crosshair_code or p.viewmodel %}<a class="cp big" href="/players/{{ p.slug }}/{{ p.slug }}.cfg" download>⬇ {{ t('download_cfg') }}</a>{% endif %}</div>
     {% set bits = [] %}{% if p.crosshair_code %}{% set _ = bits.append(t('code_label') ~ ': ' ~ mm.source(*p.code_source)) %}{% endif %}{% if p.crosshair %}{% set _ = bits.append(t('commands_label') ~ ': ' ~ mm.source(*p.commands_source)) %}{% endif %}{% if updated %}{% set _ = bits.append(t('updated', date=updated | human(lang))) %}{% endif %}{% if bits %}<p class="src">{{ bits | join(' · ') }}</p>{% endif %}
   </div>
   <div class="info">
@@ -60,7 +60,6 @@
   {% if p.mouse.get('Sensitivity') %}{% set sens = 'sensitivity ' ~ p.mouse['Sensitivity'] ~ ('; zoom_sensitivity_ratio ' ~ p.mouse['Zoom Sensitivity'] if p.mouse.get('Zoom Sensitivity') else '') %}<div class="cmd"><b>{{ t('sensitivity') }}</b><code>{{ sens }}</code>{{ mm.copy_button(sens, t('copy')) }}</div>{% endif %}
   <p class="from">{% if p.crosshair_code %}{{ t('code_label') }}: {{ mm.source(*p.code_source) }}. {% endif %}{% if p.crosshair %}{{ t('commands_label') }}: {{ mm.source(*p.commands_source) }}. {% endif %}</p>
 </div>
-<p><a class="cp big dl" href="/players/{{ p.slug }}/{{ p.slug }}.cfg" download>⬇ {{ t('download_cfg') }}</a></p>
 {% endif %}
 
 {% if p.povs %}
