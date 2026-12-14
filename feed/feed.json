@@ -1,6 +1,20 @@
 {
  "changes": [
   {
+   "at": 1797260052.5428817,
+   "key": "Mouse",
+   "name": "MartinezSa",
+   "new": "Logitech G Pro X3 SUPERSTRIKE Magenta Eclipse",
+   "old": "Logitech G Pro X Superlight 2 White"
+  },
+  {
+   "at": 1797260052.5428817,
+   "key": "Mousepad",
+   "name": "MartinezSa",
+   "new": "SteelSeries QcK Large Black",
+   "old": "SteelSeries QcK Heavy Black"
+  },
+  {
    "at": 1797242076.357419,
    "key": "Mouse",
    "name": "xKacpersky",
@@ -3379,20 +3393,20 @@
   },
   {
    "country": "Spain",
-   "crosshair": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF",
+   "crosshair": "CSTKDLLmAs5RDh9wPdBrZsyMWxZqpimRcaikESKxXdzbiA",
    "demand": 36.1,
    "hltv_team": "HEROIC",
    "name": "MartinezSa",
    "playlist_id": "PLZtDsD_saXjw",
    "prosettings": {
-    "checked_at": 1795010074.483328,
+    "checked_at": 1797260052.5172756,
     "cvars": {
      "cl_crosshair_drawoutline": "0",
-     "cl_crosshair_dynamic_maxdist_splitratio": "0.3",
-     "cl_crosshair_dynamic_splitalpha_innermod": "1",
-     "cl_crosshair_dynamic_splitalpha_outermod": "0.3",
-     "cl_crosshair_dynamic_splitdist": "6",
-     "cl_crosshair_dynamic_spread_limit": "171",
+     "cl_crosshair_dynamic_maxdist_splitratio": "1",
+     "cl_crosshair_dynamic_splitalpha_innermod": "0",
+     "cl_crosshair_dynamic_splitalpha_outermod": "1",
+     "cl_crosshair_dynamic_splitdist": "3",
+     "cl_crosshair_dynamic_spread_limit": "227",
      "cl_crosshair_gap": "1",
      "cl_crosshair_length": "2",
      "cl_crosshair_recoil": "0",
@@ -3402,7 +3416,7 @@
      "cl_crosshair_thickness": "2",
      "cl_crosshaircolor_a": "255",
      "cl_crosshaircolor_b": "255",
-     "cl_crosshaircolor_g": "229",
+     "cl_crosshaircolor_g": "255",
      "cl_crosshaircolor_r": "0",
      "cl_crosshairdot": "0",
      "cl_crosshairoutline_a": "255",
@@ -3428,11 +3442,12 @@
      "viewmodel_offset_z": "-1.5"
     },
     "gear": {
+     "Earphones": "Bose QuietComfort 20",
      "Headset": "HyperX Cloud II Core",
      "Keyboard": "Wooting 80HE+ Frost",
      "Monitor": "ZOWIE XL2566X+",
-     "Mouse": "Logitech G Pro X Superlight 2 White",
-     "Mousepad": "SteelSeries QcK Heavy Black"
+     "Mouse": "Logitech G Pro X3 SUPERSTRIKE Magenta Eclipse",
+     "Mousepad": "SteelSeries QcK Large Black"
     },
     "settings": {
      "Aspect Ratio": "4:3",
@@ -19376,6 +19391,17 @@
   }
  ],
  "povs": [
+  {
+   "crosshair_code": "CSTKDLLmAs5RDh9wPdBrZsyMWxZqpimRcaikESKxXdzbiA",
+   "event": "",
+   "map": "de_ancient",
+   "published_at": 1797264230.2568882,
+   "source": "faceit",
+   "steamid": "76561198370086461",
+   "title": "MartinezSa ACE WALLBANG | CS2 POV (23-10, 2.11 Rating) Ancient | FACEIT 3,703 ELO | 14 Dec. 2026",
+   "views": 0,
+   "youtube_id": "ef37xbyrIMc"
+  },
   {
    "crosshair_code": "CSEZ3sBZZL8dO2ZxRSid3TRuVApsnGN2yrRMLJLtiMb6tW",
    "event": "",
