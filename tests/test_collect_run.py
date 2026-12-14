@@ -40,7 +40,8 @@ def test_collect_reads_the_most_searched_due_players_first():
     assert data["players"]["b"]["prosettings"]["socials"] == {"x": "https://x.com/a"}
 
 
-def test_collect_skips_players_read_recently_here_or_on_the_laptop():
+def test_collect_skips_players_read_recently_here_not_only_on_the_laptop():
+    # The laptop's reader never reads the advanced video settings: its read is an old one.
     from propovcs2site.collect.store import empty
 
     data = empty()
@@ -48,7 +49,7 @@ def test_collect_skips_players_read_recently_here_or_on_the_laptop():
     feed = {"players": [player("a", 3), player("b", 2, checked_at=NOW - DAY), player("c", 1)],
             "povs": []}
     _, read = run(feed, data)
-    assert read == ["c"]
+    assert read == ["b", "c"]
 
 
 def test_collect_keeps_old_data_when_a_source_fails():
