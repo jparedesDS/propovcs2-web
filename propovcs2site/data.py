@@ -51,12 +51,16 @@ RENAMES = {"cl_crosshair_outline_thickness": "cl_crosshair_outlinethickness",
 PIXELS = ("cl_crosshair_length", "cl_crosshair_thickness", "cl_crosshair_gap")
 # cs2_video.txt's key -> the site's label key (cs2pov.site.i18n), most copied first.
 VIDEO_KEYS = {
-    "videocfg_shadow_quality": "shadows", "videocfg_texture_detail": "textures",
-    "msaa_samples": "msaa", "videocfg_fsr_detail": "fsr", "shaderquality": "shaders",
-    "r_texturefilteringquality": "filtering", "videocfg_particle_detail": "particles",
-    "videocfg_ao_detail": "ao", "videocfg_hdr_detail": "hdr",
-    "videocfg_dynamic_shadows": "dynamic_shadows",
+    "msaa_samples": "msaa", "videocfg_shadow_quality": "shadows",
+    "videocfg_dynamic_shadows": "dynamic_shadows", "videocfg_texture_detail": "textures",
+    "r_texturefilteringquality": "filtering", "shaderquality": "shaders",
+    "videocfg_particle_detail": "particles", "videocfg_ao_detail": "ao",
+    "videocfg_hdr_detail": "hdr", "videocfg_fsr_detail": "fsr",
 }
+# prosettings.net's advanced video rows -> the site's label key, in the game's order.
+ADVANCED_VIDEO = {"Brightness": "brightness", "Display Mode": "display_mode",
+                  "V-Sync": "vsync", "NVIDIA Reflex": "reflex", "NVIDIA G-Sync": "gsync",
+                  "Max FPS": "max_fps"}
 WORDS = {"veryhigh": "Very high", "sunonly": "Sun only", "anisotropic2x": "Anisotropic 2x",
          "anisotropic4x": "Anisotropic 4x", "anisotropic8x": "Anisotropic 8x",
          "anisotropic16x": "Anisotropic 16x", "disabledhighestquality": "Disabled",
@@ -277,8 +281,12 @@ def video_rows(settings: dict[str, str], cvars: dict[str, str]) -> list[tuple[st
     aspect = " ".join(v for v in (settings.get("Aspect Ratio"), settings.get("Scaling Mode")) if v)
     if aspect:
         rows.append(("aspect", aspect))
-    if settings.get("Brightness"):
-        rows.append(("brightness", settings["Brightness"]))
+    for key, label in ADVANCED_VIDEO.items():
+        if settings.get(key):
+            rows.append((label, settings[key]))
+        if key == "Display Mode" and cvars.get("r_player_visibility_mode") in ("0", "1"):
+            rows.append(("boost_contrast",
+                         "Enabled" if cvars["r_player_visibility_mode"] == "1" else "Disabled"))
     words = {cvar: {value: label for label, value in table.items()}
              for cvar, table in VIDEO_LABELS.values()}
     words["msaa_samples"] = {samples: f"{samples}x" if samples != "0" else "None"

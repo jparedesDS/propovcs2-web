@@ -189,3 +189,24 @@ def test_video_box_keeps_four_values_the_rest_below(tmp_path):
     video_box = box[:box.index('class="allvideo"')] if 'class="allvideo"' in box else box
     assert video_box.count("<b>") <= 4
     assert 'class="allvideo"' in page and page.count("Particles") >= 1
+
+
+def test_video_box_shows_vsync_and_reflex_the_rest_below(tmp_path):
+    feed = json.loads(FIXTURE.read_text(encoding="utf-8"))
+    snap = feed["players"][0]["prosettings"]
+    snap["settings"].update({"Brightness": "93%", "Display Mode": "Fullscreen", "V-Sync": "Disabled",
+                             "NVIDIA Reflex": "Enabled", "NVIDIA G-Sync": "Disabled", "Max FPS": "400"})
+    snap["cvars"].update({"setting.msaa_samples": "4", "setting.videocfg_shadow_quality": "2",
+                          "r_player_visibility_mode": "1"})
+    page = read(build(tmp_path, feed), "players/donk/index.html")
+    box = page[page.index('<h3>VIDEO'):]
+    box = box[:box.index("</section>")]
+    assert "V-Sync" in box and "NVIDIA Reflex" in box
+    assert "MSAA" not in box and "Shadow" not in box
+    strip = page[page.index('class="allvideo"'):]
+    strip = strip[:strip.index("</section>")]
+    for text in ("Brightness", "93%", "Display mode", "Fullscreen", "Boost player contrast",
+                 "G-Sync", "Max FPS", "400", "MSAA", "4x", "Shadows", "High"):
+        assert text in strip, text
+    assert "V-Sync" not in strip and "Reflex" not in strip
+    assert strip.index("Brightness") < strip.index("Max FPS") < strip.index("MSAA")

@@ -14,6 +14,9 @@ log = logging.getLogger(__name__)
 
 WEEK = 7 * 86400
 RETRY = 86400  # a failed or empty try is not repeated sooner
+# The prosettings reader's version: a read by an older one is read again
+# (2: the advanced video settings, 14/12/2026).
+PARSER = 2
 
 
 def _safe(read: Callable, *args):
@@ -52,6 +55,8 @@ def collect(feed: dict, data: dict, now: float, *,
         mine = entry.get("prosettings") or {}
         laptop = player.get("prosettings") or {}
         checked = max(float(mine.get("checked_at") or 0), float(laptop.get("checked_at") or 0))
+        if mine and int(mine.get("parser") or 1) < PARSER:
+            checked = 0.0  # read by an older reader: it lacks settings this one reads
         if not url or not _due(entry, "prosettings", checked, now):
             continue
         read += 1
@@ -65,7 +70,7 @@ def collect(feed: dict, data: dict, now: float, *,
             log.info("prosettings.net: %s's page lost its settings, kept the old ones", player["name"])
             continue  # a thinner read (the page's markup changed?) never replaces a good one
         found += changing.diff(player["name"], before, page, now)
-        entry["prosettings"] = {**page, "checked_at": now}
+        entry["prosettings"] = {**page, "checked_at": now, "parser": PARSER}
     read = 0
     for player in players:
         if read >= max_cybershoke:
