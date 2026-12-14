@@ -15,6 +15,9 @@ ROOT = Path(__file__).resolve().parents[1]
 
 def collect(args) -> int:
     """One collector run; always exits 0 (a failing source must not stop the build)."""
+    import logging
+
+    logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s: %(message)s")
     from propovcs2site.collect import cybershoke, prosettings, youtube
     from propovcs2site.collect.run import collect as run
     from propovcs2site.collect.store import load_store, save_store

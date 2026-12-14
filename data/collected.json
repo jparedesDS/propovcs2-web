@@ -192,9 +192,7 @@
    }
   },
   "donk": {
-   "tried": {
-    "cybershoke": 1797244907.4367986
-   }
+   "tried": {}
   },
   "flamez": {
    "prosettings": {
@@ -365,7 +363,6 @@
     }
    },
    "tried": {
-    "cybershoke": 1797244907.4367986,
     "prosettings": 1797244907.4367986
    }
   },
@@ -456,9 +453,7 @@
    }
   },
   "molodoy": {
-   "tried": {
-    "cybershoke": 1797244907.4367986
-   }
+   "tried": {}
   },
   "niko": {
    "prosettings": {
@@ -610,9 +605,7 @@
    }
   },
   "s1mple": {
-   "tried": {
-    "cybershoke": 1797244907.4367986
-   }
+   "tried": {}
   },
   "senzu": {
    "prosettings": {
@@ -788,14 +781,11 @@
     }
    },
    "tried": {
-    "cybershoke": 1797244907.4367986,
     "prosettings": 1797244907.4367986
    }
   },
   "zywoo": {
-   "tried": {
-    "cybershoke": 1797244907.4367986
-   }
+   "tried": {}
   }
  },
  "views": {}
