@@ -8634,7 +8634,7 @@
    "name": "magixx",
    "playlist_id": "PLOsB9ROlFRLA",
    "prosettings": {
-    "checked_at": 1794651898.2213266,
+    "checked_at": 1797249234.5674076,
     "cvars": {
      "cl_bob_lower_amt": "5",
      "cl_bobamt_lat": "0.1",
@@ -8655,7 +8655,7 @@
      "cl_crosshair_thickness": "2",
      "cl_crosshaircolor_a": "255",
      "cl_crosshaircolor_b": "255",
-     "cl_crosshaircolor_g": "240",
+     "cl_crosshaircolor_g": "255",
      "cl_crosshaircolor_r": "0",
      "cl_crosshairdot": "0",
      "cl_crosshairoutline_a": "255",
@@ -19108,6 +19108,17 @@
   }
  ],
  "povs": [
+  {
+   "crosshair_code": "CSEZ3sBZZL8dO2ZxRSid3TRuVApsnGN2yrRMLJLtiMb6tW",
+   "event": "",
+   "map": "de_nuke",
+   "published_at": 1797247653.0615866,
+   "source": "faceit",
+   "steamid": "76561198362964332",
+   "title": "🔥 xKacpersky CS2 POV ACE (29-22, 1.45 Rating) | Nuke | FACEIT 4,791 ELO | 13 Dec. 2026",
+   "views": 0,
+   "youtube_id": "4MhQyonOMX0"
+  },
   {
    "crosshair_code": "CSh6cDwObZ4jahyG8EJtLvFxpLssOsqXkt4KnrpqoGCySZ",
    "event": "PGL Major Singapore 2026",
