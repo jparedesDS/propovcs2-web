@@ -55,8 +55,8 @@ def collect(feed: dict, data: dict, now: float, *,
         mine = entry.get("prosettings") or {}
         laptop = player.get("prosettings") or {}
         checked = max(float(mine.get("checked_at") or 0), float(laptop.get("checked_at") or 0))
-        if mine and int(mine.get("parser") or 1) < PARSER:
-            checked = 0.0  # read by an older reader: it lacks settings this one reads
+        if int(mine.get("parser") or 1) < PARSER:
+            checked = 0.0  # read by an older reader (the laptop's too): it lacks settings this one reads
         if not url or not _due(entry, "prosettings", checked, now):
             continue
         read += 1
