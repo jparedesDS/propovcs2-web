@@ -13,44 +13,10 @@ def test_numbers_lose_their_empty_decimals():
     assert tidy("400") == "400" and tidy("Logitech 1.0") == "Logitech 1.0" and tidy("") == ""
 
 
-def test_a_player_with_no_photo_shows_their_teams_logo(tmp_path):
-    from PIL import Image
-
-    logos = tmp_path / "logos"
-    logos.mkdir()
-    Image.new("RGBA", (64, 64), (255, 0, 0, 255)).save(logos / "spirit.png")
-    out, written = built(tmp_path, logos_dir=logos)
-    assert "assets/teams/spirit.png" in written
-    donk = (out / "players" / "donk" / "index.html").read_text(encoding="utf-8")
-    assert 'src="/assets/teams/spirit.png"' in donk  # donk has no photo here
-    bare = (out / "players" / "m0nesy" / "index.html").read_text(encoding="utf-8")
-    assert "noface" in bare and "/assets/teams/" not in bare  # no team: the initials
-
-
 def compare_data(page: str) -> list[dict]:
     found = re.search(r'<script type="application/json" id="compare-data">(.*?)</script>',
                       page, re.S)
     return json.loads(found.group(1))
-
-
-def test_the_compare_page_carries_every_pro_in_every_language(tmp_path):
-    out, _ = built(tmp_path, amazon_tag="tag-20")
-    for lang in ("", "ru/", "pt-br/", "es/", "zh-hans/", "zh-hant/"):
-        assert (out / lang / "compare" / "index.html").is_file(), lang
-    page = (out / "compare" / "index.html").read_text(encoding="utf-8")
-    pros = {p["s"]: p for p in compare_data(page)}
-    assert set(pros) == {"donk", "m0nesy", "p0", "p1"}
-    donk = pros["donk"]
-    assert donk["n"] == "donk" and donk["t"] == "Spirit" and donk["x"] == "CS263KX"
-    assert ["eDPI", "1000"] in donk["rows"] and ["Resolution", "1280×960"] in donk["rows"]
-    assert ["Mouse", "ZOWIE x donk", "https://www.amazon.com/s?k=ZOWIE+x+donk&tag=tag-20"] \
-        in donk["g"]
-    spanish = compare_data((out / "es" / "compare" / "index.html").read_text(encoding="utf-8"))
-    assert ["Resolución", "1280×960"] in {p["s"]: p for p in spanish}["donk"]["rows"]
-    player = (out / "players" / "donk" / "index.html").read_text(encoding="utf-8")
-    assert 'href="/compare/?a=donk"' in player
-    assert 'href="/compare/"' in (out / "index.html").read_text(encoding="utf-8")  # the menu
-    assert "https://propovcs2.com/compare/" in (out / "sitemap.xml").read_text(encoding="utf-8")
 
 
 def test_gear_counts_the_pros_by_product_the_most_used_first():

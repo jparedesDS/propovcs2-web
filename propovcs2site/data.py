@@ -31,6 +31,10 @@ CROSSHAIR = (
     "cl_crosshair_dynamic_splitdist", "cl_crosshair_dynamic_splitalpha_innermod",
     "cl_crosshair_dynamic_splitalpha_outermod", "cl_crosshair_dynamic_maxdist_splitratio",
     "cl_crosshair_sniper_width", "cl_crosshair_screen_height")
+# CS2's current size commands and the old ones they replaced: a source that gives
+# both (cybershoke.net keeps the old ones) is read by the current ones only.
+CURRENT = ("cl_crosshair_length", "cl_crosshair_thickness", "cl_crosshair_gap")
+LEGACY = ("cl_crosshairsize", "cl_crosshairthickness", "cl_crosshairgap")
 # Goes after the sizes: CS2 sets it to the screen's height whenever a size changes.
 LAST = "cl_crosshair_screen_height"
 VIEWMODEL = ("viewmodel_fov", "viewmodel_offset_x", "viewmodel_offset_y", "viewmodel_offset_z",
@@ -122,6 +126,10 @@ class PlayerPage:
     def __post_init__(self):
         if not self.crosshair_view:  # a page made without one: its commands
             self.crosshair_view = dict(self.crosshair)
+        if not self.povs and self.videos:  # a page made with its videos only
+            self.povs = list(self.videos)
+            self.pov_count = self.pov_count or len(self.povs)
+            self.last_pov = self.last_pov or max(v.published for v in self.povs)
 
 
 @dataclass
@@ -211,6 +219,9 @@ def clean_cvars(cvars: dict[str, str], keys) -> list[tuple[str, str]]:
     if ("cl_crosshaircolor" in keys and "cl_crosshaircolor" not in found
             and any(f"cl_crosshaircolor_{c}" in found for c in "rgb")):
         found = {"cl_crosshaircolor": "5", **found}
+    if any(k in found for k in CURRENT):  # the old names next to the current ones are stale
+        for old in LEGACY:
+            found.pop(old, None)
     if LAST in found:
         found[LAST] = found.pop(LAST)
     return list(found.items())
@@ -239,7 +250,7 @@ def preview_cvars(cvars: dict[str, str]) -> dict[str, str]:
                              ("cl_crosshairthickness", "cl_crosshair_thickness", lambda v: v / 2),
                              ("cl_crosshairgap", "cl_crosshair_gap", lambda v: v * 2 - 4)):
         if key in px:
-            view.setdefault(cvar, f"{value(px[key]):g}")
+            view[cvar] = f"{value(px[key]):g}"  # the current pixels over any old value
     return view
 
 

@@ -1,16 +1,19 @@
-{% macro photo(p, photos, cls='photo') %}
-{% if photos.get(p.slug) %}<img class="{{ cls }}" src="{{ photos[p.slug] }}" alt="{{ p.name }}" loading="lazy" width="240" height="280">{% elif team_logos and team_logos.get(p.slug) %}<img class="{{ cls }} teamlogo" src="{{ team_logos[p.slug] }}" alt="{{ p.team }}" loading="lazy" width="240" height="280">{% else %}<div class="{{ cls }} noface" aria-hidden="true">{{ p.name[:2] | upper }}</div>{% endif %}
-{% endmacro %}
+{% macro tile(view, cls='s') %}<span class="tile {{ cls }}" aria-hidden="true">{{ crosshair_svg(view, {'s': 30, 'm': 56, 'l': 120}[cls], {'s': 12, 'm': 16, 'l': 22}[cls]) | safe }}</span>{% endmacro %}
 
-{% macro commands(pairs, t) %}
-<div class="code"><button type="button" class="copy" data-copy="{{ console_line(pairs) }}">📋 {{ t('copy') }}</button><pre>{% for k, v in pairs %}{{ k }} {{ v }}
-{% endfor %}</pre></div>
-{% endmacro %}
+{% macro pov_url(p) %}{{ p.playlist or (channel ~ '/search?query=' ~ (p.name | urlencode)) }}{% endmacro %}
 
-{% macro pov(v) %}
-<a class="pov" href="https://www.youtube.com/watch?v={{ v.youtube_id }}" rel="noopener"><img src="https://i.ytimg.com/vi/{{ v.youtube_id }}/mqdefault.jpg" alt="{{ v.title }}" loading="lazy" width="320" height="180"><span>{{ v.title }}</span></a>
-{% endmacro %}
+{% macro pov_button(p, big=False) %}{% if p.pov_count %}<a class="pv{{ ' big' if big }}" href="{{ pov_url(p) }}" rel="noopener"><span class="tri"></span>{{ p.pov_count }} POV</a>{% endif %}{% endmacro %}
 
-{% macro net(s, t, big=False, solid=False) %}
-<a class="net{{ ' solid' if solid else (' big' if big else '') }}" data-net="{{ s.key }}" href="{{ s.url }}" rel="noopener" target="_blank" style="--brand: {{ s.colour or '#F3F1EC' }}"><span class="net-ico">{{ s.icon | safe }}</span><span>{{ s.label }}</span>{% if s.always %}<em>{{ t('always_on') }}</em>{% endif %}</a>
-{% endmacro %}
+{% macro copy_button(text, label, big=False) %}{% if text %}<button type="button" class="cp{{ ' big' if big }}" data-copy="{{ text }}" aria-label="{{ label }}">⧉ <span class="t">{{ label }}</span></button>{% endif %}{% endmacro %}
+
+{% macro team_band(name) %}<span class="slab2"><span>{{ name or t('no_team') }}</span></span>{% endmacro %}
+
+{% macro flag(country) %}{% if flag_path(country) %}<img class="flag" src="{{ flag_path(country) }}" alt="{{ country_name(country, lang) }}" width="20" height="14" loading="lazy">{% endif %}{% endmacro %}
+
+{% macro team_logo(file, name) %}{% if file %}<img class="tlogo" src="/assets/teams/{{ file }}" alt="{{ name }}" width="30" height="30" loading="lazy">{% endif %}{% endmacro %}
+
+{% macro vid(v, show_code=False) %}<div class="vidw"><a class="vid" href="https://www.youtube.com/watch?v={{ v.youtube_id }}" rel="noopener"><div class="th" style="background-image:url(https://i.ytimg.com/vi/{{ v.youtube_id }}/mqdefault.jpg)"></div><div><p>{{ v.title }}</p><small>{{ t('n_views', n=v.views) }} · {{ v.published | human(lang) }}</small></div></a>{% if show_code and v.crosshair_code %}<button type="button" class="code" data-copy="{{ v.crosshair_code }}" title="{{ v.crosshair_code }}">⌖ {{ t('copy_this_crosshair') }}</button>{% endif %}</div>{% endmacro %}
+
+{% macro net(s) %}<a class="net" data-net="{{ s.key }}" href="{{ s.url }}" rel="noopener" target="_blank" style="--brand: {{ s.colour or '#F3F1EC' }}"><span class="net-ico">{{ s.icon | safe }}</span><span>{{ s.label }}</span>{% if s.always %}<em>{{ t('always_on') }}</em>{% endif %}</a>{% endmacro %}
+
+{% macro source(kind, when) %}{% if kind %}{{ t('source_' ~ kind) }}{% if when %}, {{ when | human(lang) }}{% endif %}{% endif %}{% endmacro %}

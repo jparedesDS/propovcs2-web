@@ -1,7 +1,0 @@
-{% macro rows(changes, t, prefix, names=True) %}
-<table class="kv chg">
-{% for c in changes %}
-  <tr><td class="dim">{{ c.at | day }}</td>{% if names %}<td>{% if c.slug %}<a href="{{ prefix }}/players/{{ c.slug }}/">{{ c.name }}</a>{% else %}{{ c.name }}{% endif %}</td>{% endif %}<td>{{ t(change_labels.get(c.key, c.key)) }}</td><td><s>{{ c.old }}</s> → <b>{{ c.new }}</b></td></tr>
-{% endfor %}
-</table>
-{% endmacro %}

@@ -26,10 +26,11 @@ def _colour(cvars: dict[str, str]) -> str:
     return "#{:02x}{:02x}{:02x}".format(*rgb)
 
 
-def crosshair_svg(cvars: dict[str, str], size: int = 64) -> str:
+def crosshair_svg(cvars: dict[str, str], size: int = 64, zoom: float = 48) -> str:
     """The crosshair centred in a `size` x `size` box; CS2's defaults for what
-    is missing, everything kept inside the box."""
-    unit = size / 48  # zoomed out (12/11/2026: the owner found 1/32 too close)
+    is missing, everything kept inside the box. `zoom`: the box is that many
+    units wide (smaller: closer; small tiles need it to show a pro's tiny one)."""
+    unit = size / zoom  # 48: zoomed out (12/11/2026: the owner found 1/32 too close)
     c = size / 2
     thick = max(1.0, _num(cvars, "cl_crosshairthickness") * unit * 2)
     length = max(0.0, min(_num(cvars, "cl_crosshairsize") * unit * 2, c - 1))

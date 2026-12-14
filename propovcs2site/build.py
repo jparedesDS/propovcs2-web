@@ -97,6 +97,60 @@ def _socials(links: list[str], domain: str = "") -> list[dict]:
     return found
 
 
+CHANNEL = "https://www.youtube.com/@Pro.POV.CS2"
+# Removed pages (14/12/2026) -> the kept page they lead to (same language).
+REDIRECTS = {"compare/": "", "teams/": "", "mouse-settings/": "", "video-settings/": "",
+             "changes/": ""}
+
+
+def cm360(page: PlayerPage) -> str:
+    """cm per 360° at the player's sensitivity and DPI (0.022 yaw), or ""."""
+    sens, dpi = _number(page.mouse.get("Sensitivity", "")), _number(page.mouse.get("DPI", ""))
+    if not sens or not dpi:
+        return ""
+    return f"{360 / (0.022 * sens * dpi) * 2.54:.1f}"
+
+
+def player_ld(page: PlayerPage, url: str) -> dict:
+    """The player page's structured data: the person and their POVs."""
+    person = {"@type": "Person", "name": page.name, "url": url}
+    if page.team:
+        person["memberOf"] = {"@type": "SportsTeam", "name": page.team}
+    same = [*page.socials.values(), *([page.steam] if page.steam else [])]
+    if same:
+        person["sameAs"] = same
+    videos = [{"@type": "VideoObject", "name": v.title,
+               "thumbnailUrl": f"https://i.ytimg.com/vi/{v.youtube_id}/hqdefault.jpg",
+               "uploadDate": datetime.fromtimestamp(v.published, UTC).isoformat(timespec="seconds"),
+               "embedUrl": f"https://www.youtube.com/embed/{v.youtube_id}"}
+              for v in (page.povs or page.videos)[:6] if v.published]
+    graph = [person] + ([{"@type": "ItemList", "itemListElement": videos}] if videos else [])
+    return {"@context": "https://schema.org", "@graph": graph}
+
+
+def countries_name(country: str, lang: str) -> str:
+    from propovcs2site.countries import name
+
+    return name(country, lang)
+
+
+def _owners(players: list[PlayerPage]) -> dict[str, PlayerPage]:
+    """youtube_id -> the player whose POV it is."""
+    return {v.youtube_id: p for p in players for v in p.povs}
+
+
+def human_date(when: float, lang: str = "en") -> str:
+    """Unix time -> "11 Dec 2026" in the site language ("" for 0)."""
+    if not when:
+        return ""
+    from babel.dates import format_date
+
+    from propovcs2site.countries import LOCALES
+
+    return format_date(datetime.fromtimestamp(when, UTC).date(), format="d MMM y",
+                       locale=LOCALES.get(lang, "en"))
+
+
 def _channel(socials: list[dict], key: str) -> str:
     """The channel name of a network's link ("propovcs2"), or ""."""
     found = next((s for s in socials if s["key"] == key), None)
@@ -198,6 +252,15 @@ class _Site:
             isso_lang=i18n.ISSO_LANG,
             analytics_token=cfg.analytics_token, ga_id=cfg.ga_id)
         self.env.globals["dict"] = dict
+        from propovcs2site import countries
+
+        self.env.globals.update(flag_path=countries.flag_path, country_name=countries.name,
+                                country_iso=countries.iso,
+                                channel=next((s["url"] for s in self.socials if s["key"] == "youtube"),
+                                             CHANNEL))
+        self.env.filters["human"] = human_date
+        self.env.globals.update(player_ld=player_ld, cm360=cm360, site_base=self.base,
+                                change_labels=CHANGE_LABELS)
         self.env.globals["change_labels"] = CHANGE_LABELS
         self.env.filters["day"] = lambda when: (
             datetime.fromtimestamp(when, UTC).date().isoformat() if when else "")
@@ -291,6 +354,26 @@ class _Site:
             found[player.slug] = "/" + rel
         return found
 
+    def feed_logos(self, players: list[PlayerPage], folder: Path | None) -> None:
+        """The teams' logos the pages use (the feed's logos/ folder) into assets/teams/."""
+        for name in sorted({p.team_logo for p in players if p.team_logo}):
+            source = folder / name if folder else None
+            if source is None or not source.is_file():
+                continue
+            (self.out / "assets" / "teams").mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(source, self.out / "assets" / "teams" / name)
+            self.written.append(f"assets/teams/{name}")
+
+    def write_cfg(self, player: PlayerPage) -> None:
+        """players/<slug>/<slug>.cfg, in English (the game's console is)."""
+        from propovcs2site.cfg import cfg_text
+
+        today = datetime.now(UTC).timestamp()
+        self.write(f"players/{player.slug}/{player.slug}.cfg",
+                   cfg_text(player, self.base, human_date(today),
+                            human_date(player.code_source[1]),
+                            human_date(player.commands_source[1])))
+
     def trophies(self, players: list[PlayerPage], folder: Path | None) -> set[str]:
         """The trophy pictures the pages use, copied from the laptop's folder."""
         kept = set()
@@ -347,9 +430,7 @@ Source of [{domain}](https://{domain}/), the website of the
 [Pro POV CS2](https://www.youtube.com/@Pro.POV.CS2) channel: crosshair codes,
 sensitivity, video settings and gear of CS2 pros, ready to copy, and their POVs.
 
-Every file here is generated: `cs2pov site build` writes the site and
-`cs2pov site publish` pushes it to this repo, which GitHub Pages serves.
-Changes made by hand are replaced on the next publish.
+Every file here is generated by GitHub Actions from the repo jparedesDS/propovcs2-web.
 
 ## ❤️ Support
 
@@ -375,52 +456,45 @@ def build(data: SiteData, cfg: SiteConfig, out: Path, fonts_dir: Path,
     shutil.rmtree(work, ignore_errors=True)
     work.mkdir(parents=True)
     site = _Site(data, cfg, work, list(links))
-    photos = site.assets(fonts_dir)
-    logos = site.team_logos(data.players, photos, logos_dir)
-    site.env.globals["team_logos"] = logos
-    trophies = site.trophies(data.players, trophies_dir)
-    figures = summaries(data.players)
+    site.assets(fonts_dir)
+    site.feed_logos(data.players, logos_dir)
     players = data.players
-    team_list = teams(players)
+    figures = summaries(players)
     daily = next((p for p in players if p.slug == data.daily), None) if data.daily else None
-    paths = ["", "players/", "crosshairs/", "mouse-settings/", "video-settings/", "teams/",
-             "changes/", "compare/", "gear/"]
     gear = gear_summary(players)
-    pictures = {**logos, **photos}
-    amazon = site.env.globals["amazon_link"]
     for lang in site.langs:
-        common = {"photos": photos, "players": players, "trophy_files": trophies,
-                  "changes": data.changes}
-        site.page("home.html", lang, "", top=players[:HOME_TOP], videos=data.videos,
-                  daily=daily, **common)
-        site.page("teams.html", lang, "teams/", team_list=team_list, **common)
-        for team in team_list:
-            site.page("team.html", lang, f"teams/{team.slug}/", team=team, **common)
-        site.page("changes.html", lang, "changes/", **common)
-        site.page("compare.html", lang, "compare/", compare=compare_data(
-            players, pictures, lambda key, lang=lang: i18n.t(lang, key), amazon), **common)
-        site.page("gear.html", lang, "gear/", gear=gear, **common)
-        site.page("players.html", lang, "players/", **common)
-        site.page("crosshairs.html", lang, "crosshairs/", figures=figures,
+        common = {"players": players, "changes": data.changes}
+        for path in ("", "players/"):
+            site.page("home.html", lang, path, nav="players", teams=data.teams, daily=daily,
+                      daily_pov=data.daily_pov, show_live=True,
+                      countries=sorted({p.country for p in players if p.country},
+                                       key=lambda c: countries_name(c, lang)), **common)
+        site.page("crosshairs.html", lang, "crosshairs/", nav="crosshairs", figures=figures,
                   shown=[p for p in players if p.crosshair_code or p.crosshair], **common)
-        site.page("mouse.html", lang, "mouse-settings/", figures=figures,
-                  shown=[p for p in players if p.mouse], **common)
-        site.page("video.html", lang, "video-settings/", figures=figures,
-                  shown=[p for p in players if p.video], **common)
+        site.page("gear.html", lang, "gear/", nav="gear", gear=gear, **common)
+        site.page("videos.html", lang, "videos/", nav="videos",
+                  povs=sorted((v for p in players for v in p.povs), key=lambda v: -v.published)[:24],
+                  by_steam=_owners(players), **common)
         for player in players:
-            fetched = player.hltv.get("fetched_at")
-            site.page("player.html", lang, f"players/{player.slug}/", p=player,
-                      updated=(datetime.fromtimestamp(fetched, UTC).date().isoformat()
-                               if fetched else ""), **common)
+            updated = max(player.code_source[1], player.commands_source[1], player.last_pov)
+            site.page("player.html", lang, f"players/{player.slug}/", nav="players", p=player,
+                      updated=updated, **common)
+        for path, target in REDIRECTS.items():
+            site.page("redirect.html", lang, path, target=f"{i18n.prefix(lang)}/{target}")
+        for team in data.teams:
+            if team.slug:
+                site.page("redirect.html", lang, f"teams/{team.slug}/",
+                          target=f"{i18n.prefix(lang)}/?team={quote_plus(team.name)}")
+    for player in players:
+        site.write_cfg(player)
+    paths = ["", "players/", "crosshairs/", "gear/", "videos/"]
     paths += [f"players/{p.slug}/" for p in players]
-    paths += [f"teams/{team.slug}/" for team in team_list]
-    site.page("404.html", "en", "", rel="404.html", photos=photos, players=players)
+    site.page("404.html", "en", "", rel="404.html", players=players)
     privacy = ["privacy/"] + (["es/privacy/"] if "es" in site.langs else [])
     for path in privacy:  # English, and Spanish (the owner's): other languages link to English
         site.page("privacy.html", "es" if path.startswith("es/") else "en", "privacy/",
                   rel=path + "index.html", only=[p[:2] if p != "privacy/" else "en"
-                                                  for p in privacy],
-                  photos=photos, players=players)
+                                                  for p in privacy], players=players)
     site.sitemap(paths, single=privacy)
     shutil.rmtree(out, ignore_errors=True)
     try:

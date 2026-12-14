@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% import "_macros.html" as mm with context %}
+{% block title %}{{ t('title_videos') }}{% endblock %}
+{% block description %}{{ t('desc_videos') }}{% endblock %}
+{% block main %}
+<p class="crumb"><a href="{{ prefix }}/">{{ t('home') }}</a> / {{ t('nav_videos') }}</p>
+<h1>{{ t('nav_videos') }}</h1>
+<p class="lead">{{ t('desc_videos') }}</p>
+<div class="vgrid page-videos">{% for v in povs %}{{ mm.vid(v, True) }}{% endfor %}</div>
+<div class="cta"><div><b>{{ t('subscribe_title') }}</b><p>{{ t('subscribe_text') }}</p></div><a class="yt" href="{{ channel }}?sub_confirmation=1" rel="noopener">▶ {{ t('subscribe_button') }}</a></div>
+{% endblock %}

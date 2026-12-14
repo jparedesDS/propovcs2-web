@@ -2,22 +2,17 @@
 {% block title %}{{ t('title_gear') }}{% endblock %}
 {% block description %}{{ t('desc_gear', n=players | length) }}{% endblock %}
 {% block main %}
-<section class="hero small">
-  <h1>{{ t('nav_gear') }}</h1>
-  <p>{{ t('desc_gear', n=players | length) }}</p>
-</section>
+<p class="crumb"><a href="{{ prefix }}/">{{ t('home') }}</a> / {{ t('nav_gear') }}</p>
+<h1>{{ t('nav_gear') }}</h1>
+<p class="lead">{{ t('desc_gear', n=players | length) }}</p>
+<div class="gsum">
 {% for kind, products in gear %}
-<section class="box"><h2><span class="ico">{{ gear_icons.get(kind, '🎮') }}</span> <span>{{ t(kind) }}</span></h2>
-  <ol class="gearrank">
+  <div class="list"><h3>{{ gear_icons.get(kind, '🎮') }} {{ t(kind) }}</h3>
   {% for g in products %}
-    <li>
-      <div class="gr-top"><a class="gr-name" href="{{ amazon_link(g.product) }}" rel="sponsored noopener" target="_blank">{{ g.product }}</a><span class="amz">Amazon ›</span></div>
-      <div class="gr-bar"><i style="width: {{ g.pct }}%"></i></div>
-      <div class="gr-who"><b>{{ t('used_by', n=g.n, pct=g.pct) }}</b> · {% for p in g.players[:8] %}<a href="{{ prefix }}/players/{{ p.slug }}/">{{ p.name }}</a>{{ ', ' if not loop.last }}{% endfor %}{% if g.players | length > 8 %} {{ t('and_more', n=g.players | length - 8) }}{% endif %}</div>
-    </li>
+    <div class="gline"><div><a href="{{ amazon_link(g.product) }}" rel="sponsored noopener" target="_blank"><b>{{ g.product }}</b></a><small>{{ t('used_by', n=g.n, pct=g.pct) }} · {% for p in g.players[:5] %}<a href="{{ prefix }}/players/{{ p.slug }}/">{{ p.name }}</a>{{ ', ' if not loop.last }}{% endfor %}{% if g.players | length > 5 %} {{ t('and_more', n=g.players | length - 5) }}{% endif %}</small></div><span class="label">{{ g.pct }}%</span><a class="cp" href="{{ amazon_link(g.product) }}" rel="sponsored noopener" target="_blank">Amazon ↗</a></div>
   {% endfor %}
-  </ol>
-</section>
+  </div>
 {% endfor %}
+</div>
 <p class="small dim">{{ t('affiliate_note') }}</p>
 {% endblock %}
