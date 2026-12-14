@@ -99,6 +99,8 @@ class PlayerPage:
     videos: list[Video] = field(default_factory=list)
     hltv_id: str = ""
     changes: list[Change] = field(default_factory=list)
+    socials: dict[str, str] = field(default_factory=dict)  # network -> their profile (prosettings.net)
+    steam: str = ""  # their Steam profile, from their SteamID
 
     def __post_init__(self):
         if not self.crosshair_view:  # a page made without one: its commands

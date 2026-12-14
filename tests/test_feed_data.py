@@ -53,3 +53,76 @@ def test_load_views_and_settings_changes():
     assert [(c.name, c.key, c.slug) for c in data.changes] == [("donk", "Mouse", "donk"),
                                                                ("ghost", "DPI", "")]
     assert [c.key for c in page(data, "donk").changes] == ["Mouse"]
+
+
+def collected(**players):
+    from propovcs2site.collect.store import empty
+
+    data = empty()
+    data["players"] = players
+    return data
+
+
+def feed():
+    return json.loads(FIXTURE.read_text(encoding="utf-8"))
+
+
+def test_load_keeps_the_newest_prosettings():
+    from propovcs2site.feed_data import load as load_feed
+
+    newer = collected(donk={"prosettings": {"checked_at": 2e9, "settings": {"DPI": "400"},
+                                            "cvars": {}, "gear": {}, "socials": {}}})
+    assert page(load_feed(feed(), newer), "donk").mouse["DPI"] == "400"
+    older = collected(donk={"prosettings": {"checked_at": 1e9, "settings": {"DPI": "400"},
+                                            "cvars": {}, "gear": {}, "socials": {}}})
+    assert page(load_feed(feed(), older), "donk").mouse["DPI"] == "800"
+
+
+def test_load_cybershoke_cvars_when_newer():
+    from propovcs2site.feed_data import load as load_feed
+
+    newer = collected(donk={"cybershoke": {"updated": "2027-01-01", "code": "CSx",
+                                           "cvars": {"viewmodel_fov": "60"}}})
+    assert ("viewmodel_fov", "60") in page(load_feed(feed(), newer), "donk").viewmodel
+    older = collected(donk={"cybershoke": {"updated": "2020-01-01", "code": "CSx",
+                                           "cvars": {"viewmodel_fov": "60"}}})
+    assert ("viewmodel_fov", "68") in page(load_feed(feed(), older), "donk").viewmodel
+
+
+def test_load_crosshair_code_from_the_demo_first():
+    from propovcs2site.feed_data import load as load_feed
+
+    data = collected(donk={"cybershoke": {"updated": "2027-01-01", "code": "CSx", "cvars": {}}},
+                     m0nesy={"cybershoke": {"updated": "2027-01-01", "code": "CSm", "cvars": {}}})
+    loaded = load_feed(feed(), data)
+    assert page(loaded, "donk").crosshair_code == "CS263KX"  # the feed's demo code
+    assert page(loaded, "m0NESY").crosshair_code == "CSm"  # no demo code: cybershoke's
+
+
+def test_load_socials_and_steam():
+    from propovcs2site.feed_data import load as load_feed
+
+    data = collected(donk={"prosettings": {"checked_at": 1.0, "settings": {}, "cvars": {},
+                                           "gear": {}, "socials": {"x": "https://twitter.com/donk1337"}}})
+    donk = page(load_feed(feed(), data), "donk")
+    assert donk.socials == {"x": "https://twitter.com/donk1337"}
+    assert donk.steam == "https://steamcommunity.com/profiles/765"
+
+
+def test_load_collected_views_and_merged_changes():
+    from propovcs2site.feed_data import load as load_feed
+
+    data = collected()
+    data["views"] = {"vid9": 99}
+    data["changes"] = [{"at": 10.0, "name": "donk", "key": "DPI", "old": "800", "new": "400"},
+                       {"at": 9.0, "name": "donk", "key": "Mouse", "old": "A", "new": "B"}]
+    loaded = load_feed(feed(), data)
+    assert {v.youtube_id: v.views for v in loaded.videos}["vid9"] == 99
+    assert [(c.key, c.at) for c in loaded.changes] == [("DPI", 10.0), ("Mouse", 9.0),
+                                                       ("DPI", 8.0)]  # no duplicate Mouse
+
+
+def test_load_without_collected_is_unchanged():
+    from propovcs2site.feed_data import load as load_feed
+
+    assert load_feed(feed()) == load_feed(feed(), None)
