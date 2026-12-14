@@ -217,3 +217,12 @@ def test_unknown_video_values_are_not_shown(tmp_path):
     feed["players"][0]["prosettings"]["settings"].update({"V-Sync": "Unknown", "Max FPS": "Unknown"})
     page = read(build(tmp_path, feed), "players/donk/index.html")
     assert "Unknown" not in page
+
+
+def test_cfg_download_sits_next_to_copy_code(tmp_path):
+    page = read(build(tmp_path), "es/players/donk/index.html")
+    btns = page[page.index('<div class="btns">'):]
+    btns = btns[:btns.index("</div>")]
+    assert 'href="/players/donk/donk.cfg" download' in btns
+    assert btns.index("copy") < btns.index(".cfg")
+    assert page.count(".cfg\" download") == 1
