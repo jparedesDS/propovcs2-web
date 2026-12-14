@@ -210,3 +210,10 @@ def test_video_box_shows_vsync_and_reflex_the_rest_below(tmp_path):
         assert text in strip, text
     assert "V-Sync" not in strip and "Reflex" not in strip
     assert strip.index("Brightness") < strip.index("Max FPS") < strip.index("MSAA")
+
+
+def test_unknown_video_values_are_not_shown(tmp_path):
+    feed = json.loads(FIXTURE.read_text(encoding="utf-8"))
+    feed["players"][0]["prosettings"]["settings"].update({"V-Sync": "Unknown", "Max FPS": "Unknown"})
+    page = read(build(tmp_path, feed), "players/donk/index.html")
+    assert "Unknown" not in page

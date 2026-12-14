@@ -282,7 +282,7 @@ def video_rows(settings: dict[str, str], cvars: dict[str, str]) -> list[tuple[st
     if aspect:
         rows.append(("aspect", aspect))
     for key, label in ADVANCED_VIDEO.items():
-        if settings.get(key):
+        if settings.get(key) and settings[key].strip().casefold() not in ("unknown", "n/a", "-"):
             rows.append((label, settings[key]))
         if key == "Display Mode" and cvars.get("r_player_visibility_mode") in ("0", "1"):
             rows.append(("boost_contrast",
