@@ -226,3 +226,10 @@ def test_cfg_download_sits_next_to_copy_code(tmp_path):
     assert 'href="/players/donk/donk.cfg" download' in btns
     assert btns.index("copy") < btns.index(".cfg")
     assert page.count(".cfg\" download") == 1
+
+
+def test_phone_settings_boxes_one_per_row():
+    css = (ROOT / "propovcs2site" / "static" / "site.css").read_text(encoding="utf-8")
+    phone = css[css.index("@media (max-width: 560px)"):]
+    assert ".grid4 { grid-template-columns: minmax(0, 1fr)" in phone[:phone.index("\n}")]
+    assert "overflow-wrap: anywhere" not in css[css.index(".kv b"):css.index("\n", css.index(".kv b"))]
