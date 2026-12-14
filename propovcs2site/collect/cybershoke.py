@@ -21,6 +21,8 @@ PAIR_RE = re.compile(r'"([a-z_0-9]+)"\s*:\s*"([^"]*)"')
 CVAR_RE = re.compile(r"^(cl_crosshair\w*|cl_fixedcrosshairgap|viewmodel_\w+|sensitivity"
                      r"|zoom_sensitivity_ratio|m_yaw|m_pitch|cl_hud_\w+|hud_scaling|cl_radar_\w+)$")
 STEAM_RE = re.compile(r"steamcommunity\.com/profiles/(\d{17})")
+# The page is built by JavaScript: wait until a crosshair code is on screen.
+WAIT_FOR = r"CS[A-Za-z0-9]{40,}"
 
 
 def config_url(nickname: str) -> str:
@@ -50,10 +52,15 @@ def parse_config(html: str) -> dict | None:
 def fetch_config(nickname: str, steamids: list[str], render: Callable[[str], str]) -> dict | None:
     """The player's config, or None: no page, no config, or another person's."""
     try:
-        found = parse_config(render(config_url(nickname)))
+        found = parse_config(render(config_url(nickname), wait_for=WAIT_FOR))
     except Exception as exc:  # a failed page: nothing learnt, the old data stays
         log.info("cybershoke.net: %s not read: %s", nickname, exc)
         return None
-    if found is None or found["steamid"] not in set(steamids):
+    if found is None:
+        log.info("cybershoke.net: %s has no config", nickname)
+        return None
+    if found["steamid"] not in set(steamids):
+        log.info("cybershoke.net: %s is another Steam account (%s)", nickname,
+                 found["steamid"] or "none")
         return None
     return found

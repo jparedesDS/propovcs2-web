@@ -20,8 +20,8 @@ def test_parse_config_reads_code_date_and_cvars():
 def test_cybershoke_rejects_another_players_page():
     from propovcs2site.collect.cybershoke import fetch_config
 
-    assert fetch_config("ZywOo", ["765"], render=lambda url: FIXTURE) is None
-    assert fetch_config("ZywOo", [ZYWOO], render=lambda url: FIXTURE)["steamid"] == ZYWOO
+    assert fetch_config("ZywOo", ["765"], render=lambda url, **kw: FIXTURE) is None
+    assert fetch_config("ZywOo", [ZYWOO], render=lambda url, **kw: FIXTURE)["steamid"] == ZYWOO
 
 
 def test_cybershoke_page_without_config_is_none():
@@ -29,7 +29,7 @@ def test_cybershoke_page_without_config_is_none():
 
     assert parse_config("<html><body><p>Perfil</p></body></html>") is None
 
-    def broken(url):
+    def broken(url, **kw):
         raise RuntimeError("timeout")
 
     assert fetch_config("ZywOo", [ZYWOO], render=broken) is None
@@ -40,3 +40,16 @@ def test_config_url_is_the_robots_allowed_path():
 
     assert config_url("ZywOo") == "https://cybershoke.net/en/id/ZywOo/config"
     assert config_url("m0NESY") == "https://cybershoke.net/en/id/m0NESY/config"
+
+
+def test_fetch_config_waits_for_the_code_to_show():
+    from propovcs2site.collect.cybershoke import WAIT_FOR, fetch_config
+
+    asked = []
+
+    def render(url, wait_for=None):
+        asked.append(wait_for)
+        return FIXTURE
+
+    fetch_config("ZywOo", [ZYWOO], render=render)
+    assert asked == [WAIT_FOR] and WAIT_FOR.startswith("CS[")

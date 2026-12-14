@@ -336,8 +336,9 @@ _browser = None
 _playwright = None
 
 
-def render_with_chrome(url: str) -> str:
-    """The page as headless Chromium shows it (Playwright), after 3 s."""
+def render_with_chrome(url: str, wait_for: str | None = None) -> str:
+    """The page as headless Chromium shows it (Playwright): after 3 s, or once
+    the regular expression `wait_for` matches the page's text (20 s at most)."""
     global _browser, _playwright
     if _browser is None:
         from playwright.sync_api import sync_playwright
@@ -347,7 +348,14 @@ def render_with_chrome(url: str) -> str:
     page = _browser.new_page(user_agent=USER_AGENT)
     try:
         page.goto(url, wait_until="domcontentloaded", timeout=60000)
-        page.wait_for_timeout(3000)
+        if wait_for:
+            try:
+                page.wait_for_function("re => new RegExp(re).test(document.body.innerText)",
+                                       arg=wait_for, timeout=20000)
+            except Exception:  # not there in time: the page as it is
+                pass
+        else:
+            page.wait_for_timeout(3000)
         return page.content()
     finally:
         page.close()
