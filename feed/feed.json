@@ -1374,15 +1374,16 @@
   }
  ],
  "daily": {
-  "at": 1797166533.8942828,
-  "code": "CSCTWJSVydL9ecJ292AFNuNd7tj4qfJTDzV34iQqryCjhj",
-  "name": "flameZ"
+  "at": 1797250425.7177398,
+  "code": "CSHd7zrN8febbGS9hfuXX84sSnu5jjeBejqTfnypEUsfLW",
+  "name": "syph0"
  },
  "players": [
   {
    "country": "Russia",
    "crosshair": "CSGNEeqn4GjWExbuYBxJPx5DsYYqONGV7S3jWGvCB6zeGG",
    "demand": 24769.2,
+   "hltv_team": "Spirit",
    "name": "donk",
    "playlist_id": "PLaCmFFENtP_k",
    "prosettings": {
@@ -1471,6 +1472,7 @@
    "country": "France",
    "crosshair": "CS2Rt4R9q329wNbsO5xJAcn9kNyNmtMAYwd9f3xsmsM8NN",
    "demand": 7654.4,
+   "hltv_team": "Vitality",
    "name": "ZywOo",
    "playlist_id": "PLCzpdpkfehKc",
    "prosettings": {
@@ -1559,6 +1561,7 @@
    "country": "Russia",
    "crosshair": "CSAEKdatyxyWi78fN5TjTKEMyJ3P59VHNqrVAW7yuKT4PF",
    "demand": 10374.0,
+   "hltv_team": "Falcons",
    "name": "m0NESY",
    "playlist_id": "PLL1fOivyHcy0",
    "prosettings": {
@@ -1647,6 +1650,7 @@
    "country": "United States",
    "crosshair": "CSCB5iAWxudyYWuvJQcdj2sf6OXesJSQ9MFzthpzpN2Nym",
    "demand": 104.9,
+   "hltv_team": "Liquid",
    "name": "EliGE",
    "playlist_id": "PLJLwAAe_qTl8",
    "prosettings": {
@@ -1735,6 +1739,7 @@
    "country": "Russia",
    "crosshair": "CS8jZZdWiBtTRpTuaFr5r5WHNPfyxjSvYLifWAoKcGtozA",
    "demand": 11.6,
+   "hltv_team": "Nemiga",
    "name": "KaiR0N-",
    "playlist_id": "PLFgxjSAclVP0",
    "prosettings": {
@@ -1823,6 +1828,7 @@
    "country": "Brazil",
    "crosshair": "CSOrscXLqUUwGpNt8p2NpxC2CoNqWXcRQwB8vhESkpATyF",
    "demand": 6200.0,
+   "hltv_team": "FURIA",
    "name": "KSCERATO",
    "playlist_id": "PLSgBOXj_xx64",
    "prosettings": {
@@ -1911,6 +1917,7 @@
    "country": "Brazil",
    "crosshair": "",
    "demand": 26.4,
+   "hltv_team": "MIBR",
    "name": "insani",
    "playlist_id": "",
    "prosettings": {
@@ -2000,6 +2007,7 @@
    "country": "Denmark",
    "crosshair": "CSEdromTGM7ij4BWeDiWRhvP5pGSYTZoO3TFLyE2uKT4PF",
    "demand": 0.1,
+   "hltv_team": "Astralis",
    "name": "Staehr",
    "playlist_id": "PLXNeSvEVb9-8",
    "prosettings": {
@@ -2087,6 +2095,7 @@
    "country": "Brazil",
    "crosshair": "CSOrscXLqUUwGpNt8p2NpxC2CoNqWXcRQwB8vhESkpATyF",
    "demand": 1.9,
+   "hltv_team": "Legacy",
    "name": "latto",
    "playlist_id": "PLSAkqszN6syc",
    "prosettings": {
@@ -2175,6 +2184,7 @@
    "country": "Canada",
    "crosshair": "CSFscmuTV5hDEztsry8cLXjfXSBRvkpYSpTFAnYxUrz4Qh",
    "demand": 168.9,
+   "hltv_team": "FaZe",
    "name": "Twistzz",
    "playlist_id": "PLXKykeFDi2XE",
    "prosettings": {
@@ -2263,6 +2273,7 @@
    "country": "Argentina",
    "crosshair": "CSBu37V3QBPmfsWZvdkZQA5BumyRYTZoO3TFLyE2uKT4PF",
    "demand": 101.6,
+   "hltv_team": "Legacy",
    "name": "try",
    "playlist_id": "PLUu7w6fl2X8k",
    "prosettings": {
@@ -2351,6 +2362,7 @@
    "country": "Denmark",
    "crosshair": "CSN6x5FANfYyAoTdcit486FvOEHJCJtNrhNhh8NX5wPbUT",
    "demand": 213.8,
+   "hltv_team": "BIG",
    "name": "blameF",
    "playlist_id": "PLb-ygvSNXgNE",
    "prosettings": {
@@ -2439,6 +2451,7 @@
    "country": "Denmark",
    "crosshair": "",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "leakz",
    "playlist_id": "",
    "prosettings": {
@@ -2510,6 +2523,7 @@
    "country": "Kazakhstan",
    "crosshair": "CSeu5v9iWy3VWz456e2Oy5uGEraxVPeTsqVeWsktnRhjyE",
    "demand": 0.1,
+   "hltv_team": "Nemiga",
    "name": "khaN",
    "playlist_id": "PLFZQBYv4WES0",
    "prosettings": {
@@ -2588,6 +2602,7 @@
    "country": "Russia",
    "crosshair": "CSBxKrcaLUVjhUmOKLuKNiNL9ZnKVo475iaKFOGKEDDO3Z",
    "demand": 178.4,
+   "hltv_team": "Spirit",
    "name": "sh1ro",
    "playlist_id": "PLccqSDhbNwCk",
    "prosettings": {
@@ -2676,6 +2691,7 @@
    "country": "Israel",
    "crosshair": "CSw3CaWmBcxS4tZpp7HSRmxQzQUkEyLP26WZeSfdVHvisb",
    "demand": 68.2,
+   "hltv_team": "G2",
    "name": "NertZ",
    "playlist_id": "PLC-GMZM4tXEI",
    "prosettings": {
@@ -2764,6 +2780,7 @@
    "country": "Finland",
    "crosshair": "CSyPyLOSGxNCKGoH6EyOL4dYAtZsPLBdQtMycWzFfSjdrf",
    "demand": 23.8,
+   "hltv_team": "Aurora",
    "name": "Jimpphat",
    "playlist_id": "PLP6K01xpDb68",
    "prosettings": {
@@ -2852,6 +2869,7 @@
    "country": "Ukraine",
    "crosshair": "CSkAHSFfOzBMMTqi22fMONmdq5XhokA96FF4KLLFs2y62a",
    "demand": 4.5,
+   "hltv_team": "B8",
    "name": "npl",
    "playlist_id": "PLWOyzVEv7kPo",
    "prosettings": {
@@ -2939,6 +2957,7 @@
    "country": "Russia",
    "crosshair": "CSwuiURW8hakMsqzsVO6AG55UXab5iEWQU2Ef3ftDeOSrB",
    "demand": 0.1,
+   "hltv_team": "GamerLegion",
    "name": "FL4MUS",
    "playlist_id": "PLUeMwoo7_-gg",
    "prosettings": {
@@ -3015,6 +3034,7 @@
    "country": "Brazil",
    "crosshair": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF",
    "demand": 12.2,
+   "hltv_team": "Legacy",
    "name": "dumau",
    "playlist_id": "PLajg3dNNzKhY",
    "prosettings": {
@@ -3105,6 +3125,7 @@
    "country": "Slovakia",
    "crosshair": "CSaAsoy9DT4B5riyhSW3nbE7EfjF5ib5psc4LDd7byXdxJ",
    "demand": 316.9,
+   "hltv_team": "FaZe",
    "name": "frozen",
    "playlist_id": "PLBYsZDXMk73I",
    "prosettings": {
@@ -3192,6 +3213,7 @@
    "country": "Russia",
    "crosshair": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF",
    "demand": 0.0,
+   "hltv_team": "HOTU",
    "name": "frontales",
    "playlist_id": "",
    "prosettings": {
@@ -3211,6 +3233,7 @@
    "country": "Chile",
    "crosshair": "CSdp5HFntw4fQHz5fdMHqNeHunFWBoXb5jYq7JkaHHvirA",
    "demand": 16.7,
+   "hltv_team": "9z",
    "name": "HUASOPEEK",
    "playlist_id": "",
    "prosettings": {
@@ -3288,6 +3311,7 @@
    "country": "Russia",
    "crosshair": "",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "Sdaim",
    "playlist_id": "",
    "prosettings": {
@@ -3357,6 +3381,7 @@
    "country": "Spain",
    "crosshair": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF",
    "demand": 36.1,
+   "hltv_team": "HEROIC",
    "name": "MartinezSa",
    "playlist_id": "PLZtDsD_saXjw",
    "prosettings": {
@@ -3432,6 +3457,7 @@
    "country": "Israel",
    "crosshair": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF",
    "demand": 34.8,
+   "hltv_team": "MOUZ",
    "name": "Spinx",
    "playlist_id": "PLfUoCXM-FHGc",
    "prosettings": {
@@ -3520,6 +3546,7 @@
    "country": "Russia",
    "crosshair": "CSFU6RHe4uF4oBZCMvVBprGVQxmBAQ6ZMadEtNH8kypabX",
    "demand": 0.3,
+   "hltv_team": "HOTU",
    "name": "mizu",
    "playlist_id": "",
    "prosettings": {
@@ -3591,6 +3618,7 @@
    "country": "Kazakhstan",
    "crosshair": "CSHd7zrN8febbGS9hfuXX84sSnu5jjeBejqTfnypEUsfLW",
    "demand": 14.0,
+   "hltv_team": "Nemiga",
    "name": "syph0",
    "playlist_id": "PLOMg28B_dKjE",
    "prosettings": {
@@ -3673,6 +3701,7 @@
    "country": "Hungary",
    "crosshair": "CSM9yeif5somwBWXz5xPknj5SjSSH6vKEODqo6d4eWmv9A",
    "demand": 228.3,
+   "hltv_team": "MOUZ",
    "name": "torzsi",
    "playlist_id": "PLS3iduHQlVVQ",
    "prosettings": {
@@ -3761,6 +3790,7 @@
    "country": "Ukraine",
    "crosshair": "CSOrscXLqUUwGpNt8p2NpxC2CoNqWXcRQwB8vhESkpATyF",
    "demand": 9.7,
+   "hltv_team": "B8",
    "name": "kensizor",
    "playlist_id": "",
    "prosettings": {
@@ -3844,6 +3874,7 @@
    "country": "Kazakhstan",
    "crosshair": "CSh6cDwObZ4jahyG8EJtLvFxpLssOsqXkt4KnrpqoGCySZ",
    "demand": 7979.7,
+   "hltv_team": "FURIA",
    "name": "molodoy",
    "playlist_id": "PLLqKOXFjiA04",
    "prosettings": {
@@ -3930,6 +3961,7 @@
    "country": "Russia",
    "crosshair": "CSahuKeJUFyOX2SPGB9cKJpVL5qGydZHG4G42CJcb4rcnQ",
    "demand": 51.4,
+   "hltv_team": "1win",
    "name": "Ax1Le",
    "playlist_id": "",
    "prosettings": {
@@ -4018,6 +4050,7 @@
    "country": "Russia",
    "crosshair": "CSfDpqj5JymFfjtW94a9rVKj6AhAh5cQ5fRVWATf2brZFL",
    "demand": 4.9,
+   "hltv_team": "1win",
    "name": "ArtFr0st",
    "playlist_id": "",
    "prosettings": {
@@ -4106,6 +4139,7 @@
    "country": "Israel",
    "crosshair": "CSyDhevm3i5QSoSziNEe9qPSRWfuSJNHijwO7XwhfhuKUU",
    "demand": 68.9,
+   "hltv_team": "MOUZ",
    "name": "xertioN",
    "playlist_id": "PLYODBt2tOIwA",
    "prosettings": {
@@ -4194,6 +4228,7 @@
    "country": "Russia",
    "crosshair": "CSvA37Mou5tyXnWY3mN5u6UpZsmo8ryb5XW8b4wJdmsO3Z",
    "demand": 1.9,
+   "hltv_team": "",
    "name": "tenzy",
    "playlist_id": "PLcV4ZW8oIyVA",
    "prosettings": {
@@ -4213,6 +4248,7 @@
    "country": "Israel",
    "crosshair": "CSmvCoRjzt9i8m9x72zRBjhLtjOpHd4uMBRetab6kzJrKZ",
    "demand": 67.7,
+   "hltv_team": "G2",
    "name": "HeavyGod",
    "playlist_id": "PLLuXG0cGVJqM",
    "prosettings": {
@@ -4297,6 +4333,7 @@
    "country": "Denmark",
    "crosshair": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF",
    "demand": 6.8,
+   "hltv_team": "FaZe",
    "name": "JBOEN",
    "playlist_id": "",
    "prosettings": {
@@ -4369,6 +4406,7 @@
    "country": "Sweden",
    "crosshair": "CSWPGeYajpojH3bbuBd4qQzymN44JiquDNSTUZNxVvGZ2c",
    "demand": 29.4,
+   "hltv_team": "HEROIC",
    "name": "nilo",
    "playlist_id": "PLcYufd89lAR0",
    "prosettings": {
@@ -4441,6 +4479,7 @@
    "country": "Israel",
    "crosshair": "CSCTWJSVydL9ecJ292AFNuNd7tj4qfJTDzV34iQqryCjhj",
    "demand": 836.7,
+   "hltv_team": "Vitality",
    "name": "flameZ",
    "playlist_id": "PLULveIq9cBpA",
    "prosettings": {
@@ -4529,6 +4568,7 @@
    "country": "Brazil",
    "crosshair": "CSUxjvBKxbaTKG5sfdufqzDvzeAiaTuveQmT6XFOvWmvAc",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "n1ssim",
    "playlist_id": "",
    "prosettings": {
@@ -4594,6 +4634,7 @@
    "country": "Brazil",
    "crosshair": "CSdGxSqoRFGzp4T5ESrXeqYNfUVFQf7hSJY8rTcXqyCjhj",
    "demand": 17.3,
+   "hltv_team": "MIBR",
    "name": "nqz",
    "playlist_id": "",
    "prosettings": {
@@ -4676,6 +4717,7 @@
    "country": "Russia",
    "crosshair": "CSJwqGGYJaaehNZHQ9ox9Yc3d8OPDcYHvEwNZK4T7cGsKZ",
    "demand": 16.2,
+   "hltv_team": "",
    "name": "kashl1d",
    "playlist_id": "PLOgSSKcXzDtM",
    "prosettings": {
@@ -4760,6 +4802,7 @@
    "country": "Bulgaria",
    "crosshair": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF",
    "demand": 32.4,
+   "hltv_team": "Liquid",
    "name": "Jorko",
    "playlist_id": "",
    "prosettings": {
@@ -4845,6 +4888,7 @@
    "country": "Denmark",
    "crosshair": "CSWPGeYajpojH3bbuBd4qQzymN44JiquDNSTUZNxVvGZ2c",
    "demand": 59.4,
+   "hltv_team": "Ninjas in Pyjamas",
    "name": "stavn",
    "playlist_id": "PLb5OOkY_BXws",
    "prosettings": {
@@ -4932,6 +4976,7 @@
    "country": "Norway",
    "crosshair": "CSnBAzYp5uNERqbePBrROJnWAHTV5Lop7nj4yGRzEYpX5R",
    "demand": 137.1,
+   "hltv_team": "100-thieves",
    "name": "rain",
    "playlist_id": "PLeayjyFlzoBU",
    "prosettings": {
@@ -5020,6 +5065,7 @@
    "country": "Sweden",
    "crosshair": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF",
    "demand": 107.0,
+   "hltv_team": "100-thieves",
    "name": "poiii",
    "playlist_id": "",
    "prosettings": {
@@ -5102,6 +5148,7 @@
    "country": "Poland",
    "crosshair": "CSC6ezAOXQSejRKRHpBwPtDSFY7ot9AtVCkK2xH6xw4pzA",
    "demand": 401.9,
+   "hltv_team": "FaZe",
    "name": "jcobbb",
    "playlist_id": "PLDQqmhjfYKRU",
    "prosettings": {
@@ -5185,6 +5232,7 @@
    "country": "Ukraine",
    "crosshair": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF",
    "demand": 0.1,
+   "hltv_team": "B8",
    "name": "esenthial",
    "playlist_id": "",
    "prosettings": {
@@ -5249,6 +5297,7 @@
    "country": "Uruguay",
    "crosshair": "CScMrY46GdNQmN3ZvGdKEPWa6P4OGDHb4sHqPXhzhDcCyG",
    "demand": 0.3,
+   "hltv_team": "9z",
    "name": "dgt",
    "playlist_id": "PLOLcxL4DhXts",
    "prosettings": {
@@ -5336,6 +5385,7 @@
    "country": "Poland",
    "crosshair": "CSEZ3sBZZL8dO2ZxRSid3TRuVApsnGN2yrRMLJLtiMb6tW",
    "demand": 131.3,
+   "hltv_team": "Ninjas in Pyjamas",
    "name": "xKacpersky",
    "playlist_id": "PLdPD0ZzhCx7g",
    "prosettings": {
@@ -5420,6 +5470,7 @@
    "country": "Türkiye",
    "crosshair": "CSOrscXLqUUwGpNt8p2NpxC2CoNqWXcRQwB8vhESkpATyF",
    "demand": 6679.6,
+   "hltv_team": "Aurora",
    "name": "Wicadia",
    "playlist_id": "PLd4dbT-z5fDE",
    "prosettings": {
@@ -5508,6 +5559,7 @@
    "country": "Canada",
    "crosshair": "CSThwkEFs63W3UmOzk7raBHcXq8kx9NN25qGS3kH5yY7tW",
    "demand": 23.7,
+   "hltv_team": "Liquid",
    "name": "NAF",
    "playlist_id": "PLGMejvs2l8to",
    "prosettings": {
@@ -5590,6 +5642,7 @@
    "country": "Russia",
    "crosshair": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF",
    "demand": 55.0,
+   "hltv_team": "Nemiga",
    "name": "Xant3r",
    "playlist_id": "",
    "prosettings": {
@@ -5655,6 +5708,7 @@
    "country": "Russia",
    "crosshair": "CSkYWFYWHCsjNXAudLQLXcWP8aMFbhCAfyRUdPyhiVswYC",
    "demand": 0.0,
+   "hltv_team": "HOTU",
    "name": "n0rb3r7",
    "playlist_id": "",
    "prosettings": {
@@ -5742,6 +5796,7 @@
    "country": "",
    "crosshair": "",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "mo0N",
    "playlist_id": "",
    "prosettings": {
@@ -5819,6 +5874,7 @@
    "country": "Sweden",
    "crosshair": "CSK8V6xZaEYov33UMkkZC2iyUhn8BVDAPupfJXyLmx9MuV",
    "demand": 1.0,
+   "hltv_team": "Astralis",
    "name": "phzy",
    "playlist_id": "",
    "prosettings": {
@@ -5902,6 +5958,7 @@
    "country": "Sweden",
    "crosshair": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF",
    "demand": 36.5,
+   "hltv_team": "HEROIC",
    "name": "Brollan",
    "playlist_id": "PLOUOZYAZFkh0",
    "prosettings": {
@@ -5990,6 +6047,7 @@
    "country": "Latvia",
    "crosshair": "CS8HQyFqkQbOCTdaOQ9c2Adkh6hK3JN6UoKwiEUnJ4XsbW",
    "demand": 517.1,
+   "hltv_team": "FURIA",
    "name": "YEKINDAR",
    "playlist_id": "PLZEHyk1HFmB0",
    "prosettings": {
@@ -6078,6 +6136,7 @@
    "country": "Türkiye",
    "crosshair": "CSbTEaGDR5GhNAifhXfx8dnavVdRCvsLSCeTDvSS8ndJQE",
    "demand": 51859.2,
+   "hltv_team": "Aurora",
    "name": "XANTARES",
    "playlist_id": "PLSnelGwVXgII",
    "prosettings": {
@@ -6166,6 +6225,7 @@
    "country": "Denmark",
    "crosshair": "CSMYfZfy4By5pRVKzEt33i5AGzZrQ6UvmGnDuP4DJHHd9B",
    "demand": 4.5,
+   "hltv_team": "HEROIC",
    "name": "Chr1zN",
    "playlist_id": "",
    "prosettings": {
@@ -6248,6 +6308,7 @@
    "country": "Belarus",
    "crosshair": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF",
    "demand": 6.7,
+   "hltv_team": "BIG",
    "name": "gr1ks",
    "playlist_id": "",
    "prosettings": {
@@ -6332,6 +6393,7 @@
    "country": "Estonia",
    "crosshair": "CSUxjvBKxbaTKG5sfdufqzDvzeAiaTuveQmT6XFOvWmvAc",
    "demand": 406.8,
+   "hltv_team": "Vitality",
    "name": "ropz",
    "playlist_id": "PLN3jgQKOCj80",
    "prosettings": {
@@ -6420,6 +6482,7 @@
    "country": "Denmark",
    "crosshair": "CSEdromTGM7ij4BWeDiWRhvP5pGSYTZoO3TFLyE2uKT4PF",
    "demand": 10.7,
+   "hltv_team": "",
    "name": "jabbi",
    "playlist_id": "",
    "prosettings": {
@@ -6439,6 +6502,7 @@
    "country": "France",
    "crosshair": "CSxOWsu7Y2uFcDP9JvvvWsBEByEvb6oeBjiZMrtZSUF5WK",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "Maka",
    "playlist_id": "",
    "prosettings": {
@@ -6526,6 +6590,7 @@
    "country": "Hungary",
    "crosshair": "CSWdKS87ENmh5wSFHrTwXY8JGLocAazobeohNkFn5uF85P",
    "demand": 271.7,
+   "hltv_team": "MOUZ",
    "name": "xelex",
    "playlist_id": "PLP6D_LZjbr_w",
    "prosettings": {
@@ -6610,6 +6675,7 @@
    "country": "Belarus",
    "crosshair": "CSQ9CMUfnUraY6XF6TzYqTPOUEAUCffZn82GqZpt8fSWif",
    "demand": 18.0,
+   "hltv_team": "",
    "name": "MaSvAl",
    "playlist_id": "",
    "prosettings": {
@@ -6629,6 +6695,7 @@
    "country": "Lithuania",
    "crosshair": "CSnssUnTv2ULTWsKnQkv7uNfnXXTZ9iU7VQid5u46uF85P",
    "demand": 1.0,
+   "hltv_team": "Astralis",
    "name": "ryu",
    "playlist_id": "",
    "prosettings": {
@@ -6693,6 +6760,7 @@
    "country": "Ukraine",
    "crosshair": "CSouSkYdNZe4u67ss9E4PovcsMn5tSQDk5RDreYxx3TodP",
    "demand": 13.4,
+   "hltv_team": "B8",
    "name": "s1zzi",
    "playlist_id": "",
    "prosettings": {
@@ -6776,6 +6844,7 @@
    "country": "Belarus",
    "crosshair": "CSHMaMsuZ4tkuSMkpx6ajXU9XyuWcjcxMG5nKQKj8STPGH",
    "demand": 205.2,
+   "hltv_team": "Spirit",
    "name": "tN1R",
    "playlist_id": "PLITvHCNBdVaA",
    "prosettings": {
@@ -6861,6 +6930,7 @@
    "country": "Brazil",
    "crosshair": "CSG8q2NUajVN6eR4LTA494HT2OSSMzjU8qCcNXsXDodJQE",
    "demand": 1.2,
+   "hltv_team": "MIBR",
    "name": "venomzera",
    "playlist_id": "PLSa1A-vpkZj4",
    "prosettings": {
@@ -6932,6 +7002,7 @@
    "country": "Germany",
    "crosshair": "CSBRBXz4CzBM6Q8raiHdeqU3scdGS8H54F4mxdVcYoekMS",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "slaxz-",
    "playlist_id": "",
    "prosettings": {
@@ -7020,6 +7091,7 @@
    "country": "Croatia",
    "crosshair": "",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "Matheos",
    "playlist_id": "",
    "prosettings": {
@@ -7089,6 +7161,7 @@
    "country": "France",
    "crosshair": "CSuVyQt5daE6VOBJFGVNkEiuiD3jRfxLcJZzybCG9YwsUS",
    "demand": 34.1,
+   "hltv_team": "",
    "name": "Lucky",
    "playlist_id": "",
    "prosettings": {
@@ -7162,6 +7235,7 @@
    "country": "Argentina",
    "crosshair": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF",
    "demand": 22.1,
+   "hltv_team": "9z",
    "name": "luchov",
    "playlist_id": "PLcJ8MZoEnpD8",
    "prosettings": {
@@ -7245,6 +7319,7 @@
    "country": "Russia",
    "crosshair": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF",
    "demand": 0.0,
+   "hltv_team": "HOTU",
    "name": "dwushka",
    "playlist_id": "",
    "prosettings": {
@@ -7264,6 +7339,7 @@
    "country": "Belarus",
    "crosshair": "CSzwxvx643sGyMdPVdbceSeCL6WRLz7azn5xO7XKRe3Wab",
    "demand": 817.5,
+   "hltv_team": "",
    "name": "xeedo",
    "playlist_id": "",
    "prosettings": {
@@ -7283,6 +7359,7 @@
    "country": "Türkiye",
    "crosshair": "CSNKVaehG52BbGmbdDH9a36Xqa82mW7JrVQAGdNWfQZASc",
    "demand": 3490.1,
+   "hltv_team": "Aurora",
    "name": "woxic",
    "playlist_id": "PLc6xwcaMSFrI",
    "prosettings": {
@@ -7371,6 +7448,7 @@
    "country": "Sweden",
    "crosshair": "CSL7p8xW2ib2XyW6oYMCGQBXNfOpGY2JvZB6WSVvXb8pqj",
    "demand": 3.7,
+   "hltv_team": "HEROIC",
    "name": "susp",
    "playlist_id": "",
    "prosettings": {
@@ -7452,6 +7530,7 @@
    "country": "Russia",
    "crosshair": "CSqLwm5XGbpbsK5xddxHqMzs5XjOvjac6yKNwXRVQ6zeHi",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "clax",
    "playlist_id": "",
    "prosettings": {
@@ -7471,6 +7550,7 @@
    "country": "Denmark",
    "crosshair": "CSQSPHowUnbDzW7mjc3xAJAYcbGcDXCTwawyoZubGQYhVP",
    "demand": 0.0,
+   "hltv_team": "GamerLegion",
    "name": "Tauson",
    "playlist_id": "",
    "prosettings": {
@@ -7555,6 +7635,7 @@
    "country": "Ukraine",
    "crosshair": "CSjUSNNAY5RBt2uVjLwEDEBz9ZBtWnA8Of6HWRuZpSjtxH",
    "demand": 492.2,
+   "hltv_team": "Spirit",
    "name": "zont1x",
    "playlist_id": "PLQFRX6B8KwWs",
    "prosettings": {
@@ -7643,6 +7724,7 @@
    "country": "Russia",
    "crosshair": "CSHMaMsuZ4tkuSMkpx6ajXU9XyuWcjcxMG5nKQKj8STPGH",
    "demand": 3.2,
+   "hltv_team": "",
    "name": "AW",
    "playlist_id": "",
    "prosettings": {
@@ -7715,6 +7797,7 @@
    "country": "Russia",
    "crosshair": "CSvtONF2tvxEj5PwGvO3RdXmHRDpEQhyxWPNrK4T7cGsKZ",
    "demand": 8.9,
+   "hltv_team": "",
    "name": "qw1nk1",
    "playlist_id": "",
    "prosettings": {
@@ -7734,6 +7817,7 @@
    "country": "United States",
    "crosshair": "CSJDisukTppVHdZCUb32xpKBVBeb9fKXqnYWtHfmGBjwAc",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "Lake",
    "playlist_id": "",
    "prosettings": {
@@ -7805,6 +7889,7 @@
    "country": "France",
    "crosshair": "CSEdromTGM7ij4BWeDiWRhvP5pGSYTZoO3TFLyE2uKT4PF",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "Kursy",
    "playlist_id": "",
    "prosettings": {
@@ -7880,6 +7965,7 @@
    "country": "Germany",
    "crosshair": "CS3WodUB9t2At7uh7aTmeRqCzZdrTiz9WM5yNi9pSS6Y8F",
    "demand": 4.5,
+   "hltv_team": "BIG",
    "name": "tabseN",
    "playlist_id": "PLcWqJuo__OM4",
    "prosettings": {
@@ -7968,6 +8054,7 @@
    "country": "France",
    "crosshair": "CSEdromTGM7ij4BWeDiWRhvP5pGSYTZoO3TFLyE2uKT4PF",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "misutaaa",
    "playlist_id": "",
    "prosettings": {
@@ -8042,6 +8129,7 @@
    "country": "Russia",
    "crosshair": "CSLki7PSOTDGnUsVE3aqSjwKsh4KcPrJdV5aTpFw625Vab",
    "demand": 41.8,
+   "hltv_team": "Nemiga",
    "name": "robo",
    "playlist_id": "",
    "prosettings": {
@@ -8113,6 +8201,7 @@
    "country": "France",
    "crosshair": "CSssh7Eq7kTu7WGZrLuXeiHKnYBeYVafwmHrO5YROAh3HB",
    "demand": 174.2,
+   "hltv_team": "Vitality",
    "name": "apEX",
    "playlist_id": "PLYN32fLBpwMs",
    "prosettings": {
@@ -8201,6 +8290,7 @@
    "country": "United Kingdom",
    "crosshair": "CS3RTbhMkh3ozdNePPpfcsApbWLnyrVy8993x8q5FK6DHE",
    "demand": 172.5,
+   "hltv_team": "Vitality",
    "name": "mezii",
    "playlist_id": "PLKgCS7YPYuWc",
    "prosettings": {
@@ -8289,6 +8379,7 @@
    "country": "Denmark",
    "crosshair": "CSeCp9XMQKXwce9Qh7kx6qMFeihKGPL5Qi6saXsfxtqpzA",
    "demand": 95.2,
+   "hltv_team": "Falcons",
    "name": "karrigan",
    "playlist_id": "",
    "prosettings": {
@@ -8377,6 +8468,7 @@
    "country": "Bosnia and Herzegovina",
    "crosshair": "CSwXddhGqBrC2XxYXWX3zbDnCz8e3MnDOyhaN7XKRe3Wab",
    "demand": 791.4,
+   "hltv_team": "Falcons",
    "name": "NiKo",
    "playlist_id": "PLcvip4USZ0rY",
    "prosettings": {
@@ -8465,6 +8557,7 @@
    "country": "Denmark",
    "crosshair": "CS7OUHLFkK5XZqANxWHXh4tKymopbbFjjPwO2veyqEOPLX",
    "demand": 359.4,
+   "hltv_team": "Falcons",
    "name": "TeSeS",
    "playlist_id": "PLHCK4bXXE08I",
    "prosettings": {
@@ -8547,6 +8640,7 @@
    "country": "Russia",
    "crosshair": "CSkQa6Us6vXOiEEdBnUqVqBFYxQ9nphqEsdyiLbroGCySZ",
    "demand": 3347.8,
+   "hltv_team": "Falcons",
    "name": "kyousuke",
    "playlist_id": "PLD7yHJ2TNqzc",
    "prosettings": {
@@ -8631,6 +8725,7 @@
    "country": "Russia",
    "crosshair": "CS7OUHLFkK5XZqANxWHXh4tKymopbbFjjPwO2veyqEOPLX",
    "demand": 2812.2,
+   "hltv_team": "Spirit",
    "name": "magixx",
    "playlist_id": "PLOsB9ROlFRLA",
    "prosettings": {
@@ -8719,6 +8814,7 @@
    "country": "Czech Republic",
    "crosshair": "CSQLSQnN7JUPt7DVEaUdCXEiFdkpzdoNmU982zydJxfY9h",
    "demand": 3.5,
+   "hltv_team": "MOUZ",
    "name": "PR",
    "playlist_id": "PLWNqW3-fvhd8",
    "prosettings": {
@@ -8793,6 +8889,7 @@
    "country": "Brazil",
    "crosshair": "CSTzoOeGZ9NB77HpY8rkXe9ASWE3MfQrxaSJRtAVuOn3EN",
    "demand": 2080.1,
+   "hltv_team": "FURIA",
    "name": "FalleN",
    "playlist_id": "PLBCvP9fd8w04",
    "prosettings": {
@@ -8881,6 +8978,7 @@
    "country": "Brazil",
    "crosshair": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF",
    "demand": 32.3,
+   "hltv_team": "FURIA",
    "name": "yuurih",
    "playlist_id": "",
    "prosettings": {
@@ -8969,6 +9067,7 @@
    "country": "Ukraine",
    "crosshair": "CS44tQrbM4sQHOtNe58UdB5kDcNfrmB2i2Ucr6d4eWmv9A",
    "demand": 25027.7,
+   "hltv_team": "BC.Game",
    "name": "s1mple",
    "playlist_id": "PLKpzEK1HCqDg",
    "prosettings": {
@@ -9057,6 +9156,7 @@
    "country": "Denmark",
    "crosshair": "CSLzULuoitXauus43638YvBWFdSiwzkQjVZWSryAkMb6tW",
    "demand": 0.1,
+   "hltv_team": "BC.Game",
    "name": "Magisk",
    "playlist_id": "PLEYX6vPDgxjU",
    "prosettings": {
@@ -9141,6 +9241,7 @@
    "country": "Australia",
    "crosshair": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF",
    "demand": 1.6,
+   "hltv_team": "BC.Game",
    "name": "asap",
    "playlist_id": "",
    "prosettings": {
@@ -9212,6 +9313,7 @@
    "country": "Mongolia",
    "crosshair": "CSzHcyfGcCx2WPTNPiOEf2sPBu2wXfxEUvM3r6d4eWmv9A",
    "demand": 1212.6,
+   "hltv_team": "BC.Game",
    "name": "Senzu",
    "playlist_id": "",
    "prosettings": {
@@ -9296,6 +9398,7 @@
    "country": "Mongolia",
    "crosshair": "",
    "demand": 62.4,
+   "hltv_team": "BC.Game",
    "name": "mzinho",
    "playlist_id": "",
    "prosettings": {
@@ -9381,6 +9484,7 @@
    "country": "Denmark",
    "crosshair": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF",
    "demand": 87.9,
+   "hltv_team": "100-thieves",
    "name": "sirah",
    "playlist_id": "",
    "prosettings": {
@@ -9453,6 +9557,7 @@
    "country": "China",
    "crosshair": "CSjopb9MTCdAsHoMcQxVFbmiRXXaDmJ2QOvQ5B46p6OVPH",
    "demand": 5.0,
+   "hltv_team": "tyloo",
    "name": "JamYoung",
    "playlist_id": "PLPObdwB4-gh0",
    "prosettings": {
@@ -9540,6 +9645,7 @@
    "country": "China",
    "crosshair": "CSRabttav5pE5XaLjAadiKUR2en27bnBbRRPmYJ2U7mLXJ",
    "demand": 53.7,
+   "hltv_team": "tyloo",
    "name": "Zero",
    "playlist_id": "",
    "prosettings": {
@@ -9599,6 +9705,7 @@
    "country": "China",
    "crosshair": "CS8JZeN59V7PbLpLXVUs2GV4ZkXTNRfxdGF6dXsfxtqpzA",
    "demand": 1.8,
+   "hltv_team": "",
    "name": "Moseyuh",
    "playlist_id": "",
    "prosettings": {
@@ -9687,6 +9794,7 @@
    "country": "China",
    "crosshair": "CSimZYJzBPDFor5ZNXtZo9KpMcUGFzqOOpNV7Di4co3sRd",
    "demand": 0.0,
+   "hltv_team": "tyloo",
    "name": "Mercury",
    "playlist_id": "",
    "prosettings": {
@@ -9764,6 +9872,7 @@
    "country": "China",
    "crosshair": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF",
    "demand": 0.0,
+   "hltv_team": "tyloo",
    "name": "Jee",
    "playlist_id": "",
    "prosettings": {
@@ -9833,6 +9942,7 @@
    "country": "Kazakhstan",
    "crosshair": "CSzHcyfGcCx2WPTNPiOEf2sPBu2wXfxEUvM3r6d4eWmv9A",
    "demand": 3.5,
+   "hltv_team": "PARIVISION",
    "name": "HObbit",
    "playlist_id": "",
    "prosettings": {
@@ -9914,6 +10024,7 @@
    "country": "Russia",
    "crosshair": "CSZvLqrd8ecJM84hmNhuq4GQHFN52eQjd9Pzj4YKSWPYwN",
    "demand": 92.2,
+   "hltv_team": "PARIVISION",
    "name": "zweih",
    "playlist_id": "PLSQAxMPv-0UY",
    "prosettings": {
@@ -9998,6 +10109,7 @@
    "country": "Russia",
    "crosshair": "CST2p6kSYLuaLtnmQRu97JodVCYH4BXBoxKESO5oQjMWQj",
    "demand": 47.1,
+   "hltv_team": "PARIVISION",
    "name": "xiELO",
    "playlist_id": "PLJqexjuloBdE",
    "prosettings": {
@@ -10082,6 +10194,7 @@
    "country": "Russia",
    "crosshair": "CSNwnFVVRJS6ELiuXro3UkaHapcCniCDV6sQJ72jcAh3Jc",
    "demand": 3.2,
+   "hltv_team": "PARIVISION",
    "name": "FL1T",
    "playlist_id": "",
    "prosettings": {
@@ -10166,6 +10279,7 @@
    "country": "Russia",
    "crosshair": "CShRKw4iuRavYQumGNHdDN7dsnFhRoENMYG6L4bkXrwZCW",
    "demand": 67.1,
+   "hltv_team": "PARIVISION",
    "name": "Jame",
    "playlist_id": "PLGDzrIn0cPBs",
    "prosettings": {
@@ -10254,6 +10368,7 @@
    "country": "Russia",
    "crosshair": "CSjD5zy43TAXHmGcCvZYiAaABqMZZhnknAqfoC9NB2xOym",
    "demand": 26.4,
+   "hltv_team": "1win",
    "name": "nafany",
    "playlist_id": "",
    "prosettings": {
@@ -10342,6 +10457,7 @@
    "country": "Russia",
    "crosshair": "CSq52VSX32MDT7BG7XZo6d3Y6R6oZxDycCthfvxfvB8mJd",
    "demand": 11.9,
+   "hltv_team": "1win",
    "name": "BELCHONOKK",
    "playlist_id": "",
    "prosettings": {
@@ -10407,6 +10523,7 @@
    "country": "Russia",
    "crosshair": "CSr7iWfnsDYJpFY4i6MPUXnHnjLf59p2XYffChWhi5Gvre",
    "demand": 65.7,
+   "hltv_team": "1win",
    "name": "fame",
    "playlist_id": "PLUhQ9YH_Pd7I",
    "prosettings": {
@@ -10494,6 +10611,7 @@
    "country": "Argentina",
    "crosshair": "CSeJNHiKjPFRxJ3Y6XrFquR3c3Hxv44MuvawdwWWGDtRZf",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "meyern",
    "playlist_id": "",
    "prosettings": {
@@ -10568,6 +10686,7 @@
    "country": "North Macedonia",
    "crosshair": "CSkQa6Us6vXOiEEdBnUqVqBFYxQ9nphqEsdyiLbroGCySZ",
    "demand": 0.9,
+   "hltv_team": "Aurora",
    "name": "kyxsan",
    "playlist_id": "",
    "prosettings": {
@@ -10656,6 +10775,7 @@
    "country": "Uruguay",
    "crosshair": "CS9z2AZNLAqMyivPrCovpbbONamLtvftja4CywchTa5S4V",
    "demand": 0.0,
+   "hltv_team": "9z",
    "name": "max",
    "playlist_id": "",
    "prosettings": {
@@ -10732,6 +10852,7 @@
    "country": "Germany",
    "crosshair": "CSa8nB8e9amwW6OhPU5a36QkRU58fiuuaxuqEqHSi7QQHj",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "s1n",
    "playlist_id": "",
    "prosettings": {
@@ -10820,6 +10941,7 @@
    "country": "United States",
    "crosshair": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF",
    "demand": 4.2,
+   "hltv_team": "",
    "name": "Swisher",
    "playlist_id": "",
    "prosettings": {
@@ -10906,6 +11028,7 @@
    "country": "United States",
    "crosshair": "CSiJOL35nLf4WnSQuSFVVmTRaB8dOp5tMY2dvMJq3EPrFK",
    "demand": 3.3,
+   "hltv_team": "",
    "name": "JBa",
    "playlist_id": "PLZtryzyK-uVY",
    "prosettings": {
@@ -10988,6 +11111,7 @@
    "country": "Bosnia and Herzegovina",
    "crosshair": "CS2FiEE2R8adYwabVpOWsYLQUnGORd6o2A7PZbeiLZKGhF",
    "demand": 10.0,
+   "hltv_team": "G2",
    "name": "huNter-",
    "playlist_id": "",
    "prosettings": {
@@ -11072,6 +11196,7 @@
    "country": "Ukraine",
    "crosshair": "CSjVbYTjhXB7ox4RbL3LFxe8AfU3Nc7ki3H9dWzxLXAmHC",
    "demand": 21.4,
+   "hltv_team": "G2",
    "name": "r1nkle",
    "playlist_id": "PLL_iX4iRPjKw",
    "prosettings": {
@@ -11160,6 +11285,7 @@
    "country": "Ukraine",
    "crosshair": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF",
    "demand": 1322.2,
+   "hltv_team": "Natus Vincere",
    "name": "b1t",
    "playlist_id": "PLH744TABuZXw",
    "prosettings": {
@@ -11248,6 +11374,7 @@
    "country": "Slovakia",
    "crosshair": "CS5wpCGqT3PAj234z8xiHWn5cyJELQSxqxoEkACT6QuXqk",
    "demand": 39.9,
+   "hltv_team": "G2",
    "name": "MATYS",
    "playlist_id": "PLeJ3BGw19_CA",
    "prosettings": {
@@ -11332,6 +11459,7 @@
    "country": "Finland",
    "crosshair": "CSDcomrJBKpqwRGP3676xoNKTGhHdCOaZ6xY5v5wUQHzyD",
    "demand": 104.8,
+   "hltv_team": "Natus Vincere",
    "name": "Aleksib",
    "playlist_id": "",
    "prosettings": {
@@ -11420,6 +11548,7 @@
    "country": "Romania",
    "crosshair": "CSMtHicLQD56yYJJcoQVZMkHKJzBEFPOGqk2ZEvtnRhjyE",
    "demand": 135.8,
+   "hltv_team": "Natus Vincere",
    "name": "iM",
    "playlist_id": "PLbR8Q6EfamJc",
    "prosettings": {
@@ -11508,6 +11637,7 @@
    "country": "Ukraine",
    "crosshair": "CSnT6DSQpJDMBmnvrYd9iphetWCeFmhOGR8swTymaGSTBa",
    "demand": 548.3,
+   "hltv_team": "Natus Vincere",
    "name": "w0nderful",
    "playlist_id": "PLOTAxt5TLoUY",
    "prosettings": {
@@ -11596,6 +11726,7 @@
    "country": "Kosovo",
    "crosshair": "CSDBvSsEnawWjsNOqvtowicpQhGTNRfxdGF6dXsfxtqpzA",
    "demand": 624.7,
+   "hltv_team": "Natus Vincere",
    "name": "makazze",
    "playlist_id": "PLWmik36uROfw",
    "prosettings": {
@@ -11680,6 +11811,7 @@
    "country": "Russia",
    "crosshair": "CSw8tqHyP8nNNd5BrkQncC9JGbsLaAokVbcY6pTwVZHHtZ",
    "demand": 4.0,
+   "hltv_team": "BETBOOM",
    "name": "zorte",
    "playlist_id": "PLWpwhrRNht2Y",
    "prosettings": {
@@ -11767,6 +11899,7 @@
    "country": "Russia",
    "crosshair": "CSNPRU57bvYRiQjtazKWibCC2qjwXfxEUvM3r6d4eWmv9A",
    "demand": 1.8,
+   "hltv_team": "BETBOOM",
    "name": "Boombl4",
    "playlist_id": "PLdZKteWilK-I",
    "prosettings": {
@@ -11849,6 +11982,7 @@
    "country": "Russia",
    "crosshair": "CST2tOWtDMdP3OsX5EnztdeKOSh8jYCvEboxzeZoONzu3X",
    "demand": 32.8,
+   "hltv_team": "BETBOOM",
    "name": "Magnojez",
    "playlist_id": "PLN1k1XnFlF38",
    "prosettings": {
@@ -11933,6 +12067,7 @@
    "country": "Russia",
    "crosshair": "CScmm7BbozN2o7tEBbGbd5UonjEep4PAbA9ANa3jHL8NGH",
    "demand": 0.8,
+   "hltv_team": "BETBOOM",
    "name": "S1ren",
    "playlist_id": "",
    "prosettings": {
@@ -12021,6 +12156,7 @@
    "country": "Russia",
    "crosshair": "CSjuCFxmyMDR7eFaXevyQRbJBCEZcrOJUWJ2neYxx3TodP",
    "demand": 0.2,
+   "hltv_team": "BETBOOM",
    "name": "d1Ledez",
    "playlist_id": "",
    "prosettings": {
@@ -12094,6 +12230,7 @@
    "country": "Ukraine",
    "crosshair": "CSM9yeif5somwBWXz5xPknj5SjSSH6vKEODqo6d4eWmv9A",
    "demand": 4086.5,
+   "hltv_team": "FUT",
    "name": "dem0n",
    "playlist_id": "PLYep7TfA-s58",
    "prosettings": {
@@ -12172,6 +12309,7 @@
    "country": "North Macedonia",
    "crosshair": "CSvfsMCShd5uL4nTGYcUtuSqy4PJRHmCU6UoT9q5FK6DHE",
    "demand": 0.5,
+   "hltv_team": "",
    "name": "CacaNito",
    "playlist_id": "PLFmEow6_aoWo",
    "prosettings": {
@@ -12246,6 +12384,7 @@
    "country": "Russia",
    "crosshair": "",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "El1an",
    "playlist_id": "",
    "prosettings": {
@@ -12316,6 +12455,7 @@
    "country": "Türkiye",
    "crosshair": "CSYQR5ny23ZhbuRZ2TBRare48AiqGwH7rzMYRRbDWt75aZ",
    "demand": 251.7,
+   "hltv_team": "Eternal Fire",
    "name": "jottAAA",
    "playlist_id": "",
    "prosettings": {
@@ -12393,6 +12533,7 @@
    "country": "Türkiye",
    "crosshair": "CS22VcDGP9WHxtbHnRByrctrofqN7etzcvZfSHbpFMFifH",
    "demand": 492.2,
+   "hltv_team": "Eternal Fire",
    "name": "soulfly",
    "playlist_id": "",
    "prosettings": {
@@ -12476,6 +12617,7 @@
    "country": "France",
    "crosshair": "CSPvkRNwMXED6BowQZUpUKZ8sFyQeeubtqA2wQpUuOn3EN",
    "demand": 0.7,
+   "hltv_team": "",
    "name": "afro",
    "playlist_id": "",
    "prosettings": {
@@ -12563,6 +12705,7 @@
    "country": "Türkiye",
    "crosshair": "CSyBbMwPtGp6CrttxFRZMTABu5qG653UOuWuB66rvF5c3Y",
    "demand": 103.0,
+   "hltv_team": "FUT",
    "name": "xfl0ud",
    "playlist_id": "",
    "prosettings": {
@@ -12651,6 +12794,7 @@
    "country": "Brazil",
    "crosshair": "CSdyhiHH4AGGf76qEORAwLaBzpGQObiu5qicGqTNQqXJ8G",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "koala",
    "playlist_id": "",
    "prosettings": {
@@ -12670,6 +12814,7 @@
    "country": "Sweden",
    "crosshair": "CSQ7sT3tOeARif5HTSFPp3BfpbMoW2PvkffiOdaJsj6GpK",
    "demand": 5.0,
+   "hltv_team": "Ninjas in Pyjamas",
    "name": "adamb",
    "playlist_id": "PLFEdfe2ZgbdY",
    "prosettings": {
@@ -12745,6 +12890,7 @@
    "country": "Ukraine",
    "crosshair": "CS62C8ZqWuKx7XoOLnEn75cdbdtMMJMBaH5AjAS63CFNqF",
    "demand": 0.1,
+   "hltv_team": "",
    "name": "headtr1ck",
    "playlist_id": "",
    "prosettings": {
@@ -12820,6 +12966,7 @@
    "country": "Ukraine",
    "crosshair": "CSnkBbzRW2crCvvLOZGeU9TpeHOC8txkQpm9XwjPnV2ioM",
    "demand": 3.6,
+   "hltv_team": "fnatic",
    "name": "cairne",
    "playlist_id": "PLVd13qN2yafQ",
    "prosettings": {
@@ -12890,6 +13037,7 @@
    "country": "Russia",
    "crosshair": "CSonweo5MUciEo54taehhoj24uakR9fxwyUacbRqdvOyPm",
    "demand": 7.3,
+   "hltv_team": "",
    "name": "z1Nny",
    "playlist_id": "",
    "prosettings": {
@@ -12909,6 +13057,7 @@
    "country": "Germany",
    "crosshair": "CSYoQsrcUUNz8pVMsYTiL39UHL6x9xZwiRGG997JVFQKCX",
    "demand": 13.1,
+   "hltv_team": "Ninjas in Pyjamas",
    "name": "Krimbo",
    "playlist_id": "PLNUzRvwgvQqo",
    "prosettings": {
@@ -12997,6 +13146,7 @@
    "country": "Sweden",
    "crosshair": "CSDiVCHQVSfYA4WPudw7ExzjqfjXM3jAS4n2xLbUJtjhPn",
    "demand": 0.0,
+   "hltv_team": "GamerLegion",
    "name": "REZ",
    "playlist_id": "",
    "prosettings": {
@@ -13083,6 +13233,7 @@
    "country": "Russia",
    "crosshair": "",
    "demand": 0.2,
+   "hltv_team": "",
    "name": "tO0RO",
    "playlist_id": "",
    "prosettings": {
@@ -13147,6 +13298,7 @@
    "country": "Ukraine",
    "crosshair": "CSmTo3mWJVu7j4tqpirSxtsSjQLuUNNuoEhLM5sMcwOAYF",
    "demand": 0.0,
+   "hltv_team": "fnatic",
    "name": "jackasmo",
    "playlist_id": "",
    "prosettings": {
@@ -13230,6 +13382,7 @@
    "country": "Russia",
    "crosshair": "CSxYc53TtOJSy7jC2zyB3eWY96TOvVYDzVUtmsUOGHvirA",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "executor",
    "playlist_id": "",
    "prosettings": {
@@ -13249,6 +13402,7 @@
    "country": "Ukraine",
    "crosshair": "CSWP2PBwOoFExCviG8ddQum4RSQG6zjZyUOQ7idmH36xVO",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "cptkurtka023",
    "playlist_id": "",
    "prosettings": {
@@ -13319,6 +13473,7 @@
    "country": "Lithuania",
    "crosshair": "CSOrscXLqUUwGpNt8p2NpxC2CoNqWXcRQwB8vhESkpATyF",
    "demand": 34.2,
+   "hltv_team": "FUT",
    "name": "dziugss",
    "playlist_id": "",
    "prosettings": {
@@ -13403,6 +13558,7 @@
    "country": "Ukraine",
    "crosshair": "CSWXho6PEPJfTSM6aaU3b8bLNYiaoLz3etaKbuvsQmEKJA",
    "demand": 2.9,
+   "hltv_team": "fnatic",
    "name": "jambo",
    "playlist_id": "",
    "prosettings": {
@@ -13486,6 +13642,7 @@
    "country": "Ukraine",
    "crosshair": "CSKVzqaj2VwvpDksbHSGOB6vSBPoZHpPjwb7KQKxXdzbiA",
    "demand": 1.0,
+   "hltv_team": "fnatic",
    "name": "mazay",
    "playlist_id": "",
    "prosettings": {
@@ -13556,6 +13713,7 @@
    "country": "Iraq",
    "crosshair": "CSQzr8Fszf5zoevoF8equwbHFLBKBdEtLpYDQonBB6zeGG",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "Bibu",
    "playlist_id": "",
    "prosettings": {
@@ -13575,6 +13733,7 @@
    "country": "Sweden",
    "crosshair": "CSjLtOREhksOGq3jNT6YhYD2RFbinaXTx2Cm5e7NCsLQLX",
    "demand": 36.0,
+   "hltv_team": "",
    "name": "yxngstxr",
    "playlist_id": "PLOHwlGnNFTY4",
    "prosettings": {
@@ -13659,6 +13818,7 @@
    "country": "Brazil",
    "crosshair": "CSvfsMCShd5uL4nTGYcUtuSqy4PJRHmCU6UoT9q5FK6DHE",
    "demand": 0.0,
+   "hltv_team": "Legacy",
    "name": "arT",
    "playlist_id": "",
    "prosettings": {
@@ -13748,6 +13908,7 @@
    "country": "Spain",
    "crosshair": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF",
    "demand": 42.4,
+   "hltv_team": "FUT",
    "name": "SunPayus",
    "playlist_id": "PLNe55Mdc-IDk",
    "prosettings": {
@@ -13830,6 +13991,7 @@
    "country": "Kosovo",
    "crosshair": "CSuGYH9LCsMEJfOS3c2bGsaxWZhcYuVHCRxdVHsG5cZomT",
    "demand": 45.5,
+   "hltv_team": "FUT",
    "name": "Krabeni",
    "playlist_id": "PLAIpA4_cKoUc",
    "prosettings": {
@@ -13914,6 +14076,7 @@
    "country": "Sweden",
    "crosshair": "CS3Y4UuYpxpFvvTTEeZbZ2GtREU4OvzBk3PYFRRWGDtRZf",
    "demand": 10.1,
+   "hltv_team": "MIBR",
    "name": "LNZ",
    "playlist_id": "",
    "prosettings": {
@@ -14001,6 +14164,7 @@
    "country": "Argentina",
    "crosshair": "CSZJB3VUYRtkrTMCxhh5VQjbEuHHmePK7CrVAW7yuKT4PF",
    "demand": 9.2,
+   "hltv_team": "MIBR",
    "name": "tomaszin",
    "playlist_id": "",
    "prosettings": {
@@ -14072,6 +14236,7 @@
    "country": "France",
    "crosshair": "CSo5h7uxi9ROKHD2qb3DJRW9Ff6XUDbQsDDs8txismsc9B",
    "demand": 25.6,
+   "hltv_team": "FaZe",
    "name": "Neityu",
    "playlist_id": "",
    "prosettings": {
@@ -14160,6 +14325,7 @@
    "country": "Ukraine",
    "crosshair": "CSyAmLZZh7ZjtPFXE7DYixYQY8MShdwjhVcbjQXGV5bq8E",
    "demand": 1.1,
+   "hltv_team": "B8",
    "name": "alex666",
    "playlist_id": "",
    "prosettings": {
@@ -14235,6 +14401,7 @@
    "country": "France",
    "crosshair": "CSFxfDM6Wy7oNtshrsOXOURStsYyqVdHwkQny9jL2RMpie",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "Graviti",
    "playlist_id": "",
    "prosettings": {
@@ -14306,6 +14473,7 @@
    "country": "Mongolia",
    "crosshair": "CSK6OkBVkhmciDB8JsB8ZStm5vjrbtN6qpDNnAS63CFNqF",
    "demand": 1882.5,
+   "hltv_team": "The MongolZ",
    "name": "nin9",
    "playlist_id": "PLK2L7nKpHkkQ",
    "prosettings": {
@@ -14374,6 +14542,7 @@
    "country": "Mongolia",
    "crosshair": "CSBteVSVHmb2ARuMo6AqPGmQ3X35SmKjjDH6nczHpJyLnR",
    "demand": 2648.2,
+   "hltv_team": "The MongolZ",
    "name": "bLitz",
    "playlist_id": "PLByiuD2Hf2FY",
    "prosettings": {
@@ -14457,6 +14626,7 @@
    "country": "Mongolia",
    "crosshair": "CSUdnJtdbNzaKNxibBFYXWpEB5ZMp46NStomWuQraAM82a",
    "demand": 1.8,
+   "hltv_team": "The MongolZ",
    "name": "Techno",
    "playlist_id": "",
    "prosettings": {
@@ -14476,6 +14646,7 @@
    "country": "Mongolia",
    "crosshair": "CSEdromTGM7ij4BWeDiWRhvP5pGSYTZoO3TFLyE2uKT4PF",
    "demand": 2507.0,
+   "hltv_team": "The MongolZ",
    "name": "910",
    "playlist_id": "PLKvRN6BKieGg",
    "prosettings": {
@@ -14560,6 +14731,7 @@
    "country": "Mongolia",
    "crosshair": "CSwcfU6qZc38WGMOz6VoqG3j8AJarR36sCaSaT8mH36xVO",
    "demand": 2281.5,
+   "hltv_team": "The MongolZ",
    "name": "cobrazera",
    "playlist_id": "PLcT6YvLdQu6Y",
    "prosettings": {
@@ -14579,6 +14751,7 @@
    "country": "Poland",
    "crosshair": "",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "Snax",
    "playlist_id": "",
    "prosettings": {
@@ -14654,6 +14827,7 @@
    "country": "Poland",
    "crosshair": "CSHZJowmcXaUVz57pSOTSCRPU5x887Wq65OuOGCVi9JDAA",
    "demand": 0.0,
+   "hltv_team": "GamerLegion",
    "name": "hypex",
    "playlist_id": "",
    "prosettings": {
@@ -14726,6 +14900,7 @@
    "country": "Russia",
    "crosshair": "CSney6PaVPS2OQvOqGFUuV2B2qjwXfxEUvM3r6d4eWmv9A",
    "demand": 51.4,
+   "hltv_team": "",
    "name": "lattykk",
    "playlist_id": "",
    "prosettings": {
@@ -14813,6 +14988,7 @@
    "country": "Ukraine",
    "crosshair": "CS4deZ5nu9MaWeVQEyKafV36oiWpbbFjjPwO2veyqEOPLX",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "sFade8",
    "playlist_id": "",
    "prosettings": {
@@ -14832,6 +15008,7 @@
    "country": "Bulgaria",
    "crosshair": "CSeQx2QnzMwNepkP7q4zoN2tFUnyBCPhpa88Rz6KGHvirA",
    "demand": 2.0,
+   "hltv_team": "",
    "name": "Rainwaker",
    "playlist_id": "",
    "prosettings": {
@@ -14919,6 +15096,7 @@
    "country": "Brazil",
    "crosshair": "CSu88Us6H2ibTMavQE5hovEEL824XoT2fhSP48UhjvcwDR",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "lux",
    "playlist_id": "",
    "prosettings": {
@@ -14998,6 +15176,7 @@
    "country": "United Kingdom",
    "crosshair": "CS8JZeN59V7PbLpLXVUs2GV4ZkXTNRfxdGF6dXsfxtqpzA",
    "demand": 1.6,
+   "hltv_team": "",
    "name": "AZUWU",
    "playlist_id": "",
    "prosettings": {
@@ -15081,6 +15260,7 @@
    "country": "Denmark",
    "crosshair": "CSC5EzTFDAPWp8x5BQ3NqEGV6Ume7UpG6KXJMHADTeOSsc",
    "demand": 1.4,
+   "hltv_team": "Ninjas in Pyjamas",
    "name": "sjuush",
    "playlist_id": "",
    "prosettings": {
@@ -15156,6 +15336,7 @@
    "country": "Guatemala",
    "crosshair": "CSvfsMCShd5uL4nTGYcUtuSqy4PJRHmCU6UoT9q5FK6DHE",
    "demand": 7.1,
+   "hltv_team": "Liquid",
    "name": "malbsMd",
    "playlist_id": "PLNRyzHEy0skY",
    "prosettings": {
@@ -15244,6 +15425,7 @@
    "country": "South Africa",
    "crosshair": "CSZtVDdpYFR4PrmFK8t9uVG7kxhE4LVdaNiOvFse64E2ze",
    "demand": 1.6,
+   "hltv_team": "Liquid",
    "name": "JT",
    "playlist_id": "",
    "prosettings": {
@@ -15312,6 +15494,7 @@
    "country": "Sweden",
    "crosshair": "CSGot6S9PMizPbafdzruAwJjYDzXTWCjfY4JJTjH6qv8FJ",
    "demand": 6.4,
+   "hltv_team": "",
    "name": "twist",
    "playlist_id": "",
    "prosettings": {
@@ -15386,6 +15569,7 @@
    "country": "Sweden",
    "crosshair": "CSMWVe7WyWtGUe4Xoep8ppvvXANPjkEQS4u4LfWeNuBEPJ",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "eraa",
    "playlist_id": "",
    "prosettings": {
@@ -15460,6 +15644,7 @@
    "country": "Sweden",
    "crosshair": "CSnAObQEBhsLwhF7GaRvMxMQH54PbTMPNdYiNb43G9YSkY",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "bobeksde",
    "playlist_id": "",
    "prosettings": {
@@ -15530,6 +15715,7 @@
    "country": "",
    "crosshair": "CSO776TttXVd3bpjvjX5B3ifYyVLuV8TOLJSnXarawRcnQ",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "upE",
    "playlist_id": "",
    "prosettings": {
@@ -15600,6 +15786,7 @@
    "country": "Sweden",
    "crosshair": "CSv9jYU8LqPqznpRzJofhyDonnwxS6AEp7ruRsnRfj5otX",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "avid",
    "playlist_id": "",
    "prosettings": {
@@ -15665,6 +15852,7 @@
    "country": "",
    "crosshair": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF",
    "demand": 2.5,
+   "hltv_team": "",
    "name": "zeRRoFIX",
    "playlist_id": "",
    "prosettings": {
@@ -15735,6 +15923,7 @@
    "country": "Ukraine",
    "crosshair": "CSAEKdatyxyWi78fN5TjTKEMyJ3P59VHNqrVAW7yuKT4PF",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "onic",
    "playlist_id": "",
    "prosettings": {
@@ -15806,6 +15995,7 @@
    "country": "Ukraine",
    "crosshair": "CSd3QqcALZVWDvVfNcYpTF9wLsHa4OTz2ncYdPfqeYvQYE",
    "demand": 0.3,
+   "hltv_team": "",
    "name": "Dawy",
    "playlist_id": "",
    "prosettings": {
@@ -15825,6 +16015,7 @@
    "country": "Poland",
    "crosshair": "CSdZFWJyPdozUcvJeHQMPqVQUdq9Q3bOuoCYHWowjtTSoN",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "fr3nd",
    "playlist_id": "",
    "prosettings": {
@@ -15844,6 +16035,7 @@
    "country": "Brazil",
    "crosshair": "CSZSTfpSUya74y5GPVvs3hfOwsVLAGbMGVvLuKcAZRLNnR",
    "demand": 0.2,
+   "hltv_team": "",
    "name": "doc",
    "playlist_id": "",
    "prosettings": {
@@ -15863,6 +16055,7 @@
    "country": "Ukraine",
    "crosshair": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF",
    "demand": 1.0,
+   "hltv_team": "Eternal Fire",
    "name": "Kvem",
    "playlist_id": "",
    "prosettings": {
@@ -15947,6 +16140,7 @@
    "country": "Russia",
    "crosshair": "CSW36A9XjMFvpjiC4JAQHyCPOcmcdUjAcvWQMGM5QhC3ze",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "H4SAN4TOR",
    "playlist_id": "",
    "prosettings": {
@@ -15966,6 +16160,7 @@
    "country": "Denmark",
    "crosshair": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF",
    "demand": 20.9,
+   "hltv_team": "100-thieves",
    "name": "device",
    "playlist_id": "PLe08DwoGyv3Q",
    "prosettings": {
@@ -16054,6 +16249,7 @@
    "country": "United Kingdom",
    "crosshair": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF",
    "demand": 29.5,
+   "hltv_team": "100-thieves",
    "name": "Gizmy",
    "playlist_id": "",
    "prosettings": {
@@ -16138,6 +16334,7 @@
    "country": "Poland",
    "crosshair": "CSxNamNvNf6tEfJchwOidtyr3NLKVvYy8tVBUpfvtmafVP",
    "demand": 0.8,
+   "hltv_team": "Astralis",
    "name": "siuhy",
    "playlist_id": "",
    "prosettings": {
@@ -16226,6 +16423,7 @@
    "country": "",
    "crosshair": "CSEdromTGM7ij4BWeDiWRhvP5pGSYTZoO3TFLyE2uKT4PF",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "Anlelele",
    "playlist_id": "",
    "prosettings": {
@@ -16297,6 +16495,7 @@
    "country": "Kazakhstan",
    "crosshair": "CSyupDXAiXvaHnCwDGk3Bfw5eaYbZW4hRU77pahRufoRyF",
    "demand": 0.0,
+   "hltv_team": "HOTU",
    "name": "kade0",
    "playlist_id": "",
    "prosettings": {
@@ -16316,6 +16515,7 @@
    "country": "Ukraine",
    "crosshair": "CSXzDtjbZjkLsDNXNe9YULfKbZ8TeeBb5WvHLp9NXySEQk",
    "demand": 0.5,
+   "hltv_team": "",
    "name": "cmtry",
    "playlist_id": "",
    "prosettings": {
@@ -16395,6 +16595,7 @@
    "country": "",
    "crosshair": "CScTaqda78ZAd3wDxa9dRuvZHVJNffhanJBUMJUjYiKbXH",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "RaY5ive",
    "playlist_id": "",
    "prosettings": {
@@ -16414,6 +16615,7 @@
    "country": "",
    "crosshair": "CSXD5JRTdz7zvden7B4icXMvuGCs34HzP4q7nkaAaJhO9C",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "meowpop",
    "playlist_id": "",
    "prosettings": {
@@ -16433,6 +16635,7 @@
    "country": "",
    "crosshair": "CSO4idwVuLht4wptpcxGDqSNrHwOynmcvwpGK5sMcwOAYF",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "Neqy",
    "playlist_id": "",
    "prosettings": {
@@ -16452,6 +16655,7 @@
    "country": "",
    "crosshair": "CSXKhVWtBZUQ3pMsFhVDFyjRGf2kaaUttdDnFQNRUHDfVP",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "swiz",
    "playlist_id": "",
    "prosettings": {
@@ -16471,6 +16675,7 @@
    "country": "",
    "crosshair": "CSH78ne8KSVZhdDAbQ487yA9oRvYB5AD49QpXA2Evk8QoN",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "gxx-",
    "playlist_id": "",
    "prosettings": {
@@ -16490,6 +16695,7 @@
    "country": "Germany",
    "crosshair": "CSSuTceSwn6d6h95PcXDjWM9sb9Hpf9tMzhP55wJdmsO3Z",
    "demand": 2.1,
+   "hltv_team": "BIG",
    "name": "faveN",
    "playlist_id": "",
    "prosettings": {
@@ -16567,6 +16773,7 @@
    "country": "Germany",
    "crosshair": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF",
    "demand": 9.0,
+   "hltv_team": "BIG",
    "name": "JDC",
    "playlist_id": "",
    "prosettings": {
@@ -16655,6 +16862,7 @@
    "country": "Ukraine",
    "crosshair": "CSpouAZsNzaNbKE9fvAYvZ2PTnXhpEaHoJnHUNpBAEdduU",
    "demand": 0.3,
+   "hltv_team": "fnatic",
    "name": "fEAR",
    "playlist_id": "",
    "prosettings": {
@@ -16730,6 +16938,7 @@
    "country": "Palestine",
    "crosshair": "CSJZRHCC73JPZX8uFs9prRnfhCOyHVTJ6t4CM9qXHF4vyj",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "0SAMAS",
    "playlist_id": "",
    "prosettings": {
@@ -16749,6 +16958,7 @@
    "country": "Lebanon",
    "crosshair": "CSekxbkOPvM6YEzuS8OqOEOkeqvFxq7E6fx6UApPNaMQfJ",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "m1N1",
    "playlist_id": "",
    "prosettings": {
@@ -16768,6 +16978,7 @@
    "country": "",
    "crosshair": "CS9C4GLzV3RUqyw8De4n5dh9vGzkteBsJM9esDXNO8oFQk",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "Sinnopsyy",
    "playlist_id": "",
    "prosettings": {
@@ -16787,6 +16998,7 @@
    "country": "",
    "crosshair": "CStLmGWwjzBrK84RGQeTkArGmNrWYe2cO7tBmvFAnXBEEQ",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "1eeR",
    "playlist_id": "",
    "prosettings": {
@@ -16806,6 +17018,7 @@
    "country": "",
    "crosshair": "CSEdromTGM7ij4BWeDiWRhvP5pGSYTZoO3TFLyE2uKT4PF",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "sh1nejezzz",
    "playlist_id": "",
    "prosettings": {
@@ -16825,6 +17038,7 @@
    "country": "",
    "crosshair": "CStFO3mPvidjzeSbYQXXXtFv8Shx6pd4Oi6saXsfxtqpzA",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "z1k4",
    "playlist_id": "",
    "prosettings": {
@@ -16844,6 +17058,7 @@
    "country": "",
    "crosshair": "CSjRLJKOFkeGOexiebtUNkuJzDCV5Lop7nj4yGRzEYpX5R",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "sowalio",
    "playlist_id": "",
    "prosettings": {
@@ -16863,6 +17078,7 @@
    "country": "",
    "crosshair": "CSrSUSeb4VSYxmNKG64hKYC2nXKyi8mreHXdMYwcyiL5TV",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "jL",
    "playlist_id": "",
    "prosettings": {
@@ -16882,6 +17098,7 @@
    "country": "",
    "crosshair": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "rdnzao",
    "playlist_id": "",
    "prosettings": {
@@ -16901,6 +17118,7 @@
    "country": "",
    "crosshair": "CSA3ScCiu8mZvxefeGXq6RxyKpSrbtN6qpDNnAS63CFNqF",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "maxxkor",
    "playlist_id": "",
    "prosettings": {
@@ -16920,6 +17138,7 @@
    "country": "",
    "crosshair": "CSUxjvBKxbaTKG5sfdufqzDvzeAiaTuveQmT6XFOvWmvAc",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "gafolo",
    "playlist_id": "",
    "prosettings": {
@@ -16939,6 +17158,7 @@
    "country": "",
    "crosshair": "CSK6OkBVkhmciDB8JsB8ZStm5vjrbtN6qpDNnAS63CFNqF",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "zhokiNg",
    "playlist_id": "",
    "prosettings": {
@@ -16958,6 +17178,7 @@
    "country": "",
    "crosshair": "CSThwkEFs63W3UmOzk7raBHcXq8kx9NN25qGS3kH5yY7tW",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "NAF-FLY",
    "playlist_id": "",
    "prosettings": {
@@ -16977,6 +17198,7 @@
    "country": "Russia",
    "crosshair": "CSoYiFaZCTEUGi8PDYTC4aOpeTG5AnStbOf5knp8ZGpaGn",
    "demand": 0.0,
+   "hltv_team": "GamerLegion",
    "name": "shalfey",
    "playlist_id": "",
    "prosettings": {
@@ -17051,6 +17273,7 @@
    "country": "South Africa",
    "crosshair": "CST6ci7L6sx7SjUe6h3LEyOhHvyC7M5RQKMJYMEOPyBHmV",
    "demand": 0.0,
+   "hltv_team": "Eternal Fire",
    "name": "MisteM",
    "playlist_id": "",
    "prosettings": {
@@ -17114,6 +17337,7 @@
    "country": "Romania",
    "crosshair": "CSvA37Mou5tyXnWY3mN5u6UpZsmo8ryb5XW8b4wJdmsO3Z",
    "demand": 61.6,
+   "hltv_team": "Eternal Fire",
    "name": "regali",
    "playlist_id": "",
    "prosettings": {
@@ -17187,6 +17411,7 @@
    "country": "",
    "crosshair": "CST3s8Q9BxyAvXq5h7pApE6xXkCuRr6EuWkA7s48Cmrv6M",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "X5G7V",
    "playlist_id": "",
    "prosettings": {
@@ -17206,6 +17431,7 @@
    "country": "",
    "crosshair": "CSVGEWkCkCkiABD4w8jepOvn2BFVH3QEE24Vf33WQ5WQZf",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "Grashog",
    "playlist_id": "",
    "prosettings": {
@@ -17225,6 +17451,7 @@
    "country": "",
    "crosshair": "CSWksrMnAwVXkj3Qj9cHCHoEheTBr7Qzt8R22hs3EwzKRf",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "Sobol",
    "playlist_id": "",
    "prosettings": {
@@ -17244,6 +17471,7 @@
    "country": "",
    "crosshair": "CSSyv4SAAC5FbQf3xwddVV96HOPvxrrjvuqrruRkr8tu6M",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "byali",
    "playlist_id": "",
    "prosettings": {
@@ -17263,6 +17491,7 @@
    "country": "",
    "crosshair": "CScT6fPDUhLvuaVPzNKjp3DKymELDsC42ZiOnRR2EmDrNO",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "hades",
    "playlist_id": "",
    "prosettings": {
@@ -17282,6 +17511,7 @@
    "country": "",
    "crosshair": "CScT6fPDUhLvuaVPzNKjp3DKymELDsC42ZiOnRR2EmDrNO",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "mASKED",
    "playlist_id": "",
    "prosettings": {
@@ -17301,6 +17531,7 @@
    "country": "",
    "crosshair": "CSKXEFD8idTiHOOSmx7jCjjXK9PFFoCCPO575YOm4htnaa",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "dycha",
    "playlist_id": "",
    "prosettings": {
@@ -17320,6 +17551,7 @@
    "country": "",
    "crosshair": "CSnEu8HzfO64rEAiExsHJXLTsWrQuo8ty3V6Yxx9Cmrv6M",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "hoolig4n",
    "playlist_id": "",
    "prosettings": {
@@ -17339,6 +17571,7 @@
    "country": "",
    "crosshair": "CSOrscXLqUUwGpNt8p2NpxC2CoNqWXcRQwB8vhESkpATyF",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "clouden",
    "playlist_id": "",
    "prosettings": {
@@ -17358,6 +17591,7 @@
    "country": "",
    "crosshair": "CSuZrHfMzjuHfs4bkSnXauNNAdGjtwXz9hshVC83qusjsb",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "ariucle",
    "playlist_id": "",
    "prosettings": {
@@ -17377,6 +17611,7 @@
    "country": "",
    "crosshair": "CS5psSEofs3Ye4pcPbz2rpSBYXb59d2OmZmzScuMb628CU",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "RATE",
    "playlist_id": "",
    "prosettings": {
@@ -17396,6 +17631,7 @@
    "country": "",
    "crosshair": "CSWnCypsOwNPWnRevJSuxxRk23sLSSFdRrWF9SYapAiUEP",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "NEUZ",
    "playlist_id": "",
    "prosettings": {
@@ -17415,6 +17651,7 @@
    "country": "Brazil",
    "crosshair": "CSTqLGOBsJ9WTp2LUQ2uNHoVucw2rpXYJKajSEXrMf9dDS",
    "demand": 0.9,
+   "hltv_team": "Legacy",
    "name": "ksloks",
    "playlist_id": "",
    "prosettings": {
@@ -17499,6 +17736,7 @@
    "country": "Canada",
    "crosshair": "CS4wwehHqj9sAY2y9drMaEdfY3Jn7KP7Nb5uN22oSS6Y8F",
    "demand": 31.5,
+   "hltv_team": "",
    "name": "HexT",
    "playlist_id": "",
    "prosettings": {
@@ -17518,6 +17756,7 @@
    "country": "",
    "crosshair": "CSVQ8vQ4whspNdf7oihe3H4uQqN7joGttbfmxDCUqJhOAe",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "coolio",
    "playlist_id": "",
    "prosettings": {
@@ -17537,6 +17776,7 @@
    "country": "",
    "crosshair": "CStOcC8ZtFCmm7WAe349c6eCrMS7htGyOd6yAK8KFQYhVP",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "enkay",
    "playlist_id": "",
    "prosettings": {
@@ -17556,6 +17796,7 @@
    "country": "",
    "crosshair": "CSUMoipz5Kc4rHsOERTzqZ2nGMip4XkAq7asQ3EiGUEbbX",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "shg",
    "playlist_id": "",
    "prosettings": {
@@ -17575,6 +17816,7 @@
    "country": "",
    "crosshair": "CSrbsrXONBtB6pwJKFHRzaxfyvYzDwZzKE6wOJfFoPXFZB",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "Raijin",
    "playlist_id": "",
    "prosettings": {
@@ -17594,6 +17836,7 @@
    "country": "",
    "crosshair": "CSzAxaDOrDrA3ZOzT8wJuVWmUkoUtL5UzTYC4DE2uKT4PF",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "bluewh1te",
    "playlist_id": "",
    "prosettings": {
@@ -17613,6 +17856,7 @@
    "country": "",
    "crosshair": "CSiDnZBAGGG7h4sbNXouhFjP8RZmKL63RyYpVutHodzbjb",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "M1key",
    "playlist_id": "",
    "prosettings": {
@@ -17632,6 +17876,7 @@
    "country": "",
    "crosshair": "CSUBbUZCUDZyYMRP3PNysdYwCsM4soLbmYJ2FVoeYVdMbY",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "2high",
    "playlist_id": "",
    "prosettings": {
@@ -17651,6 +17896,7 @@
    "country": "",
    "crosshair": "CScmaXuut6f3E8TUsesZotReHSXu3nwhFnMLXuPQmddhSa",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "Dytor",
    "playlist_id": "",
    "prosettings": {
@@ -17670,6 +17916,7 @@
    "country": "",
    "crosshair": "CShXH66ZYpHHA2JHZpKHJYs3ezvMmr5e7vKNJymYpSjtxH",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "sn0w",
    "playlist_id": "",
    "prosettings": {
@@ -17689,6 +17936,7 @@
    "country": "",
    "crosshair": "CSNdttUOtTuRLZAYaLCJdpQcY3sxVPeTsqVeWsktnRhjyE",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "KWERTZZ",
    "playlist_id": "",
    "prosettings": {
@@ -17708,6 +17956,7 @@
    "country": "China",
    "crosshair": "CSGEemBOSKvQ32L8qfO8fdGBMo5rTmbhqkARASfsCo2QVQ",
    "demand": 0.8,
+   "hltv_team": "lynn-vision",
    "name": "Starry",
    "playlist_id": "",
    "prosettings": {
@@ -17795,6 +18044,7 @@
    "country": "China",
    "crosshair": "CSPE8KfDXhc2Vq3jkHzBidffJnvr4kDTekmWJaHSJ3iqQC",
    "demand": 0.0,
+   "hltv_team": "lynn-vision",
    "name": "C4LLM3SU3",
    "playlist_id": "",
    "prosettings": {
@@ -17878,6 +18128,7 @@
    "country": "China",
    "crosshair": "CSeEorPhbPSLxrcrApwReyVK5N2KZKVzw26C32PuXb8pqj",
    "demand": 1.8,
+   "hltv_team": "lynn-vision",
    "name": "Westmelon",
    "playlist_id": "",
    "prosettings": {
@@ -17954,6 +18205,7 @@
    "country": "China",
    "crosshair": "CSye8L7bMUaxxPNJ98fX9dsKRNtK9MdDmGYGi5LJFiZ7FJ",
    "demand": 1.3,
+   "hltv_team": "lynn-vision",
    "name": "EmiliaQAQ",
    "playlist_id": "",
    "prosettings": {
@@ -18037,6 +18289,7 @@
    "country": "",
    "crosshair": "CSRmExWdOuJntSznzTTL57pEvhQCbxGYn9cC4nHSi7QQHj",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "history",
    "playlist_id": "",
    "prosettings": {
@@ -18056,6 +18309,7 @@
    "country": "China",
    "crosshair": "CSRPOr45f3jxb2vdhFTuvSHJCP7LeeFdOu8RsTcXqyCjhj",
    "demand": 15.4,
+   "hltv_team": "lynn-vision",
    "name": "z4KR",
    "playlist_id": "",
    "prosettings": {
@@ -18143,6 +18397,7 @@
    "country": "",
    "crosshair": "CSH9vNGmptGZRzVVfiUcji9uHD3sa28RtpDy8P2Cjzwv3X",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "reck",
    "playlist_id": "",
    "prosettings": {
@@ -18162,6 +18417,7 @@
    "country": "",
    "crosshair": "CSEdromTGM7ij4BWeDiWRhvP5pGSYTZoO3TFLyE2uKT4PF",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "Cxzi",
    "playlist_id": "",
    "prosettings": {
@@ -18181,6 +18437,7 @@
    "country": "",
    "crosshair": "CSSHMNpjNHFT3KzDJkrUeALHw9j4awqhcc48v2Q3U7mLXJ",
    "demand": 0.0,
+   "hltv_team": "",
    "name": "nEMANHA",
    "playlist_id": "",
    "prosettings": {
@@ -18200,6 +18457,7 @@
    "country": "Brazil",
    "crosshair": "CS3r5wO7L7veZc2z4TO2bJASxFEe8NqxywEkKtB6YXRivQ",
    "demand": 15.3,
+   "hltv_team": "imperial",
    "name": "saadzin",
    "playlist_id": "PLVklgMhyDtX4",
    "prosettings": {
@@ -18277,6 +18535,7 @@
    "country": "Brazil",
    "crosshair": "CSoks4hhDW6rqd7en38BhZwAYt7Gj453P5oSPQTOyHeTHD",
    "demand": 1.5,
+   "hltv_team": "imperial",
    "name": "VINI",
    "playlist_id": "",
    "prosettings": {
@@ -18365,6 +18624,7 @@
    "country": "Brazil",
    "crosshair": "CSE83y3sXYeOsFBZrHskPX8Q4svvSLEa43Kn2cRQOAh3HB",
    "demand": 36.1,
+   "hltv_team": "imperial",
    "name": "decenty",
    "playlist_id": "",
    "prosettings": {
@@ -18449,6 +18709,7 @@
    "country": "Australia",
    "crosshair": "CSFvyKbciwWV49t3T4AOZAr2uQzi2L68sfj9krnVszwBAA",
    "demand": 24.1,
+   "hltv_team": "flyquest",
    "name": "Vexite",
    "playlist_id": "PLPfeBWFs_Kpo",
    "prosettings": {
@@ -18537,6 +18798,7 @@
    "country": "",
    "crosshair": "CSRr9vkYvxysVvBtim8zbirJr5Rysuj7NT9CUFSHhUt9Gk",
    "demand": 0.0,
+   "hltv_team": "flyquest",
    "name": "INS",
    "playlist_id": "",
    "prosettings": {
@@ -18624,6 +18886,7 @@
    "country": "New Zealand",
    "crosshair": "CSOrscXLqUUwGpNt8p2NpxC2CoNqWXcRQwB8vhESkpATyF",
    "demand": 2.6,
+   "hltv_team": "flyquest",
    "name": "nettik",
    "playlist_id": "",
    "prosettings": {
@@ -18700,6 +18963,7 @@
    "country": "Australia",
    "crosshair": "CSnnQS9nGDmSTWcOUhhHYtmHapcCniCDV6sQJ72jcAh3Jc",
    "demand": 62.5,
+   "hltv_team": "flyquest",
    "name": "jks",
    "playlist_id": "",
    "prosettings": {
@@ -18788,6 +19052,7 @@
    "country": "Australia",
    "crosshair": "CSSMsYrpoCFmPZPpfsUnvKnEK9kQhZsVD6txU9bFtYZVJe",
    "demand": 0.0,
+   "hltv_team": "flyquest",
    "name": "aliStair",
    "playlist_id": "",
    "prosettings": {
@@ -18869,6 +19134,7 @@
    "country": "Brazil",
    "crosshair": "CSOe3b99kdHzTfusQ35TR7vdXKoH6HUFuvWxYMZXshvmPG",
    "demand": 0.0,
+   "hltv_team": "imperial",
    "name": "chelo",
    "playlist_id": "",
    "prosettings": {
@@ -18950,6 +19216,7 @@
    "country": "Brazil",
    "crosshair": "CSAf7KCq9x968nYcMiERmpOnJC668LxnLL8cT3kH5yY7tW",
    "demand": 4.0,
+   "hltv_team": "imperial",
    "name": "noway",
    "playlist_id": "",
    "prosettings": {
@@ -19026,6 +19293,7 @@
    "country": "",
    "crosshair": "",
    "demand": 0.0,
+   "hltv_team": "tyloo",
    "name": "L1haNg",
    "playlist_id": "",
    "prosettings": {
@@ -21616,6 +21884,38 @@
    "views": 25,
    "youtube_id": "XhRdrEpC2zM"
   }
+ ],
+ "ranking": [
+  "FURIA",
+  "MOUZ",
+  "Spirit",
+  "Vitality",
+  "Falcons",
+  "Aurora",
+  "BETBOOM",
+  "Natus Vincere",
+  "FUT",
+  "The MongolZ",
+  "Nemiga",
+  "G2",
+  "1win",
+  "PARIVISION",
+  "Legacy",
+  "Liquid",
+  "Ninjas in Pyjamas",
+  "MIBR",
+  "9z",
+  "Eternal Fire",
+  "100 Thieves",
+  "Astralis",
+  "FaZe",
+  "BIG",
+  "B8",
+  "HEROIC",
+  "fnatic",
+  "HOTU",
+  "GamerLegion",
+  "FlyQuest"
  ],
  "teams": [
   {
