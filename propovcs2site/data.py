@@ -65,6 +65,12 @@ class Video:
     title: str
     views: int
     published: float
+    map: str = ""
+    event: str = ""
+    crosshair_code: str = ""  # the crosshair of this POV's demo
+
+
+Pov = Video  # a POV on the channel
 
 
 @dataclass
@@ -101,10 +107,30 @@ class PlayerPage:
     changes: list[Change] = field(default_factory=list)
     socials: dict[str, str] = field(default_factory=dict)  # network -> their profile (prosettings.net)
     steam: str = ""  # their Steam profile, from their SteamID
+    country: str = ""  # in English, as the feed gives it
+    team_logo: str = ""  # the feed's logo file name
+    playlist: str = ""  # their POVs' YouTube playlist
+    pov_count: int = 0
+    last_pov: float = 0.0
+    povs: list[Video] = field(default_factory=list)  # all, newest first
+    previous_crosshairs: list[tuple[str, Video]] = field(default_factory=list)
+    # Where the crosshair code and the commands come from, and when:
+    # ("demo" | "cybershoke" | "prosettings" | "", Unix time or 0)
+    code_source: tuple[str, float] = ("", 0.0)
+    commands_source: tuple[str, float] = ("", 0.0)
 
     def __post_init__(self):
         if not self.crosshair_view:  # a page made without one: its commands
             self.crosshair_view = dict(self.crosshair)
+
+
+@dataclass
+class TeamGroup:
+    name: str  # "" for players without a team
+    slug: str
+    logo: str
+    players: list[PlayerPage]
+    pov_count: int
 
 
 @dataclass
@@ -114,6 +140,14 @@ class SiteData:
     totals: dict[str, int]
     changes: list[Change] = field(default_factory=list)  # newest first
     daily: str = ""  # the crosshair of the day: the last crosshair clip's player's slug
+    teams: list[TeamGroup] = field(default_factory=list)  # the most searched first
+    daily_pov: Video | None = None  # the daily player's newest POV
+
+
+def safe_socials(socials: dict[str, str]) -> dict[str, str]:
+    """Only https links (a page never links javascript: or plain http)."""
+    return {k: v for k, v in (socials or {}).items()
+            if isinstance(v, str) and v.startswith("https://")}
 
 
 @dataclass

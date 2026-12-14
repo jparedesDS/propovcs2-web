@@ -136,3 +136,70 @@ def test_load_same_day_cybershoke_wins():
         "viewmodel_fov": "68"}, "gear": {}, "socials": {}},
         "cybershoke": {"updated": "2026-12-11", "code": "CSx", "cvars": {"viewmodel_fov": "60"}}})
     assert ("viewmodel_fov", "60") in page(load_feed(feed(), data), "donk").viewmodel
+
+
+def with_pov(code, when, yid="vidold"):
+    data = feed()
+    data["povs"].append({"youtube_id": yid, "steamid": "765", "title": "donk POV old",
+                         "published_at": when, "map": "de_nuke", "event": "", "source": "hltv",
+                         "crosshair_code": code, "views": 1})
+    return data
+
+
+def test_player_povs_and_previous_crosshairs():
+    from propovcs2site.feed_data import load as load_feed
+
+    donk = page(load_feed(feed()), "donk")
+    assert [p.youtube_id for p in donk.povs] == ["vid9", "vid1"]
+    assert donk.povs[0].crosshair_code == "CS263KX" and donk.povs[0].map == "de_dust2"
+    assert donk.previous_crosshairs == []
+    donk = page(load_feed(with_pov("CSold", 100.0)), "donk")
+    assert [(code, p.youtube_id) for code, p in donk.previous_crosshairs] == [("CSold", "vidold")]
+
+
+def test_crosshair_sources():
+    from propovcs2site.feed_data import load as load_feed
+
+    donk = page(load_feed(feed()), "donk")
+    assert donk.code_source == ("demo", 300.0)  # vid9, the newest POV with a code
+    assert donk.commands_source == ("prosettings", 1797000000.0)
+    newer = collected(donk={"cybershoke": {"updated": "2027-01-01", "code": "CSx",
+                                           "cvars": {"viewmodel_fov": "60"}}})
+    donk = page(load_feed(feed(), newer), "donk")
+    assert donk.commands_source[0] == "cybershoke" and donk.code_source[0] == "demo"
+    m0 = page(load_feed(feed(), collected(m0nesy={"cybershoke": {
+        "updated": "2027-01-01", "code": "CSm", "cvars": {}}})), "m0NESY")
+    assert m0.crosshair_code == "CSm" and m0.code_source[0] == "cybershoke"
+
+
+def test_playlist_country_logo_counts():
+    from propovcs2site.feed_data import load as load_feed
+
+    data = load_feed(feed())
+    donk = page(data, "donk")
+    assert donk.playlist == "https://www.youtube.com/playlist?list=PLdonk"
+    assert donk.country == "Russia" and donk.team_logo == "spirit.png"
+    assert donk.pov_count == 2 and donk.last_pov == 300.0
+    assert page(data, "m0NESY").playlist == "" and page(data, "m0NESY").pov_count == 0
+
+
+def test_teams_grouped():
+    from propovcs2site.feed_data import load as load_feed
+
+    data = load_feed(feed())
+    assert [t.name for t in data.teams] == ["Spirit", "Falcons"]
+    spirit = data.teams[0]
+    assert spirit.logo == "spirit.png" and spirit.pov_count == 2 and spirit.slug == "spirit"
+    assert [p.name for p in spirit.players] == ["donk"]
+    assert data.daily_pov.youtube_id == "vid9"
+
+
+def test_socials_only_https():
+    from propovcs2site.data import safe_socials
+    from propovcs2site.feed_data import load as load_feed
+
+    assert safe_socials({"x": "https://x.com/a", "twitch": "javascript:alert(1)",
+                         "kick": "http://k"}) == {"x": "https://x.com/a"}
+    data = collected(donk={"prosettings": {"checked_at": 1.0, "settings": {}, "cvars": {}, "gear": {},
+                                           "socials": {"x": "javascript:x", "twitch": "https://t.tv/d"}}})
+    assert page(load_feed(feed(), data), "donk").socials == {"twitch": "https://t.tv/d"}
