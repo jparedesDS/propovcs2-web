@@ -38,8 +38,8 @@ def test_cybershoke_page_without_config_is_none():
 def test_config_url_is_the_robots_allowed_path():
     from propovcs2site.collect.cybershoke import config_url
 
-    assert config_url("ZywOo") == "https://cybershoke.net/en/id/ZywOo/config"
-    assert config_url("m0NESY") == "https://cybershoke.net/en/id/m0NESY/config"
+    assert config_url("ZywOo") == "https://cybershoke.net/id/ZywOo/config"
+    assert config_url("m0NESY") == "https://cybershoke.net/id/m0NESY/config"
 
 
 def test_fetch_config_waits_for_the_code_to_show():

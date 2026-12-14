@@ -1,7 +1,7 @@
 """cybershoke.net's config tab: the config a pro's own game sent while playing on
 cybershoke's servers (crosshair code, sensitivity, viewmodel, HUD, radar), with
 its date. Read by text: the page's class names are generated and change. Only
-https://cybershoke.net/en/id/<nickname>/config (robots.txt allows it), and only
+https://cybershoke.net/id/<nickname>/config (robots.txt allows it; English, no prefix), and only
 when its Steam account is one of the player's (anyone can be called "donk")."""
 
 from __future__ import annotations
@@ -26,7 +26,7 @@ WAIT_FOR = r"CS[A-Za-z0-9]{40,}"
 
 
 def config_url(nickname: str) -> str:
-    return f"https://cybershoke.net/en/id/{quote(nickname)}/config"
+    return f"https://cybershoke.net/id/{quote(nickname)}/config"
 
 
 def parse_config(html: str) -> dict | None:
