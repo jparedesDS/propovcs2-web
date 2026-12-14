@@ -71,7 +71,7 @@ def main(argv: list[str] | None = None) -> int:
     cfg, links = load_site_config(Path(args.config))
     collected = load_store(Path(args.data)) if args.data else None
     feed = json.loads(feed_path.read_text(encoding="utf-8"))
-    data = load(feed, collected) if collected is not None else load(feed)
+    data = load(feed, collected)
     written = build(data, cfg, Path(args.out), ROOT / "branding" / "source" / "fonts",
                     links=links, logos_dir=feed_path.parent / "logos")
     print(f"Site built in {args.out}: {len(written)} files, {len(data.players)} players")
