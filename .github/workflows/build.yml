@@ -19,14 +19,33 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write  # the collector's data/collected.json
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ hashFiles('requirements.txt') }}
+      - run: python -m playwright install --with-deps chromium
       - run: python -m pytest -q
-      - run: python -m propovcs2site build --feed feed/feed.json --out _site
+      - name: Collect (prosettings.net, cybershoke.net, YouTube views)
+        run: python -m propovcs2site collect --feed feed/feed.json --data data/collected.json
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+      - name: Keep the collected data
+        run: |
+          git add data/collected.json
+          if ! git diff --cached --quiet; then
+            git -c user.name="Pro POV CS2" -c user.email=site@propovcs2.com commit -q -m "Collected data"
+            git pull -q --rebase origin main
+            git push -q origin HEAD:main
+          fi
+      - run: python -m propovcs2site build --feed feed/feed.json --data data/collected.json --out _site
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
