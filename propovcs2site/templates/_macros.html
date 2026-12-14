@@ -1,0 +1,16 @@
+{% macro photo(p, photos, cls='photo') %}
+{% if photos.get(p.slug) %}<img class="{{ cls }}" src="{{ photos[p.slug] }}" alt="{{ p.name }}" loading="lazy" width="240" height="280">{% elif team_logos and team_logos.get(p.slug) %}<img class="{{ cls }} teamlogo" src="{{ team_logos[p.slug] }}" alt="{{ p.team }}" loading="lazy" width="240" height="280">{% else %}<div class="{{ cls }} noface" aria-hidden="true">{{ p.name[:2] | upper }}</div>{% endif %}
+{% endmacro %}
+
+{% macro commands(pairs, t) %}
+<div class="code"><button type="button" class="copy" data-copy="{{ console_line(pairs) }}">📋 {{ t('copy') }}</button><pre>{% for k, v in pairs %}{{ k }} {{ v }}
+{% endfor %}</pre></div>
+{% endmacro %}
+
+{% macro pov(v) %}
+<a class="pov" href="https://www.youtube.com/watch?v={{ v.youtube_id }}" rel="noopener"><img src="https://i.ytimg.com/vi/{{ v.youtube_id }}/mqdefault.jpg" alt="{{ v.title }}" loading="lazy" width="320" height="180"><span>{{ v.title }}</span></a>
+{% endmacro %}
+
+{% macro net(s, t, big=False, solid=False) %}
+<a class="net{{ ' solid' if solid else (' big' if big else '') }}" data-net="{{ s.key }}" href="{{ s.url }}" rel="noopener" target="_blank" style="--brand: {{ s.colour or '#F3F1EC' }}"><span class="net-ico">{{ s.icon | safe }}</span><span>{{ s.label }}</span>{% if s.always %}<em>{{ t('always_on') }}</em>{% endif %}</a>
+{% endmacro %}

@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="{{ html_lang[lang] }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}{% endblock %}</title>
+<meta name="description" content="{% block description %}{% endblock %}">
+<link rel="canonical" href="{{ canonical }}">
+{% for code, href in alternates %}
+<link rel="alternate" hreflang="{{ code }}" href="{{ href }}">
+{% endfor %}
+<link rel="alternate" hreflang="x-default" href="{{ default_url }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pro POV CS2">
+<meta property="og:title" content="{{ self.title() }}">
+<meta property="og:description" content="{{ self.description() }}">
+<meta property="og:url" content="{{ canonical }}">
+<meta property="og:image" content="{% block og_image %}https://{{ canonical.split('/')[2] }}/assets/og.png{% endblock %}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#121316">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/BigShouldersDisplay-Black.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+{% block head %}{% endblock %}
+</head>
+<body>
+<header class="top">
+  <a class="wm" href="{{ prefix }}/"><span class="slab"><span>PRO POV</span></span><span class="cs2">CS2</span></a>
+  <nav>
+    <a href="{{ prefix }}/players/">{{ t('nav_players') }}</a>
+    <a href="{{ prefix }}/crosshairs/">{{ t('nav_crosshairs') }}</a>
+    <a href="{{ prefix }}/mouse-settings/">{{ t('nav_mouse') }}</a>
+    <a href="{{ prefix }}/video-settings/">{{ t('nav_video') }}</a>
+    <a href="{{ prefix }}/teams/">{{ t('nav_teams') }}</a>
+    <a href="{{ prefix }}/gear/">{{ t('nav_gear') }}</a>
+    <a href="{{ prefix }}/compare/">{{ t('nav_compare') }}</a>
+  </nav>
+  <details class="langs">
+    <summary aria-label="{{ t('language') }}">🌐 {{ lang_names[lang] }}</summary>
+    <div>
+    {% for other in langs %}
+      <a href="{{ ('' if other == 'en' else '/' ~ other) }}/{{ path }}" hreflang="{{ html_lang[other] }}">{{ lang_names[other] }}</a>
+    {% endfor %}
+    </div>
+  </details>
+</header>
+<main>
+{% block main %}{% endblock %}
+</main>
+<footer class="foot">
+  <div class="bands"><i></i><i></i><i></i></div>
+  {% import "_macros.html" as mm with context %}
+  <section class="follow box">
+    <div class="follow-text">
+      <h2>{{ t('follow_title') }}</h2>
+      <p>{{ t('follow_text') }}</p>
+      <div class="socials left">{% for s in socials %}{{ mm.net(s, t, True) }}{% endfor %}</div>
+    </div>
+    {% if show_live and kick_embed %}
+    <div class="live"><span class="live-dot">● LIVE 24/7</span><iframe src="{{ kick_embed }}" title="{{ t('watch_live') }}" allow="autoplay; fullscreen" allowfullscreen></iframe></div>
+    {% elif show_live and twitch_embed %}
+    <button type="button" class="live" data-embed="{{ twitch_embed }}" aria-label="{{ t('watch_live') }}">
+      <span class="live-dot">● LIVE 24/7</span><span class="live-play">▶</span><span class="live-text">{{ t('watch_live') }}</span>
+    </button>
+    {% endif %}
+  </section>
+  <p class="small">{{ t('footer') }} {{ t('affiliate_note') }}</p>
+  <p class="small">{{ t('source_settings') }} · {{ t('source_hltv') }} · <a href="{{ '/es/privacy/' if lang == 'es' else '/privacy/' }}">{{ t('privacy') }}</a>{% if ga_id %} · <a href="#" data-consent-reset>Cookies</a>{% endif %}</p>
+</footer>
+{% if ga_id %}
+<div id="consent" hidden data-ga="{{ ga_id }}" role="dialog" aria-label="Cookies">
+  <p>{{ t('consent_text') }} <a href="{{ '/es/privacy/' if lang == 'es' else '/privacy/' }}">{{ t('privacy') }}</a></p>
+  <div><button type="button" data-consent="no">{{ t('consent_no') }}</button><button type="button" data-consent="yes">{{ t('consent_yes') }}</button></div>
+</div>
+{% endif %}
+<div id="toast" role="status" aria-live="polite" data-copied="{{ t('copied') }}"></div>
+<script src="/assets/site.js" defer></script>
+{% if analytics_token %}<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ analytics_token }}"}'></script>{% endif %}
+</body>
+</html>

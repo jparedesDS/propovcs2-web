@@ -1,0 +1,14 @@
+# propovcs2.com's settings (all public: they go in the pages). The same values as the
+# laptop's config.yaml `site:` and `youtube.links` on 14/12/2026.
+domain: propovcs2.com
+amazon_tag: propovcs2-20
+comments_url: https://comments.propovcs2.com/
+ga_id: G-2667EZYBGK
+analytics_token: ''
+links:
+- '🌐 Settings & crosshairs: https://propovcs2.com'
+- '🎵 TikTok: https://www.tiktok.com/@propov_cs2'
+- '📸 Instagram: https://www.instagram.com/propovcs2'
+- '🐦 X: https://x.com/ProPOVCS2'
+- '🟣 Twitch (24/7): https://www.twitch.tv/propovcs2'
+- '🟢 Kick (24/7): https://kick.com/propovcs2'

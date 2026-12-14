@@ -1,0 +1,118 @@
+{
+ "version": 1,
+ "players": [
+  {
+   "name": "donk",
+   "steamid": "765",
+   "steamids": [
+    "765",
+    "766"
+   ],
+   "team": "Spirit",
+   "country": "Russia",
+   "prosettings_url": "https://prosettings.net/players/donk/",
+   "playlist_id": "PLdonk",
+   "demand": 500.0,
+   "crosshair": "CS263KX",
+   "prosettings": {
+    "checked_at": 1797000000.0,
+    "settings": {
+     "DPI": "800",
+     "Sensitivity": "1.25",
+     "eDPI": "1000",
+     "Resolution": "1280x960",
+     "Aspect Ratio": "4:3",
+     "Scaling Mode": "Stretched"
+    },
+    "cvars": {
+     "viewmodel_fov": "68",
+     "cl_crosshair_length": "2",
+     "cl_crosshair_thickness": "2",
+     "cl_crosshair_gap": "1",
+     "cl_crosshair_screen_height": "960",
+     "hud_scaling": "0.85"
+    },
+    "gear": {
+     "Mouse": "ZOWIE x donk",
+     "Monitor": "ZOWIE XL2586X+"
+    }
+   }
+  },
+  {
+   "name": "m0NESY",
+   "steamid": "800",
+   "steamids": [
+    "800"
+   ],
+   "team": "Falcons",
+   "country": "Russia",
+   "prosettings_url": "",
+   "playlist_id": "",
+   "demand": 300.0,
+   "crosshair": "",
+   "prosettings": {
+    "checked_at": 0.0,
+    "settings": {
+     "DPI": "400"
+    },
+    "cvars": {},
+    "gear": {}
+   }
+  }
+ ],
+ "teams": [
+  {
+   "name": "Falcons",
+   "logo": ""
+  },
+  {
+   "name": "Spirit",
+   "logo": "spirit.png"
+  }
+ ],
+ "povs": [
+  {
+   "youtube_id": "vid9",
+   "steamid": "766",
+   "title": "donk POV 9",
+   "published_at": 300.0,
+   "map": "de_dust2",
+   "event": "PGL Major",
+   "source": "hltv",
+   "crosshair_code": "CS263KX",
+   "views": 30
+  },
+  {
+   "youtube_id": "vid1",
+   "steamid": "765",
+   "title": "donk POV 1",
+   "published_at": 200.0,
+   "map": "de_mirage",
+   "event": "",
+   "source": "faceit",
+   "crosshair_code": "",
+   "views": 12
+  }
+ ],
+ "daily": {
+  "name": "donk",
+  "code": "CS263KX",
+  "at": 5.0
+ },
+ "changes": [
+  {
+   "at": 9.0,
+   "name": "donk",
+   "key": "Mouse",
+   "old": "A",
+   "new": "B"
+  },
+  {
+   "at": 8.0,
+   "name": "ghost",
+   "key": "DPI",
+   "old": "400",
+   "new": "800"
+  }
+ ]
+}

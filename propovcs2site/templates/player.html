@@ -1,0 +1,110 @@
+{% extends "base.html" %}
+{% import "_macros.html" as m with context %}
+{% import "_changes.html" as ch with context %}
+{% block title %}{{ t('title_player', name=p.name) }}{% endblock %}
+{% block description %}{{ t('desc_player', name=p.name) }}{% endblock %}
+{% block og_image %}{% if photos.get(p.slug) %}https://{{ canonical.split('/')[2] }}{{ photos[p.slug] }}{% else %}https://{{ canonical.split('/')[2] }}/assets/og.png{% endif %}{% endblock %}
+{% block head %}
+<script type="application/ld+json">{{ json_ld({"@context": "https://schema.org", "@type": "Person", "name": p.hltv.get('real_name') or p.name, "alternateName": p.name, "url": canonical, "jobTitle": "Counter-Strike 2 player", "nationality": p.hltv.get('country') or None, "memberOf": ({"@type": "SportsTeam", "name": p.team} if p.team else None)}) | safe }}</script>
+{% for v in p.videos %}
+<script type="application/ld+json">{{ json_ld({"@context": "https://schema.org", "@type": "VideoObject", "name": v.title, "thumbnailUrl": "https://i.ytimg.com/vi/" ~ v.youtube_id ~ "/hqdefault.jpg", "contentUrl": "https://www.youtube.com/watch?v=" ~ v.youtube_id, "embedUrl": "https://www.youtube.com/embed/" ~ v.youtube_id, "uploadDate": v.published | isodate, "description": v.title}) | safe }}</script>
+{% endfor %}
+{% endblock %}
+{% block main %}
+{% set h = p.hltv %}
+<section class="profile box">
+  {{ m.photo(p, photos) }}
+  <div class="who">
+    <div class="label">{{ [p.team or h.get('team'), h.get('country'), (t('age', n=h.age) if h.get('age') else '')] | select | join(' · ') }}</div>
+    <h1>{{ p.name }}</h1>
+    {% if h.get('real_name') %}<div class="realname">{{ h.real_name }}</div>{% endif %}
+    <div class="tiles">
+      {% for top in (h.get('top20', []) | sort(attribute='year', reverse=True) | sort(attribute='rank'))[:2] %}<div><b>#{{ top.rank }}</b><span>{{ t('top20') }} {{ top.year }}</span></div>{% endfor %}
+      {% if h.get('rating') %}<div><b>{{ h.rating }}</b><span>{{ t('rating') }}</span></div>{% endif %}
+      {% if h.get('majors') %}<div><b>{{ h.majors }}</b><span>{{ t('majors') }}</span></div>{% endif %}
+      {% if h.get('mvps') %}<div><b>{{ h.mvps }}</b><span>{{ t('mvps') }}</span></div>{% endif %}
+      {% if p.mouse.get('eDPI') %}<div><b>{{ p.mouse['eDPI'] }}</b><span>eDPI</span></div>{% endif %}
+    </div>
+    <a class="cta ghost" href="{{ prefix }}/compare/?a={{ p.slug }}">⚖️ {{ t('compare_with', name=p.name) }}</a>
+    {% if p.videos %}<a class="cta" href="https://www.youtube.com/watch?v={{ p.videos[0].youtube_id }}" rel="noopener" target="_blank">▶ {{ t('subscribe_cta', name=p.name) }}</a>{% endif %}
+  </div>
+</section>
+
+{% if p.changes %}
+<section class="box"><h2><span class="ico">🔄</span> <span>{{ t('recent_changes') }}</span></h2>
+  {{ ch.rows(p.changes[:10], t, prefix, names=False) }}
+  <p class="more"><a href="{{ prefix }}/changes/">{{ t('see_changes') }} →</a></p>
+</section>
+{% endif %}
+
+{% if h.get('trophies') %}
+<section class="box"><h2><span class="ico">🏆</span> <span>{{ t('trophies') }}</span></h2>
+  <div class="trophies">
+    {% for tr in h.trophies[:16] %}<div class="tro" title="{{ tr.name }}">{% if tr.get('file') in trophy_files %}<img src="/assets/trophies/{{ tr.file }}" alt="" loading="lazy" width="44" height="44">{% else %}<span class="tro-emoji">{{ trophy_icons.get(tr.kind, '🏆') }}</span>{% endif %}<span>{{ tr.name }}</span></div>{% endfor %}
+  </div>
+  {% if updated %}<div class="label dim">HLTV · {{ t('updated', date=updated) }}</div>{% endif %}
+</section>
+{% endif %}
+
+{% if p.crosshair_code or p.crosshair or p.mouse %}
+<div class="row">
+  {% if p.crosshair_code or p.crosshair %}
+  <section class="box"><h2><span class="ico">🎯</span> <span>{{ t('crosshair') }}</span></h2>
+    <div class="xh">
+      <div class="xh-view">{{ crosshair_svg(p.crosshair_view) | safe }}</div>
+      {% if p.crosshair_code %}<div class="xh-code"><div class="label">{{ t('import_code') }}</div><code>{{ p.crosshair_code }}</code><button type="button" class="copy" data-copy="{{ p.crosshair_code }}">📋 {{ t('copy_code') }}</button></div>{% endif %}
+    </div>
+    {% if p.crosshair %}
+    <button type="button" class="copy wide" data-copy="{{ console_line(p.crosshair) }}">📋 {{ t('copy_commands') }}</button>
+    <details class="cmds"><summary>{{ t('show_commands') }}</summary><pre>{% for k, v in p.crosshair %}{{ k }} {{ v }}
+{% endfor %}</pre></details>
+    {% endif %}
+  </section>
+  {% endif %}
+  {% if p.mouse %}
+  <section class="box"><h2><span class="ico">🖱️</span> <span>{{ t('mouse') }}</span></h2>
+    <table class="kv">{% for k, v in p.mouse.items() %}<tr><td>{{ t(k) }}</td><td>{{ v }}</td></tr>{% endfor %}</table>
+  </section>
+  {% endif %}
+</div>
+{% endif %}
+
+{% if p.video %}
+<section class="box"><h2><span class="ico">🖥️</span> <span>{{ t('video') }}</span></h2>
+  <div class="vrow">{% for k, v in p.video %}<div><b>{{ v }}</b><span>{{ t(k) }}</span></div>{% endfor %}</div>
+</section>
+{% endif %}
+
+{% if p.viewmodel or p.hud %}
+<section class="box"><h2><span class="ico">✋</span> <span>{{ t('viewmodel') }}</span>{% if p.hud %} · <span>{{ t('hud') }}</span>{% endif %}</h2>
+  <div class="two">
+    {% if p.viewmodel %}{{ m.commands(p.viewmodel, t) }}{% endif %}
+    {% if p.hud %}{{ m.commands(p.hud, t) }}{% endif %}
+  </div>
+</section>
+{% endif %}
+
+{% if p.gear %}
+<section class="box"><h2><span class="ico">🎮</span> <span>{{ t('gear') }}</span></h2>
+  <div class="gear">
+  {% for kind, product in p.gear.items() %}
+    <a href="{{ amazon_link(product) }}" rel="sponsored noopener" target="_blank"><span class="gi">{{ gear_icons.get(kind, '🎮') }}</span><small>{{ t(kind) }}</small><b>{{ product }}</b><span class="amz" title="{{ t('see_price') }}">Amazon ›</span></a>
+  {% endfor %}
+  </div>
+  <p class="small dim">{{ t('affiliate_note') }}</p>
+</section>
+{% endif %}
+
+{% if p.videos %}
+<section class="box"><h2><span class="ico">▶️</span> <span>{{ t('their_povs') }}</span></h2>
+  <div class="povs">{% for v in p.videos %}{{ m.pov(v) }}{% endfor %}</div>
+</section>
+{% endif %}
+
+{% if comments_url %}
+<section class="box comments"><h2><span class="ico">💬</span> <span>{{ t('comments') }}</span></h2>
+  <section id="isso-thread" data-isso-id="{{ lang }}/{{ p.slug }}" data-title="{{ p.name }}"></section>
+  <script data-isso="{{ comments_url }}" data-isso-lang="{{ isso_lang[lang] }}" data-isso-vote="false" data-isso-gravatar="false" data-isso-max-comments-top="20" data-isso-reply-notifications="false" src="{{ comments_url }}js/embed.min.js" async></script>
+</section>
+{% endif %}
+{% endblock %}

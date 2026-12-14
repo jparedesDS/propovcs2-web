@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% import "_macros.html" as m with context %}
+{% block title %}{{ t('title_teams') }}{% endblock %}
+{% block description %}{{ t('desc_teams', n=team_list | length) }}{% endblock %}
+{% block main %}
+<section class="hero small">
+  <h1>{{ t('nav_teams') }}</h1>
+  <p>{{ t('desc_teams', n=team_list | length) }}</p>
+</section>
+<div class="teams">
+{% for team in team_list %}
+  <a class="team box" href="{{ prefix }}/teams/{{ team.slug }}/">
+    <b>{{ team.name }}</b><small>{{ t('n_players', n=team.players | length) }}</small>
+    <span class="faces">{% for p in team.players[:5] %}{{ m.photo(p, photos, 'face') }}{% endfor %}</span>
+  </a>
+{% endfor %}
+</div>
+{% endblock %}

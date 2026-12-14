@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block title %}{{ t('title_video') }}{% endblock %}
+{% block description %}{{ t('desc_video', n=shown | length) }}{% endblock %}
+{% block main %}
+{% set columns = ['resolution', 'aspect', 'shadows', 'textures', 'msaa', 'fsr'] %}
+<section class="hero small">
+  <h1>{{ t('nav_video') }}</h1>
+  <p>{{ t('desc_video', n=shown | length) }}</p>
+  {% if figures.resolutions %}
+  <div class="shares">
+    <div class="shares-col">
+      <h2>{{ t('top_resolutions') }}</h2>
+      {% for name, n, pct in figures.resolutions %}<div class="share"><span>{{ name }}</span><i style="width: {{ pct }}%"></i><b>{{ pct }}%</b></div>{% endfor %}
+    </div>
+    <div class="shares-col">
+      <h2>{{ t('top_aspects') }}</h2>
+      {% for name, n, pct in figures.aspects %}<div class="share"><span>{{ name }}</span><i style="width: {{ pct }}%"></i><b>{{ pct }}%</b></div>{% endfor %}
+    </div>
+  </div>
+  {% endif %}
+</section>
+<p class="small dim">{{ t('sort_hint') }}</p>
+<div class="tablewrap"><table class="sortable">
+  <thead><tr><th>{{ t('player') }}</th><th>{{ t('team') }}</th>{% for c in columns %}<th>{{ t(c) }}</th>{% endfor %}</tr></thead>
+  <tbody>
+  {% for p in shown %}
+    {% set v = dict(p.video) %}
+    <tr><td><a href="{{ prefix }}/players/{{ p.slug }}/">{{ p.name }}</a></td><td>{{ p.team }}</td>{% for c in columns %}<td>{{ v.get(c, '') }}</td>{% endfor %}</tr>
+  {% endfor %}
+  </tbody>
+</table></div>
+{% endblock %}

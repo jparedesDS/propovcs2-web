@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+{% import "_macros.html" as m with context %}
+{% import "_changes.html" as ch with context %}
+{% block title %}{{ t('title_home') }}{% endblock %}
+{% block description %}{{ t('desc_home', n=totals.players) }}{% endblock %}
+{% set show_live = True %}
+{% block main %}
+<section class="hero">
+  <h1>{{ t('home_title') }}</h1>
+  <p>{{ t('home_subtitle') }}</p>
+  <div class="stats">
+    <div><b>{{ totals.povs }}</b>{{ t('stat_povs') }}</div>
+    <div><b>{{ totals.players }}</b>{{ t('stat_players') }}</div>
+    <div><b>{{ '{:,}'.format(totals.views) }}</b>{{ t('stat_views') }}</div>
+    <div><b>{{ socials | length }}</b>{{ t('stat_networks') }}</div>
+  </div>
+  <div class="socials">{% for s in socials %}{{ m.net(s, t, True) }}{% endfor %}</div>
+  <form action="{{ prefix }}/players/" method="get" role="search"><input class="search" type="search" name="q" placeholder="{{ t('search_placeholder') }}" aria-label="{{ t('search_placeholder') }}"></form>
+</section>
+
+{% if daily %}
+<section class="daily box">
+  <h2><span class="ico">🎯</span> <span>{{ t('daily_crosshair') }}</span></h2>
+  <div class="xh">
+    <div class="xh-view">{{ crosshair_svg(daily.crosshair_view) | safe }}</div>
+    <div class="xh-code">
+      <p>{{ t('daily_text', name=daily.name) }}</p>
+      {% if daily.crosshair_code %}<code>{{ daily.crosshair_code }}</code><button type="button" class="copy" data-copy="{{ daily.crosshair_code }}">📋 {{ t('copy_code') }}</button>{% endif %}
+      <a href="{{ prefix }}/players/{{ daily.slug }}/">{{ t('all_settings_of', name=daily.name) }} →</a>
+    </div>
+  </div>
+</section>
+{% endif %}
+
+<section>
+  <h2>{{ t('most_searched') }}</h2>
+  <div class="grid">
+  {% for p in top %}
+    <a class="pl" href="{{ prefix }}/players/{{ p.slug }}/">{{ m.photo(p, photos, 'thumb') }}<b>{{ p.name }}</b>{% if p.team %}<small>{{ p.team }}</small>{% endif %}</a>
+  {% endfor %}
+  </div>
+</section>
+
+{% if videos %}
+<section>
+  <h2>{{ t('latest_povs') }}</h2>
+  <div class="povs">{% for v in videos %}{{ m.pov(v) }}{% endfor %}</div>
+</section>
+{% endif %}
+
+<section class="box">
+  <h2><span class="ico">🔄</span> <span>{{ t('latest_changes') }}</span></h2>
+  {% if changes %}{{ ch.rows(changes[:5], t, prefix) }}{% else %}<p>{{ t('no_changes') }}</p>{% endif %}
+  <p class="more"><a href="{{ prefix }}/changes/">{{ t('see_changes') }} →</a></p>
+</section>
+
+<p class="more"><a class="cta-more" href="{{ prefix }}/players/">{{ t('see_all', n=players | length) }} →</a></p>
+{% endblock %}

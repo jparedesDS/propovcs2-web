@@ -1,0 +1,54 @@
+{% extends "base.html" %}
+{% block title %}{{ 'Privacidad' if lang == 'es' else 'Privacy' }} | Pro POV CS2{% endblock %}
+{% block description %}{{ 'Qué datos usa propovcs2.com y quién los trata.' if lang == 'es' else 'What data propovcs2.com uses and who handles it.' }}{% endblock %}
+{% block main %}
+<section class="hero small legal">
+{% if lang == 'es' %}
+  <h1>Privacidad</h1>
+  <p class="dim">Última actualización: 12 de noviembre de 2026.</p>
+
+  <h2>Quiénes somos</h2>
+  <p>propovcs2.com es la web de Pro POV CS2, un proyecto que publica POVs de jugadores profesionales de Counter-Strike 2 y sus settings. Para cualquier consulta sobre tus datos, escríbenos por mensaje privado en cualquiera de nuestras redes (enlaces al pie de la página).</p>
+
+  <h2>Lo que no hacemos</h2>
+  <p>No tenemos cuentas de usuario, no pedimos datos personales y la web no instala cookies propias (salvo Google Analytics si lo aceptas). No vendemos ni cedemos datos a nadie.</p>
+
+  <h2>Servicios de terceros</h2>
+  <ul>
+    <li><b>Alojamiento (GitHub Pages) y DNS (Cloudflare):</b> como cualquier servidor web, registran técnicamente la dirección IP y el navegador de cada visita para servir la página y protegerla de abusos.</li>
+    <li><b>Estadísticas (Cloudflare Web Analytics):</b> cuentan visitas de forma agregada, sin cookies y sin seguir a nadie entre webs.</li>
+    <li><b>Google Analytics (solo si lo aceptas):</b> si pulsas «Aceptar» en el aviso de cookies, Google Analytics guarda cookies para medir qué páginas se visitan y de dónde llega la gente, con la IP anonimizada. Si lo rechazas no se carga. Puedes cambiar tu elección en el enlace «Cookies» del pie.</li>
+    <li><b>Directo de Kick:</b> la portada incrusta el reproductor de Kick, que carga desde sus servidores y puede usar sus propias cookies según su política de privacidad.</li>
+    <li><b>Miniaturas de YouTube:</b> las imágenes de los vídeos se cargan desde los servidores de YouTube (Google).</li>
+    <li><b>Enlaces de Amazon:</b> los enlaces de periféricos son enlaces de afiliado. Si haces clic, Amazon puede usar cookies para atribuirnos una comisión por tu compra, sin coste para ti.</li>
+    <li><b>Comentarios (Isso, en nuestro propio servidor):</b> si dejas un comentario, guardamos el texto y el nombre que escribas (opcional), que se publican en la página tras revisarlo, y el email si lo das (nunca se publica). Para frenar el spam se guarda tu IP recortada. Tu navegador guarda una cookie durante 15 minutos para que puedas editar o borrar tu comentario.</li>
+  </ul>
+
+  <h2>Tus derechos</h2>
+  <p>Puedes pedir acceso, rectificación o borrado de cualquier dato tuyo que tengamos (en la práctica, solo un comentario que hayas dejado) escribiéndonos por nuestras redes. También puedes reclamar ante la Agencia Española de Protección de Datos (aepd.es).</p>
+{% else %}
+  <h1>Privacy</h1>
+  <p class="dim">Last updated: 12 November 2026.</p>
+
+  <h2>Who we are</h2>
+  <p>propovcs2.com is the website of Pro POV CS2, a project that publishes professional Counter-Strike 2 players' POVs and settings. For anything about your data, message us on any of our networks (links in the footer).</p>
+
+  <h2>What we do not do</h2>
+  <p>There are no user accounts, we ask for no personal data and the site sets no cookies of its own (except Google Analytics, if you accept it). We do not sell or share data with anyone.</p>
+
+  <h2>Third-party services</h2>
+  <ul>
+    <li><b>Hosting (GitHub Pages) and DNS (Cloudflare):</b> like any web server, they technically log each visit's IP address and browser to serve the page and protect it from abuse.</li>
+    <li><b>Statistics (Cloudflare Web Analytics):</b> visits are counted in aggregate, without cookies and without following anyone across sites.</li>
+    <li><b>Google Analytics (only if you accept):</b> if you press "Accept" on the cookie banner, Google Analytics sets cookies to measure which pages are visited and where visitors come from, with the IP anonymised. If you decline, it is not loaded. You can change your choice with the "Cookies" link in the footer.</li>
+    <li><b>Kick stream:</b> the home page embeds Kick's player, which loads from Kick's servers and may use its own cookies under its privacy policy.</li>
+    <li><b>YouTube thumbnails:</b> the videos' pictures load from YouTube's (Google's) servers.</li>
+    <li><b>Amazon links:</b> the gear links are affiliate links. If you click one, Amazon may use cookies to credit us a commission on your purchase, at no cost to you. As an Amazon Associate I earn from qualifying purchases.</li>
+    <li><b>Comments (Isso, on our own server):</b> if you leave a comment, we keep the text and the name you type (optional), which are published on the page once reviewed, and your email if you give it (never published). Against spam, a shortened form of your IP address is kept. Your browser keeps a cookie for 15 minutes so you can edit or delete your comment.</li>
+  </ul>
+
+  <h2>Your rights</h2>
+  <p>You can ask for access to, correction or deletion of any data of yours we hold (in practice, only a comment you left) by messaging us on our networks. In the EU you can also complain to your data protection authority.</p>
+{% endif %}
+</section>
+{% endblock %}
