@@ -42,9 +42,12 @@
   {% if p.video %}
   {% set vd = dict(p.video) %}
   <div class="box"><h3>{{ t('video') | upper }}</h3><div class="mon">{{ (vd.get('aspect', '') .split(' ')[0]) or '–' }}</div>
-    <div class="kv two">{% for k, v in p.video if k != 'aspect' %}<div>{{ t(k) }}<b>{{ v }}</b></div>{% endfor %}</div></div>
+    {% set scaling = (vd.get('aspect', '').split(' ', 1)[1] if ' ' in vd.get('aspect', '') else '') %}
+    <div class="kv two">{% if vd.get('resolution') %}<div>{{ t('resolution') }}<b>{{ vd['resolution'] }}</b></div>{% endif %}{% if scaling %}<div>{{ t('scaling') }}<b>{{ scaling }}</b></div>{% endif %}{% for k in ['msaa', 'shadows'] if vd.get(k) %}<div>{{ t(k) }}<b>{{ vd[k] }}</b></div>{% endfor %}</div></div>
   {% endif %}
 </section>{% endif %}
+{% set rest = p.video | rejectattr(0, 'in', ['aspect', 'resolution', 'msaa', 'shadows']) | list %}
+{% if rest %}<section class="allvideo" aria-label="{{ t('video') }}"><h3>{{ t('video') | upper }}</h3>{% for k, v in rest %}<div>{{ t(k) }}<b>{{ v }}</b></div>{% endfor %}</section>{% endif %}
 
 
 

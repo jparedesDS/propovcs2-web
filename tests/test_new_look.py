@@ -175,3 +175,17 @@ def test_the_commands_box_is_closed_before_the_povs(tmp_path):
     page = read(build(tmp_path), "players/donk/index.html")
     box = page[page.index('<div class="cmds">'):page.index('class="povs"')]
     assert box.count("<div") == box.count("</div>") and "</details>" not in box
+
+
+def test_video_box_keeps_four_values_the_rest_below(tmp_path):
+    feed = json.loads(FIXTURE.read_text(encoding="utf-8"))
+    snap = feed["players"][0]["prosettings"]
+    snap["cvars"].update({"setting.videocfg_shadow_quality": "0", "setting.videocfg_texture_detail": "0",
+                          "setting.msaa_samples": "4", "setting.shaderquality": "0",
+                          "setting.videocfg_particle_detail": "0", "setting.videocfg_ao_detail": "0"})
+    page = read(build(tmp_path, feed), "players/donk/index.html")
+    box = page[page.index('<h3>VIDEO'):]
+    box = box[:box.index("</section>")]
+    video_box = box[:box.index('class="allvideo"')] if 'class="allvideo"' in box else box
+    assert video_box.count("<b>") <= 4
+    assert 'class="allvideo"' in page and page.count("Particles") >= 1
