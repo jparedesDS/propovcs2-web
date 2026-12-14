@@ -36,6 +36,13 @@ SETTINGS = {
     "resolution": "Resolution",
     "aspectratio": "Aspect Ratio",
     "scalingmode": "Scaling Mode",
+    # Advanced video (14/12/2026)
+    "brightness": "Brightness",
+    "displaymode": "Display Mode",
+    "vsync": "V-Sync",
+    "nvidiareflexlowlatency": "NVIDIA Reflex",
+    "nvidiagsync": "NVIDIA G-Sync",
+    "maximumfpsingame": "Max FPS",
 }
 GEAR = {
     "mouse": "Mouse",

@@ -85,3 +85,15 @@ def test_client_waits_between_pages():
     client.page(URL)
     client.page(URL)
     assert waits == [7.0]  # 10 s between pages, 3 already gone
+
+
+def test_parse_page_reads_the_advanced_video_settings():
+    from propovcs2site.collect.prosettings import parse_page
+
+    s = parse_page(FIXTURE, "donk")["settings"]
+    assert s["Brightness"] == "93%"
+    assert s["Display Mode"] == "Fullscreen"
+    assert s["V-Sync"] == "Disabled"
+    assert s["NVIDIA Reflex"] == "Disabled"
+    assert s["NVIDIA G-Sync"] == "Disabled"
+    assert s["Max FPS"] == "600"

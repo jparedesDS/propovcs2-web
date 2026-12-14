@@ -44,7 +44,7 @@ def test_collect_skips_players_read_recently_here_or_on_the_laptop():
     from propovcs2site.collect.store import empty
 
     data = empty()
-    data["players"]["a"] = {"prosettings": {"checked_at": NOW - DAY}}
+    data["players"]["a"] = {"prosettings": {"checked_at": NOW - DAY, "parser": 2}}
     feed = {"players": [player("a", 3), player("b", 2, checked_at=NOW - DAY), player("c", 1)],
             "povs": []}
     _, read = run(feed, data)
@@ -163,3 +163,16 @@ def test_cybershoke_gets_only_real_steamids():
             prosettings_page=lambda url, name: None,
             cybershoke_config=lambda name, ids: asked.append(ids), views=lambda ids: {})
     assert asked == []  # no SteamID: nothing to check a page against, not asked
+
+
+def test_a_read_without_the_advanced_video_settings_is_due_again():
+    from propovcs2site.collect.store import empty
+
+    data = empty()
+    data["players"]["a"] = {"prosettings": {"checked_at": NOW - DAY, "settings": {"DPI": "400"}}}
+    data["players"]["b"] = {"prosettings": {"checked_at": NOW - DAY,
+                                            "settings": {"DPI": "400", "V-Sync": "Disabled"},
+                                            "parser": 2}}
+    feed = {"players": [player("a", 2), player("b", 1)], "povs": []}
+    _, read = run(feed, data)
+    assert read == ["a"]
