@@ -39,8 +39,13 @@ def collect(args) -> int:
                 name, ids, prosettings.render_with_chrome),
             views=lambda ids: youtube.fetch_views(ids, key),
             max_prosettings=args.max_prosettings, max_cybershoke=args.max_cybershoke)
+    except Exception:  # never stop the build: what was read so far is kept
+        logging.getLogger(__name__).exception("Collector run stopped early")
     finally:
-        prosettings.close_chrome()
+        try:
+            prosettings.close_chrome()
+        except Exception:
+            pass
     tried = {s: sum(1 for k, v in data["players"].items()
                     if v.get("tried", {}).get(s) != before.get(k, {}).get(s))
              for s in ("prosettings", "cybershoke")}

@@ -59,7 +59,7 @@ def fetch_config(nickname: str, steamids: list[str], render: Callable[[str], str
     if found is None:
         log.info("cybershoke.net: %s has no config", nickname)
         return None
-    if found["steamid"] not in set(steamids):
+    if not found["steamid"] or found["steamid"] not in {s for s in steamids if s}:
         log.info("cybershoke.net: %s is another Steam account (%s)", nickname,
                  found["steamid"] or "none")
         return None

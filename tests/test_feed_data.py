@@ -126,3 +126,13 @@ def test_load_without_collected_is_unchanged():
     from propovcs2site.feed_data import load as load_feed
 
     assert load_feed(feed()) == load_feed(feed(), None)
+
+
+def test_load_same_day_cybershoke_wins():
+    from propovcs2site.feed_data import load as load_feed
+
+    # prosettings read at 2026-12-11 15:00 UTC; cybershoke's config of the same day
+    data = collected(donk={"prosettings": {"checked_at": 1797001200.0, "settings": {}, "cvars": {
+        "viewmodel_fov": "68"}, "gear": {}, "socials": {}},
+        "cybershoke": {"updated": "2026-12-11", "code": "CSx", "cvars": {"viewmodel_fov": "60"}}})
+    assert ("viewmodel_fov", "60") in page(load_feed(feed(), data), "donk").viewmodel

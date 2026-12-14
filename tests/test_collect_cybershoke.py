@@ -53,3 +53,10 @@ def test_fetch_config_waits_for_the_code_to_show():
 
     fetch_config("ZywOo", [ZYWOO], render=render)
     assert asked == [WAIT_FOR] and WAIT_FOR.startswith("CS[")
+
+
+def test_a_page_without_steam_is_never_accepted():
+    from propovcs2site.collect.cybershoke import fetch_config
+
+    no_steam = FIXTURE.replace("steamcommunity.com/profiles/76561198113666193", "example.com/x")
+    assert fetch_config("ZywOo", ["", ZYWOO], render=lambda url, **kw: no_steam) is None

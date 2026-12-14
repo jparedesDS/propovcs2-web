@@ -120,3 +120,46 @@ def test_changes_keep_the_newest_three_hundred():
     data["players"]["donk"] = {"prosettings": {"checked_at": 5.0, "settings": {"DPI": "800"}}}
     data, _ = run({"players": [player("donk", 1)], "povs": []}, data)
     assert len(data["changes"]) == 300 and data["changes"][0]["at"] == NOW
+
+
+def test_a_source_that_raises_is_a_failed_try():
+    from propovcs2site.collect.run import collect
+    from propovcs2site.collect.store import empty
+
+    def boom(*args):
+        raise ValueError("parser broke on this page")
+
+    data = empty()
+    data["players"]["a"] = {"prosettings": {"checked_at": 5.0, "settings": {"DPI": "800"}}}
+    feed = {"players": [player("a", 2), player("b", 1)], "povs": []}
+    read = []
+    collect(feed, data, NOW, prosettings_page=lambda url, name: read.append(name) or
+            (boom() if name == "a" else PAGE), cybershoke_config=boom, views=lambda ids: {})
+    assert read == ["a", "b"]  # the run went on
+    assert data["players"]["a"]["prosettings"]["settings"] == {"DPI": "800"}
+    assert data["players"]["a"]["tried"]["prosettings"] == NOW
+    assert data["players"]["b"]["prosettings"]["checked_at"] == NOW
+
+
+def test_a_thinner_read_is_a_failed_try():
+    from propovcs2site.collect.store import empty
+
+    data = empty()
+    good = {"checked_at": 5.0, "settings": {"DPI": "800"}, "cvars": {"cl_crosshair_length": "2"},
+            "gear": {"Mouse": "A"}, "socials": {}}
+    data["players"]["a"] = {"prosettings": dict(good)}
+    gear_only = {"settings": {}, "cvars": {}, "gear": {"Mouse": "B"}, "socials": {}}
+    data, _ = run({"players": [player("a", 1)], "povs": []}, data, pages={"a": gear_only})
+    assert data["players"]["a"]["prosettings"] == good and data["changes"] == []
+
+
+def test_cybershoke_gets_only_real_steamids():
+    from propovcs2site.collect.run import collect
+    from propovcs2site.collect.store import empty
+
+    asked = []
+    nobody = {**player("x", 1), "steamid": "", "steamids": []}
+    collect({"players": [nobody], "povs": []}, empty(), NOW,
+            prosettings_page=lambda url, name: None,
+            cybershoke_config=lambda name, ids: asked.append(ids), views=lambda ids: {})
+    assert asked == []  # no SteamID: nothing to check a page against, not asked
