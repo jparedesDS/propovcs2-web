@@ -1,6 +1,104 @@
 {
  "changes": [
   {
+   "at": 1797251605.564109,
+   "key": "Sensitivity",
+   "name": "Chr1zN",
+   "new": "0.75",
+   "old": "0.41"
+  },
+  {
+   "at": 1797251605.564109,
+   "key": "DPI",
+   "name": "Chr1zN",
+   "new": "800",
+   "old": "1600"
+  },
+  {
+   "at": 1797251605.564109,
+   "key": "eDPI",
+   "name": "Chr1zN",
+   "new": "600.00",
+   "old": "656.00"
+  },
+  {
+   "at": 1797251605.564109,
+   "key": "Mouse",
+   "name": "Chr1zN",
+   "new": "Logitech G Pro X Superlight 2 Cyan",
+   "old": "Logitech G Pro X2 SUPERSTRIKE Lunar Eclipse"
+  },
+  {
+   "at": 1797251605.564109,
+   "key": "Keyboard",
+   "name": "Chr1zN",
+   "new": "Wooting 80HE+ Frost",
+   "old": "Wooting 80HE Black"
+  },
+  {
+   "at": 1797251605.564109,
+   "key": "Sensitivity",
+   "name": "npl",
+   "new": "1.3",
+   "old": "1.25"
+  },
+  {
+   "at": 1797251605.564109,
+   "key": "eDPI",
+   "name": "npl",
+   "new": "1040",
+   "old": "1000"
+  },
+  {
+   "at": 1797251605.564109,
+   "key": "Mouse",
+   "name": "Swisher",
+   "new": "Logitech G Pro X3 SUPERSTRIKE Midnight Black",
+   "old": "VAXEE XE V2 Lake Green"
+  },
+  {
+   "at": 1797251605.564109,
+   "key": "Mousepad",
+   "name": "Swisher",
+   "new": "VAXEE PA Black",
+   "old": "VAXEE PE Black"
+  },
+  {
+   "at": 1797251605.564109,
+   "key": "Keyboard",
+   "name": "Swisher",
+   "new": "Wooting 80HE+ Dark",
+   "old": "Wooting 60HE v2 Silver (Split)"
+  },
+  {
+   "at": 1797251605.564109,
+   "key": "Mouse",
+   "name": "susp",
+   "new": "Razer Viper V4 Pro White",
+   "old": "Logitech G Pro X2 SUPERSTRIKE Lunar Eclipse"
+  },
+  {
+   "at": 1797251605.564109,
+   "key": "Mousepad",
+   "name": "susp",
+   "new": "Pulsar x LGG Hyperion XSoft Midnight Slate",
+   "old": "ZOWIE H-SR-SE ROUGE II"
+  },
+  {
+   "at": 1797251605.564109,
+   "key": "Keyboard",
+   "name": "susp",
+   "new": "Wooting 80HE+ Frost",
+   "old": "Wooting 80HE Black"
+  },
+  {
+   "at": 1797251605.564109,
+   "key": "Mouse",
+   "name": "HObbit",
+   "new": "ZOWIE FK2-EW",
+   "old": "Logitech G Pro X Superlight 2 Magenta"
+  },
+  {
    "at": 1797251166.1639261,
    "key": "Sensitivity",
    "name": "syph0",
@@ -546,6 +644,78 @@
     "prosettings": 1797244907.4367986
    }
   },
+  "adamb": {
+   "prosettings": {
+    "checked_at": 1797251605.564109,
+    "cvars": {
+     "cl_crosshair_drawoutline": "0",
+     "cl_crosshair_dynamic_maxdist_splitratio": "1",
+     "cl_crosshair_dynamic_splitalpha_innermod": "1",
+     "cl_crosshair_dynamic_splitalpha_outermod": "0.3",
+     "cl_crosshair_dynamic_splitdist": "6",
+     "cl_crosshair_dynamic_spread_limit": "0",
+     "cl_crosshair_gap": "1",
+     "cl_crosshair_length": "2",
+     "cl_crosshair_recoil": "0",
+     "cl_crosshair_screen_height": "960",
+     "cl_crosshair_sniper_width": "1",
+     "cl_crosshair_t": "0",
+     "cl_crosshair_thickness": "2",
+     "cl_crosshaircolor_a": "255",
+     "cl_crosshaircolor_b": "45",
+     "cl_crosshaircolor_g": "242",
+     "cl_crosshaircolor_r": "60",
+     "cl_crosshairdot": "0",
+     "cl_crosshairoutline_a": "255",
+     "cl_crosshairoutline_b": "0",
+     "cl_crosshairoutline_g": "0",
+     "cl_crosshairoutline_r": "0",
+     "cl_hud_color": "0",
+     "cl_hud_radar_scale": "1",
+     "cl_ironsight_dot_scale": "1",
+     "cl_ironsight_usecrosshaircolor": "0",
+     "cl_radar_always_centered": "1",
+     "cl_radar_rotate": "1",
+     "cl_radar_scale": "0.25",
+     "cl_radar_square_with_scoreboard": "1",
+     "hud_scaling": "0.95",
+     "setting.videocfg_dynamic_shadows": "1",
+     "setting.videocfg_fsr_detail": "0",
+     "setting.videocfg_shadow_quality": "2",
+     "setting.videocfg_texture_detail": "0",
+     "viewmodel_fov": "68",
+     "viewmodel_offset_x": "2.5",
+     "viewmodel_offset_y": "0",
+     "viewmodel_offset_z": "-1.5"
+    },
+    "gear": {
+     "Headset": "HyperX Cloud III Wireless Black",
+     "Keyboard": "Wooting 80HE+ Frost",
+     "Monitor": "ZOWIE XL2546X+",
+     "Mouse": "Razer Viper V3 Pro Dragon Lore Edition",
+     "Mousepad": "VAXEE PA ZYGEN"
+    },
+    "settings": {
+     "Aspect Ratio": "4:3",
+     "DPI": "1600",
+     "Hz": "1000",
+     "Resolution": "1280x960",
+     "Scaling Mode": "Stretched",
+     "Sensitivity": "0.42",
+     "Windows Sensitivity": "6",
+     "Zoom Sensitivity": "1.2849",
+     "eDPI": "672.00"
+    },
+    "socials": {
+     "steam": "https://steamcommunity.com/id/AB0500505/",
+     "twitch": "https://www.twitch.tv/adamb_cs",
+     "x": "https://twitter.com/adamb_cs"
+    }
+   },
+   "tried": {
+    "prosettings": 1797251605.564109
+   }
+  },
   "aleksib": {
    "prosettings": {
     "checked_at": 1797245645.8208299,
@@ -717,6 +887,92 @@
    },
    "tried": {
     "prosettings": 1797245217.4242878
+   }
+  },
+  "artfr0st": {
+   "prosettings": {
+    "checked_at": 1797251605.564109,
+    "cvars": {
+     "cl_bob_lower_amt": "21",
+     "cl_bobamt_lat": "0.33",
+     "cl_bobamt_vert": "0.14",
+     "cl_bobcycle": "0.98",
+     "cl_crosshair_drawoutline": "0",
+     "cl_crosshair_dynamic_maxdist_splitratio": "0.3",
+     "cl_crosshair_dynamic_splitalpha_innermod": "1",
+     "cl_crosshair_dynamic_splitalpha_outermod": "0.5",
+     "cl_crosshair_dynamic_splitdist": "6",
+     "cl_crosshair_dynamic_spread_limit": "227",
+     "cl_crosshair_gap": "4",
+     "cl_crosshair_length": "2",
+     "cl_crosshair_recoil": "0",
+     "cl_crosshair_screen_height": "960",
+     "cl_crosshair_sniper_width": "0",
+     "cl_crosshair_t": "0",
+     "cl_crosshair_thickness": "1",
+     "cl_crosshaircolor_a": "255",
+     "cl_crosshaircolor_b": "255",
+     "cl_crosshaircolor_g": "255",
+     "cl_crosshaircolor_r": "255",
+     "cl_crosshairdot": "1",
+     "cl_crosshairoutline_a": "255",
+     "cl_crosshairoutline_b": "0",
+     "cl_crosshairoutline_g": "0",
+     "cl_crosshairoutline_r": "0",
+     "cl_hud_color": "8",
+     "cl_hud_radar_scale": "1",
+     "cl_ironsight_dot_scale": "1",
+     "cl_ironsight_usecrosshaircolor": "0",
+     "cl_radar_always_centered": "0",
+     "cl_radar_rotate": "1",
+     "cl_radar_scale": "0.28",
+     "cl_radar_square_with_scoreboard": "1",
+     "hud_scaling": "0.95",
+     "r_player_visibility_mode": "1",
+     "setting.msaa_samples": "8",
+     "setting.r_csgo_cmaa_enable": "0",
+     "setting.r_texturefilteringquality": "0",
+     "setting.shaderquality": "0",
+     "setting.videocfg_ao_detail": "2",
+     "setting.videocfg_dynamic_shadows": "1",
+     "setting.videocfg_fsr_detail": "0",
+     "setting.videocfg_hdr_detail": "-1",
+     "setting.videocfg_particle_detail": "0",
+     "setting.videocfg_shadow_quality": "2",
+     "setting.videocfg_texture_detail": "0",
+     "viewmodel_fov": "68",
+     "viewmodel_offset_x": "2.5",
+     "viewmodel_offset_y": "0",
+     "viewmodel_offset_z": "-1.5"
+    },
+    "gear": {
+     "Earphones": "Shure SE215 Black",
+     "Headset": "Audio-Technica ATH-M50xSTS",
+     "Keyboard": "Wooting 80HE Ghost",
+     "Monitor": "ZOWIE XL2546K",
+     "Mouse": "Logitech G Pro X Superlight 2 Magenta",
+     "Mousepad": "SteelSeries QcK Heavy Black"
+    },
+    "settings": {
+     "Aspect Ratio": "4:3",
+     "DPI": "800",
+     "Hz": "2000",
+     "Resolution": "1280x960",
+     "Scaling Mode": "Stretched",
+     "Sensitivity": "1.494774",
+     "Windows Sensitivity": "6",
+     "Zoom Sensitivity": "1",
+     "eDPI": "1195.82"
+    },
+    "socials": {
+     "steam": "https://steamcommunity.com/id/ArtFr0st21/",
+     "twitch": "https://www.twitch.tv/ArtFr0st21",
+     "x": "https://twitter.com/art_fr0st",
+     "youtube": "https://www.youtube.com/@ArtFr0st"
+    }
+   },
+   "tried": {
+    "prosettings": 1797251605.564109
    }
   },
   "ax1le": {
@@ -921,6 +1177,11 @@
     "prosettings": 1797251166.1639261
    }
   },
+  "blamef": {
+   "tried": {
+    "cybershoke": 1797251605.564109
+   }
+  },
   "blitz": {
    "tried": {
     "cybershoke": 1797249315.528814,
@@ -1011,6 +1272,153 @@
    },
    "tried": {
     "prosettings": 1797246250.9083748
+   }
+  },
+  "cairne": {
+   "prosettings": {
+    "checked_at": 1797251605.564109,
+    "cvars": {
+     "cl_crosshair_drawoutline": "0",
+     "cl_crosshair_dynamic_maxdist_splitratio": "1",
+     "cl_crosshair_dynamic_splitalpha_innermod": "0",
+     "cl_crosshair_dynamic_splitalpha_outermod": "1",
+     "cl_crosshair_dynamic_splitdist": "3",
+     "cl_crosshair_dynamic_spread_limit": "227",
+     "cl_crosshair_gap": "1",
+     "cl_crosshair_length": "2",
+     "cl_crosshair_recoil": "0",
+     "cl_crosshair_screen_height": "960",
+     "cl_crosshair_sniper_width": "1",
+     "cl_crosshair_t": "0",
+     "cl_crosshair_thickness": "2",
+     "cl_crosshaircolor_a": "255",
+     "cl_crosshaircolor_b": "255",
+     "cl_crosshaircolor_g": "255",
+     "cl_crosshaircolor_r": "0",
+     "cl_crosshairdot": "0",
+     "cl_crosshairoutline_a": "255",
+     "cl_crosshairoutline_b": "0",
+     "cl_crosshairoutline_g": "0",
+     "cl_crosshairoutline_r": "0",
+     "cl_hud_color": "0",
+     "cl_hud_radar_scale": "1",
+     "cl_ironsight_dot_scale": "1",
+     "cl_ironsight_usecrosshaircolor": "0",
+     "cl_radar_always_centered": "1",
+     "cl_radar_rotate": "1",
+     "cl_radar_scale": "0.4",
+     "cl_radar_square_with_scoreboard": "1",
+     "hud_scaling": "1",
+     "viewmodel_fov": "68",
+     "viewmodel_offset_x": "2.5",
+     "viewmodel_offset_y": "0",
+     "viewmodel_offset_z": "-1.5"
+    },
+    "gear": {
+     "Earphones": "AceZone STAGE-01",
+     "Keyboard": "Wooting 80HE Ghost",
+     "Monitor": "ZOWIE XL2586X+",
+     "Mouse": "Logitech G Pro X Superlight 2 Black"
+    },
+    "settings": {
+     "Aspect Ratio": "4:3",
+     "DPI": "400",
+     "Hz": "1000",
+     "Resolution": "1280x960",
+     "Scaling Mode": "Stretched",
+     "Sensitivity": "1.42",
+     "Windows Sensitivity": "6",
+     "Zoom Sensitivity": "1",
+     "eDPI": "568.00"
+    },
+    "socials": {
+     "steam": "https://steamcommunity.com/id/ihsum/",
+     "twitch": "https://www.twitch.tv/cairneCS",
+     "x": "https://x.com/cairne_cs"
+    }
+   },
+   "tried": {
+    "prosettings": 1797251605.564109
+   }
+  },
+  "chr1zn": {
+   "prosettings": {
+    "checked_at": 1797251605.564109,
+    "cvars": {
+     "cl_bob_lower_amt": "21",
+     "cl_bobamt_lat": "0.33",
+     "cl_bobamt_vert": "0.14",
+     "cl_bobcycle": "0.98",
+     "cl_crosshair_drawoutline": "0",
+     "cl_crosshair_dynamic_maxdist_splitratio": "0.3",
+     "cl_crosshair_dynamic_splitalpha_innermod": "1",
+     "cl_crosshair_dynamic_splitalpha_outermod": "0.4",
+     "cl_crosshair_dynamic_splitdist": "7",
+     "cl_crosshair_dynamic_spread_limit": "255",
+     "cl_crosshair_gap": "2",
+     "cl_crosshair_length": "4",
+     "cl_crosshair_recoil": "0",
+     "cl_crosshair_screen_height": "1080",
+     "cl_crosshair_sniper_width": "0",
+     "cl_crosshair_t": "0",
+     "cl_crosshair_thickness": "2",
+     "cl_crosshaircolor_a": "255",
+     "cl_crosshaircolor_b": "161",
+     "cl_crosshaircolor_g": "255",
+     "cl_crosshaircolor_r": "80",
+     "cl_crosshairdot": "0",
+     "cl_crosshairoutline_a": "255",
+     "cl_crosshairoutline_b": "0",
+     "cl_crosshairoutline_g": "0",
+     "cl_crosshairoutline_r": "0",
+     "cl_hud_color": "2",
+     "cl_hud_radar_scale": "1",
+     "cl_ironsight_dot_scale": "1",
+     "cl_ironsight_usecrosshaircolor": "0",
+     "cl_radar_always_centered": "1",
+     "cl_radar_rotate": "1",
+     "cl_radar_scale": "0.7",
+     "cl_radar_square_with_scoreboard": "1",
+     "hud_scaling": "0.85",
+     "r_player_visibility_mode": "1",
+     "setting.msaa_samples": "8",
+     "setting.r_csgo_cmaa_enable": "0",
+     "setting.r_texturefilteringquality": "1",
+     "setting.videocfg_shadow_quality": "2",
+     "setting.videocfg_texture_detail": "0",
+     "viewmodel_fov": "68",
+     "viewmodel_offset_x": "2.5",
+     "viewmodel_offset_y": "0",
+     "viewmodel_offset_z": "-1.5"
+    },
+    "gear": {
+     "Earphones": "AceZone STAGE-01",
+     "Headset": "Logitech G PRO X 2 Headset Magenta",
+     "Keyboard": "Wooting 80HE+ Frost",
+     "Monitor": "ZOWIE XL2566K",
+     "Mouse": "Logitech G Pro X Superlight 2 Cyan",
+     "Mousepad": "SteelSeries QcK Heavy Black"
+    },
+    "settings": {
+     "Aspect Ratio": "16:9",
+     "DPI": "800",
+     "Hz": "1000",
+     "Resolution": "1920x1080",
+     "Scaling Mode": "Native",
+     "Sensitivity": "0.75",
+     "Windows Sensitivity": "6",
+     "Zoom Sensitivity": "1.1",
+     "eDPI": "600.00"
+    },
+    "socials": {
+     "instagram": "https://www.instagram.com/christoffer.storgaard",
+     "steam": "https://steamcommunity.com/profiles/76561198292598811",
+     "twitch": "https://www.twitch.tv/Chr1zN",
+     "x": "https://twitter.com/Chr1zN"
+    }
+   },
+   "tried": {
+    "prosettings": 1797251605.564109
    }
   },
   "cobrazera": {
@@ -1793,6 +2201,55 @@
    }
   },
   "frozen": {
+   "cybershoke": {
+    "checked_at": 1797251605.564109,
+    "code": "CS5dwv3qxPbofjno2CC4pdLYvVwC7inTLXDSuCmAK7ksbW",
+    "cvars": {
+     "cl_crosshair_drawoutline": "2",
+     "cl_crosshair_dynamic_maxdist_splitratio": "0.3",
+     "cl_crosshair_dynamic_splitalpha_innermod": "1",
+     "cl_crosshair_dynamic_splitalpha_outermod": "0.5",
+     "cl_crosshair_dynamic_splitdist": "6",
+     "cl_crosshair_dynamic_spread_limit": "227",
+     "cl_crosshair_gap": "1",
+     "cl_crosshair_length": "2",
+     "cl_crosshair_recoil": "0",
+     "cl_crosshair_t": "0",
+     "cl_crosshair_thickness": "2",
+     "cl_crosshairalpha": "255",
+     "cl_crosshaircolor_a": "255",
+     "cl_crosshaircolor_b": "0",
+     "cl_crosshaircolor_g": "255",
+     "cl_crosshaircolor_r": "0",
+     "cl_crosshairdot": "0",
+     "cl_crosshairoutline_a": "150",
+     "cl_crosshairoutline_b": "0",
+     "cl_crosshairoutline_g": "0",
+     "cl_crosshairoutline_r": "0",
+     "cl_crosshairsize": "1",
+     "cl_crosshairstyle": "4",
+     "cl_crosshairthickness": "1",
+     "cl_hud_color": "2",
+     "cl_hud_radar_scale": "1.05",
+     "cl_radar_always_centered": "1",
+     "cl_radar_icon_scale_min": "0.8",
+     "cl_radar_rotate": "1",
+     "cl_radar_scale": "0.4",
+     "cl_radar_square_with_scoreboard": "1",
+     "hud_scaling": "1",
+     "m_pitch": "0.022",
+     "m_yaw": "0.022",
+     "sensitivity": "2",
+     "viewmodel_fov": "68",
+     "viewmodel_offset_x": "2.5",
+     "viewmodel_offset_y": "0",
+     "viewmodel_offset_z": "-1.5",
+     "viewmodel_presetpos": "2",
+     "zoom_sensitivity_ratio": "0.8"
+    },
+    "steamid": "76561198068422762",
+    "updated": "2026-12-06"
+   },
    "prosettings": {
     "checked_at": 1797245217.4242878,
     "cvars": {
@@ -1874,6 +2331,7 @@
     }
    },
    "tried": {
+    "cybershoke": 1797251605.564109,
     "prosettings": 1797245217.4242878
    }
   },
@@ -2117,6 +2575,85 @@
    },
    "tried": {
     "prosettings": 1797245645.8208299
+   }
+  },
+  "hobbit": {
+   "prosettings": {
+    "checked_at": 1797251605.564109,
+    "cvars": {
+     "cl_bob_lower_amt": "21",
+     "cl_bobamt_lat": "0.33",
+     "cl_bobamt_vert": "0.14",
+     "cl_bobcycle": "0.98",
+     "cl_crosshair_drawoutline": "0",
+     "cl_crosshair_dynamic_maxdist_splitratio": "0.3",
+     "cl_crosshair_dynamic_splitalpha_innermod": "1",
+     "cl_crosshair_dynamic_splitalpha_outermod": "0.5",
+     "cl_crosshair_dynamic_splitdist": "7",
+     "cl_crosshair_dynamic_spread_limit": "227",
+     "cl_crosshair_gap": "1",
+     "cl_crosshair_length": "2",
+     "cl_crosshair_recoil": "0",
+     "cl_crosshair_screen_height": "960",
+     "cl_crosshair_sniper_width": "0",
+     "cl_crosshair_t": "0",
+     "cl_crosshair_thickness": "2",
+     "cl_crosshaircolor_a": "255",
+     "cl_crosshaircolor_b": "255",
+     "cl_crosshaircolor_g": "255",
+     "cl_crosshaircolor_r": "0",
+     "cl_crosshairdot": "0",
+     "cl_crosshairoutline_a": "255",
+     "cl_crosshairoutline_b": "0",
+     "cl_crosshairoutline_g": "0",
+     "cl_crosshairoutline_r": "0",
+     "cl_hud_color": "0",
+     "cl_hud_radar_scale": "1.112311",
+     "cl_ironsight_dot_scale": "1",
+     "cl_ironsight_usecrosshaircolor": "0",
+     "cl_radar_always_centered": "1",
+     "cl_radar_rotate": "1",
+     "cl_radar_scale": "0.4",
+     "cl_radar_square_with_scoreboard": "1",
+     "hud_scaling": "1",
+     "r_player_visibility_mode": "0",
+     "setting.msaa_samples": "0",
+     "setting.r_csgo_cmaa_enable": "0",
+     "setting.r_texturefilteringquality": "0",
+     "setting.videocfg_texture_detail": "0",
+     "viewmodel_fov": "60",
+     "viewmodel_offset_x": "1",
+     "viewmodel_offset_y": "1",
+     "viewmodel_offset_z": "-1"
+    },
+    "gear": {
+     "Earphones": "Shure SE215 Clear",
+     "Headset": "HyperX Cloud II",
+     "Keyboard": "Logitech G Pro X2 RAPID Magenta",
+     "Monitor": "ZOWIE XL2566K",
+     "Mouse": "ZOWIE FK2-EW",
+     "Mousepad": "SteelSeries QcK Heavy Black"
+    },
+    "settings": {
+     "Aspect Ratio": "4:3",
+     "DPI": "800",
+     "Hz": "2000",
+     "Resolution": "1280x960",
+     "Scaling Mode": "Stretched",
+     "Sensitivity": "1.25",
+     "Windows Sensitivity": "6",
+     "Zoom Sensitivity": "0.86",
+     "eDPI": "1000.00"
+    },
+    "socials": {
+     "instagram": "https://www.instagram.com/hobbitzce/",
+     "steam": "https://steamcommunity.com/id/h0bbitzce/",
+     "twitch": "https://www.twitch.tv/h0bbitzce",
+     "x": "https://twitter.com/HObbitcsgo"
+    }
+   },
+   "tried": {
+    "prosettings": 1797251605.564109
    }
   },
   "huasopeek": {
@@ -2445,6 +2982,88 @@
    },
    "tried": {
     "prosettings": 1797245645.8208299
+   }
+  },
+  "jamyoung": {
+   "prosettings": {
+    "checked_at": 1797251605.564109,
+    "cvars": {
+     "cl_bob_lower_amt": "15",
+     "cl_bobamt_lat": "0.33",
+     "cl_bobamt_vert": "0.14",
+     "cl_bobcycle": "0.98",
+     "cl_crosshair_drawoutline": "0",
+     "cl_crosshair_dynamic_maxdist_splitratio": "0.3",
+     "cl_crosshair_dynamic_splitalpha_innermod": "1",
+     "cl_crosshair_dynamic_splitalpha_outermod": "0.5",
+     "cl_crosshair_dynamic_splitdist": "7",
+     "cl_crosshair_dynamic_spread_limit": "227",
+     "cl_crosshair_gap": "2",
+     "cl_crosshair_length": "3",
+     "cl_crosshair_recoil": "0",
+     "cl_crosshair_screen_height": "960",
+     "cl_crosshair_sniper_width": "0",
+     "cl_crosshair_t": "0",
+     "cl_crosshair_thickness": "2",
+     "cl_crosshaircolor_a": "255",
+     "cl_crosshaircolor_b": "154",
+     "cl_crosshaircolor_g": "255",
+     "cl_crosshaircolor_r": "0",
+     "cl_crosshairdot": "0",
+     "cl_crosshairoutline_a": "255",
+     "cl_crosshairoutline_b": "0",
+     "cl_crosshairoutline_g": "0",
+     "cl_crosshairoutline_r": "0",
+     "cl_hud_color": "9",
+     "cl_hud_radar_scale": "1",
+     "cl_ironsight_dot_scale": "2",
+     "cl_ironsight_usecrosshaircolor": "0",
+     "cl_radar_always_centered": "1",
+     "cl_radar_rotate": "1",
+     "cl_radar_scale": "0.3",
+     "cl_radar_square_with_scoreboard": "1",
+     "hud_scaling": "0.85",
+     "r_player_visibility_mode": "1",
+     "setting.msaa_samples": "8",
+     "setting.r_csgo_cmaa_enable": "0",
+     "setting.r_texturefilteringquality": "1",
+     "setting.shaderquality": "0",
+     "setting.videocfg_ao_detail": "1",
+     "setting.videocfg_dynamic_shadows": "1",
+     "setting.videocfg_fsr_detail": "0",
+     "setting.videocfg_hdr_detail": "-1",
+     "setting.videocfg_particle_detail": "0",
+     "setting.videocfg_shadow_quality": "2",
+     "setting.videocfg_texture_detail": "0",
+     "viewmodel_fov": "68",
+     "viewmodel_offset_x": "2.5",
+     "viewmodel_offset_y": "0",
+     "viewmodel_offset_z": "-1.5"
+    },
+    "gear": {
+     "Headset": "SONY INZONE H9 II Black",
+     "Keyboard": "Wooting 60HE v2 Black",
+     "Monitor": "ZOWIE XL2586X+",
+     "Mouse": "VAXEE XE V2 Lake Green",
+     "Mousepad": "SteelSeries QcK Heavy Black"
+    },
+    "settings": {
+     "Aspect Ratio": "4:3",
+     "DPI": "400",
+     "Hz": "2000",
+     "Resolution": "1280x960",
+     "Scaling Mode": "Stretched",
+     "Sensitivity": "2.2",
+     "Windows Sensitivity": "6",
+     "Zoom Sensitivity": "1",
+     "eDPI": "880"
+    },
+    "socials": {
+     "steam": "https://steamcommunity.com/profiles/76561198364937038"
+    }
+   },
+   "tried": {
+    "prosettings": 1797251605.564109
    }
   },
   "jboen": {
@@ -3070,6 +3689,7 @@
     }
    },
    "tried": {
+    "cybershoke": 1797251605.564109,
     "prosettings": 1797245217.4242878
    }
   },
@@ -5051,6 +5671,164 @@
     "prosettings": 1797244907.4367986
    }
   },
+  "noway": {
+   "prosettings": {
+    "checked_at": 1797251605.564109,
+    "cvars": {
+     "cl_crosshair_drawoutline": "0",
+     "cl_crosshair_dynamic_maxdist_splitratio": "0.3",
+     "cl_crosshair_dynamic_splitalpha_innermod": "1",
+     "cl_crosshair_dynamic_splitalpha_outermod": "0.5",
+     "cl_crosshair_dynamic_splitdist": "7",
+     "cl_crosshair_dynamic_spread_limit": "227",
+     "cl_crosshair_gap": "1",
+     "cl_crosshair_length": "2",
+     "cl_crosshair_recoil": "0",
+     "cl_crosshair_screen_height": "960",
+     "cl_crosshair_sniper_width": "1",
+     "cl_crosshair_t": "0",
+     "cl_crosshair_thickness": "2",
+     "cl_crosshaircolor_a": "145",
+     "cl_crosshaircolor_b": "255",
+     "cl_crosshaircolor_g": "255",
+     "cl_crosshaircolor_r": "0",
+     "cl_crosshairdot": "0",
+     "cl_crosshairoutline_a": "255",
+     "cl_crosshairoutline_b": "0",
+     "cl_crosshairoutline_g": "0",
+     "cl_crosshairoutline_r": "0",
+     "cl_ironsight_dot_scale": "1",
+     "cl_ironsight_usecrosshaircolor": "0",
+     "r_player_visibility_mode": "1",
+     "setting.msaa_samples": "4",
+     "setting.r_csgo_cmaa_enable": "0",
+     "setting.r_texturefilteringquality": "3",
+     "setting.shaderquality": "1",
+     "setting.videocfg_ao_detail": "1",
+     "setting.videocfg_fsr_detail": "0",
+     "setting.videocfg_hdr_detail": "-1",
+     "setting.videocfg_particle_detail": "1",
+     "setting.videocfg_shadow_quality": "0",
+     "setting.videocfg_texture_detail": "1",
+     "viewmodel_fov": "68",
+     "viewmodel_offset_x": "2.5",
+     "viewmodel_offset_y": "0",
+     "viewmodel_offset_z": "-1.5"
+    },
+    "gear": {
+     "Earphones": "Shure SE215 Black",
+     "Headset": "AceZone A-Spire Wireless",
+     "Keyboard": "Wooting 60HE v2 Black",
+     "Monitor": "ZOWIE XL2566K",
+     "Mouse": "Razer DeathAdder V4 Pro White",
+     "Mousepad": "ZOWIE H-SR-SE ROUGE II"
+    },
+    "settings": {
+     "Aspect Ratio": "4:3",
+     "DPI": "400",
+     "Hz": "1000",
+     "Resolution": "1280x960",
+     "Scaling Mode": "Stretched",
+     "Sensitivity": "2",
+     "Windows Sensitivity": "6",
+     "Zoom Sensitivity": "1",
+     "eDPI": "800.00"
+    },
+    "socials": {
+     "instagram": "https://www.instagram.com/nowayzao",
+     "steam": "https://steamcommunity.com/id/nowayzao",
+     "twitch": "https://www.twitch.tv/nowayzao",
+     "x": "https://twitter.com/nowayzao"
+    }
+   },
+   "tried": {
+    "prosettings": 1797251605.564109
+   }
+  },
+  "npl": {
+   "prosettings": {
+    "checked_at": 1797251605.564109,
+    "cvars": {
+     "cl_bob_lower_amt": "5",
+     "cl_bobamt_lat": "0.33",
+     "cl_bobamt_vert": "0.14",
+     "cl_bobcycle": "0.98",
+     "cl_crosshair_drawoutline": "0",
+     "cl_crosshair_dynamic_maxdist_splitratio": "1",
+     "cl_crosshair_dynamic_splitalpha_innermod": "0",
+     "cl_crosshair_dynamic_splitalpha_outermod": "1",
+     "cl_crosshair_dynamic_splitdist": "3",
+     "cl_crosshair_dynamic_spread_limit": "242",
+     "cl_crosshair_gap": "0",
+     "cl_crosshair_length": "3",
+     "cl_crosshair_recoil": "0",
+     "cl_crosshair_screen_height": "1024",
+     "cl_crosshair_sniper_width": "0",
+     "cl_crosshair_t": "0",
+     "cl_crosshair_thickness": "2",
+     "cl_crosshaircolor_a": "255",
+     "cl_crosshaircolor_b": "255",
+     "cl_crosshaircolor_g": "255",
+     "cl_crosshaircolor_r": "0",
+     "cl_crosshairdot": "1",
+     "cl_crosshairoutline_a": "255",
+     "cl_crosshairoutline_b": "0",
+     "cl_crosshairoutline_g": "0",
+     "cl_crosshairoutline_r": "0",
+     "cl_hud_color": "0",
+     "cl_hud_radar_scale": "0.995",
+     "cl_ironsight_dot_scale": "1",
+     "cl_ironsight_usecrosshaircolor": "0",
+     "cl_radar_always_centered": "1",
+     "cl_radar_rotate": "1",
+     "cl_radar_scale": "0.35",
+     "cl_radar_square_with_scoreboard": "1",
+     "hud_scaling": "1",
+     "r_player_visibility_mode": "0",
+     "setting.msaa_samples": "8",
+     "setting.r_csgo_cmaa_enable": "0",
+     "setting.r_texturefilteringquality": "0",
+     "setting.shaderquality": "0",
+     "setting.videocfg_ao_detail": "1",
+     "setting.videocfg_fsr_detail": "0",
+     "setting.videocfg_hdr_detail": "-1",
+     "setting.videocfg_particle_detail": "0",
+     "setting.videocfg_shadow_quality": "2",
+     "setting.videocfg_texture_detail": "1",
+     "viewmodel_fov": "68",
+     "viewmodel_offset_x": "2.5",
+     "viewmodel_offset_y": "-1",
+     "viewmodel_offset_z": "-2"
+    },
+    "gear": {
+     "Earphones": "Shure SE215 Black",
+     "Headset": "Logitech G Pro X Headset",
+     "Keyboard": "ASUS ROG Falchion Ace HFX Black",
+     "Monitor": "ZOWIE XL2566K",
+     "Mouse": "Logitech G Pro X2 SUPERSTRIKE Lunar Eclipse",
+     "Mousepad": "BanKs Collection Heavy Claw by ESPTIGER"
+    },
+    "settings": {
+     "Aspect Ratio": "5:4",
+     "DPI": "800",
+     "Hz": "1000",
+     "Resolution": "1280x1024",
+     "Scaling Mode": "Stretched",
+     "Sensitivity": "1.3",
+     "Windows Sensitivity": "6",
+     "Zoom Sensitivity": "0.9",
+     "eDPI": "1040"
+    },
+    "socials": {
+     "steam": "https://steamcommunity.com/id/niplecs/",
+     "twitch": "https://www.twitch.tv/npllcs",
+     "x": "https://twitter.com/npllcs"
+    }
+   },
+   "tried": {
+    "prosettings": 1797251605.564109
+   }
+  },
   "nqz": {
    "prosettings": {
     "checked_at": 1797249985.0293686,
@@ -6279,6 +7057,170 @@
     "prosettings": 1797246250.9083748
    }
   },
+  "susp": {
+   "prosettings": {
+    "checked_at": 1797251605.564109,
+    "cvars": {
+     "cl_crosshair_drawoutline": "0",
+     "cl_crosshair_dynamic_maxdist_splitratio": "0.3",
+     "cl_crosshair_dynamic_splitalpha_innermod": "1",
+     "cl_crosshair_dynamic_splitalpha_outermod": "0.5",
+     "cl_crosshair_dynamic_splitdist": "6",
+     "cl_crosshair_dynamic_spread_limit": "227",
+     "cl_crosshair_gap": "1",
+     "cl_crosshair_length": "2",
+     "cl_crosshair_recoil": "0",
+     "cl_crosshair_screen_height": "960",
+     "cl_crosshair_t": "0",
+     "cl_crosshair_thickness": "2",
+     "cl_crosshaircolor_a": "255",
+     "cl_crosshaircolor_b": "247",
+     "cl_crosshaircolor_g": "247",
+     "cl_crosshaircolor_r": "247",
+     "cl_crosshairdot": "0",
+     "cl_crosshairoutline_a": "255",
+     "cl_crosshairoutline_b": "0",
+     "cl_crosshairoutline_g": "0",
+     "cl_crosshairoutline_r": "0",
+     "cl_hud_color": "0",
+     "cl_hud_radar_scale": "1",
+     "cl_ironsight_dot_scale": "1",
+     "cl_ironsight_usecrosshaircolor": "0",
+     "cl_radar_always_centered": "1",
+     "cl_radar_rotate": "1",
+     "cl_radar_scale": "0.41",
+     "cl_radar_square_with_scoreboard": "1",
+     "hud_scaling": "0.85",
+     "setting.msaa_samples": "8",
+     "setting.r_csgo_cmaa_enable": "0",
+     "setting.r_texturefilteringquality": "0",
+     "setting.shaderquality": "0",
+     "setting.videocfg_ao_detail": "0",
+     "setting.videocfg_dynamic_shadows": "1",
+     "setting.videocfg_fsr_detail": "0",
+     "setting.videocfg_hdr_detail": "-1",
+     "setting.videocfg_particle_detail": "0",
+     "setting.videocfg_shadow_quality": "0",
+     "setting.videocfg_texture_detail": "0",
+     "viewmodel_fov": "68",
+     "viewmodel_offset_x": "2.5",
+     "viewmodel_offset_y": "0",
+     "viewmodel_offset_z": "-1.5"
+    },
+    "gear": {
+     "Earphones": "Shure SE215 Clear",
+     "Headset": "HyperX Cloud II Core",
+     "Keyboard": "Wooting 80HE+ Frost",
+     "Monitor": "ZOWIE XL2566X+",
+     "Mouse": "Razer Viper V4 Pro White",
+     "Mousepad": "Pulsar x LGG Hyperion XSoft Midnight Slate"
+    },
+    "settings": {
+     "Aspect Ratio": "4:3",
+     "DPI": "800",
+     "Hz": "1000",
+     "Resolution": "1280x960",
+     "Scaling Mode": "Stretched",
+     "Sensitivity": "0.7",
+     "Windows Sensitivity": "6",
+     "Zoom Sensitivity": "1",
+     "eDPI": "560.00"
+    },
+    "socials": {
+     "steam": "https://steamcommunity.com/id/surree/",
+     "twitch": "https://www.twitch.tv/susp11",
+     "x": "https://twitter.com/suspcsgo"
+    }
+   },
+   "tried": {
+    "prosettings": 1797251605.564109
+   }
+  },
+  "swisher": {
+   "prosettings": {
+    "checked_at": 1797251605.564109,
+    "cvars": {
+     "cl_bob_lower_amt": "5",
+     "cl_bobamt_lat": "0.33",
+     "cl_bobamt_vert": "0.14",
+     "cl_bobcycle": "0.98",
+     "cl_crosshair_drawoutline": "0",
+     "cl_crosshair_dynamic_maxdist_splitratio": "1",
+     "cl_crosshair_dynamic_splitalpha_innermod": "0",
+     "cl_crosshair_dynamic_splitalpha_outermod": "1",
+     "cl_crosshair_dynamic_splitdist": "3",
+     "cl_crosshair_dynamic_spread_limit": "227",
+     "cl_crosshair_gap": "1",
+     "cl_crosshair_length": "2",
+     "cl_crosshair_recoil": "0",
+     "cl_crosshair_screen_height": "960",
+     "cl_crosshair_sniper_width": "0",
+     "cl_crosshair_t": "0",
+     "cl_crosshair_thickness": "2",
+     "cl_crosshaircolor_a": "255",
+     "cl_crosshaircolor_b": "255",
+     "cl_crosshaircolor_g": "255",
+     "cl_crosshaircolor_r": "0",
+     "cl_crosshairdot": "0",
+     "cl_crosshairoutline_a": "255",
+     "cl_crosshairoutline_b": "0",
+     "cl_crosshairoutline_g": "0",
+     "cl_crosshairoutline_r": "0",
+     "cl_hud_color": "8",
+     "cl_hud_radar_scale": "1.00",
+     "cl_ironsight_dot_scale": "1",
+     "cl_ironsight_usecrosshaircolor": "0",
+     "cl_radar_always_centered": "1",
+     "cl_radar_rotate": "1",
+     "cl_radar_square_with_scoreboard": "0",
+     "hud_scaling": "0.85",
+     "r_player_visibility_mode": "1",
+     "setting.msaa_samples": "4",
+     "setting.r_csgo_cmaa_enable": "0",
+     "setting.r_texturefilteringquality": "0",
+     "setting.shaderquality": "0",
+     "setting.videocfg_ao_detail": "0",
+     "setting.videocfg_dynamic_shadows": "1",
+     "setting.videocfg_fsr_detail": "0",
+     "setting.videocfg_hdr_detail": "-1",
+     "setting.videocfg_particle_detail": "0",
+     "setting.videocfg_shadow_quality": "2",
+     "setting.videocfg_texture_detail": "0",
+     "viewmodel_fov": "68",
+     "viewmodel_offset_x": "1.7",
+     "viewmodel_offset_y": "1",
+     "viewmodel_offset_z": "-1.5"
+    },
+    "gear": {
+     "Earphones": "Bose QuietComfort 20",
+     "Headset": "HyperX Cloud II",
+     "Keyboard": "Wooting 80HE+ Dark",
+     "Monitor": "ASUS ROG Swift PG259QWS Ace",
+     "Mouse": "Logitech G Pro X3 SUPERSTRIKE Midnight Black",
+     "Mousepad": "VAXEE PA Black"
+    },
+    "settings": {
+     "Aspect Ratio": "4:3",
+     "DPI": "400",
+     "Hz": "2000",
+     "Resolution": "1280x960",
+     "Scaling Mode": "Stretched",
+     "Sensitivity": "2.2",
+     "Windows Sensitivity": "6",
+     "Zoom Sensitivity": "1",
+     "eDPI": "880.00"
+    },
+    "socials": {
+     "instagram": "https://www.instagram.com/swishercs/",
+     "steam": "https://steamcommunity.com/id/Swisher/",
+     "twitch": "https://www.twitch.tv/Swisher",
+     "x": "https://twitter.com/SwisherCS"
+    }
+   },
+   "tried": {
+    "prosettings": 1797251605.564109
+   }
+  },
   "syph0": {
    "prosettings": {
     "checked_at": 1797251166.1639261,
@@ -6363,6 +7305,55 @@
    }
   },
   "tn1r": {
+   "cybershoke": {
+    "checked_at": 1797251605.564109,
+    "code": "CSFd266iKbVXabnrPvBMRWo3xcNuXhvwOAOZavRSTcExSZ",
+    "cvars": {
+     "cl_crosshair_drawoutline": "0",
+     "cl_crosshair_dynamic_maxdist_splitratio": "1",
+     "cl_crosshair_dynamic_splitalpha_innermod": "0",
+     "cl_crosshair_dynamic_splitalpha_outermod": "1",
+     "cl_crosshair_dynamic_splitdist": "3",
+     "cl_crosshair_dynamic_spread_limit": "227",
+     "cl_crosshair_gap": "1",
+     "cl_crosshair_length": "2",
+     "cl_crosshair_recoil": "0",
+     "cl_crosshair_t": "0",
+     "cl_crosshair_thickness": "2",
+     "cl_crosshairalpha": "255",
+     "cl_crosshaircolor_a": "255",
+     "cl_crosshaircolor_b": "0",
+     "cl_crosshaircolor_g": "255",
+     "cl_crosshaircolor_r": "11",
+     "cl_crosshairdot": "0",
+     "cl_crosshairoutline_a": "255",
+     "cl_crosshairoutline_b": "0",
+     "cl_crosshairoutline_g": "0",
+     "cl_crosshairoutline_r": "0",
+     "cl_crosshairsize": "1",
+     "cl_crosshairstyle": "4",
+     "cl_crosshairthickness": "1",
+     "cl_hud_color": "5",
+     "cl_hud_radar_scale": "1",
+     "cl_radar_always_centered": "1",
+     "cl_radar_icon_scale_min": "0.6",
+     "cl_radar_rotate": "1",
+     "cl_radar_scale": "0.4",
+     "cl_radar_square_with_scoreboard": "1",
+     "hud_scaling": "1",
+     "m_pitch": "0.022",
+     "m_yaw": "0.022",
+     "sensitivity": "0.75",
+     "viewmodel_fov": "68",
+     "viewmodel_offset_x": "2.5",
+     "viewmodel_offset_y": "0",
+     "viewmodel_offset_z": "-1.5",
+     "viewmodel_presetpos": "1",
+     "zoom_sensitivity_ratio": "0.9"
+    },
+    "steamid": "76561198872013168",
+    "updated": "2026-12-09"
+   },
    "prosettings": {
     "checked_at": 1797245217.4242878,
     "cvars": {
@@ -6441,6 +7432,7 @@
     }
    },
    "tried": {
+    "cybershoke": 1797251605.564109,
     "prosettings": 1797245217.4242878
    }
   },
@@ -6514,6 +7506,55 @@
    }
   },
   "torzsi": {
+   "cybershoke": {
+    "checked_at": 1797251605.564109,
+    "code": "CSKRQQwUoRQYcLxdZ349Rm4xsOupC4EKGHWb6anm2fWUMT",
+    "cvars": {
+     "cl_crosshair_drawoutline": "0",
+     "cl_crosshair_dynamic_maxdist_splitratio": "0.3",
+     "cl_crosshair_dynamic_splitalpha_innermod": "1",
+     "cl_crosshair_dynamic_splitalpha_outermod": "0.5",
+     "cl_crosshair_dynamic_splitdist": "6",
+     "cl_crosshair_dynamic_spread_limit": "227",
+     "cl_crosshair_gap": "1",
+     "cl_crosshair_length": "2",
+     "cl_crosshair_recoil": "0",
+     "cl_crosshair_t": "0",
+     "cl_crosshair_thickness": "2",
+     "cl_crosshairalpha": "255",
+     "cl_crosshaircolor_a": "255",
+     "cl_crosshaircolor_b": "0",
+     "cl_crosshaircolor_g": "255",
+     "cl_crosshaircolor_r": "0",
+     "cl_crosshairdot": "0",
+     "cl_crosshairoutline_a": "255",
+     "cl_crosshairoutline_b": "0",
+     "cl_crosshairoutline_g": "0",
+     "cl_crosshairoutline_r": "0",
+     "cl_crosshairsize": "2",
+     "cl_crosshairstyle": "4",
+     "cl_crosshairthickness": "0",
+     "cl_hud_color": "5",
+     "cl_hud_radar_scale": "1",
+     "cl_radar_always_centered": "1",
+     "cl_radar_icon_scale_min": "0.6",
+     "cl_radar_rotate": "1",
+     "cl_radar_scale": "0.4",
+     "cl_radar_square_with_scoreboard": "1",
+     "hud_scaling": "1",
+     "m_pitch": "0.022",
+     "m_yaw": "0.022",
+     "sensitivity": "1",
+     "viewmodel_fov": "68",
+     "viewmodel_offset_x": "2.5",
+     "viewmodel_offset_y": "2",
+     "viewmodel_offset_z": "-2",
+     "viewmodel_presetpos": "1",
+     "zoom_sensitivity_ratio": "1"
+    },
+    "steamid": "76561198355739212",
+    "updated": "2026-10-28"
+   },
    "prosettings": {
     "checked_at": 1797245217.4242878,
     "cvars": {
@@ -6597,6 +7638,7 @@
     }
    },
    "tried": {
+    "cybershoke": 1797251605.564109,
     "prosettings": 1797245217.4242878
    }
   },
@@ -6684,6 +7726,79 @@
    },
    "tried": {
     "prosettings": 1797245645.8208299
+   }
+  },
+  "twist": {
+   "prosettings": {
+    "checked_at": 1797251605.564109,
+    "cvars": {
+     "cl_bob_lower_amt": "21",
+     "cl_bobamt_lat": "0.4",
+     "cl_bobamt_vert": "0.25",
+     "cl_bobcycle": "0.98",
+     "cl_crosshair_drawoutline": "0",
+     "cl_crosshair_dynamic_maxdist_splitratio": "1",
+     "cl_crosshair_dynamic_splitalpha_innermod": "0.1",
+     "cl_crosshair_dynamic_splitalpha_outermod": "1",
+     "cl_crosshair_dynamic_splitdist": "3",
+     "cl_crosshair_dynamic_spread_limit": "227",
+     "cl_crosshair_gap": "2",
+     "cl_crosshair_length": "4",
+     "cl_crosshair_recoil": "0",
+     "cl_crosshair_screen_height": "960",
+     "cl_crosshair_sniper_width": "0",
+     "cl_crosshair_t": "0",
+     "cl_crosshair_thickness": "1",
+     "cl_crosshaircolor_a": "255",
+     "cl_crosshaircolor_b": "23",
+     "cl_crosshaircolor_g": "255",
+     "cl_crosshaircolor_r": "0",
+     "cl_crosshairdot": "0",
+     "cl_crosshairoutline_a": "255",
+     "cl_crosshairoutline_b": "0",
+     "cl_crosshairoutline_g": "0",
+     "cl_crosshairoutline_r": "0",
+     "cl_hud_color": "0",
+     "cl_hud_radar_scale": "0.8",
+     "cl_ironsight_dot_scale": "1",
+     "cl_ironsight_usecrosshaircolor": "0",
+     "cl_radar_always_centered": "1",
+     "cl_radar_rotate": "1",
+     "cl_radar_scale": "0.3",
+     "cl_radar_square_with_scoreboard": "0",
+     "hud_scaling": "0.95",
+     "viewmodel_fov": "68",
+     "viewmodel_offset_x": "2.5",
+     "viewmodel_offset_y": "0",
+     "viewmodel_offset_z": "-1.5"
+    },
+    "gear": {
+     "Headset": "Razer BlackShark V3 Pro Green",
+     "Keyboard": "Razer Huntsman V3 Pro TKL Black",
+     "Monitor": "ZOWIE XL2546",
+     "Mouse": "Razer Viper V4 Pro Black",
+     "Mousepad": "Razer Gigantus V2"
+    },
+    "settings": {
+     "Aspect Ratio": "4:3",
+     "DPI": "400",
+     "Hz": "1000",
+     "Resolution": "1280x960",
+     "Scaling Mode": "Stretched",
+     "Sensitivity": "2.00",
+     "Windows Sensitivity": "6",
+     "Zoom Sensitivity": "1.00",
+     "eDPI": "800"
+    },
+    "socials": {
+     "instagram": "https://www.instagram.com/twistcs1",
+     "steam": "https://steamcommunity.com/profiles/76561197980244859",
+     "twitch": "https://www.twitch.tv/twistcsgo",
+     "x": "https://twitter.com/twist"
+    }
+   },
+   "tried": {
+    "prosettings": 1797251605.564109
    }
   },
   "twistzz": {
@@ -7228,6 +8343,55 @@
    }
   },
   "xelex": {
+   "cybershoke": {
+    "checked_at": 1797251605.564109,
+    "code": "CSOSSdVthB2Hxt3jOnyukZV4MrhPheuSbjdATGLeJB6rRd",
+    "cvars": {
+     "cl_crosshair_drawoutline": "0",
+     "cl_crosshair_dynamic_maxdist_splitratio": "1",
+     "cl_crosshair_dynamic_splitalpha_innermod": "0",
+     "cl_crosshair_dynamic_splitalpha_outermod": "1",
+     "cl_crosshair_dynamic_splitdist": "3",
+     "cl_crosshair_dynamic_spread_limit": "255",
+     "cl_crosshair_gap": "1",
+     "cl_crosshair_length": "2",
+     "cl_crosshair_recoil": "0",
+     "cl_crosshair_t": "0",
+     "cl_crosshair_thickness": "2",
+     "cl_crosshairalpha": "200",
+     "cl_crosshaircolor_a": "255",
+     "cl_crosshaircolor_b": "0",
+     "cl_crosshaircolor_g": "255",
+     "cl_crosshaircolor_r": "11",
+     "cl_crosshairdot": "0",
+     "cl_crosshairoutline_a": "255",
+     "cl_crosshairoutline_b": "0",
+     "cl_crosshairoutline_g": "0",
+     "cl_crosshairoutline_r": "0",
+     "cl_crosshairsize": "1",
+     "cl_crosshairstyle": "4",
+     "cl_crosshairthickness": "1",
+     "cl_hud_color": "0",
+     "cl_hud_radar_scale": "1",
+     "cl_radar_always_centered": "1",
+     "cl_radar_icon_scale_min": "0.6",
+     "cl_radar_rotate": "1",
+     "cl_radar_scale": "0.7",
+     "cl_radar_square_with_scoreboard": "1",
+     "hud_scaling": "1",
+     "m_pitch": "0.022",
+     "m_yaw": "0.022",
+     "sensitivity": "1.9",
+     "viewmodel_fov": "68",
+     "viewmodel_offset_x": "2.5",
+     "viewmodel_offset_y": "0",
+     "viewmodel_offset_z": "-1.5",
+     "viewmodel_presetpos": "1",
+     "zoom_sensitivity_ratio": "0.8"
+    },
+    "steamid": "76561198998266210",
+    "updated": "2026-11-26"
+   },
    "prosettings": {
     "checked_at": 1797245217.4242878,
     "cvars": {
@@ -7306,6 +8470,7 @@
     }
    },
    "tried": {
+    "cybershoke": 1797251605.564109,
     "prosettings": 1797245217.4242878
    }
   },
@@ -7922,6 +9087,91 @@
    },
    "tried": {
     "cybershoke": 1797251166.1639261
+   }
+  },
+  "zorte": {
+   "prosettings": {
+    "checked_at": 1797251605.564109,
+    "cvars": {
+     "cl_bob_lower_amt": "21",
+     "cl_bobamt_lat": "0.33",
+     "cl_bobamt_vert": "0.14",
+     "cl_bobcycle": "0.98",
+     "cl_crosshair_drawoutline": "0",
+     "cl_crosshair_dynamic_maxdist_splitratio": "1",
+     "cl_crosshair_dynamic_splitalpha_innermod": "0",
+     "cl_crosshair_dynamic_splitalpha_outermod": "1",
+     "cl_crosshair_dynamic_splitdist": "2",
+     "cl_crosshair_dynamic_spread_limit": "204",
+     "cl_crosshair_gap": "1",
+     "cl_crosshair_length": "2",
+     "cl_crosshair_recoil": "0",
+     "cl_crosshair_screen_height": "864",
+     "cl_crosshair_sniper_width": "0",
+     "cl_crosshair_t": "0",
+     "cl_crosshair_thickness": "2",
+     "cl_crosshaircolor_a": "255",
+     "cl_crosshaircolor_b": "255",
+     "cl_crosshaircolor_g": "255",
+     "cl_crosshaircolor_r": "0",
+     "cl_crosshairdot": "0",
+     "cl_crosshairoutline_a": "255",
+     "cl_crosshairoutline_b": "0",
+     "cl_crosshairoutline_g": "0",
+     "cl_crosshairoutline_r": "0",
+     "cl_hud_color": "4",
+     "cl_hud_radar_scale": "1",
+     "cl_ironsight_dot_scale": "1",
+     "cl_ironsight_usecrosshaircolor": "0",
+     "cl_radar_always_centered": "1",
+     "cl_radar_rotate": "1",
+     "cl_radar_scale": "0.454938",
+     "cl_radar_square_with_scoreboard": "1",
+     "hud_scaling": "0.85",
+     "r_player_visibility_mode": "1",
+     "setting.msaa_samples": "0",
+     "setting.r_csgo_cmaa_enable": "1",
+     "setting.r_texturefilteringquality": "1",
+     "setting.shaderquality": "0",
+     "setting.videocfg_ao_detail": "0",
+     "setting.videocfg_fsr_detail": "0",
+     "setting.videocfg_hdr_detail": "-1",
+     "setting.videocfg_particle_detail": "0",
+     "setting.videocfg_shadow_quality": "2",
+     "setting.videocfg_texture_detail": "2",
+     "viewmodel_fov": "68",
+     "viewmodel_offset_x": "2.5",
+     "viewmodel_offset_y": "0",
+     "viewmodel_offset_z": "-1.5"
+    },
+    "gear": {
+     "Earphones": "Sennheiser IE 200",
+     "Headset": "HyperX Cloud III Black",
+     "Keyboard": "Logitech G Pro X TKL RAPID White",
+     "Monitor": "ZOWIE XL2586X+",
+     "Mouse": "ZOWIE EC2-EW",
+     "Mousepad": "SteelSeries QcK Large Black"
+    },
+    "settings": {
+     "Aspect Ratio": "4:3",
+     "DPI": "800",
+     "Hz": "4000",
+     "Resolution": "1152x864",
+     "Scaling Mode": "Stretched",
+     "Sensitivity": "1.1",
+     "Windows Sensitivity": "6",
+     "Zoom Sensitivity": "1.00",
+     "eDPI": "880"
+    },
+    "socials": {
+     "instagram": "https://www.instagram.com/_zorte",
+     "steam": "https://steamcommunity.com/id/zorte_/",
+     "twitch": "https://www.twitch.tv/zortehf",
+     "x": "https://www.twitter.com/zortecsgo"
+    }
+   },
+   "tried": {
+    "prosettings": 1797251605.564109
    }
   },
   "zywoo": {
