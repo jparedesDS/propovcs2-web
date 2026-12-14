@@ -497,6 +497,12 @@ def build(data: SiteData, cfg: SiteConfig, out: Path, fonts_dir: Path,
                   rel=path + "index.html", only=[p[:2] if p != "privacy/" else "en"
                                                   for p in privacy], players=players)
     site.sitemap(paths, single=privacy)
+    # The laptop's index of the players' pages (cs2pov.site.index): its links, and the
+    # date it checks to warn when the website stops updating.
+    site.write("players.json", json.dumps(
+        {"generated_at": datetime.now(UTC).isoformat(timespec="seconds"),
+         "players": {p.name: f"/players/{p.slug}/" for p in players}},
+        ensure_ascii=False, sort_keys=True))
     shutil.rmtree(out, ignore_errors=True)
     try:
         work.replace(out)
