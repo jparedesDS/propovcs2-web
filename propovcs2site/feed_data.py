@@ -7,7 +7,8 @@ from __future__ import annotations
 from datetime import UTC, datetime
 
 from propovcs2site.compat import Player, norm
-from propovcs2site.data import Change, SiteData, Video, _page, slug_list
+from propovcs2site.data import (Change, SiteData, TeamGroup, Video, _page, safe_socials, slug,
+                                slug_list)
 
 
 def _date(day: str) -> float:
@@ -18,10 +19,10 @@ def _date(day: str) -> float:
         return 0.0
 
 
-def _values(entry: dict, mine: dict) -> tuple[dict, dict, dict, str]:
-    """(settings, cvars, gear, cybershoke code) for one player: the newer of the
-    laptop's prosettings snapshot and the collector's, then cybershoke's cvars
-    over them when its config is at least as recent."""
+def _values(entry: dict, mine: dict) -> tuple[dict, dict, dict, str, tuple[str, float]]:
+    """(settings, cvars, gear, cybershoke code, the commands' source) for one
+    player: the newer of the laptop's prosettings snapshot and the collector's,
+    then cybershoke's cvars over them when its config is at least as recent."""
     laptop = entry.get("prosettings") or {}
     read = mine.get("prosettings") or {}
     best = read if float(read.get("checked_at") or 0) > float(laptop.get("checked_at") or 0) \
@@ -30,9 +31,12 @@ def _values(entry: dict, mine: dict) -> tuple[dict, dict, dict, str]:
     shoke = mine.get("cybershoke") or {}
     read_day = _date(datetime.fromtimestamp(float(best.get("checked_at") or 0), UTC)
                      .strftime("%Y-%m-%d"))
+    source = ("prosettings", float(best.get("checked_at") or 0)) if cvars else ("", 0.0)
     if shoke and _date(shoke.get("updated", "")) >= read_day:  # the same day or later
         cvars.update(shoke.get("cvars") or {})
-    return settings, cvars, gear, shoke.get("code", "")
+        if shoke.get("cvars"):
+            source = ("cybershoke", _date(shoke.get("updated", "")))
+    return settings, cvars, gear, shoke.get("code", ""), source
 
 
 def load(feed: dict, collected: dict | None = None) -> SiteData:
@@ -43,24 +47,47 @@ def load(feed: dict, collected: dict | None = None) -> SiteData:
     for pov in feed.get("povs") or []:
         views = seen_views.get(pov["youtube_id"], pov.get("views") or 0)
         video = Video(pov["youtube_id"], pov.get("title", ""), int(views or 0),
-                      float(pov.get("published_at") or 0))
+                      float(pov.get("published_at") or 0), pov.get("map", ""),
+                      pov.get("event", ""), pov.get("crosshair_code", ""))
         videos.append(video)
         by_steamid.setdefault(pov.get("steamid", ""), []).append(video)
     newest = lambda found: sorted(found, key=lambda v: -v.published)  # noqa: E731
+    logos = {t["name"]: t.get("logo", "") for t in feed.get("teams") or []}
     entries = feed.get("players") or []
     slugs = slug_list([p["name"] for p in entries])
     players = []
     for entry, page_slug in zip(entries, slugs):
         mine = (collected.get("players") or {}).get(norm(entry["name"])) or {}
-        settings, cvars, gear, shoke_code = _values(entry, mine)
-        player = Player(name=entry["name"], team=entry.get("team", ""),
-                        demand=float(entry.get("demand") or 0),
-                        crosshair=entry.get("crosshair") or shoke_code,
-                        settings=settings, cvars=cvars, gear=gear)
+        settings, cvars, gear, shoke_code, commands_source = _values(entry, mine)
         ids = entry.get("steamids") or [entry.get("steamid", "")]
-        page = _page(player, page_slug, lambda name: None,
-                     newest([v for sid in ids if sid for v in by_steamid.get(sid, [])]))
-        page.socials = dict((mine.get("prosettings") or {}).get("socials") or {})
+        povs = newest([v for sid in ids if sid for v in by_steamid.get(sid, [])])
+        coded = next((v for v in povs if v.crosshair_code), None)
+        if coded is not None:
+            code, code_source = coded.crosshair_code, ("demo", coded.published)
+        elif entry.get("crosshair"):
+            code, code_source = entry["crosshair"], ("demo", 0.0)
+        elif shoke_code:
+            code = shoke_code
+            code_source = ("cybershoke", _date((mine.get("cybershoke") or {}).get("updated", "")))
+        else:
+            code, code_source = "", ("", 0.0)
+        player = Player(name=entry["name"], team=entry.get("team", ""),
+                        demand=float(entry.get("demand") or 0), crosshair=code,
+                        settings=settings, cvars=cvars, gear=gear)
+        page = _page(player, page_slug, lambda name: None, povs)
+        page.povs, page.pov_count = povs, len(povs)
+        page.last_pov = povs[0].published if povs else 0.0
+        page.code_source, page.commands_source = code_source, commands_source
+        seen = {code}
+        for pov in povs:
+            if pov.crosshair_code and pov.crosshair_code not in seen:
+                seen.add(pov.crosshair_code)
+                page.previous_crosshairs.append((pov.crosshair_code, pov))
+        page.country = entry.get("country", "")
+        page.team_logo = logos.get(entry.get("team", ""), "")
+        playlist = entry.get("playlist_id", "")
+        page.playlist = f"https://www.youtube.com/playlist?list={playlist}" if playlist else ""
+        page.socials = safe_socials((mine.get("prosettings") or {}).get("socials") or {})
         steamid = entry.get("steamid", "")
         page.steam = f"https://steamcommunity.com/profiles/{steamid}" if steamid else ""
         players.append(page)
@@ -83,7 +110,16 @@ def load(feed: dict, collected: dict | None = None) -> SiteData:
         changes.append(change)
         if page is not None:
             page.changes.append(change)
+    groups: dict[str, list] = {}
+    for p in players:  # already the most searched first
+        groups.setdefault(p.team, []).append(p)
+    teams = [TeamGroup(name, slug(name) if name else "", logos.get(name, ""), members,
+                       sum(m.pov_count for m in members))
+             for name, members in groups.items()]
+    teams.sort(key=lambda t: (t.name == "", -max(m.demand for m in t.players)))
+    daily_slug = shown.slug if shown and (shown.crosshair_code or shown.crosshair) else ""
     return SiteData(players=players, videos=newest(videos)[:8], changes=changes,
                     totals={"povs": len(videos), "players": len(players),
                             "views": sum(v.views for v in videos)},
-                    daily=shown.slug if shown and (shown.crosshair_code or shown.crosshair) else "")
+                    daily=daily_slug, teams=teams,
+                    daily_pov=shown.povs[0] if daily_slug and shown.povs else None)
