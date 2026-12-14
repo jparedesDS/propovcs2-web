@@ -240,6 +240,17 @@ class _Site:
         for font in sorted(fonts.glob("*.woff2")) + sorted(fonts.glob("OFL*.txt")):
             shutil.copyfile(font, assets / "fonts" / font.name)
             self.written.append(f"assets/fonts/{font.name}")
+        from propovcs2site.countries import iso
+
+        flags = HERE / "static" / "flags"  # flag-icons (MIT): the players' countries only
+        codes = sorted({iso(p.country) for p in self.data.players} - {""})
+        if codes:
+            (assets / "flags").mkdir(exist_ok=True)
+            shutil.copyfile(flags / "LICENSE", assets / "flags" / "LICENSE")
+            for code in codes:
+                if (flags / f"{code}.svg").is_file():
+                    shutil.copyfile(flags / f"{code}.svg", assets / "flags" / f"{code}.svg")
+                    self.written.append(f"assets/flags/{code}.svg")
         logo = fonts_dir.parents[1] / "avatar-800.png"
         if logo.is_file():
             self.icons(logo)
