@@ -187,8 +187,8 @@ def test_teams_grouped():
     from propovcs2site.feed_data import load as load_feed
 
     data = load_feed(feed())
-    assert [t.name for t in data.teams] == ["Spirit", "Falcons"]
-    spirit = data.teams[0]
+    assert [t.name for t in data.teams] == ["Falcons", "Spirit"]  # HLTV's ranking
+    spirit = data.teams[1]
     assert spirit.logo == "spirit.png" and spirit.pov_count == 2 and spirit.slug == "spirit"
     assert [p.name for p in spirit.players] == ["donk"]
     assert data.daily_pov.youtube_id == "vid9"
@@ -226,3 +226,19 @@ def test_small_tiles_zoom_in():
     small = crosshair_svg({"cl_crosshairsize": "1", "cl_crosshairthickness": "1", "cl_crosshairgap": "-2"}, 30, 12)
     widths = [float(w) for w in __import__("re").findall(r'width="([0-9.]+)" height', small)[1:]]
     assert max(widths) >= 4  # an arm is visible at 30 px
+
+
+def test_teams_by_hltv_roster_then_by_name_whatever_the_case():
+    from propovcs2site.feed_data import load as load_feed
+
+    data = feed()
+    data["ranking"] = []
+    data["players"].append({"name": "a", "team": "TYLOO", "hltv_team": "", "demand": 1})
+    data["players"].append({"name": "b", "team": "tyloo", "hltv_team": "", "demand": 2})
+    data["players"].append({"name": "c", "team": "tyloo", "hltv_team": "", "demand": 3})
+    teams = {t.name: [p.name for p in t.players] for t in load_feed(data).teams}
+    assert teams["tyloo"] == ["c", "b", "a"] and "TYLOO" not in teams  # the most common spelling
+    data = feed()
+    data["players"].append({"name": "zont1x", "team": "Team Spirit", "hltv_team": "Spirit", "demand": 0})
+    spirit = next(t for t in load_feed(data).teams if t.name == "Spirit")
+    assert [p.name for p in spirit.players] == ["donk", "zont1x"]  # the roster, not the demo's name

@@ -1,4 +1,4 @@
-{% macro tile(view, cls='s') %}<span class="tile {{ cls }}" aria-hidden="true">{{ crosshair_svg(view, {'s': 30, 'm': 56, 'l': 120}[cls], {'s': 12, 'm': 16, 'l': 22}[cls]) | safe }}</span>{% endmacro %}
+{% macro tile(view, cls='s') %}<span class="tile {{ cls }}{{ ' none' if not view }}" aria-hidden="true">{% if view %}{{ crosshair_svg(view, {'s': 30, 'm': 56, 'l': 120}[cls], {'s': 12, 'm': 16, 'l': 22}[cls]) | safe }}{% else %}⌖{% endif %}</span>{% endmacro %}
 
 {% macro pov_url(p) %}{{ p.playlist or (channel ~ '/search?query=' ~ (p.name | urlencode)) }}{% endmacro %}
 

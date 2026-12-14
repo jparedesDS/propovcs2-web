@@ -4,6 +4,7 @@ photos (gone in the new site). The settings changes are the laptop's for now."""
 
 from __future__ import annotations
 
+from collections import Counter
 from datetime import UTC, datetime
 
 from propovcs2site.compat import Player, norm
@@ -110,13 +111,22 @@ def load(feed: dict, collected: dict | None = None) -> SiteData:
         changes.append(change)
         if page is not None:
             page.changes.append(change)
+    # Teams: HLTV's rosters (hltv_team) in HLTV's ranking first, then the other
+    # names, grouped whatever their case ("TYLOO" and "tyloo"), the most searched first.
+    hltv = {norm(e["name"]): e.get("hltv_team", "") for e in entries}
     groups: dict[str, list] = {}
     for p in players:  # already the most searched first
-        groups.setdefault(p.team, []).append(p)
-    teams = [TeamGroup(name, slug(name) if name else "", logos.get(name, ""), members,
-                       sum(m.pov_count for m in members))
-             for name, members in groups.items()]
-    teams.sort(key=lambda t: (t.name == "", -max(m.demand for m in t.players)))
+        groups.setdefault(norm(hltv.get(norm(p.name)) or p.team), []).append(p)
+    rank = {norm(name): i for i, name in enumerate(feed.get("ranking") or [])}
+    teams = []
+    for key, members in groups.items():
+        names = Counter(hltv.get(norm(m.name)) or m.team for m in members)
+        name = max(names, key=lambda n: (names[n], n == n.lower())) if key else ""
+        logo = Counter(m.team_logo for m in members if m.team_logo).most_common(1)
+        teams.append(TeamGroup(name, slug(name) if name else "", logo[0][0] if logo else "",
+                               members, sum(m.pov_count for m in members)))
+    teams.sort(key=lambda t: (t.name == "", rank.get(norm(t.name), len(rank)),
+                              -max(m.demand for m in t.players)))
     daily_slug = shown.slug if shown and (shown.crosshair_code or shown.crosshair) else ""
     return SiteData(players=players, videos=newest(videos)[:8], changes=changes,
                     totals={"povs": len(videos), "players": len(players),

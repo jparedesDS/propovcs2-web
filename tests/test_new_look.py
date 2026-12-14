@@ -19,7 +19,8 @@ def build(tmp_path, feed=None, collected=None):
     (logos / "spirit.png").write_bytes((ROOT / "branding" / "avatar-800.png").read_bytes())
     out = tmp_path / "site"
     build_site(load(feed, collected), SiteConfig(), out, ROOT / "branding" / "source" / "fonts",
-               links=["▶️ YouTube: https://www.youtube.com/@Pro.POV.CS2"], logos_dir=logos)
+               links=["▶️ YouTube: https://www.youtube.com/@Pro.POV.CS2",
+                      "🟣 Twitch (24/7): https://www.twitch.tv/propovcs2"], logos_dir=logos)
     return out
 
 
@@ -52,7 +53,9 @@ def test_home_rows_carry_filter_data(tmp_path):
 
 def test_player_page_sections_in_order(tmp_path):
     page = read(build(tmp_path), "players/donk/index.html")
-    assert page.index('class="povs"') < page.index('id="commands"') < page.index('id="gear"')
+    # the owner, 14/12: the commands shown (not folded), then the POVs, as first designed
+    assert page.index('id="settings"') < page.index('id="commands"') < page.index('class="povs"')
+    assert '<details class="fold" id="commands"' not in page
 
 
 def test_crosshair_sources_are_labelled(tmp_path):
@@ -132,3 +135,43 @@ def test_no_unfilled_placeholders(tmp_path):
                 "videos/index.html", "crosshairs/index.html", "gear/index.html"):
         page = read(out, rel)
         assert not re.search(r"\{[a-z_]+\}", page.replace("{%", "").replace("{{", "")), rel
+
+
+def test_no_crosshair_is_drawn_without_commands(tmp_path):
+    feed = json.loads(FIXTURE.read_text(encoding="utf-8"))
+    feed["players"].append({"name": "codeonly", "crosshair": "CSabc", "team": "",
+                            "prosettings": {"settings": {"DPI": "400"}}})
+    page = read(build(tmp_path, feed), "players/codeonly/index.html")
+    big = page[page.index('<section class="phead">'):]
+    big = big[:big.index("</span>")]
+    assert "<svg" not in big and "⌖" in big
+
+
+def test_player_socials_and_our_networks_have_icons(tmp_path):
+    from propovcs2site.collect.store import empty
+
+    collected = empty()
+    collected["players"]["donk"] = {"prosettings": {"checked_at": 2e9, "settings": {}, "cvars": {},
+                                                    "gear": {}, "socials": {"x": "https://x.com/d", "twitch": "https://twitch.tv/d"}}}
+    out = build(tmp_path, collected=collected)
+    page = read(out, "players/donk/index.html")
+    soc = page[page.index('class="soc"'):]
+    soc = soc[:soc.index("</div>")]
+    assert soc.count("<svg") == 3  # X, Twitch and Steam
+    top = page[page.index('<header'):page.index("</header>")]
+    assert top.count('class="topnet"') >= 1 and "<svg" in top
+
+
+def test_cfg_headers_never_break_lines(tmp_path):
+    from propovcs2site.cfg import cfg_text
+    from propovcs2site.data import PlayerPage
+
+    page = PlayerPage(slug="x", name="Evil\nquit", team="", demand=0, crosshair_code="CS1\nquit",
+                      code_source=("demo", 0.0))
+    assert not any(line.strip() == "quit" for line in cfg_text(page, "https://s", "today").splitlines())
+
+
+def test_the_commands_box_is_closed_before_the_povs(tmp_path):
+    page = read(build(tmp_path), "players/donk/index.html")
+    box = page[page.index('<div class="cmds">'):page.index('class="povs"')]
+    assert box.count("<div") == box.count("</div>") and "</details>" not in box

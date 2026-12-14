@@ -95,6 +95,7 @@
     var grid = list.querySelector('.teams');
     var cards = Array.prototype.slice.call(list.querySelectorAll('.tcard'));
     var rows = Array.prototype.slice.call(list.querySelectorAll('.row'));
+    rows.forEach(function (row) { row._card = row.parentNode; });  // its team, to go back to
     var search = list.querySelector('[data-q]'), team = list.querySelector('[data-team-pick]');
     var country = list.querySelector('[data-country-pick]'), withPov = list.querySelector('[data-with-pov]');
     var count = list.querySelector('[data-count]');
@@ -116,10 +117,8 @@
       });
       if (sort === 'team') {
         grid.classList.remove('flat');
-        cards.forEach(function (card) {
-          card.hidden = !card.querySelector('.row:not([hidden])');
-          card.querySelectorAll('.row').forEach(function (row) { card.appendChild(row); });
-        });
+        rows.forEach(function (row) { row._card.appendChild(row); });
+        cards.forEach(function (card) { card.hidden = !card.querySelector('.row:not([hidden])'); });
       } else {
         grid.classList.add('flat');
         var key = {player: 'data-name', country: 'data-country', povs: 'data-povs', last: 'data-last'}[sort];

@@ -36,7 +36,8 @@
      "Mouse": "ZOWIE x donk",
      "Monitor": "ZOWIE XL2586X+"
     }
-   }
+   },
+   "hltv_team": "Spirit"
   },
   {
    "name": "m0NESY",
@@ -57,7 +58,8 @@
     },
     "cvars": {},
     "gear": {}
-   }
+   },
+   "hltv_team": "Falcons"
   }
  ],
  "teams": [
@@ -114,5 +116,9 @@
    "old": "400",
    "new": "800"
   }
+ ],
+ "ranking": [
+  "Falcons",
+  "Spirit"
  ]
 }
