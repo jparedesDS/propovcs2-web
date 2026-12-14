@@ -28,7 +28,9 @@ def _values(entry: dict, mine: dict) -> tuple[dict, dict, dict, str]:
         else laptop
     settings, cvars, gear = (dict(best.get(k) or {}) for k in ("settings", "cvars", "gear"))
     shoke = mine.get("cybershoke") or {}
-    if shoke and _date(shoke.get("updated", "")) >= float(best.get("checked_at") or 0):
+    read_day = _date(datetime.fromtimestamp(float(best.get("checked_at") or 0), UTC)
+                     .strftime("%Y-%m-%d"))
+    if shoke and _date(shoke.get("updated", "")) >= read_day:  # the same day or later
         cvars.update(shoke.get("cvars") or {})
     return settings, cvars, gear, shoke.get("code", "")
 

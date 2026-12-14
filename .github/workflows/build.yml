@@ -32,18 +32,23 @@ jobs:
           path: ~/.cache/ms-playwright
           key: playwright-${{ hashFiles('requirements.txt') }}
       - run: python -m playwright install --with-deps chromium
+        continue-on-error: true  # without Chrome the collector reads less; the site is still built
       - run: python -m pytest -q
       - name: Collect (prosettings.net, cybershoke.net, YouTube views)
         run: python -m propovcs2site collect --feed feed/feed.json --data data/collected.json
+        continue-on-error: true  # a failing source never stops the site
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
       - name: Keep the collected data
+        continue-on-error: true  # a push that loses a race is read again next run
         run: |
           git add data/collected.json
           if ! git diff --cached --quiet; then
             git -c user.name="Pro POV CS2" -c user.email=site@propovcs2.com commit -q -m "Collected data"
-            git pull -q --rebase origin main
-            git push -q origin HEAD:main
+            for try in 1 2 3; do
+              git pull -q --rebase origin main && git push -q origin HEAD:main && break
+              sleep 10
+            done
           fi
       - run: python -m propovcs2site build --feed feed/feed.json --data data/collected.json --out _site
       - uses: actions/upload-pages-artifact@v3
