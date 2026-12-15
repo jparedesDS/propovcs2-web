@@ -1,6 +1,34 @@
 {
  "changes": [
   {
+   "at": 1797351467.2138608,
+   "key": "Resolution",
+   "name": "FL1T",
+   "new": "1920x1080",
+   "old": "1280x960"
+  },
+  {
+   "at": 1797351467.2138608,
+   "key": "Aspect Ratio",
+   "name": "FL1T",
+   "new": "16:9",
+   "old": "4:3"
+  },
+  {
+   "at": 1797351467.2138608,
+   "key": "Scaling Mode",
+   "name": "FL1T",
+   "new": "Native",
+   "old": "Stretched"
+  },
+  {
+   "at": 1797351467.2138608,
+   "key": "Mouse",
+   "name": "FL1T",
+   "new": "Lamzu Maya X V2 Purple Shadow",
+   "old": "Lamzu Maya X Purple Shadow"
+  },
+  {
    "at": 1797339651.6375465,
    "key": "Sensitivity",
    "name": "npl",
@@ -10228,13 +10256,13 @@
   },
   {
    "country": "Russia",
-   "crosshair": "CSNwnFVVRJS6ELiuXro3UkaHapcCniCDV6sQJ72jcAh3Jc",
+   "crosshair": "CSDoHL8A3iPTm5U8X9qR5ACf8hf5mUeARbKBEBpmzpATzh",
    "demand": 3.2,
    "hltv_team": "PARIVISION",
    "name": "FL1T",
-   "playlist_id": "",
+   "playlist_id": "PLD917FFc_t24",
    "prosettings": {
-    "checked_at": 1795017273.3788397,
+    "checked_at": 1797351466.8789318,
     "cvars": {
      "cl_bob_lower_amt": "21",
      "cl_bobamt_lat": "0.33",
@@ -10246,15 +10274,15 @@
      "cl_crosshair_dynamic_splitalpha_outermod": "1",
      "cl_crosshair_dynamic_splitdist": "4",
      "cl_crosshair_dynamic_spread_limit": "255",
-     "cl_crosshair_gap": "1",
-     "cl_crosshair_length": "2",
+     "cl_crosshair_gap": "2",
+     "cl_crosshair_length": "4",
      "cl_crosshair_recoil": "0",
      "cl_crosshair_screen_height": "1080",
      "cl_crosshair_sniper_width": "0",
      "cl_crosshair_t": "0",
-     "cl_crosshair_thickness": "2",
+     "cl_crosshair_thickness": "1",
      "cl_crosshaircolor_a": "255",
-     "cl_crosshaircolor_b": "33",
+     "cl_crosshaircolor_b": "0",
      "cl_crosshaircolor_g": "255",
      "cl_crosshaircolor_r": "0",
      "cl_crosshairdot": "0",
@@ -10285,19 +10313,19 @@
      "viewmodel_offset_z": "-2"
     },
     "gear": {
-     "Earphones": "Shure SE215 Clear",
+     "Earphones": "WLMouse Huan IEM Black",
      "Headset": "HyperX Cloud II Gun Metal",
      "Keyboard": "Razer Huntsman V3 Pro TKL 8KHz Black",
      "Monitor": "ZOWIE XL2546K",
-     "Mouse": "Lamzu Maya X Purple Shadow",
+     "Mouse": "Lamzu Maya X V2 Purple Shadow",
      "Mousepad": "ZOWIE G-SR-SE Orange"
     },
     "settings": {
-     "Aspect Ratio": "4:3",
+     "Aspect Ratio": "16:9",
      "DPI": "800",
      "Hz": "8000",
-     "Resolution": "1280x960",
-     "Scaling Mode": "Stretched",
+     "Resolution": "1920x1080",
+     "Scaling Mode": "Native",
      "Sensitivity": "1.17",
      "Windows Sensitivity": "6",
      "Zoom Sensitivity": "1.00",
@@ -19426,6 +19454,17 @@
   }
  ],
  "povs": [
+  {
+   "crosshair_code": "CSDoHL8A3iPTm5U8X9qR5ACf8hf5mUeARbKBEBpmzpATzh",
+   "event": "",
+   "map": "de_inferno",
+   "published_at": 1797357824.038213,
+   "source": "inbox",
+   "steamid": "76561197995817501",
+   "title": "FL1T CS2 POV | Inferno (27-18, 1.53 Rating) | FACEIT",
+   "views": 0,
+   "youtube_id": "6_SgA4ISXwM"
+  },
   {
    "crosshair_code": "CSdqA3VLOatFbPzE8xz2tth6F2XhokA96FF4KLLFs2y62a",
    "event": "",
