@@ -6,7 +6,7 @@ on:
     paths: ["feed/**", "propovcs2site/**", "site.yaml", "tests/**", "requirements.txt",
             "branding/**", ".github/workflows/build.yml"]
   schedule:
-    - cron: "17 */3 * * *"
+    - cron: "41 */3 * * *"
   workflow_dispatch:
 
 permissions:
