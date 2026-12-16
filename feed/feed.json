@@ -1,6 +1,27 @@
 {
  "changes": [
   {
+   "at": 1797416175.7486866,
+   "key": "Scaling Mode",
+   "name": "SunPayus",
+   "new": "Stretched",
+   "old": "Black Bars"
+  },
+  {
+   "at": 1797416175.7486866,
+   "key": "Monitor",
+   "name": "SunPayus",
+   "new": "ASUS ROG Swift PG259QWS Ace",
+   "old": "ZOWIE XL2566K"
+  },
+  {
+   "at": 1797416175.7486866,
+   "key": "Mousepad",
+   "name": "SunPayus",
+   "new": "Zowie G-SR 4",
+   "old": "Zowie Mousepad (Unreleased)"
+  },
+  {
    "at": 1797404096.8735092,
    "key": "Keyboard",
    "name": "xertioN",
@@ -13977,13 +13998,13 @@
   },
   {
    "country": "Spain",
-   "crosshair": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF",
+   "crosshair": "CS2FiEE2R8adYwabVpOWsYLQUnGORd6o2A7PZbeiLZKGhF",
    "demand": 42.4,
    "hltv_team": "FUT",
    "name": "SunPayus",
    "playlist_id": "PLNe55Mdc-IDk",
    "prosettings": {
-    "checked_at": 1794998104.461689,
+    "checked_at": 1797416175.746065,
     "cvars": {
      "cl_bob_lower_amt": "5",
      "cl_bobamt_lat": "0.1",
@@ -14035,16 +14056,16 @@
      "Earphones": "Bose QuietComfort 20",
      "Headset": "Logitech G Pro X Headset",
      "Keyboard": "Logitech G Pro X2 RAPID White",
-     "Monitor": "ZOWIE XL2566K",
+     "Monitor": "ASUS ROG Swift PG259QWS Ace",
      "Mouse": "Logitech G Pro X Superlight 2 White",
-     "Mousepad": "Zowie Mousepad (Unreleased)"
+     "Mousepad": "Zowie G-SR 4"
     },
     "settings": {
      "Aspect Ratio": "4:3",
      "DPI": "400",
      "Hz": "2000",
      "Resolution": "1280x960",
-     "Scaling Mode": "Black Bars",
+     "Scaling Mode": "Stretched",
      "Sensitivity": "1.9",
      "Windows Sensitivity": "6",
      "Zoom Sensitivity": "1",
@@ -19461,6 +19482,17 @@
   }
  ],
  "povs": [
+  {
+   "crosshair_code": "CS2FiEE2R8adYwabVpOWsYLQUnGORd6o2A7PZbeiLZKGhF",
+   "event": "",
+   "map": "de_dust2",
+   "published_at": 1797419632.5371313,
+   "source": "faceit",
+   "steamid": "76561198309839541",
+   "title": "SunPayus 4K | CS2 POV (20-10, 1.59 Rating) Dust2 | FACEIT 3,666 ELO | 15 Dec. 2026",
+   "views": 0,
+   "youtube_id": "ZxY_gQMXUZU"
+  },
   {
    "crosshair_code": "CSYZ97k5Jqub8LZifa6NCGCMkfxJX47dDc3McN3Jodzbjb",
    "event": "",
