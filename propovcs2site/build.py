@@ -19,6 +19,7 @@ from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 from propovcs2site import i18n
 from propovcs2site.compat import SiteConfig
+from propovcs2site.check import problems
 from propovcs2site.crosshair import crosshair_style, crosshair_svg, decode
 from propovcs2site.data import PlayerPage, SiteData, console_line, preview_cvars, teams
 
@@ -502,7 +503,8 @@ def build(data: SiteData, cfg: SiteConfig, out: Path, fonts_dir: Path,
     # date it checks to warn when the website stops updating.
     site.write("players.json", json.dumps(
         {"generated_at": datetime.now(UTC).isoformat(timespec="seconds"),
-         "players": {p.name: f"/players/{p.slug}/" for p in players}},
+         "players": {p.name: f"/players/{p.slug}/" for p in players},
+         "problems": problems(data)},
         ensure_ascii=False, sort_keys=True))
     shutil.rmtree(out, ignore_errors=True)
     try:
