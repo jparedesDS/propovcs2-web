@@ -37,7 +37,7 @@
       {% for p in team.players %}
       <div class="row" data-name="{{ p.name | lower }}" data-team="{{ p.team }}" data-country="{{ country_iso(p.country) }}" data-country-name="{{ country_name(p.country, lang) | lower }}" data-povs="{{ p.pov_count }}" data-last="{{ p.last_pov | int }}">
         <a href="{{ prefix }}/players/{{ p.slug }}/" aria-label="{{ p.name }}">{{ mm.tile(p.crosshair_view, 's') }}</a>
-        <div class="who"><a href="{{ prefix }}/players/{{ p.slug }}/"><b>{{ p.name }} {{ mm.flag(p.country) }}</b></a><small>{% if p.last_pov %}POV · {{ p.last_pov | human(lang) }}{% else %}{{ t('no_pov_yet') }}{% endif %}</small></div>
+        <div class="who"><a href="{{ prefix }}/players/{{ p.slug }}/"><b>{{ p.name }} {{ mm.flag(p.country) }}{{ mm.bench(p) }}</b></a><small>{% if p.last_pov %}POV · {{ p.last_pov | human(lang) }}{% else %}{{ t('no_pov_yet') }}{% endif %}</small></div>
         <span class="ctry">{{ mm.flag(p.country) }}{{ country_name(p.country, lang) }}</span>
         {% if p.pov_count %}{{ mm.pov_button(p) }}{% else %}<span></span>{% endif %}
         {% if p.crosshair_code %}{{ mm.copy_button(p.crosshair_code, t('copy')) }}{% else %}<span></span>{% endif %}

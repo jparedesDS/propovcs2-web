@@ -49,6 +49,21 @@ def test_home_players_without_a_team_close_the_list_in_two_columns(tmp_path):
     assert 'data-name="loner"' in cards[-1]
 
 
+def test_benched_players_close_their_team_with_a_label(tmp_path):
+    feed = json.loads(FIXTURE.read_text(encoding="utf-8"))
+    donk = feed["players"][0]
+    feed["players"].append({**donk, "name": "sub", "steamid": "1", "steamids": ["1"],
+                            "hltv_team": "", "benched": True, "demand": 1e9})
+    out = build(tmp_path, feed)
+    for rel, label in (("index.html", "Benched"), ("es/index.html", "Suplente")):
+        page = read(out, rel)
+        assert page.index('data-name="donk"') < page.index('data-name="sub"')  # though searched more
+        assert page.count(f'<span class="bench">{label}</span>') == 1
+    assert '<span class="bench">Benched</span>' in read(out, "players/sub/index.html")
+    head = read(out, "players/donk/index.html").split('class="phead"')[1].split("</section>")[0]
+    assert 'class="bench"' not in head
+
+
 def test_home_daily_crosshair(tmp_path):
     page = read(build(tmp_path), "index.html")
     daily = page[page.index('class="daily"'):page.index('data-players')]

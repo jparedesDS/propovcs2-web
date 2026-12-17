@@ -99,6 +99,7 @@ def load(feed: dict, collected: dict | None = None) -> SiteData:
                 seen.add(pov.crosshair_code)
                 page.previous_crosshairs.append((pov.crosshair_code, pov))
         page.country = entry.get("country", "")
+        page.benched = bool(entry.get("benched"))
         page.team_logo = logos.get(entry.get("team", ""), "")
         playlist = entry.get("playlist_id", "")
         page.playlist = f"https://www.youtube.com/playlist?list={playlist}" if playlist else ""
@@ -138,7 +139,8 @@ def load(feed: dict, collected: dict | None = None) -> SiteData:
         name = max(names, key=lambda n: (names[n], n == n.lower())) if key else ""
         logo = Counter(m.team_logo for m in members if m.team_logo).most_common(1)
         teams.append(TeamGroup(name, slug(name) if name else "", logo[0][0] if logo else "",
-                               members, sum(m.pov_count for m in members)))
+                               sorted(members, key=lambda m: m.benched),  # the bench, last
+                               sum(m.pov_count for m in members)))
     teams.sort(key=lambda t: (t.name == "", rank.get(norm(t.name), len(rank)),
                               -max(m.demand for m in t.players)))
     daily_slug = shown.slug if shown and (shown.crosshair_code or shown.crosshair) else ""

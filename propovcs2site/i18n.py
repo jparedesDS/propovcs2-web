@@ -29,6 +29,7 @@ TEXTS: dict[str, tuple[str, str, str, str, str, str]] = {
     "most_povs": ("Most POVs", "Больше POV", "Mais POVs", "Más POV", "POV 最多", "POV 最多"),
     "last_pov": ("Latest POV", "Последний POV", "Último POV", "Último POV", "最新 POV", "最新 POV"),
     "no_pov_yet": ("no POV yet", "пока без POV", "sem POV ainda", "sin POV todavía", "暂无 POV", "暫無 POV"),
+    "benched": ("Benched", "В запасе", "Reserva", "Suplente", "替补", "替補"),
     "no_team": ("No team", "Без команды", "Sem time", "Sin equipo", "无战队", "無戰隊"),
     "search": ("Search", "Поиск", "Buscar", "Buscar", "搜索", "搜尋"),
     "subscribe_title": ("Watch them through their eyes", "Смотри их глазами", "Veja pelos olhos deles", "Míralos desde sus ojos", "以他们的视角观看", "以他們的視角觀看"),
