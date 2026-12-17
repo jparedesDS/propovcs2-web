@@ -1,15 +1,58 @@
-"""A picture of a player's crosshair drawn from their cvars (an inline SVG),
-and its style for the crosshairs page's filter."""
+"""A player's crosshair: its share code read into CS2's commands, its picture
+(an inline SVG) and its style for the crosshairs page's filter."""
 
 from __future__ import annotations
 
 import math
+import re
 
 # cl_crosshaircolor 0-4: CS2's presets; 5: cl_crosshaircolor_r/g/b.
 PRESETS = {0: (255, 0, 0), 1: (0, 255, 0), 2: (255, 255, 0), 3: (0, 0, 255), 4: (0, 255, 255)}
 DEFAULTS = {"cl_crosshairsize": 5.0, "cl_crosshairthickness": 0.5, "cl_crosshairgap": 1.0,
             "cl_crosshaircolor": 1.0, "cl_crosshairdot": 0.0, "cl_crosshair_t": 0.0,
             "cl_crosshair_drawoutline": 0.0, "cl_crosshair_outlinethickness": 1.0}
+
+
+# A share code of CS2's 2026 crosshairs: "CS" and 44 characters, 32 bytes in base 57
+# (the last character counts most). Worked out on 17/12/2026 from the codes that
+# cybershoke.net shows next to their commands (58 of 58 alike):
+#  0 sum of the rest   2-3 screen height   4 style (low 4 bits), 0x40 dot
+#  5-8 colour RGBA   9-12 outline RGBA   13 thickness (low 6 bits), outline (high 2)
+#  14-15 gap   16 length   17 spread limit   18-21 (from the lowest bit, 7 bits each)
+#  split distance, inner split alpha (%), outer (% from 30), ratio (%)
+CODE = re.compile(r"CS[A-HJ-Za-fhijkm-z2-9]{44}")
+LETTERS = "ABCDEFGHJKLMNOPQRSTUVWXYZabcdefhijkmnopqrstuvwxyz23456789"
+UNKNOWN = 0xB0  # bits of byte 4 never seen set (the T style must be one of them)
+
+
+def decode(code: str) -> dict[str, str]:
+    """The code's commands; {} for an old or broken code, or one with something
+    not known here: never a guess."""
+    if not CODE.fullmatch(code or ""):
+        return {}
+    number = 0
+    for letter in reversed(code[2:]):
+        number = number * 57 + LETTERS.index(letter)
+    if number.bit_length() > 256:
+        return {}
+    raw = number.to_bytes(32, "big")
+    if sum(raw[1:]) & 0xFF != raw[0] or raw[1] != 1 or raw[4] & UNKNOWN:
+        return {}
+    split = int.from_bytes(raw[18:22], "little")
+    values = {"cl_crosshairstyle": raw[4] & 0x0F, "cl_crosshairdot": raw[4] >> 6 & 1,
+              "cl_crosshair_drawoutline": raw[13] >> 6, "cl_crosshair_length": raw[16],
+              "cl_crosshair_thickness": raw[13] & 0x3F,
+              "cl_crosshair_gap": int.from_bytes(raw[14:16], "little", signed=True),
+              "cl_crosshaircolor": 5,
+              **{f"cl_crosshaircolor_{c}": raw[5 + i] for i, c in enumerate("rgba")},
+              **{f"cl_crosshairoutline_{c}": raw[9 + i] for i, c in enumerate("rgba")},
+              "cl_crosshair_dynamic_spread_limit": raw[17],
+              "cl_crosshair_dynamic_splitdist": split & 0x7F,
+              "cl_crosshair_dynamic_splitalpha_innermod": (split >> 7 & 0x7F) / 100,
+              "cl_crosshair_dynamic_splitalpha_outermod": (30 + (split >> 14 & 0x7F)) / 100,
+              "cl_crosshair_dynamic_maxdist_splitratio": (split >> 21 & 0x7F) / 100,
+              "cl_crosshair_screen_height": int.from_bytes(raw[2:4], "little")}
+    return {key: f"{value:g}" for key, value in values.items()}
 
 
 def _num(cvars: dict[str, str], key: str) -> float:
@@ -29,6 +72,15 @@ def _colour(cvars: dict[str, str]) -> str:
     return "#{:02x}{:02x}{:02x}".format(*rgb)
 
 
+def _paint(colour: str, alpha: str | None) -> str:
+    """A shape's fill; see-through like the player's (0-255), when it is."""
+    try:
+        part = max(0.0, min(1.0, float(alpha) / 255))
+    except (TypeError, ValueError):
+        part = 1.0
+    return f' fill="{colour}"' + (f' fill-opacity="{part:.2f}"' if part < 0.995 else "")
+
+
 def crosshair_svg(cvars: dict[str, str], size: int = 64, zoom: float = 48) -> str:
     """The crosshair centred in a `size` x `size` box; CS2's defaults for what
     is missing, everything kept inside the box. `zoom`: the box is that many
@@ -38,11 +90,7 @@ def crosshair_svg(cvars: dict[str, str], size: int = 64, zoom: float = 48) -> st
     thick = max(1.0, _num(cvars, "cl_crosshairthickness") * unit * 2)
     length = max(0.0, min(_num(cvars, "cl_crosshairsize") * unit * 2, c - 1))
     gap = max(0.0, min((_num(cvars, "cl_crosshairgap") + 4) * unit / 2, c - length - 1))
-    colour = _colour(cvars)
-    outline = ""
-    if _num(cvars, "cl_crosshair_drawoutline") >= 1:
-        width = max(0.5, _num(cvars, "cl_crosshair_outlinethickness") * unit)
-        outline = f' stroke="#000" stroke-width="{width:.2f}"'
+    paint = _paint(_colour(cvars), cvars.get("cl_crosshaircolor_a"))
     arms = []
     if length > 0:
         half = thick / 2
@@ -50,11 +98,18 @@ def crosshair_svg(cvars: dict[str, str], size: int = 64, zoom: float = 48) -> st
                 (c - half, c + gap, thick, length)]
         if _num(cvars, "cl_crosshair_t") < 1:
             arms.append((c - half, c - gap - length, thick, length))
-    shapes = [f'<rect x="{x:.2f}" y="{y:.2f}" width="{w:.2f}" height="{h:.2f}" fill="{colour}"'
-              f'{outline}/>' for x, y, w, h in arms]
     if _num(cvars, "cl_crosshairdot") >= 1:
-        shapes.append(f'<circle cx="{c:.2f}" cy="{c:.2f}" r="{thick / 2:.2f}" fill="{colour}"'
-                      f'{outline}/>')
+        arms.append((c - thick / 2, c - thick / 2, thick, thick))  # square in the game too
+    edges, outline = [], _num(cvars, "cl_crosshair_drawoutline")
+    if outline >= 1:  # under the arms: 1 all around them, 2 only above and on the left
+        edge = max(0.5, _num(cvars, "cl_crosshair_outlinethickness") * unit)
+        far = edge if outline < 2 else 0.0
+        edges = [(x - edge, y - edge, w + edge + far, h + edge + far) for x, y, w, h in arms]
+    dark = _paint("#{:02x}{:02x}{:02x}".format(*(
+        max(0, min(255, int(_num(cvars, f"cl_crosshairoutline_{k}")))) for k in "rgb")),
+        cvars.get("cl_crosshairoutline_a"))
+    shapes = [f'<rect x="{x:.2f}" y="{y:.2f}" width="{w:.2f}" height="{h:.2f}"{fill}/>'
+              for rects, fill in ((edges, dark), (arms, paint)) for x, y, w, h in rects]
     return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{size}" height="{size}" '
             f'viewBox="0 0 {size} {size}" role="img">{"".join(shapes)}</svg>')
 

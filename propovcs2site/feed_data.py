@@ -8,6 +8,7 @@ from collections import Counter
 from datetime import UTC, datetime
 
 from propovcs2site.compat import Player, norm
+from propovcs2site.crosshair import decode
 from propovcs2site.data import (Change, SiteData, TeamGroup, Video, _page, safe_socials, slug,
                                 slug_list)
 
@@ -40,6 +41,9 @@ def _values(entry: dict, mine: dict) -> tuple[dict, dict, dict, str, tuple[str, 
     return settings, cvars, gear, shoke.get("code", ""), source
 
 
+NOT_IN_CODE = ("cl_crosshair_recoil", "cl_crosshair_sniper_width")
+
+
 def load(feed: dict, collected: dict | None = None) -> SiteData:
     """Everything the site shows, from the feed and what the collector read."""
     collected = collected or {}
@@ -63,15 +67,24 @@ def load(feed: dict, collected: dict | None = None) -> SiteData:
         ids = entry.get("steamids") or [entry.get("steamid", "")]
         povs = newest([v for sid in ids if sid for v in by_steamid.get(sid, [])])
         coded = next((v for v in povs if v.crosshair_code), None)
-        if coded is not None:
+        if entry.get("crosshair"):  # the last demo's, their POV or not
+            code = entry["crosshair"]
+            code_source = ("demo", max(float(entry.get("crosshair_at") or 0), coded.published
+                                       if coded and coded.crosshair_code == code else 0.0))
+        elif coded is not None:
             code, code_source = coded.crosshair_code, ("demo", coded.published)
-        elif entry.get("crosshair"):
-            code, code_source = entry["crosshair"], ("demo", 0.0)
         elif shoke_code:
             code = shoke_code
             code_source = ("cybershoke", _date((mine.get("cybershoke") or {}).get("updated", "")))
         else:
             code, code_source = "", ("", 0.0)
+        # The crosshair shown and drawn is the code's; the commands read elsewhere
+        # may be of another day (17/12/2026: 72 drawings were not their code's).
+        read = decode(code)
+        if read:
+            cvars = {**{k: v for k, v in cvars.items()
+                        if not k.startswith(("cl_crosshair", "cl_fixedcrosshair"))
+                        or k in NOT_IN_CODE}, **read}
         player = Player(name=entry["name"], team=entry.get("team", ""),
                         demand=float(entry.get("demand") or 0), crosshair=code,
                         settings=settings, cvars=cvars, gear=gear)
@@ -79,12 +92,14 @@ def load(feed: dict, collected: dict | None = None) -> SiteData:
         page.povs, page.pov_count = povs, len(povs)
         page.last_pov = povs[0].published if povs else 0.0
         page.code_source, page.commands_source = code_source, commands_source
+        page.crosshair_from_code = bool(read)
         seen = {code}
         for pov in povs:
             if pov.crosshair_code and pov.crosshair_code not in seen:
                 seen.add(pov.crosshair_code)
                 page.previous_crosshairs.append((pov.crosshair_code, pov))
         page.country = entry.get("country", "")
+        page.benched = bool(entry.get("benched"))
         page.team_logo = logos.get(entry.get("team", ""), "")
         playlist = entry.get("playlist_id", "")
         page.playlist = f"https://www.youtube.com/playlist?list={playlist}" if playlist else ""
@@ -124,7 +139,8 @@ def load(feed: dict, collected: dict | None = None) -> SiteData:
         name = max(names, key=lambda n: (names[n], n == n.lower())) if key else ""
         logo = Counter(m.team_logo for m in members if m.team_logo).most_common(1)
         teams.append(TeamGroup(name, slug(name) if name else "", logo[0][0] if logo else "",
-                               members, sum(m.pov_count for m in members)))
+                               sorted(members, key=lambda m: m.benched),  # the bench, last
+                               sum(m.pov_count for m in members)))
     teams.sort(key=lambda t: (t.name == "", rank.get(norm(t.name), len(rank)),
                               -max(m.demand for m in t.players)))
     daily_slug = shown.slug if shown and (shown.crosshair_code or shown.crosshair) else ""

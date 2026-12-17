@@ -9,10 +9,10 @@
   {{ mm.tile(p.crosshair_view, 'l') }}
   <div>
     <h1>{{ p.name }}</h1>
-    <div class="ids">{% if p.country %}<span>{{ mm.flag(p.country) }} {{ country_name(p.country, lang) }}</span>{% endif %}{% if p.team %}<span>{{ mm.team_logo(p.team_logo, p.team) }} {{ mm.team_band(p.team) }}</span>{% endif %}</div>
+    <div class="ids">{% if p.country %}<span>{{ mm.flag(p.country) }} {{ country_name(p.country, lang) }}</span>{% endif %}{% if p.team %}<span>{{ mm.team_logo(p.team_logo, p.team) }} {{ mm.team_band(p.team) }}{{ mm.bench(p) }}</span>{% endif %}</div>
     <p class="lead">{{ t('player_lead', name=p.name) }}</p>
     <div class="btns">{{ mm.pov_button(p, True) }}{{ mm.copy_button(p.crosshair_code, t('copy_code'), True) }}{% if p.crosshair or p.crosshair_code or p.viewmodel %}<a class="cp big" href="/players/{{ p.slug }}/{{ p.slug }}.cfg" download>⬇ {{ t('download_cfg') }}</a>{% endif %}</div>
-    {% set bits = [] %}{% if p.crosshair_code %}{% set _ = bits.append(t('code_label') ~ ': ' ~ mm.source(*p.code_source)) %}{% endif %}{% if p.crosshair %}{% set _ = bits.append(t('commands_label') ~ ': ' ~ mm.source(*p.commands_source)) %}{% endif %}{% if updated %}{% set _ = bits.append(t('updated', date=updated | human(lang))) %}{% endif %}{% if bits %}<p class="src">{{ bits | join(' · ') }}</p>{% endif %}
+    {% set bits = [] %}{% if p.crosshair_code %}{% set _ = bits.append(t('code_label') ~ ': ' ~ mm.source(*p.code_source)) %}{% endif %}{% if p.viewmodel or p.crosshair and not p.crosshair_from_code %}{% set _ = bits.append(t('commands_label') ~ ': ' ~ mm.source(*p.commands_source)) %}{% endif %}{% if updated %}{% set _ = bits.append(t('updated', date=updated | human(lang))) %}{% endif %}{% if bits %}<p class="src">{{ bits | join(' · ') }}</p>{% endif %}
   </div>
   <div class="info">
     {% if p.team %}<div><span>{{ t('team') }}</span><b>{{ p.team }}</b></div>{% endif %}
@@ -58,7 +58,7 @@
   {% if p.crosshair %}<div class="cmd"><b>{{ t('crosshair') }}</b><code>{{ console_line(p.crosshair) }}</code>{{ mm.copy_button(console_line(p.crosshair), t('copy')) }}</div>{% endif %}
   {% if p.viewmodel %}<div class="cmd"><b>Viewmodel</b><code>{{ console_line(p.viewmodel) }}</code>{{ mm.copy_button(console_line(p.viewmodel), t('copy')) }}</div>{% endif %}
   {% if p.mouse.get('Sensitivity') %}{% set sens = 'sensitivity ' ~ p.mouse['Sensitivity'] ~ ('; zoom_sensitivity_ratio ' ~ p.mouse['Zoom Sensitivity'] if p.mouse.get('Zoom Sensitivity') else '') %}<div class="cmd"><b>{{ t('sensitivity') }}</b><code>{{ sens }}</code>{{ mm.copy_button(sens, t('copy')) }}</div>{% endif %}
-  <p class="from">{% if p.crosshair_code %}{{ t('code_label') }}: {{ mm.source(*p.code_source) }}. {% endif %}{% if p.crosshair %}{{ t('commands_label') }}: {{ mm.source(*p.commands_source) }}. {% endif %}</p>
+  <p class="from">{% if p.crosshair_code %}{{ t('code_label') }}: {{ mm.source(*p.code_source) }}. {% endif %}{% if p.viewmodel or p.crosshair and not p.crosshair_from_code %}{{ t('commands_label') }}: {{ mm.source(*p.commands_source) }}. {% endif %}</p>
 </div>
 {% endif %}
 
@@ -72,7 +72,7 @@
 
 {% if p.previous_crosshairs %}
 <details class="fold"><summary>{{ t('previous_crosshairs') }}</summary>
-  {% for code, v in p.previous_crosshairs %}<div class="prev"><span class="tile s">⌖</span><div style="min-width:0"><a href="https://www.youtube.com/watch?v={{ v.youtube_id }}" rel="noopener">{{ v.title }}</a><code>{{ code }}</code></div>{{ mm.copy_button(code, t('copy')) }}</div>{% endfor %}
+  {% for code, v in p.previous_crosshairs %}<div class="prev">{{ mm.tile(code_view(code), 's') }}<div style="min-width:0"><a href="https://www.youtube.com/watch?v={{ v.youtube_id }}" rel="noopener">{{ v.title }}</a><code>{{ code }}</code></div>{{ mm.copy_button(code, t('copy')) }}</div>{% endfor %}
 </details>
 {% endif %}
 
@@ -83,7 +83,7 @@
 
 <div class="two">
   {% if p.team %}<div><h2 id="mates">{{ t('teammates') }}{% if p.team %} <small>{{ p.team }}</small>{% endif %}</h2>
-    <div class="list">{% for m in players if m.team and m.team == p.team and m.slug != p.slug %}<div class="mate"><a href="{{ prefix }}/players/{{ m.slug }}/" aria-label="{{ m.name }}">{{ mm.tile(m.crosshair_view, 's') }}</a><a href="{{ prefix }}/players/{{ m.slug }}/">{{ m.name }}</a>{% if m.pov_count %}{{ mm.pov_button(m) }}{% else %}<span class="nopov">{{ t('no_pov_yet') }}</span>{% endif %}</div>{% else %}<p class="dim">–</p>{% endfor %}</div></div>{% endif %}
+    <div class="list">{% for m in players if m.team and m.team == p.team and m.slug != p.slug %}<div class="mate"><a href="{{ prefix }}/players/{{ m.slug }}/" aria-label="{{ m.name }}">{{ mm.tile(m.crosshair_view, 's') }}</a><a href="{{ prefix }}/players/{{ m.slug }}/">{{ m.name }}{{ mm.bench(m) }}</a>{% if m.pov_count %}{{ mm.pov_button(m) }}{% else %}<span class="nopov">{{ t('no_pov_yet') }}</span>{% endif %}</div>{% else %}<p class="dim">–</p>{% endfor %}</div></div>{% endif %}
   <div><h2>{{ t('recent_changes') }}</h2>
     <div class="list"><ul class="changes">{% for c in p.changes[:6] %}<li><span class="d">{{ c.at | human(lang) }}</span><b>{{ t(change_labels.get(c.key, c.key)) }}</b> <s>{{ c.old }}</s> → {{ c.new }}</li>{% else %}<li class="dim">{{ t('no_changes') }}</li>{% endfor %}</ul></div></div>
 </div>
