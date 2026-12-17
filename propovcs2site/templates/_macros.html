@@ -1,5 +1,7 @@
 {% macro tile(view, cls='s') %}<span class="tile {{ cls }}{{ ' none' if not view }}" aria-hidden="true">{% if view %}{{ crosshair_svg(view, {'s': 30, 'm': 56, 'l': 120}[cls], {'s': 12, 'm': 16, 'l': 22}[cls]) | safe }}{% else %}⌖{% endif %}</span>{% endmacro %}
 
+{% macro bench(p) %}{% if p.benched %} <span class="bench">{{ t('benched') }}</span>{% endif %}{% endmacro %}
+
 {% macro pov_url(p) %}{{ p.playlist or (channel ~ '/search?query=' ~ (p.name | urlencode)) }}{% endmacro %}
 
 {% macro pov_button(p, big=False) %}{% if p.pov_count %}<a class="pv{{ ' big' if big }}" href="{{ pov_url(p) }}" rel="noopener"><span class="tri"></span>{{ p.pov_count }} POV</a>{% endif %}{% endmacro %}

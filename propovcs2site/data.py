@@ -115,6 +115,7 @@ class PlayerPage:
     changes: list[Change] = field(default_factory=list)
     socials: dict[str, str] = field(default_factory=dict)  # network -> their profile (prosettings.net)
     steam: str = ""  # their Steam profile, from their SteamID
+    benched: bool = False  # on HLTV's bench of their team
     crosshair_from_code: bool = False  # the crosshair's commands were read from its code
     country: str = ""  # in English, as the feed gives it
     team_logo: str = ""  # the feed's logo file name
