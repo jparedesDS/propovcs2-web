@@ -33,7 +33,7 @@ def test_crosshair_svg_draws_arms_dot_and_colour():
     svg = crosshair_svg(base)
     assert svg.startswith("<svg") and svg.count("<rect") == 4
     assert "#00ff00" in svg.lower() and "<circle" not in svg
-    assert "<circle" in crosshair_svg({**base, "cl_crosshairdot": "1"})
+    assert crosshair_svg({**base, "cl_crosshairdot": "1"}).count("<rect") == 5  # square, as in CS2
     assert crosshair_svg({**base, "cl_crosshair_t": "1"}).count("<rect") == 3
     custom = crosshair_svg({**base, "cl_crosshaircolor": "5", "cl_crosshaircolor_r": "255",
                             "cl_crosshaircolor_g": "0", "cl_crosshaircolor_b": "255"})

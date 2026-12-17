@@ -19,8 +19,8 @@ from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 from propovcs2site import i18n
 from propovcs2site.compat import SiteConfig
-from propovcs2site.crosshair import crosshair_style, crosshair_svg
-from propovcs2site.data import PlayerPage, SiteData, console_line, teams
+from propovcs2site.crosshair import crosshair_style, crosshair_svg, decode
+from propovcs2site.data import PlayerPage, SiteData, console_line, preview_cvars, teams
 
 HERE = Path(__file__).resolve().parent
 GEAR_ICONS = {"Mouse": "🖱️", "Keyboard": "⌨️", "Monitor": "🖥️", "Headset": "🎧",
@@ -246,6 +246,7 @@ class _Site:
         self.env.globals.update(
             amazon_link=lambda product: amazon_link(product, cfg.amazon_tag),
             console_line=console_line, crosshair_svg=crosshair_svg,
+            code_view=lambda code: preview_cvars(decode(code)),
             crosshair_style=crosshair_style, gear_icons=GEAR_ICONS,
             trophy_icons=TROPHY_ICONS, json_ld=_json_ld, lang_names=i18n.LANG_NAMES,
             html_lang=i18n.HTML_LANG, comments_url=(cfg.comments_url.rstrip("/") + "/") if cfg.comments_url else "",
