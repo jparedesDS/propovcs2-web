@@ -5994,7 +5994,7 @@
    "team": "HOTU"
   },
   {
-   "benched": false,
+   "benched": true,
    "country": "Kazakhstan",
    "crosshair": "",
    "crosshair_at": 0.0,
@@ -6071,7 +6071,7 @@
    "steamids": [
     "76561198243227934"
    ],
-   "team": ""
+   "team": "magic"
   },
   {
    "benched": false,
@@ -15948,7 +15948,7 @@
    "team": "Liquid"
   },
   {
-   "benched": false,
+   "benched": true,
    "country": "Sweden",
    "crosshair": "CSGot6S9PMizPbafdzruAwJjYDzXTWCjfY4JJTjH6qv8FJ",
    "crosshair_at": 1793189730.4134545,
@@ -16025,7 +16025,7 @@
    "team": "Alliance"
   },
   {
-   "benched": false,
+   "benched": true,
    "country": "Sweden",
    "crosshair": "CSMWVe7WyWtGUe4Xoep8ppvvXANPjkEQS4u4LfWeNuBEPJ",
    "crosshair_at": 1793189730.4134545,
@@ -16102,7 +16102,7 @@
    "team": "Alliance"
   },
   {
-   "benched": false,
+   "benched": true,
    "country": "Sweden",
    "crosshair": "CSnAObQEBhsLwhF7GaRvMxMQH54PbTMPNdYiNb43G9YSkY",
    "crosshair_at": 1793189730.4134545,
@@ -16175,7 +16175,7 @@
    "team": "Alliance"
   },
   {
-   "benched": false,
+   "benched": true,
    "country": "Sweden",
    "crosshair": "CSO776TttXVd3bpjvjX5B3ifYyVLuV8TOLJSnXarawRcnQ",
    "crosshair_at": 1793189730.4134545,
@@ -16248,7 +16248,7 @@
    "team": "Alliance"
   },
   {
-   "benched": false,
+   "benched": true,
    "country": "Sweden",
    "crosshair": "CSv9jYU8LqPqznpRzJofhyDonnwxS6AEp7ruRsnRfj5otX",
    "crosshair_at": 1793189730.4134545,
@@ -16389,7 +16389,7 @@
    "team": "Inner Circle"
   },
   {
-   "benched": false,
+   "benched": true,
    "country": "Ukraine",
    "crosshair": "CSAEKdatyxyWi78fN5TjTKEMyJ3P59VHNqrVAW7yuKT4PF",
    "crosshair_at": 1793293028.7453425,
@@ -16504,7 +16504,7 @@
    "steamids": [
     "76561198138034396"
    ],
-   "team": "Wildcard"
+   "team": ""
   },
   {
    "benched": false,
@@ -17085,8 +17085,8 @@
    "team": "FUT"
   },
   {
-   "benched": false,
-   "country": "",
+   "benched": true,
+   "country": "Lithuania",
    "crosshair": "CScTaqda78ZAd3wDxa9dRuvZHVJNffhanJBUMJUjYiKbXH",
    "crosshair_at": 1792509354.034406,
    "demand": 0.0,
@@ -17107,8 +17107,8 @@
    "team": "ASTRAL"
   },
   {
-   "benched": false,
-   "country": "",
+   "benched": true,
+   "country": "Latvia",
    "crosshair": "CSXD5JRTdz7zvden7B4icXMvuGCs34HzP4q7nkaAaJhO9C",
    "crosshair_at": 1792509354.034406,
    "demand": 0.0,
@@ -17129,8 +17129,8 @@
    "team": "ASTRAL"
   },
   {
-   "benched": false,
-   "country": "",
+   "benched": true,
+   "country": "Estonia",
    "crosshair": "CSO4idwVuLht4wptpcxGDqSNrHwOynmcvwpGK5sMcwOAYF",
    "crosshair_at": 1792509354.034406,
    "demand": 0.0,
@@ -17152,7 +17152,7 @@
   },
   {
    "benched": false,
-   "country": "",
+   "country": "Poland",
    "crosshair": "CSXKhVWtBZUQ3pMsFhVDFyjRGf2kaaUttdDnFQNRUHDfVP",
    "crosshair_at": 1796651633.7330093,
    "demand": 0.0,
@@ -17174,7 +17174,7 @@
   },
   {
    "benched": false,
-   "country": "",
+   "country": "Kosovo",
    "crosshair": "CSH78ne8KSVZhdDAbQ487yA9oRvYB5AD49QpXA2Evk8QoN",
    "crosshair_at": 1792509354.034406,
    "demand": 0.0,
@@ -17489,7 +17489,7 @@
   },
   {
    "benched": false,
-   "country": "",
+   "country": "Kosovo",
    "crosshair": "CS9C4GLzV3RUqyw8De4n5dh9vGzkteBsJM9esDXNO8oFQk",
    "crosshair_at": 1792601251.1067483,
    "demand": 0.0,
@@ -17511,7 +17511,7 @@
   },
   {
    "benched": false,
-   "country": "",
+   "country": "Belarus",
    "crosshair": "CStLmGWwjzBrK84RGQeTkArGmNrWYe2cO7tBmvFAnXBEEQ",
    "crosshair_at": 1792618630.2157283,
    "demand": 0.0,
@@ -17533,7 +17533,7 @@
   },
   {
    "benched": false,
-   "country": "",
+   "country": "Russia",
    "crosshair": "CSEdromTGM7ij4BWeDiWRhvP5pGSYTZoO3TFLyE2uKT4PF",
    "crosshair_at": 1796651633.7330093,
    "demand": 0.0,
@@ -17555,7 +17555,7 @@
   },
   {
    "benched": false,
-   "country": "",
+   "country": "Russia",
    "crosshair": "CStFO3mPvidjzeSbYQXXXtFv8Shx6pd4Oi6saXsfxtqpzA",
    "crosshair_at": 1792618630.2157283,
    "demand": 0.0,
@@ -17577,7 +17577,7 @@
   },
   {
    "benched": false,
-   "country": "",
+   "country": "Russia",
    "crosshair": "CSjRLJKOFkeGOexiebtUNkuJzDCV5Lop7nj4yGRzEYpX5R",
    "crosshair_at": 1792618630.2157283,
    "demand": 0.0,
@@ -17621,7 +17621,7 @@
   },
   {
    "benched": false,
-   "country": "",
+   "country": "Brazil",
    "crosshair": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF",
    "crosshair_at": 1795610174.9763656,
    "demand": 0.0,
@@ -17643,7 +17643,7 @@
   },
   {
    "benched": false,
-   "country": "",
+   "country": "Argentina",
    "crosshair": "CSA3ScCiu8mZvxefeGXq6RxyKpSrbtN6qpDNnAS63CFNqF",
    "crosshair_at": 1795610174.9763656,
    "demand": 0.0,
@@ -17665,7 +17665,7 @@
   },
   {
    "benched": false,
-   "country": "",
+   "country": "Brazil",
    "crosshair": "CSUxjvBKxbaTKG5sfdufqzDvzeAiaTuveQmT6XFOvWmvAc",
    "crosshair_at": 1795610174.9763656,
    "demand": 0.0,
@@ -17942,7 +17942,7 @@
   },
   {
    "benched": false,
-   "country": "",
+   "country": "Russia",
    "crosshair": "CST3s8Q9BxyAvXq5h7pApE6xXkCuRr6EuWkA7s48Cmrv6M",
    "crosshair_at": 1795358073.986537,
    "demand": 0.0,
@@ -17986,7 +17986,7 @@
   },
   {
    "benched": false,
-   "country": "",
+   "country": "Poland",
    "crosshair": "CSWksrMnAwVXkj3Qj9cHCHoEheTBr7Qzt8R22hs3EwzKRf",
    "crosshair_at": 1793362508.3098803,
    "demand": 0.0,
@@ -18008,7 +18008,7 @@
   },
   {
    "benched": false,
-   "country": "",
+   "country": "Poland",
    "crosshair": "CSSyv4SAAC5FbQf3xwddVV96HOPvxrrjvuqrruRkr8tu6M",
    "crosshair_at": 1793362508.3098803,
    "demand": 0.0,
@@ -18030,7 +18030,7 @@
   },
   {
    "benched": false,
-   "country": "",
+   "country": "Poland",
    "crosshair": "CScT6fPDUhLvuaVPzNKjp3DKymELDsC42ZiOnRR2EmDrNO",
    "crosshair_at": 1793362508.3098803,
    "demand": 0.0,
@@ -18052,7 +18052,7 @@
   },
   {
    "benched": false,
-   "country": "",
+   "country": "Poland",
    "crosshair": "CScT6fPDUhLvuaVPzNKjp3DKymELDsC42ZiOnRR2EmDrNO",
    "crosshair_at": 1793362508.3098803,
    "demand": 0.0,
@@ -18074,7 +18074,7 @@
   },
   {
    "benched": false,
-   "country": "",
+   "country": "Poland",
    "crosshair": "CSKXEFD8idTiHOOSmx7jCjjXK9PFFoCCPO575YOm4htnaa",
    "crosshair_at": 1793362508.3098803,
    "demand": 0.0,
@@ -18096,7 +18096,7 @@
   },
   {
    "benched": false,
-   "country": "",
+   "country": "Mongolia",
    "crosshair": "CSnEu8HzfO64rEAiExsHJXLTsWrQuo8ty3V6Yxx9Cmrv6M",
    "crosshair_at": 1793460927.0879078,
    "demand": 0.0,
@@ -18118,7 +18118,7 @@
   },
   {
    "benched": false,
-   "country": "",
+   "country": "Mongolia",
    "crosshair": "CSOrscXLqUUwGpNt8p2NpxC2CoNqWXcRQwB8vhESkpATyF",
    "crosshair_at": 1793460927.0879078,
    "demand": 0.0,
@@ -18140,7 +18140,7 @@
   },
   {
    "benched": false,
-   "country": "",
+   "country": "Mongolia",
    "crosshair": "CSuZrHfMzjuHfs4bkSnXauNNAdGjtwXz9hshVC83qusjsb",
    "crosshair_at": 1793460927.0879078,
    "demand": 0.0,
@@ -18162,7 +18162,7 @@
   },
   {
    "benched": false,
-   "country": "",
+   "country": "Mongolia",
    "crosshair": "CS5psSEofs3Ye4pcPbz2rpSBYXb59d2OmZmzScuMb628CU",
    "crosshair_at": 1793460927.0879078,
    "demand": 0.0,
@@ -18184,7 +18184,7 @@
   },
   {
    "benched": false,
-   "country": "",
+   "country": "Mongolia",
    "crosshair": "CSWnCypsOwNPWnRevJSuxxRk23sLSSFdRrWF9SYapAiUEP",
    "crosshair_at": 1793460927.0879078,
    "demand": 0.0,
@@ -18425,7 +18425,7 @@
   },
   {
    "benched": false,
-   "country": "",
+   "country": "Slovakia",
    "crosshair": "CSiDnZBAGGG7h4sbNXouhFjP8RZmKL63RyYpVutHodzbjb",
    "crosshair_at": 1794937250.2246466,
    "demand": 0.0,
@@ -18447,7 +18447,7 @@
   },
   {
    "benched": false,
-   "country": "",
+   "country": "North Macedonia",
    "crosshair": "CSUBbUZCUDZyYMRP3PNysdYwCsM4soLbmYJ2FVoeYVdMbY",
    "crosshair_at": 1794937250.2246466,
    "demand": 0.0,
@@ -18469,7 +18469,7 @@
   },
   {
    "benched": false,
-   "country": "",
+   "country": "Czech Republic",
    "crosshair": "CScmaXuut6f3E8TUsesZotReHSXu3nwhFnMLXuPQmddhSa",
    "crosshair_at": 1794937250.2246466,
    "demand": 0.0,
@@ -18491,7 +18491,7 @@
   },
   {
    "benched": false,
-   "country": "",
+   "country": "Sweden",
    "crosshair": "CShXH66ZYpHHA2JHZpKHJYs3ezvMmr5e7vKNJymYpSjtxH",
    "crosshair_at": 1794937250.2246466,
    "demand": 0.0,
@@ -18513,7 +18513,7 @@
   },
   {
    "benched": false,
-   "country": "",
+   "country": "Czech Republic",
    "crosshair": "CSNdttUOtTuRLZAYaLCJdpQcY3sxVPeTsqVeWsktnRhjyE",
    "crosshair_at": 1796651633.7330093,
    "demand": 0.0,
@@ -18988,7 +18988,7 @@
   },
   {
    "benched": false,
-   "country": "",
+   "country": "United States",
    "crosshair": "CSH9vNGmptGZRzVVfiUcji9uHD3sa28RtpDy8P2Cjzwv3X",
    "crosshair_at": 1795526125.6019278,
    "demand": 0.0,
@@ -19010,7 +19010,7 @@
   },
   {
    "benched": false,
-   "country": "",
+   "country": "United States",
    "crosshair": "CSEdromTGM7ij4BWeDiWRhvP5pGSYTZoO3TFLyE2uKT4PF",
    "crosshair_at": 1795526125.6019278,
    "demand": 0.0,
@@ -19032,7 +19032,7 @@
   },
   {
    "benched": false,
-   "country": "",
+   "country": "Serbia",
    "crosshair": "CSSHMNpjNHFT3KzDJkrUeALHw9j4awqhcc48v2Q3U7mLXJ",
    "crosshair_at": 1795526125.6019278,
    "demand": 0.0,
@@ -19997,7 +19997,7 @@
   },
   {
    "benched": false,
-   "country": "",
+   "country": "Denmark",
    "crosshair": "CSepLVoksm3C6LSyXD889ffQ6rawDimQ7fqJkkaAaJhO9C",
    "crosshair_at": 1797447328.667637,
    "demand": 0.0,
@@ -20019,7 +20019,7 @@
   },
   {
    "benched": false,
-   "country": "",
+   "country": "Denmark",
    "crosshair": "CSOmNsLuWbSVzB7WH8Epw8qCTsdzZAiZQuhbmzzhxtqpzA",
    "crosshair_at": 1797447328.667637,
    "demand": 0.0,
@@ -20041,7 +20041,7 @@
   },
   {
    "benched": false,
-   "country": "",
+   "country": "Denmark",
    "crosshair": "CSQzr8Fszf5zoevoF8equwbHFLBKBdEtLpYDQonBB6zeGG",
    "crosshair_at": 1797447328.667637,
    "demand": 0.0,
@@ -20063,7 +20063,7 @@
   },
   {
    "benched": false,
-   "country": "",
+   "country": "Denmark",
    "crosshair": "CSJwqGGYJaaehNZHQ9ox9Yc3d8OPDcYHvEwNZK4T7cGsKZ",
    "crosshair_at": 1797447328.667637,
    "demand": 0.0,
@@ -20085,7 +20085,7 @@
   },
   {
    "benched": false,
-   "country": "",
+   "country": "Denmark",
    "crosshair": "CS8JZeN59V7PbLpLXVUs2GV4ZkXTNRfxdGF6dXsfxtqpzA",
    "crosshair_at": 1797447328.667637,
    "demand": 0.0,
@@ -20104,6 +20104,170 @@
     "76561198251751942"
    ],
    "team": "STATE"
+  },
+  {
+   "benched": true,
+   "country": "Denmark",
+   "crosshair": "",
+   "crosshair_at": 0.0,
+   "demand": 0.0,
+   "hltv_team": "",
+   "name": "HooXi",
+   "playlist_id": "",
+   "prosettings": {
+    "checked_at": 0.0,
+    "cvars": {},
+    "gear": {},
+    "settings": {}
+   },
+   "prosettings_url": "",
+   "steamid": "",
+   "steamids": [],
+   "team": "Astralis"
+  },
+  {
+   "benched": true,
+   "country": "Denmark",
+   "crosshair": "",
+   "crosshair_at": 0.0,
+   "demand": 0.0,
+   "hltv_team": "",
+   "name": "Cabbi",
+   "playlist_id": "",
+   "prosettings": {
+    "checked_at": 0.0,
+    "cvars": {},
+    "gear": {},
+    "settings": {}
+   },
+   "prosettings_url": "",
+   "steamid": "",
+   "steamids": [],
+   "team": "Sashi"
+  },
+  {
+   "benched": true,
+   "country": "Denmark",
+   "crosshair": "",
+   "crosshair_at": 0.0,
+   "demand": 0.0,
+   "hltv_team": "",
+   "name": "Zyphon",
+   "playlist_id": "",
+   "prosettings": {
+    "checked_at": 0.0,
+    "cvars": {},
+    "gear": {},
+    "settings": {}
+   },
+   "prosettings_url": "",
+   "steamid": "76561198158377244",
+   "steamids": [
+    "76561198158377244"
+   ],
+   "team": "Sashi"
+  },
+  {
+   "benched": true,
+   "country": "Denmark",
+   "crosshair": "",
+   "crosshair_at": 0.0,
+   "demand": 0.0,
+   "hltv_team": "",
+   "name": "Beccie",
+   "playlist_id": "",
+   "prosettings": {
+    "checked_at": 0.0,
+    "cvars": {},
+    "gear": {},
+    "settings": {}
+   },
+   "prosettings_url": "",
+   "steamid": "",
+   "steamids": [],
+   "team": "Sashi"
+  },
+  {
+   "benched": true,
+   "country": "Denmark",
+   "crosshair": "",
+   "crosshair_at": 0.0,
+   "demand": 0.0,
+   "hltv_team": "",
+   "name": "acoR",
+   "playlist_id": "",
+   "prosettings": {
+    "checked_at": 0.0,
+    "cvars": {},
+    "gear": {},
+    "settings": {}
+   },
+   "prosettings_url": "",
+   "steamid": "76561198002942763",
+   "steamids": [
+    "76561198002942763"
+   ],
+   "team": "Sashi"
+  },
+  {
+   "benched": false,
+   "country": "Denmark",
+   "crosshair": "",
+   "crosshair_at": 0.0,
+   "demand": 0.0,
+   "hltv_team": "",
+   "name": "Boye",
+   "playlist_id": "",
+   "prosettings": {
+    "checked_at": 0.0,
+    "cvars": {},
+    "gear": {},
+    "settings": {}
+   },
+   "prosettings_url": "",
+   "steamid": "",
+   "steamids": [],
+   "team": "ASTRAL"
+  },
+  {
+   "benched": false,
+   "country": "Poland",
+   "crosshair": "",
+   "crosshair_at": 0.0,
+   "demand": 0.0,
+   "hltv_team": "",
+   "name": "cej0t",
+   "playlist_id": "",
+   "prosettings": {
+    "checked_at": 0.0,
+    "cvars": {},
+    "gear": {},
+    "settings": {}
+   },
+   "prosettings_url": "",
+   "steamid": "",
+   "steamids": [],
+   "team": "ASTRAL"
+  },
+  {
+   "benched": false,
+   "country": "Russia",
+   "crosshair": "",
+   "crosshair_at": 0.0,
+   "demand": 0.0,
+   "hltv_team": "",
+   "name": "Krad",
+   "playlist_id": "",
+   "prosettings": {
+    "checked_at": 0.0,
+    "cvars": {},
+    "gear": {},
+    "settings": {}
+   },
+   "prosettings_url": "",
+   "steamid": "",
+   "steamids": [],
+   "team": "ASTRAL"
   }
  ],
  "povs": [
