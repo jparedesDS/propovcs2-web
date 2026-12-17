@@ -1471,9 +1471,11 @@
  },
  "players": [
   {
+   "benched": false,
    "country": "Russia",
    "crosshair": "CSGNEeqn4GjWExbuYBxJPx5DsYYqONGV7S3jWGvCB6zeGG",
-   "demand": 24769.2,
+   "crosshair_at": 1797008143.9504545,
+   "demand": 22809.7,
    "hltv_team": "Spirit",
    "name": "donk",
    "playlist_id": "PLaCmFFENtP_k",
@@ -1560,9 +1562,11 @@
    "team": "Spirit"
   },
   {
+   "benched": false,
    "country": "France",
    "crosshair": "CS2Rt4R9q329wNbsO5xJAcn9kNyNmtMAYwd9f3xsmsM8NN",
-   "demand": 7654.4,
+   "crosshair_at": 1796988906.321362,
+   "demand": 5326.8,
    "hltv_team": "Vitality",
    "name": "ZywOo",
    "playlist_id": "PLCzpdpkfehKc",
@@ -1649,8 +1653,10 @@
    "team": "Vitality"
   },
   {
+   "benched": false,
    "country": "Russia",
    "crosshair": "CSAEKdatyxyWi78fN5TjTKEMyJ3P59VHNqrVAW7yuKT4PF",
+   "crosshair_at": 1796482587.330715,
    "demand": 8406.9,
    "hltv_team": "Falcons",
    "name": "m0NESY",
@@ -1738,9 +1744,11 @@
    "team": "Falcons"
   },
   {
+   "benched": false,
    "country": "United States",
    "crosshair": "CSCB5iAWxudyYWuvJQcdj2sf6OXesJSQ9MFzthpzpN2Nym",
-   "demand": 104.9,
+   "crosshair_at": 1796026571.192437,
+   "demand": 106.0,
    "hltv_team": "Liquid",
    "name": "EliGE",
    "playlist_id": "PLJLwAAe_qTl8",
@@ -1827,8 +1835,10 @@
    "team": "Liquid"
   },
   {
+   "benched": false,
    "country": "Russia",
    "crosshair": "CS8jZZdWiBtTRpTuaFr5r5WHNPfyxjSvYLifWAoKcGtozA",
+   "crosshair_at": 1796458921.0098937,
    "demand": 11.6,
    "hltv_team": "Nemiga",
    "name": "KaiR0N-",
@@ -1916,8 +1926,10 @@
    "team": "Nemiga"
   },
   {
+   "benched": false,
    "country": "Brazil",
    "crosshair": "CSOrscXLqUUwGpNt8p2NpxC2CoNqWXcRQwB8vhESkpATyF",
+   "crosshair_at": 1797174946.0953243,
    "demand": 6200.0,
    "hltv_team": "FURIA",
    "name": "KSCERATO",
@@ -2005,8 +2017,10 @@
    "team": "FURIA"
   },
   {
+   "benched": false,
    "country": "Brazil",
-   "crosshair": "",
+   "crosshair": "CSDnEmzG2nnusXh2PzbNvL8uW6n3xRGDi2dMcBsGpJyLnR",
+   "crosshair_at": 1796116004.1727166,
    "demand": 26.4,
    "hltv_team": "MIBR",
    "name": "insani",
@@ -2095,8 +2109,10 @@
    "team": "MIBR"
   },
   {
+   "benched": false,
    "country": "Denmark",
    "crosshair": "CSEdromTGM7ij4BWeDiWRhvP5pGSYTZoO3TFLyE2uKT4PF",
+   "crosshair_at": 1796390249.2111125,
    "demand": 0.1,
    "hltv_team": "Astralis",
    "name": "Staehr",
@@ -2183,8 +2199,10 @@
    "team": "Astralis"
   },
   {
+   "benched": false,
    "country": "Brazil",
    "crosshair": "CSOrscXLqUUwGpNt8p2NpxC2CoNqWXcRQwB8vhESkpATyF",
+   "crosshair_at": 1796551023.7512019,
    "demand": 1.9,
    "hltv_team": "Legacy",
    "name": "latto",
@@ -2272,8 +2290,10 @@
    "team": "Legacy"
   },
   {
+   "benched": false,
    "country": "Canada",
    "crosshair": "CSFscmuTV5hDEztsry8cLXjfXSBRvkpYSpTFAnYxUrz4Qh",
+   "crosshair_at": 1795683430.86464,
    "demand": 168.9,
    "hltv_team": "FaZe",
    "name": "Twistzz",
@@ -2361,8 +2381,10 @@
    "team": "FaZe"
   },
   {
+   "benched": false,
    "country": "Argentina",
    "crosshair": "CSBu37V3QBPmfsWZvdkZQA5BumyRYTZoO3TFLyE2uKT4PF",
+   "crosshair_at": 1796551023.7512019,
    "demand": 101.6,
    "hltv_team": "Legacy",
    "name": "try",
@@ -2450,8 +2472,10 @@
    "team": "Legacy"
   },
   {
+   "benched": false,
    "country": "Denmark",
    "crosshair": "CSN6x5FANfYyAoTdcit486FvOEHJCJtNrhNhh8NX5wPbUT",
+   "crosshair_at": 1796723629.4935405,
    "demand": 213.8,
    "hltv_team": "BIG",
    "name": "blameF",
@@ -2539,8 +2563,10 @@
    "team": "BIG"
   },
   {
+   "benched": false,
    "country": "Denmark",
    "crosshair": "",
+   "crosshair_at": 0.0,
    "demand": 0.0,
    "hltv_team": "",
    "name": "leakz",
@@ -2611,8 +2637,10 @@
    "team": ""
   },
   {
+   "benched": false,
    "country": "Kazakhstan",
    "crosshair": "CSeu5v9iWy3VWz456e2Oy5uGEraxVPeTsqVeWsktnRhjyE",
+   "crosshair_at": 1796458921.0098937,
    "demand": 0.1,
    "hltv_team": "Nemiga",
    "name": "khaN",
@@ -2690,8 +2718,10 @@
    "team": "Nemiga"
   },
   {
+   "benched": false,
    "country": "Russia",
    "crosshair": "CSBxKrcaLUVjhUmOKLuKNiNL9ZnKVo475iaKFOGKEDDO3Z",
+   "crosshair_at": 1797008143.9504545,
    "demand": 178.4,
    "hltv_team": "Spirit",
    "name": "sh1ro",
@@ -2779,8 +2809,10 @@
    "team": "Spirit"
   },
   {
+   "benched": false,
    "country": "Israel",
    "crosshair": "CSw3CaWmBcxS4tZpp7HSRmxQzQUkEyLP26WZeSfdVHvisb",
+   "crosshair_at": 1797159567.5234745,
    "demand": 68.2,
    "hltv_team": "G2",
    "name": "NertZ",
@@ -2868,8 +2900,10 @@
    "team": "G2"
   },
   {
+   "benched": false,
    "country": "Finland",
    "crosshair": "CSyPyLOSGxNCKGoH6EyOL4dYAtZsPLBdQtMycWzFfSjdrf",
+   "crosshair_at": 1796559494.0890038,
    "demand": 23.8,
    "hltv_team": "Aurora",
    "name": "Jimpphat",
@@ -2957,8 +2991,10 @@
    "team": "Aurora"
   },
   {
+   "benched": false,
    "country": "Ukraine",
    "crosshair": "CSdqA3VLOatFbPzE8xz2tth6F2XhokA96FF4KLLFs2y62a",
+   "crosshair_at": 1797339279.118298,
    "demand": 4.5,
    "hltv_team": "B8",
    "name": "npl",
@@ -3045,8 +3081,10 @@
    "team": "B8"
   },
   {
+   "benched": false,
    "country": "Russia",
    "crosshair": "CSwuiURW8hakMsqzsVO6AG55UXab5iEWQU2Ef3ftDeOSrB",
+   "crosshair_at": 1793293024.4585044,
    "demand": 0.1,
    "hltv_team": "GamerLegion",
    "name": "FL4MUS",
@@ -3122,8 +3160,10 @@
    "team": "GamerLegion"
   },
   {
+   "benched": false,
    "country": "Brazil",
    "crosshair": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF",
+   "crosshair_at": 1796551023.7512019,
    "demand": 12.2,
    "hltv_team": "Legacy",
    "name": "dumau",
@@ -3213,8 +3253,10 @@
    "team": "Legacy"
   },
   {
+   "benched": false,
    "country": "Slovakia",
    "crosshair": "CSaAsoy9DT4B5riyhSW3nbE7EfjF5ib5psc4LDd7byXdxJ",
+   "crosshair_at": 1795683430.86464,
    "demand": 316.9,
    "hltv_team": "FaZe",
    "name": "frozen",
@@ -3301,8 +3343,10 @@
    "team": "FaZe"
   },
   {
+   "benched": false,
    "country": "Russia",
    "crosshair": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF",
+   "crosshair_at": 1793546128.3156362,
    "demand": 0.0,
    "hltv_team": "HOTU",
    "name": "frontales",
@@ -3321,8 +3365,10 @@
    "team": "HOTU"
   },
   {
+   "benched": false,
    "country": "Chile",
    "crosshair": "CSdp5HFntw4fQHz5fdMHqNeHunFWBoXb5jYq7JkaHHvirA",
+   "crosshair_at": 1795698941.8642735,
    "demand": 20.5,
    "hltv_team": "9z",
    "name": "HUASOPEEK",
@@ -3399,8 +3445,10 @@
    "team": "9z"
   },
   {
+   "benched": false,
    "country": "Russia",
    "crosshair": "",
+   "crosshair_at": 0.0,
    "demand": 0.0,
    "hltv_team": "",
    "name": "Sdaim",
@@ -3469,8 +3517,10 @@
    "team": ""
   },
   {
+   "benched": false,
    "country": "Spain",
    "crosshair": "CSTKDLLmAs5RDh9wPdBrZsyMWxZqpimRcaikESKxXdzbiA",
+   "crosshair_at": 1797260028.3782337,
    "demand": 36.1,
    "hltv_team": "HEROIC",
    "name": "MartinezSa",
@@ -3546,8 +3596,10 @@
    "team": "HEROIC"
   },
   {
+   "benched": false,
    "country": "Israel",
    "crosshair": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF",
+   "crosshair_at": 1796572561.965491,
    "demand": 34.8,
    "hltv_team": "MOUZ",
    "name": "Spinx",
@@ -3635,8 +3687,10 @@
    "team": "MOUZ"
   },
   {
+   "benched": false,
    "country": "Russia",
    "crosshair": "CSFU6RHe4uF4oBZCMvVBprGVQxmBAQ6ZMadEtNH8kypabX",
+   "crosshair_at": 1793546128.3156362,
    "demand": 0.3,
    "hltv_team": "HOTU",
    "name": "mizu",
@@ -3707,8 +3761,10 @@
    "team": "HOTU"
   },
   {
+   "benched": false,
    "country": "Kazakhstan",
    "crosshair": "CSHd7zrN8febbGS9hfuXX84sSnu5jjeBejqTfnypEUsfLW",
+   "crosshair_at": 1796458921.0098937,
    "demand": 14.0,
    "hltv_team": "Nemiga",
    "name": "syph0",
@@ -3790,8 +3846,10 @@
    "team": "Nemiga"
   },
   {
+   "benched": false,
    "country": "Hungary",
    "crosshair": "CSM9yeif5somwBWXz5xPknj5SjSSH6vKEODqo6d4eWmv9A",
+   "crosshair_at": 1796572561.965491,
    "demand": 228.3,
    "hltv_team": "MOUZ",
    "name": "torzsi",
@@ -3879,8 +3937,10 @@
    "team": "MOUZ"
   },
   {
+   "benched": false,
    "country": "Ukraine",
    "crosshair": "CSOrscXLqUUwGpNt8p2NpxC2CoNqWXcRQwB8vhESkpATyF",
+   "crosshair_at": 1793781391.4054718,
    "demand": 9.7,
    "hltv_team": "B8",
    "name": "kensizor",
@@ -3963,8 +4023,10 @@
    "team": "B8"
   },
   {
+   "benched": false,
    "country": "Kazakhstan",
    "crosshair": "CSh6cDwObZ4jahyG8EJtLvFxpLssOsqXkt4KnrpqoGCySZ",
+   "crosshair_at": 1797174946.0953243,
    "demand": 7979.7,
    "hltv_team": "FURIA",
    "name": "molodoy",
@@ -4050,8 +4112,10 @@
    "team": "FURIA"
   },
   {
+   "benched": false,
    "country": "Russia",
    "crosshair": "CSahuKeJUFyOX2SPGB9cKJpVL5qGydZHG4G42CJcb4rcnQ",
+   "crosshair_at": 1797159567.5234745,
    "demand": 51.4,
    "hltv_team": "1win",
    "name": "Ax1Le",
@@ -4139,8 +4203,10 @@
    "team": "1win"
   },
   {
+   "benched": false,
    "country": "Russia",
    "crosshair": "CSfDpqj5JymFfjtW94a9rVKj6AhAh5cQ5fRVWATf2brZFL",
+   "crosshair_at": 1797159567.5234745,
    "demand": 4.9,
    "hltv_team": "1win",
    "name": "ArtFr0st",
@@ -4228,8 +4294,10 @@
    "team": "1win"
   },
   {
+   "benched": false,
    "country": "Israel",
    "crosshair": "CSYZ97k5Jqub8LZifa6NCGCMkfxJX47dDc3McN3Jodzbjb",
+   "crosshair_at": 1797404070.3052251,
    "demand": 68.9,
    "hltv_team": "MOUZ",
    "name": "xertioN",
@@ -4317,8 +4385,10 @@
    "team": "MOUZ"
   },
   {
+   "benched": false,
    "country": "Russia",
    "crosshair": "CSvA37Mou5tyXnWY3mN5u6UpZsmo8ryb5XW8b4wJdmsO3Z",
+   "crosshair_at": 1794937253.6339033,
    "demand": 1.9,
    "hltv_team": "",
    "name": "tenzy",
@@ -4337,8 +4407,10 @@
    "team": "magic"
   },
   {
+   "benched": false,
    "country": "Israel",
    "crosshair": "CSmvCoRjzt9i8m9x72zRBjhLtjOpHd4uMBRetab6kzJrKZ",
+   "crosshair_at": 1797159567.5234745,
    "demand": 67.7,
    "hltv_team": "G2",
    "name": "HeavyGod",
@@ -4422,8 +4494,10 @@
    "team": "G2"
   },
   {
+   "benched": false,
    "country": "Denmark",
    "crosshair": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF",
+   "crosshair_at": 1795683430.86464,
    "demand": 6.8,
    "hltv_team": "FaZe",
    "name": "JBOEN",
@@ -4495,8 +4569,10 @@
    "team": "FaZe"
   },
   {
+   "benched": false,
    "country": "Sweden",
    "crosshair": "CSWPGeYajpojH3bbuBd4qQzymN44JiquDNSTUZNxVvGZ2c",
+   "crosshair_at": 1795683430.86464,
    "demand": 29.4,
    "hltv_team": "HEROIC",
    "name": "nilo",
@@ -4568,8 +4644,10 @@
    "team": "HEROIC"
   },
   {
+   "benched": false,
    "country": "Israel",
    "crosshair": "CSCTWJSVydL9ecJ292AFNuNd7tj4qfJTDzV34iQqryCjhj",
+   "crosshair_at": 1796988906.321362,
    "demand": 836.7,
    "hltv_team": "Vitality",
    "name": "flameZ",
@@ -4657,8 +4735,10 @@
    "team": "Vitality"
   },
   {
+   "benched": true,
    "country": "Brazil",
    "crosshair": "CSUxjvBKxbaTKG5sfdufqzDvzeAiaTuveQmT6XFOvWmvAc",
+   "crosshair_at": 1793122584.9366374,
    "demand": 0.0,
    "hltv_team": "",
    "name": "n1ssim",
@@ -4723,8 +4803,10 @@
    "team": "Legacy"
   },
   {
+   "benched": false,
    "country": "Brazil",
    "crosshair": "CSdGxSqoRFGzp4T5ESrXeqYNfUVFQf7hSJY8rTcXqyCjhj",
+   "crosshair_at": 1796116004.1727166,
    "demand": 17.3,
    "hltv_team": "MIBR",
    "name": "nqz",
@@ -4806,8 +4888,10 @@
    "team": "MIBR"
   },
   {
+   "benched": false,
    "country": "Russia",
    "crosshair": "CSJwqGGYJaaehNZHQ9ox9Yc3d8OPDcYHvEwNZK4T7cGsKZ",
+   "crosshair_at": 1795358073.986537,
    "demand": 16.2,
    "hltv_team": "",
    "name": "kashl1d",
@@ -4888,11 +4972,13 @@
    "steamids": [
     "76561199167176654"
    ],
-   "team": "k27"
+   "team": "K27"
   },
   {
+   "benched": false,
    "country": "Bulgaria",
    "crosshair": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF",
+   "crosshair_at": 1796026571.192437,
    "demand": 32.4,
    "hltv_team": "Liquid",
    "name": "Jorko",
@@ -4977,8 +5063,10 @@
    "team": "Liquid"
   },
   {
+   "benched": false,
    "country": "Denmark",
    "crosshair": "CSWPGeYajpojH3bbuBd4qQzymN44JiquDNSTUZNxVvGZ2c",
+   "crosshair_at": 1796902479.2919824,
    "demand": 59.4,
    "hltv_team": "Ninjas in Pyjamas",
    "name": "stavn",
@@ -5065,10 +5153,12 @@
    "team": "Ninjas in Pyjamas"
   },
   {
+   "benched": false,
    "country": "Norway",
    "crosshair": "CSnBAzYp5uNERqbePBrROJnWAHTV5Lop7nj4yGRzEYpX5R",
+   "crosshair_at": 1796398618.0533895,
    "demand": 137.1,
-   "hltv_team": "100-thieves",
+   "hltv_team": "100 Thieves",
    "name": "rain",
    "playlist_id": "PLeayjyFlzoBU",
    "prosettings": {
@@ -5151,13 +5241,15 @@
    "steamids": [
     "76561197997351207"
    ],
-   "team": "100-thieves"
+   "team": "100 Thieves"
   },
   {
+   "benched": false,
    "country": "Sweden",
    "crosshair": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF",
+   "crosshair_at": 1796398618.0533895,
    "demand": 107.0,
-   "hltv_team": "100-thieves",
+   "hltv_team": "100 Thieves",
    "name": "poiii",
    "playlist_id": "",
    "prosettings": {
@@ -5234,11 +5326,13 @@
    "steamids": [
     "76561197995178481"
    ],
-   "team": "100-thieves"
+   "team": "100 Thieves"
   },
   {
+   "benched": false,
    "country": "Poland",
    "crosshair": "CSC6ezAOXQSejRKRHpBwPtDSFY7ot9AtVCkK2xH6xw4pzA",
+   "crosshair_at": 1795683430.86464,
    "demand": 401.9,
    "hltv_team": "FaZe",
    "name": "jcobbb",
@@ -5321,8 +5415,10 @@
    "team": "FaZe"
   },
   {
+   "benched": false,
    "country": "Ukraine",
    "crosshair": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF",
+   "crosshair_at": 1793781391.4054718,
    "demand": 0.1,
    "hltv_team": "B8",
    "name": "esenthial",
@@ -5386,9 +5482,11 @@
    "team": "B8"
   },
   {
+   "benched": false,
    "country": "Uruguay",
    "crosshair": "CScMrY46GdNQmN3ZvGdKEPWa6P4OGDHb4sHqPXhzhDcCyG",
-   "demand": 0.3,
+   "crosshair_at": 1795698941.8642735,
+   "demand": 0.1,
    "hltv_team": "9z",
    "name": "dgt",
    "playlist_id": "PLOLcxL4DhXts",
@@ -5474,8 +5572,10 @@
    "team": "9z"
   },
   {
+   "benched": false,
    "country": "Poland",
    "crosshair": "CSEZ3sBZZL8dO2ZxRSid3TRuVApsnGN2yrRMLJLtiMb6tW",
+   "crosshair_at": 1797242049.7694192,
    "demand": 131.3,
    "hltv_team": "Ninjas in Pyjamas",
    "name": "xKacpersky",
@@ -5559,8 +5659,10 @@
    "team": "Ninjas in Pyjamas"
   },
   {
+   "benched": false,
    "country": "Türkiye",
    "crosshair": "CSOrscXLqUUwGpNt8p2NpxC2CoNqWXcRQwB8vhESkpATyF",
+   "crosshair_at": 1796559494.0890038,
    "demand": 6679.6,
    "hltv_team": "Aurora",
    "name": "Wicadia",
@@ -5648,8 +5750,10 @@
    "team": "Aurora"
   },
   {
+   "benched": false,
    "country": "Canada",
    "crosshair": "CSThwkEFs63W3UmOzk7raBHcXq8kx9NN25qGS3kH5yY7tW",
+   "crosshair_at": 1796026571.192437,
    "demand": 23.7,
    "hltv_team": "Liquid",
    "name": "NAF",
@@ -5726,13 +5830,16 @@
    "prosettings_url": "https://prosettings.net/players/naf/",
    "steamid": "76561198001151695",
    "steamids": [
-    "76561198001151695"
+    "76561198001151695",
+    "76561198198412539"
    ],
    "team": "Liquid"
   },
   {
+   "benched": false,
    "country": "Russia",
    "crosshair": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF",
+   "crosshair_at": 1796458921.0098937,
    "demand": 55.0,
    "hltv_team": "Nemiga",
    "name": "Xant3r",
@@ -5797,8 +5904,10 @@
    "team": "Nemiga"
   },
   {
+   "benched": false,
    "country": "Russia",
    "crosshair": "CSkYWFYWHCsjNXAudLQLXcWP8aMFbhCAfyRUdPyhiVswYC",
+   "crosshair_at": 1793546128.3156362,
    "demand": 0.0,
    "hltv_team": "HOTU",
    "name": "n0rb3r7",
@@ -5885,8 +5994,10 @@
    "team": "HOTU"
   },
   {
+   "benched": false,
    "country": "Kazakhstan",
    "crosshair": "",
+   "crosshair_at": 0.0,
    "demand": 0.0,
    "hltv_team": "",
    "name": "mo0N",
@@ -5963,8 +6074,10 @@
    "team": ""
   },
   {
+   "benched": false,
    "country": "Sweden",
    "crosshair": "CSK8V6xZaEYov33UMkkZC2iyUhn8BVDAPupfJXyLmx9MuV",
+   "crosshair_at": 1796390249.2111125,
    "demand": 1.0,
    "hltv_team": "Astralis",
    "name": "phzy",
@@ -6047,8 +6160,10 @@
    "team": "Astralis"
   },
   {
+   "benched": false,
    "country": "Sweden",
    "crosshair": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF",
+   "crosshair_at": 1795683430.86464,
    "demand": 36.5,
    "hltv_team": "HEROIC",
    "name": "Brollan",
@@ -6136,8 +6251,10 @@
    "team": "HEROIC"
   },
   {
+   "benched": false,
    "country": "Latvia",
    "crosshair": "CS8HQyFqkQbOCTdaOQ9c2Adkh6hK3JN6UoKwiEUnJ4XsbW",
+   "crosshair_at": 1797174946.0953243,
    "demand": 517.1,
    "hltv_team": "FURIA",
    "name": "YEKINDAR",
@@ -6225,8 +6342,10 @@
    "team": "FURIA"
   },
   {
+   "benched": false,
    "country": "Türkiye",
    "crosshair": "CSbTEaGDR5GhNAifhXfx8dnavVdRCvsLSCeTDvSS8ndJQE",
+   "crosshair_at": 1796559494.0890038,
    "demand": 14715.3,
    "hltv_team": "Aurora",
    "name": "XANTARES",
@@ -6314,8 +6433,10 @@
    "team": "Aurora"
   },
   {
+   "benched": false,
    "country": "Denmark",
    "crosshair": "CSMYfZfy4By5pRVKzEt33i5AGzZrQ6UvmGnDuP4DJHHd9B",
+   "crosshair_at": 1795683430.86464,
    "demand": 7.0,
    "hltv_team": "HEROIC",
    "name": "Chr1zN",
@@ -6397,8 +6518,10 @@
    "team": "HEROIC"
   },
   {
+   "benched": false,
    "country": "Belarus",
    "crosshair": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF",
+   "crosshair_at": 1795110927.7306674,
    "demand": 6.7,
    "hltv_team": "BIG",
    "name": "gr1ks",
@@ -6482,8 +6605,10 @@
    "team": "BIG"
   },
   {
+   "benched": false,
    "country": "Estonia",
    "crosshair": "CSUxjvBKxbaTKG5sfdufqzDvzeAiaTuveQmT6XFOvWmvAc",
+   "crosshair_at": 1796988906.321362,
    "demand": 406.8,
    "hltv_team": "Vitality",
    "name": "ropz",
@@ -6571,8 +6696,10 @@
    "team": "Vitality"
   },
   {
+   "benched": false,
    "country": "Denmark",
    "crosshair": "CSEdromTGM7ij4BWeDiWRhvP5pGSYTZoO3TFLyE2uKT4PF",
+   "crosshair_at": 1793318124.8624122,
    "demand": 9.1,
    "hltv_team": "",
    "name": "jabbi",
@@ -6588,11 +6715,13 @@
    "steamids": [
     "76561198120557348"
    ],
-   "team": "Astralis"
+   "team": ""
   },
   {
+   "benched": false,
    "country": "France",
    "crosshair": "CSxOWsu7Y2uFcDP9JvvvWsBEByEvb6oeBjiZMrtZSUF5WK",
+   "crosshair_at": 1793226903.7127087,
    "demand": 0.0,
    "hltv_team": "",
    "name": "Maka",
@@ -6679,8 +6808,10 @@
    "team": "Envy"
   },
   {
+   "benched": false,
    "country": "Hungary",
    "crosshair": "CSWdKS87ENmh5wSFHrTwXY8JGLocAazobeohNkFn5uF85P",
+   "crosshair_at": 1796572561.965491,
    "demand": 271.7,
    "hltv_team": "MOUZ",
    "name": "xelex",
@@ -6764,8 +6895,10 @@
    "team": "MOUZ"
   },
   {
+   "benched": false,
    "country": "Belarus",
    "crosshair": "CSQ9CMUfnUraY6XF6TzYqTPOUEAUCffZn82GqZpt8fSWif",
+   "crosshair_at": 1794937253.6339033,
    "demand": 18.0,
    "hltv_team": "",
    "name": "MaSvAl",
@@ -6784,8 +6917,10 @@
    "team": "magic"
   },
   {
+   "benched": false,
    "country": "Lithuania",
    "crosshair": "CSnssUnTv2ULTWsKnQkv7uNfnXXTZ9iU7VQid5u46uF85P",
+   "crosshair_at": 1796390249.2111125,
    "demand": 1.0,
    "hltv_team": "Astralis",
    "name": "ryu",
@@ -6849,8 +6984,10 @@
    "team": "Astralis"
   },
   {
+   "benched": false,
    "country": "Ukraine",
    "crosshair": "CSouSkYdNZe4u67ss9E4PovcsMn5tSQDk5RDreYxx3TodP",
+   "crosshair_at": 1793781391.4054718,
    "demand": 11.7,
    "hltv_team": "B8",
    "name": "s1zzi",
@@ -6933,8 +7070,10 @@
    "team": "B8"
   },
   {
+   "benched": false,
    "country": "Belarus",
    "crosshair": "CSHMaMsuZ4tkuSMkpx6ajXU9XyuWcjcxMG5nKQKj8STPGH",
+   "crosshair_at": 1797008143.9504545,
    "demand": 205.2,
    "hltv_team": "Spirit",
    "name": "tN1R",
@@ -7019,8 +7158,10 @@
    "team": "Spirit"
   },
   {
+   "benched": false,
    "country": "Brazil",
    "crosshair": "CSG8q2NUajVN6eR4LTA494HT2OSSMzjU8qCcNXsXDodJQE",
+   "crosshair_at": 1796116004.1727166,
    "demand": 16.3,
    "hltv_team": "MIBR",
    "name": "venomzera",
@@ -7091,8 +7232,10 @@
    "team": "MIBR"
   },
   {
+   "benched": false,
    "country": "Germany",
    "crosshair": "CSBRBXz4CzBM6Q8raiHdeqU3scdGS8H54F4mxdVcYoekMS",
+   "crosshair_at": 1795683421.7304633,
    "demand": 0.0,
    "hltv_team": "",
    "name": "slaxz-",
@@ -7180,8 +7323,10 @@
    "team": "M80"
   },
   {
+   "benched": false,
    "country": "Croatia",
    "crosshair": "",
+   "crosshair_at": 0.0,
    "demand": 0.0,
    "hltv_team": "",
    "name": "Matheos",
@@ -7250,8 +7395,10 @@
    "team": ""
   },
   {
+   "benched": false,
    "country": "France",
    "crosshair": "CSuVyQt5daE6VOBJFGVNkEiuiD3jRfxLcJZzybCG9YwsUS",
+   "crosshair_at": 1793226903.7127087,
    "demand": 4.9,
    "hltv_team": "",
    "name": "Lucky",
@@ -7324,8 +7471,10 @@
    "team": "Envy"
   },
   {
+   "benched": false,
    "country": "Argentina",
    "crosshair": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF",
+   "crosshair_at": 1795698941.8642735,
    "demand": 22.1,
    "hltv_team": "9z",
    "name": "luchov",
@@ -7408,8 +7557,10 @@
    "team": "9z"
   },
   {
+   "benched": false,
    "country": "Russia",
    "crosshair": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF",
+   "crosshair_at": 1793546128.3156362,
    "demand": 0.0,
    "hltv_team": "HOTU",
    "name": "dwushka",
@@ -7428,8 +7579,10 @@
    "team": "HOTU"
   },
   {
+   "benched": false,
    "country": "Belarus",
    "crosshair": "CSzwxvx643sGyMdPVdbceSeCL6WRLz7azn5xO7XKRe3Wab",
+   "crosshair_at": 1795358073.986537,
    "demand": 817.5,
    "hltv_team": "",
    "name": "xeedo",
@@ -7445,11 +7598,13 @@
    "steamids": [
     "76561199164920397"
    ],
-   "team": "k27"
+   "team": "K27"
   },
   {
+   "benched": false,
    "country": "Türkiye",
    "crosshair": "CSNKVaehG52BbGmbdDH9a36Xqa82mW7JrVQAGdNWfQZASc",
+   "crosshair_at": 1796559494.0890038,
    "demand": 4061.5,
    "hltv_team": "Aurora",
    "name": "woxic",
@@ -7537,8 +7692,10 @@
    "team": "Aurora"
   },
   {
+   "benched": false,
    "country": "Sweden",
    "crosshair": "CSL7p8xW2ib2XyW6oYMCGQBXNfOpGY2JvZB6WSVvXb8pqj",
+   "crosshair_at": 1795683430.86464,
    "demand": 5.5,
    "hltv_team": "HEROIC",
    "name": "susp",
@@ -7619,8 +7776,10 @@
    "team": "HEROIC"
   },
   {
+   "benched": false,
    "country": "Russia",
    "crosshair": "CSqLwm5XGbpbsK5xddxHqMzs5XjOvjac6yKNwXRVQ6zeHi",
+   "crosshair_at": 1795358073.986537,
    "demand": 0.0,
    "hltv_team": "",
    "name": "clax",
@@ -7636,11 +7795,13 @@
    "steamids": [
     "76561198129084615"
    ],
-   "team": "k27"
+   "team": "K27"
   },
   {
+   "benched": false,
    "country": "Denmark",
    "crosshair": "CSQSPHowUnbDzW7mjc3xAJAYcbGcDXCTwawyoZubGQYhVP",
+   "crosshair_at": 1793293024.4585044,
    "demand": 0.0,
    "hltv_team": "GamerLegion",
    "name": "Tauson",
@@ -7724,8 +7885,10 @@
    "team": "GamerLegion"
   },
   {
+   "benched": false,
    "country": "Ukraine",
    "crosshair": "CSjUSNNAY5RBt2uVjLwEDEBz9ZBtWnA8Of6HWRuZpSjtxH",
+   "crosshair_at": 1797008143.9504545,
    "demand": 492.2,
    "hltv_team": "Spirit",
    "name": "zont1x",
@@ -7813,8 +7976,10 @@
    "team": "Spirit"
   },
   {
+   "benched": false,
    "country": "Russia",
    "crosshair": "CSHMaMsuZ4tkuSMkpx6ajXU9XyuWcjcxMG5nKQKj8STPGH",
+   "crosshair_at": 1794937253.6339033,
    "demand": 3.2,
    "hltv_team": "",
    "name": "AW",
@@ -7886,8 +8051,10 @@
    "team": "magic"
   },
   {
+   "benched": false,
    "country": "Russia",
    "crosshair": "CSvtONF2tvxEj5PwGvO3RdXmHRDpEQhyxWPNrK4T7cGsKZ",
+   "crosshair_at": 1795358073.986537,
    "demand": 8.9,
    "hltv_team": "",
    "name": "qw1nk1",
@@ -7903,11 +8070,13 @@
    "steamids": [
     "76561199439990007"
    ],
-   "team": "k27"
+   "team": "K27"
   },
   {
+   "benched": false,
    "country": "United States",
    "crosshair": "CSJDisukTppVHdZCUb32xpKBVBeb9fKXqnYWtHfmGBjwAc",
+   "crosshair_at": 1795683421.7304633,
    "demand": 0.0,
    "hltv_team": "",
    "name": "Lake",
@@ -7978,8 +8147,10 @@
    "team": "M80"
   },
   {
+   "benched": false,
    "country": "France",
    "crosshair": "CSEdromTGM7ij4BWeDiWRhvP5pGSYTZoO3TFLyE2uKT4PF",
+   "crosshair_at": 1793226903.7127087,
    "demand": 0.0,
    "hltv_team": "",
    "name": "Kursy",
@@ -8054,8 +8225,10 @@
    "team": "Envy"
   },
   {
+   "benched": false,
    "country": "Germany",
    "crosshair": "CS3WodUB9t2At7uh7aTmeRqCzZdrTiz9WM5yNi9pSS6Y8F",
+   "crosshair_at": 1796824429.423692,
    "demand": 4.5,
    "hltv_team": "BIG",
    "name": "tabseN",
@@ -8143,8 +8316,10 @@
    "team": "BIG"
   },
   {
+   "benched": false,
    "country": "France",
    "crosshair": "CSEdromTGM7ij4BWeDiWRhvP5pGSYTZoO3TFLyE2uKT4PF",
+   "crosshair_at": 1793226903.7127087,
    "demand": 0.0,
    "hltv_team": "",
    "name": "misutaaa",
@@ -8218,8 +8393,10 @@
    "team": "Envy"
   },
   {
+   "benched": false,
    "country": "Russia",
    "crosshair": "CSLki7PSOTDGnUsVE3aqSjwKsh4KcPrJdV5aTpFw625Vab",
+   "crosshair_at": 1796458921.0098937,
    "demand": 56.2,
    "hltv_team": "Nemiga",
    "name": "robo",
@@ -8290,8 +8467,10 @@
    "team": "Nemiga"
   },
   {
+   "benched": false,
    "country": "France",
    "crosshair": "CSssh7Eq7kTu7WGZrLuXeiHKnYBeYVafwmHrO5YROAh3HB",
+   "crosshair_at": 1796988906.321362,
    "demand": 364.2,
    "hltv_team": "Vitality",
    "name": "apEX",
@@ -8379,8 +8558,10 @@
    "team": "Vitality"
   },
   {
+   "benched": false,
    "country": "United Kingdom",
    "crosshair": "CS3RTbhMkh3ozdNePPpfcsApbWLnyrVy8993x8q5FK6DHE",
+   "crosshair_at": 1796988906.321362,
    "demand": 381.1,
    "hltv_team": "Vitality",
    "name": "mezii",
@@ -8468,8 +8649,10 @@
    "team": "Vitality"
   },
   {
+   "benched": true,
    "country": "Denmark",
    "crosshair": "CSeCp9XMQKXwce9Qh7kx6qMFeihKGPL5Qi6saXsfxtqpzA",
+   "crosshair_at": 1796482587.330715,
    "demand": 95.2,
    "hltv_team": "",
    "name": "karrigan",
@@ -8557,8 +8740,10 @@
    "team": "Falcons"
   },
   {
+   "benched": false,
    "country": "Bosnia and Herzegovina",
    "crosshair": "CSwXddhGqBrC2XxYXWX3zbDnCz8e3MnDOyhaN7XKRe3Wab",
+   "crosshair_at": 1796482587.330715,
    "demand": 475.5,
    "hltv_team": "Falcons",
    "name": "NiKo",
@@ -8646,8 +8831,10 @@
    "team": "Falcons"
   },
   {
+   "benched": false,
    "country": "Denmark",
    "crosshair": "CS7OUHLFkK5XZqANxWHXh4tKymopbbFjjPwO2veyqEOPLX",
+   "crosshair_at": 1796482587.330715,
    "demand": 90.2,
    "hltv_team": "Falcons",
    "name": "TeSeS",
@@ -8729,8 +8916,10 @@
    "team": "Falcons"
   },
   {
+   "benched": true,
    "country": "Russia",
    "crosshair": "CSkQa6Us6vXOiEEdBnUqVqBFYxQ9nphqEsdyiLbroGCySZ",
+   "crosshair_at": 1796482587.330715,
    "demand": 2201.0,
    "hltv_team": "",
    "name": "kyousuke",
@@ -8814,8 +9003,10 @@
    "team": "Falcons"
   },
   {
+   "benched": false,
    "country": "Russia",
    "crosshair": "CS7OUHLFkK5XZqANxWHXh4tKymopbbFjjPwO2veyqEOPLX",
+   "crosshair_at": 1797008143.9504545,
    "demand": 3612.4,
    "hltv_team": "Spirit",
    "name": "magixx",
@@ -8903,8 +9094,10 @@
    "team": "Spirit"
   },
   {
+   "benched": false,
    "country": "Czech Republic",
    "crosshair": "CSQLSQnN7JUPt7DVEaUdCXEiFdkpzdoNmU982zydJxfY9h",
+   "crosshair_at": 1796572561.965491,
    "demand": 2.5,
    "hltv_team": "MOUZ",
    "name": "PR",
@@ -8978,9 +9171,11 @@
    "team": "MOUZ"
   },
   {
+   "benched": false,
    "country": "Brazil",
    "crosshair": "CSTzoOeGZ9NB77HpY8rkXe9ASWE3MfQrxaSJRtAVuOn3EN",
-   "demand": 2080.1,
+   "crosshair_at": 1797174946.0953243,
+   "demand": 5043.2,
    "hltv_team": "FURIA",
    "name": "FalleN",
    "playlist_id": "PLBCvP9fd8w04",
@@ -9067,9 +9262,11 @@
    "team": "FURIA"
   },
   {
+   "benched": false,
    "country": "Brazil",
    "crosshair": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF",
-   "demand": 32.3,
+   "crosshair_at": 1797174946.0953243,
+   "demand": 25.6,
    "hltv_team": "FURIA",
    "name": "yuurih",
    "playlist_id": "",
@@ -9156,9 +9353,11 @@
    "team": "FURIA"
   },
   {
+   "benched": false,
    "country": "Ukraine",
    "crosshair": "CS44tQrbM4sQHOtNe58UdB5kDcNfrmB2i2Ucr6d4eWmv9A",
-   "demand": 25027.7,
+   "crosshair_at": 1795526128.7354407,
+   "demand": 16304.4,
    "hltv_team": "BC.Game",
    "name": "s1mple",
    "playlist_id": "PLKpzEK1HCqDg",
@@ -9245,9 +9444,11 @@
    "team": "BC.Game"
   },
   {
+   "benched": false,
    "country": "Denmark",
    "crosshair": "CSLzULuoitXauus43638YvBWFdSiwzkQjVZWSryAkMb6tW",
-   "demand": 0.1,
+   "crosshair_at": 1796742914.9479597,
+   "demand": 1.6,
    "hltv_team": "BC.Game",
    "name": "Magisk",
    "playlist_id": "PLEYX6vPDgxjU",
@@ -9330,9 +9531,11 @@
    "team": "BC.Game"
   },
   {
+   "benched": false,
    "country": "Australia",
    "crosshair": "CSUfRNHzBeQNSSPWK5twXkzUZrCB7RwsMx6ocXsfxtqpzA",
-   "demand": 1.6,
+   "crosshair_at": 1797339279.118298,
+   "demand": 2.8,
    "hltv_team": "BC.Game",
    "name": "asap",
    "playlist_id": "",
@@ -9402,9 +9605,11 @@
    "team": "BC.Game"
   },
   {
+   "benched": false,
    "country": "Mongolia",
    "crosshair": "CSzHcyfGcCx2WPTNPiOEf2sPBu2wXfxEUvM3r6d4eWmv9A",
-   "demand": 1212.6,
+   "crosshair_at": 1795526128.7354407,
+   "demand": 1155.5,
    "hltv_team": "BC.Game",
    "name": "Senzu",
    "playlist_id": "",
@@ -9487,9 +9692,11 @@
    "team": "BC.Game"
   },
   {
+   "benched": false,
    "country": "Mongolia",
-   "crosshair": "",
-   "demand": 62.4,
+   "crosshair": "CSfUwyvLtARFJuQDtqfWmAua8OyHTCeyUrXLDOpcQoOohD",
+   "crosshair_at": 1795526128.7354407,
+   "demand": 43.4,
    "hltv_team": "BC.Game",
    "name": "mzinho",
    "playlist_id": "",
@@ -9573,10 +9780,12 @@
    "team": "BC.Game"
   },
   {
+   "benched": false,
    "country": "Denmark",
    "crosshair": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF",
+   "crosshair_at": 1796398618.0533895,
    "demand": 88.5,
-   "hltv_team": "100-thieves",
+   "hltv_team": "100 Thieves",
    "name": "sirah",
    "playlist_id": "",
    "prosettings": {
@@ -9643,13 +9852,15 @@
    "steamids": [
     "76561198308941038"
    ],
-   "team": "100-thieves"
+   "team": "100 Thieves"
   },
   {
+   "benched": false,
    "country": "China",
    "crosshair": "CSjopb9MTCdAsHoMcQxVFbmiRXXaDmJ2QOvQ5B46p6OVPH",
-   "demand": 5.0,
-   "hltv_team": "tyloo",
+   "crosshair_at": 1793765729.8458433,
+   "demand": 3.6,
+   "hltv_team": "TYLOO",
    "name": "JamYoung",
    "playlist_id": "PLPObdwB4-gh0",
    "prosettings": {
@@ -9731,13 +9942,15 @@
    "steamids": [
     "76561198364937038"
    ],
-   "team": "tyloo"
+   "team": "TYLOO"
   },
   {
+   "benched": false,
    "country": "China",
    "crosshair": "CSRabttav5pE5XaLjAadiKUR2en27bnBbRRPmYJ2U7mLXJ",
+   "crosshair_at": 1793765729.8458433,
    "demand": 53.7,
-   "hltv_team": "tyloo",
+   "hltv_team": "TYLOO",
    "name": "Zero",
    "playlist_id": "",
    "prosettings": {
@@ -9791,11 +10004,13 @@
    "steamids": [
     "76561198956909643"
    ],
-   "team": "tyloo"
+   "team": "TYLOO"
   },
   {
+   "benched": true,
    "country": "China",
    "crosshair": "CS8JZeN59V7PbLpLXVUs2GV4ZkXTNRfxdGF6dXsfxtqpzA",
+   "crosshair_at": 1793765729.8458433,
    "demand": 1.8,
    "hltv_team": "",
    "name": "Moseyuh",
@@ -9880,13 +10095,15 @@
    "steamids": [
     "76561198355197522"
    ],
-   "team": "tyloo"
+   "team": "TYLOO"
   },
   {
+   "benched": false,
    "country": "China",
    "crosshair": "CSimZYJzBPDFor5ZNXtZo9KpMcUGFzqOOpNV7Di4co3sRd",
+   "crosshair_at": 1793765729.8458433,
    "demand": 0.0,
-   "hltv_team": "tyloo",
+   "hltv_team": "TYLOO",
    "name": "Mercury",
    "playlist_id": "",
    "prosettings": {
@@ -9958,13 +10175,15 @@
    "steamids": [
     "76561198108796479"
    ],
-   "team": "tyloo"
+   "team": "TYLOO"
   },
   {
+   "benched": false,
    "country": "China",
    "crosshair": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF",
+   "crosshair_at": 1793765729.8458433,
    "demand": 0.0,
-   "hltv_team": "tyloo",
+   "hltv_team": "TYLOO",
    "name": "Jee",
    "playlist_id": "",
    "prosettings": {
@@ -10028,11 +10247,13 @@
    "steamids": [
     "76561198360407641"
    ],
-   "team": "tyloo"
+   "team": "TYLOO"
   },
   {
+   "benched": false,
    "country": "Kazakhstan",
    "crosshair": "CSzHcyfGcCx2WPTNPiOEf2sPBu2wXfxEUvM3r6d4eWmv9A",
+   "crosshair_at": 1796050178.0766013,
    "demand": 3.5,
    "hltv_team": "PARIVISION",
    "name": "HObbit",
@@ -10113,8 +10334,10 @@
    "team": "PARIVISION"
   },
   {
+   "benched": false,
    "country": "Russia",
    "crosshair": "CSZvLqrd8ecJM84hmNhuq4GQHFN52eQjd9Pzj4YKSWPYwN",
+   "crosshair_at": 1796651633.7330093,
    "demand": 92.2,
    "hltv_team": "PARIVISION",
    "name": "zweih",
@@ -10198,8 +10421,10 @@
    "team": "PARIVISION"
   },
   {
+   "benched": false,
    "country": "Russia",
    "crosshair": "CST2p6kSYLuaLtnmQRu97JodVCYH4BXBoxKESO5oQjMWQj",
+   "crosshair_at": 1796050178.0766013,
    "demand": 47.1,
    "hltv_team": "PARIVISION",
    "name": "xiELO",
@@ -10283,8 +10508,10 @@
    "team": "PARIVISION"
   },
   {
+   "benched": false,
    "country": "Russia",
    "crosshair": "CSDoHL8A3iPTm5U8X9qR5ACf8hf5mUeARbKBEBpmzpATzh",
+   "crosshair_at": 1797351316.5515301,
    "demand": 3.2,
    "hltv_team": "PARIVISION",
    "name": "FL1T",
@@ -10368,8 +10595,10 @@
    "team": "PARIVISION"
   },
   {
+   "benched": false,
    "country": "Russia",
    "crosshair": "CShRKw4iuRavYQumGNHdDN7dsnFhRoENMYG6L4bkXrwZCW",
+   "crosshair_at": 1796050178.0766013,
    "demand": 67.1,
    "hltv_team": "PARIVISION",
    "name": "Jame",
@@ -10457,8 +10686,10 @@
    "team": "PARIVISION"
   },
   {
+   "benched": false,
    "country": "Russia",
    "crosshair": "CSjD5zy43TAXHmGcCvZYiAaABqMZZhnknAqfoC9NB2xOym",
+   "crosshair_at": 1797159567.5234745,
    "demand": 26.4,
    "hltv_team": "1win",
    "name": "nafany",
@@ -10546,8 +10777,10 @@
    "team": "1win"
   },
   {
+   "benched": false,
    "country": "Russia",
    "crosshair": "CSq52VSX32MDT7BG7XZo6d3Y6R6oZxDycCthfvxfvB8mJd",
+   "crosshair_at": 1797159567.5234745,
    "demand": 11.9,
    "hltv_team": "1win",
    "name": "BELCHONOKK",
@@ -10612,8 +10845,10 @@
    "team": "1win"
   },
   {
+   "benched": false,
    "country": "Russia",
    "crosshair": "CSr7iWfnsDYJpFY4i6MPUXnHnjLf59p2XYffChWhi5Gvre",
+   "crosshair_at": 1797159567.5234745,
    "demand": 65.7,
    "hltv_team": "1win",
    "name": "fame",
@@ -10700,8 +10935,10 @@
    "team": "1win"
   },
   {
+   "benched": true,
    "country": "Argentina",
    "crosshair": "CSeJNHiKjPFRxJ3Y6XrFquR3c3Hxv44MuvawdwWWGDtRZf",
+   "crosshair_at": 1793689195.102165,
    "demand": 0.0,
    "hltv_team": "",
    "name": "meyern",
@@ -10775,8 +11012,10 @@
    "team": "9z"
   },
   {
+   "benched": false,
    "country": "North Macedonia",
    "crosshair": "CSkQa6Us6vXOiEEdBnUqVqBFYxQ9nphqEsdyiLbroGCySZ",
+   "crosshair_at": 1796559494.0890038,
    "demand": 0.9,
    "hltv_team": "Aurora",
    "name": "kyxsan",
@@ -10864,8 +11103,10 @@
    "team": "Aurora"
   },
   {
+   "benched": false,
    "country": "Uruguay",
    "crosshair": "CS9z2AZNLAqMyivPrCovpbbONamLtvftja4CywchTa5S4V",
+   "crosshair_at": 1795698941.8642735,
    "demand": 0.0,
    "hltv_team": "9z",
    "name": "max",
@@ -10941,8 +11182,10 @@
    "team": "9z"
   },
   {
+   "benched": false,
    "country": "Germany",
    "crosshair": "CSa8nB8e9amwW6OhPU5a36QkRU58fiuuaxuqEqHSi7QQHj",
+   "crosshair_at": 1795683421.7304633,
    "demand": 0.0,
    "hltv_team": "",
    "name": "s1n",
@@ -11030,8 +11273,10 @@
    "team": "M80"
   },
   {
+   "benched": false,
    "country": "United States",
    "crosshair": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF",
+   "crosshair_at": 1795683421.7304633,
    "demand": 4.2,
    "hltv_team": "",
    "name": "Swisher",
@@ -11117,8 +11362,10 @@
    "team": "M80"
   },
   {
+   "benched": false,
    "country": "United States",
    "crosshair": "CSiJOL35nLf4WnSQuSFVVmTRaB8dOp5tMY2dvMJq3EPrFK",
+   "crosshair_at": 1796651631.6669838,
    "demand": 3.3,
    "hltv_team": "",
    "name": "JBa",
@@ -11200,8 +11447,10 @@
    "team": "M80"
   },
   {
+   "benched": false,
    "country": "Bosnia and Herzegovina",
    "crosshair": "CS2FiEE2R8adYwabVpOWsYLQUnGORd6o2A7PZbeiLZKGhF",
+   "crosshair_at": 1797159567.5234745,
    "demand": 10.0,
    "hltv_team": "G2",
    "name": "huNter-",
@@ -11285,8 +11534,10 @@
    "team": "G2"
   },
   {
+   "benched": false,
    "country": "Ukraine",
    "crosshair": "CSjVbYTjhXB7ox4RbL3LFxe8AfU3Nc7ki3H9dWzxLXAmHC",
+   "crosshair_at": 1797159567.5234745,
    "demand": 21.4,
    "hltv_team": "G2",
    "name": "r1nkle",
@@ -11374,9 +11625,11 @@
    "team": "G2"
   },
   {
+   "benched": false,
    "country": "Ukraine",
    "crosshair": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF",
-   "demand": 1322.2,
+   "crosshair_at": 1797174946.0953243,
+   "demand": 1726.3,
    "hltv_team": "Natus Vincere",
    "name": "b1t",
    "playlist_id": "PLH744TABuZXw",
@@ -11463,8 +11716,10 @@
    "team": "Natus Vincere"
   },
   {
+   "benched": false,
    "country": "Slovakia",
    "crosshair": "CS5wpCGqT3PAj234z8xiHWn5cyJELQSxqxoEkACT6QuXqk",
+   "crosshair_at": 1797159567.5234745,
    "demand": 39.9,
    "hltv_team": "G2",
    "name": "MATYS",
@@ -11548,8 +11803,10 @@
    "team": "G2"
   },
   {
+   "benched": false,
    "country": "Finland",
    "crosshair": "CSDcomrJBKpqwRGP3676xoNKTGhHdCOaZ6xY5v5wUQHzyD",
+   "crosshair_at": 1797174946.0953243,
    "demand": 104.8,
    "hltv_team": "Natus Vincere",
    "name": "Aleksib",
@@ -11637,8 +11894,10 @@
    "team": "Natus Vincere"
   },
   {
+   "benched": false,
    "country": "Romania",
    "crosshair": "CSMtHicLQD56yYJJcoQVZMkHKJzBEFPOGqk2ZEvtnRhjyE",
+   "crosshair_at": 1797174946.0953243,
    "demand": 135.8,
    "hltv_team": "Natus Vincere",
    "name": "iM",
@@ -11726,8 +11985,10 @@
    "team": "Natus Vincere"
   },
   {
+   "benched": false,
    "country": "Ukraine",
    "crosshair": "CSnT6DSQpJDMBmnvrYd9iphetWCeFmhOGR8swTymaGSTBa",
+   "crosshair_at": 1797174946.0953243,
    "demand": 1738.5,
    "hltv_team": "Natus Vincere",
    "name": "w0nderful",
@@ -11815,8 +12076,10 @@
    "team": "Natus Vincere"
   },
   {
+   "benched": false,
    "country": "Kosovo",
    "crosshair": "CSDBvSsEnawWjsNOqvtowicpQhGTNRfxdGF6dXsfxtqpzA",
+   "crosshair_at": 1797174946.0953243,
    "demand": 624.7,
    "hltv_team": "Natus Vincere",
    "name": "makazze",
@@ -11900,8 +12163,10 @@
    "team": "Natus Vincere"
   },
   {
+   "benched": false,
    "country": "Russia",
    "crosshair": "CSw8tqHyP8nNNd5BrkQncC9JGbsLaAokVbcY6pTwVZHHtZ",
+   "crosshair_at": 1796471825.2030556,
    "demand": 4.0,
    "hltv_team": "BETBOOM",
    "name": "zorte",
@@ -11988,8 +12253,10 @@
    "team": "BETBOOM"
   },
   {
+   "benched": false,
    "country": "Russia",
    "crosshair": "CSNPRU57bvYRiQjtazKWibCC2qjwXfxEUvM3r6d4eWmv9A",
+   "crosshair_at": 1796471825.2030556,
    "demand": 1.8,
    "hltv_team": "BETBOOM",
    "name": "Boombl4",
@@ -12071,8 +12338,10 @@
    "team": "BETBOOM"
   },
   {
+   "benched": false,
    "country": "Russia",
    "crosshair": "CST2tOWtDMdP3OsX5EnztdeKOSh8jYCvEboxzeZoONzu3X",
+   "crosshair_at": 1796471825.2030556,
    "demand": 32.8,
    "hltv_team": "BETBOOM",
    "name": "Magnojez",
@@ -12156,8 +12425,10 @@
    "team": "BETBOOM"
   },
   {
+   "benched": false,
    "country": "Russia",
    "crosshair": "CScmm7BbozN2o7tEBbGbd5UonjEep4PAbA9ANa3jHL8NGH",
+   "crosshair_at": 1796471825.2030556,
    "demand": 0.8,
    "hltv_team": "BETBOOM",
    "name": "S1ren",
@@ -12245,9 +12516,11 @@
    "team": "BETBOOM"
   },
   {
+   "benched": false,
    "country": "Russia",
    "crosshair": "CSjuCFxmyMDR7eFaXevyQRbJBCEZcrOJUWJ2neYxx3TodP",
-   "demand": 0.2,
+   "crosshair_at": 1796471825.2030556,
+   "demand": 0.4,
    "hltv_team": "BETBOOM",
    "name": "d1Ledez",
    "playlist_id": "",
@@ -12319,8 +12592,10 @@
    "team": "BETBOOM"
   },
   {
+   "benched": false,
    "country": "Ukraine",
    "crosshair": "CSM9yeif5somwBWXz5xPknj5SjSSH6vKEODqo6d4eWmv9A",
+   "crosshair_at": 1796919338.9662533,
    "demand": 1674.5,
    "hltv_team": "FUT",
    "name": "dem0n",
@@ -12398,8 +12673,10 @@
    "team": "FUT"
   },
   {
+   "benched": false,
    "country": "North Macedonia",
    "crosshair": "CSvfsMCShd5uL4nTGYcUtuSqy4PJRHmCU6UoT9q5FK6DHE",
+   "crosshair_at": 1792601251.1067483,
    "demand": 0.2,
    "hltv_team": "",
    "name": "CacaNito",
@@ -12473,8 +12750,10 @@
    "team": "JiJieHao"
   },
   {
+   "benched": false,
    "country": "Russia",
    "crosshair": "",
+   "crosshair_at": 0.0,
    "demand": 0.0,
    "hltv_team": "",
    "name": "El1an",
@@ -12544,8 +12823,10 @@
    "team": ""
   },
   {
+   "benched": false,
    "country": "Türkiye",
-   "crosshair": "CSYQR5ny23ZhbuRZ2TBRare48AiqGwH7rzMYRRbDWt75aZ",
+   "crosshair": "CS4Dnfx6zdcreCprHhaAGosUrywGAuPfPF7v9wbsBwdPAe",
+   "crosshair_at": 1797447328.667637,
    "demand": 255.3,
    "hltv_team": "Eternal Fire",
    "name": "jottAAA",
@@ -12622,8 +12903,10 @@
    "team": "Eternal Fire"
   },
   {
+   "benched": false,
    "country": "Türkiye",
-   "crosshair": "CS22VcDGP9WHxtbHnRByrctrofqN7etzcvZfSHbpFMFifH",
+   "crosshair": "CSW5wCD8kh6etzoHYNMZ22OoXvKNWFcVAaqs26vJ3ajFpK",
+   "crosshair_at": 1797447328.667637,
    "demand": 345.5,
    "hltv_team": "Eternal Fire",
    "name": "soulfly",
@@ -12706,8 +12989,10 @@
    "team": "Eternal Fire"
   },
   {
+   "benched": false,
    "country": "France",
    "crosshair": "CSPvkRNwMXED6BowQZUpUKZ8sFyQeeubtqA2wQpUuOn3EN",
+   "crosshair_at": 1795036521.727566,
    "demand": 0.7,
    "hltv_team": "",
    "name": "afro",
@@ -12794,8 +13079,10 @@
    "team": "Luminosity"
   },
   {
+   "benched": false,
    "country": "Türkiye",
    "crosshair": "CSyBbMwPtGp6CrttxFRZMTABu5qG653UOuWuB66rvF5c3Y",
+   "crosshair_at": 1796919338.9662533,
    "demand": 346.5,
    "hltv_team": "FUT",
    "name": "xfl0ud",
@@ -12883,8 +13170,10 @@
    "team": "FUT"
   },
   {
+   "benched": false,
    "country": "Brazil",
    "crosshair": "CSdyhiHH4AGGf76qEORAwLaBzpGQObiu5qicGqTNQqXJ8G",
+   "crosshair_at": 1795610174.9763656,
    "demand": 0.0,
    "hltv_team": "",
    "name": "koala",
@@ -12903,8 +13192,10 @@
    "team": "DENDELE"
   },
   {
+   "benched": false,
    "country": "Sweden",
    "crosshair": "CSQ7sT3tOeARif5HTSFPp3BfpbMoW2PvkffiOdaJsj6GpK",
+   "crosshair_at": 1796902479.2919824,
    "demand": 7.2,
    "hltv_team": "Ninjas in Pyjamas",
    "name": "adamb",
@@ -12979,8 +13270,10 @@
    "team": "Ninjas in Pyjamas"
   },
   {
+   "benched": false,
    "country": "Ukraine",
    "crosshair": "CS62C8ZqWuKx7XoOLnEn75cdbdtMMJMBaH5AjAS63CFNqF",
+   "crosshair_at": 1793293028.7453425,
    "demand": 0.1,
    "hltv_team": "",
    "name": "headtr1ck",
@@ -13052,11 +13345,13 @@
    "steamids": [
     "76561198359519930"
    ],
-   "team": "IC Esports"
+   "team": "Inner Circle"
   },
   {
+   "benched": false,
    "country": "Ukraine",
    "crosshair": "CSnkBbzRW2crCvvLOZGeU9TpeHOC8txkQpm9XwjPnV2ioM",
+   "crosshair_at": 1794937253.6339033,
    "demand": 3.5,
    "hltv_team": "fnatic",
    "name": "cairne",
@@ -13126,8 +13421,10 @@
    "team": "fnatic"
   },
   {
+   "benched": false,
    "country": "Russia",
    "crosshair": "CSonweo5MUciEo54taehhoj24uakR9fxwyUacbRqdvOyPm",
+   "crosshair_at": 1794756955.7224236,
    "demand": 7.3,
    "hltv_team": "",
    "name": "z1Nny",
@@ -13146,9 +13443,11 @@
    "team": ""
   },
   {
+   "benched": false,
    "country": "Germany",
    "crosshair": "CSYoQsrcUUNz8pVMsYTiL39UHL6x9xZwiRGG997JVFQKCX",
-   "demand": 13.1,
+   "crosshair_at": 1796902479.2919824,
+   "demand": 16.2,
    "hltv_team": "Ninjas in Pyjamas",
    "name": "Krimbo",
    "playlist_id": "PLNUzRvwgvQqo",
@@ -13235,8 +13534,10 @@
    "team": "Ninjas in Pyjamas"
   },
   {
+   "benched": false,
    "country": "Sweden",
    "crosshair": "CSDiVCHQVSfYA4WPudw7ExzjqfjXM3jAS4n2xLbUJtjhPn",
+   "crosshair_at": 1793293024.4585044,
    "demand": 0.0,
    "hltv_team": "GamerLegion",
    "name": "REZ",
@@ -13322,8 +13623,10 @@
    "team": "GamerLegion"
   },
   {
+   "benched": false,
    "country": "Russia",
    "crosshair": "",
+   "crosshair_at": 0.0,
    "demand": 0.2,
    "hltv_team": "",
    "name": "tO0RO",
@@ -13387,9 +13690,11 @@
    "team": ""
   },
   {
+   "benched": false,
    "country": "Ukraine",
    "crosshair": "CSmTo3mWJVu7j4tqpirSxtsSjQLuUNNuoEhLM5sMcwOAYF",
-   "demand": 0.0,
+   "crosshair_at": 1794937253.6339033,
+   "demand": 2.7,
    "hltv_team": "fnatic",
    "name": "jackasmo",
    "playlist_id": "",
@@ -13471,8 +13776,10 @@
    "team": "fnatic"
   },
   {
+   "benched": false,
    "country": "Russia",
    "crosshair": "CSxYc53TtOJSy7jC2zyB3eWY96TOvVYDzVUtmsUOGHvirA",
+   "crosshair_at": 1795259643.0340047,
    "demand": 0.0,
    "hltv_team": "",
    "name": "executor",
@@ -13491,8 +13798,10 @@
    "team": ""
   },
   {
+   "benched": false,
    "country": "Ukraine",
    "crosshair": "CSWP2PBwOoFExCviG8ddQum4RSQG6zjZyUOQ7idmH36xVO",
+   "crosshair_at": 1793293028.7453425,
    "demand": 0.0,
    "hltv_team": "",
    "name": "cptkurtka023",
@@ -13559,12 +13868,14 @@
    "steamids": [
     "76561198136488014"
    ],
-   "team": "IC Esports"
+   "team": "Inner Circle"
   },
   {
+   "benched": false,
    "country": "Lithuania",
    "crosshair": "CSOrscXLqUUwGpNt8p2NpxC2CoNqWXcRQwB8vhESkpATyF",
-   "demand": 34.2,
+   "crosshair_at": 1796919338.9662533,
+   "demand": 63.9,
    "hltv_team": "FUT",
    "name": "dziugss",
    "playlist_id": "",
@@ -13647,8 +13958,10 @@
    "team": "FUT"
   },
   {
+   "benched": false,
    "country": "Ukraine",
    "crosshair": "CSWXho6PEPJfTSM6aaU3b8bLNYiaoLz3etaKbuvsQmEKJA",
+   "crosshair_at": 1794937253.6339033,
    "demand": 2.9,
    "hltv_team": "fnatic",
    "name": "jambo",
@@ -13731,8 +14044,10 @@
    "team": "fnatic"
   },
   {
+   "benched": false,
    "country": "Ukraine",
    "crosshair": "CSKVzqaj2VwvpDksbHSGOB6vSBPoZHpPjwb7KQKxXdzbiA",
+   "crosshair_at": 1794937253.6339033,
    "demand": 1.0,
    "hltv_team": "fnatic",
    "name": "mazay",
@@ -13802,8 +14117,10 @@
    "team": "fnatic"
   },
   {
+   "benched": false,
    "country": "Iraq",
    "crosshair": "CSQzr8Fszf5zoevoF8equwbHFLBKBdEtLpYDQonBB6zeGG",
+   "crosshair_at": 1792601251.1067483,
    "demand": 0.0,
    "hltv_team": "",
    "name": "Bibu",
@@ -13822,8 +14139,10 @@
    "team": "JiJieHao"
   },
   {
+   "benched": false,
    "country": "Sweden",
    "crosshair": "CSjLtOREhksOGq3jNT6YhYD2RFbinaXTx2Cm5e7NCsLQLX",
+   "crosshair_at": 1795036521.727566,
    "demand": 25.3,
    "hltv_team": "",
    "name": "yxngstxr",
@@ -13907,8 +14226,10 @@
    "team": "Luminosity"
   },
   {
+   "benched": false,
    "country": "Brazil",
    "crosshair": "CSvfsMCShd5uL4nTGYcUtuSqy4PJRHmCU6UoT9q5FK6DHE",
+   "crosshair_at": 1796551023.7512019,
    "demand": 0.0,
    "hltv_team": "Legacy",
    "name": "arT",
@@ -13997,8 +14318,10 @@
    "team": "Legacy"
   },
   {
+   "benched": false,
    "country": "Spain",
    "crosshair": "CS2FiEE2R8adYwabVpOWsYLQUnGORd6o2A7PZbeiLZKGhF",
+   "crosshair_at": 1797416067.758502,
    "demand": 42.4,
    "hltv_team": "FUT",
    "name": "SunPayus",
@@ -14080,14 +14403,16 @@
    "team": "FUT"
   },
   {
+   "benched": false,
    "country": "Kosovo",
-   "crosshair": "CSuGYH9LCsMEJfOS3c2bGsaxWZhcYuVHCRxdVHsG5cZomT",
+   "crosshair": "CSnw62S58X9n6secj474tbzUvAa6rhpUfjifHqdcmGVuuT",
+   "crosshair_at": 1797491628.1992013,
    "demand": 45.5,
    "hltv_team": "FUT",
    "name": "Krabeni",
    "playlist_id": "PLAIpA4_cKoUc",
    "prosettings": {
-    "checked_at": 1796748849.9290686,
+    "checked_at": 1797491641.380404,
     "cvars": {
      "cl_crosshair_drawoutline": "0",
      "cl_crosshair_dynamic_maxdist_splitratio": "0.3",
@@ -14165,8 +14490,10 @@
    "team": "FUT"
   },
   {
+   "benched": false,
    "country": "Sweden",
    "crosshair": "CS3Y4UuYpxpFvvTTEeZbZ2GtREU4OvzBk3PYFRRWGDtRZf",
+   "crosshair_at": 1796116004.1727166,
    "demand": 10.1,
    "hltv_team": "MIBR",
    "name": "LNZ",
@@ -14253,8 +14580,10 @@
    "team": "MIBR"
   },
   {
+   "benched": false,
    "country": "Argentina",
    "crosshair": "CSZJB3VUYRtkrTMCxhh5VQjbEuHHmePK7CrVAW7yuKT4PF",
+   "crosshair_at": 1796116004.1727166,
    "demand": 9.2,
    "hltv_team": "MIBR",
    "name": "tomaszin",
@@ -14325,8 +14654,10 @@
    "team": "MIBR"
   },
   {
+   "benched": false,
    "country": "France",
    "crosshair": "CSo5h7uxi9ROKHD2qb3DJRW9Ff6XUDbQsDDs8txismsc9B",
+   "crosshair_at": 1795683430.86464,
    "demand": 25.6,
    "hltv_team": "FaZe",
    "name": "Neityu",
@@ -14414,8 +14745,10 @@
    "team": "FaZe"
   },
   {
+   "benched": false,
    "country": "Ukraine",
    "crosshair": "CSyAmLZZh7ZjtPFXE7DYixYQY8MShdwjhVcbjQXGV5bq8E",
+   "crosshair_at": 1793781391.4054718,
    "demand": 1.1,
    "hltv_team": "B8",
    "name": "alex666",
@@ -14490,8 +14823,10 @@
    "team": "B8"
   },
   {
+   "benched": false,
    "country": "France",
    "crosshair": "CSFxfDM6Wy7oNtshrsOXOURStsYyqVdHwkQny9jL2RMpie",
+   "crosshair_at": 1793226903.7127087,
    "demand": 0.0,
    "hltv_team": "",
    "name": "Graviti",
@@ -14562,8 +14897,10 @@
    "team": "Envy"
   },
   {
+   "benched": false,
    "country": "Mongolia",
    "crosshair": "CSK6OkBVkhmciDB8JsB8ZStm5vjrbtN6qpDNnAS63CFNqF",
+   "crosshair_at": 1796138179.445348,
    "demand": 1882.5,
    "hltv_team": "The MongolZ",
    "name": "nin9",
@@ -14631,8 +14968,10 @@
    "team": "The MongolZ"
   },
   {
+   "benched": false,
    "country": "Mongolia",
    "crosshair": "CSBteVSVHmb2ARuMo6AqPGmQ3X35SmKjjDH6nczHpJyLnR",
+   "crosshair_at": 1796138179.445348,
    "demand": 2648.2,
    "hltv_team": "The MongolZ",
    "name": "bLitz",
@@ -14715,8 +15054,10 @@
    "team": "The MongolZ"
   },
   {
+   "benched": false,
    "country": "Mongolia",
    "crosshair": "CSUdnJtdbNzaKNxibBFYXWpEB5ZMp46NStomWuQraAM82a",
+   "crosshair_at": 1796138179.445348,
    "demand": 1.8,
    "hltv_team": "The MongolZ",
    "name": "Techno",
@@ -14735,8 +15076,10 @@
    "team": "The MongolZ"
   },
   {
+   "benched": false,
    "country": "Mongolia",
    "crosshair": "CSEdromTGM7ij4BWeDiWRhvP5pGSYTZoO3TFLyE2uKT4PF",
+   "crosshair_at": 1796138179.445348,
    "demand": 2507.0,
    "hltv_team": "The MongolZ",
    "name": "910",
@@ -14820,8 +15163,10 @@
    "team": "The MongolZ"
   },
   {
+   "benched": false,
    "country": "Mongolia",
    "crosshair": "CSwcfU6qZc38WGMOz6VoqG3j8AJarR36sCaSaT8mH36xVO",
+   "crosshair_at": 1796138179.445348,
    "demand": 2281.5,
    "hltv_team": "The MongolZ",
    "name": "cobrazera",
@@ -14840,8 +15185,10 @@
    "team": "The MongolZ"
   },
   {
+   "benched": true,
    "country": "Poland",
    "crosshair": "",
+   "crosshair_at": 0.0,
    "demand": 0.0,
    "hltv_team": "",
    "name": "Snax",
@@ -14916,8 +15263,10 @@
    "team": "GamerLegion"
   },
   {
+   "benched": false,
    "country": "Poland",
    "crosshair": "CSHZJowmcXaUVz57pSOTSCRPU5x887Wq65OuOGCVi9JDAA",
+   "crosshair_at": 1793293024.4585044,
    "demand": 0.0,
    "hltv_team": "GamerLegion",
    "name": "hypex",
@@ -14989,8 +15338,10 @@
    "team": "GamerLegion"
   },
   {
+   "benched": false,
    "country": "Russia",
    "crosshair": "CSney6PaVPS2OQvOqGFUuV2B2qjwXfxEUvM3r6d4eWmv9A",
+   "crosshair_at": 1794937253.6339033,
    "demand": 51.4,
    "hltv_team": "",
    "name": "lattykk",
@@ -15077,8 +15428,10 @@
    "team": "magic"
   },
   {
+   "benched": false,
    "country": "Ukraine",
    "crosshair": "CS4deZ5nu9MaWeVQEyKafV36oiWpbbFjjPwO2veyqEOPLX",
+   "crosshair_at": 1794937253.6339033,
    "demand": 0.0,
    "hltv_team": "",
    "name": "sFade8",
@@ -15097,8 +15450,10 @@
    "team": "magic"
   },
   {
+   "benched": false,
    "country": "Bulgaria",
    "crosshair": "CSeQx2QnzMwNepkP7q4zoN2tFUnyBCPhpa88Rz6KGHvirA",
+   "crosshair_at": 1795036521.727566,
    "demand": 1.7,
    "hltv_team": "",
    "name": "Rainwaker",
@@ -15185,8 +15540,10 @@
    "team": "Luminosity"
   },
   {
+   "benched": false,
    "country": "Brazil",
    "crosshair": "CSu88Us6H2ibTMavQE5hovEEL824XoT2fhSP48UhjvcwDR",
+   "crosshair_at": 1795036521.727566,
    "demand": 0.0,
    "hltv_team": "",
    "name": "lux",
@@ -15265,8 +15622,10 @@
    "team": "Luminosity"
   },
   {
+   "benched": false,
    "country": "United Kingdom",
    "crosshair": "CS8JZeN59V7PbLpLXVUs2GV4ZkXTNRfxdGF6dXsfxtqpzA",
+   "crosshair_at": 1795036521.727566,
    "demand": 1.6,
    "hltv_team": "",
    "name": "AZUWU",
@@ -15349,8 +15708,10 @@
    "team": "Luminosity"
   },
   {
+   "benched": false,
    "country": "Denmark",
    "crosshair": "CSC5EzTFDAPWp8x5BQ3NqEGV6Ume7UpG6KXJMHADTeOSsc",
+   "crosshair_at": 1796902479.2919824,
    "demand": 1.4,
    "hltv_team": "Ninjas in Pyjamas",
    "name": "sjuush",
@@ -15425,8 +15786,10 @@
    "team": "Ninjas in Pyjamas"
   },
   {
+   "benched": false,
    "country": "Guatemala",
    "crosshair": "CSvfsMCShd5uL4nTGYcUtuSqy4PJRHmCU6UoT9q5FK6DHE",
+   "crosshair_at": 1796805229.3451898,
    "demand": 7.1,
    "hltv_team": "Liquid",
    "name": "malbsMd",
@@ -15514,8 +15877,10 @@
    "team": "Liquid"
   },
   {
+   "benched": false,
    "country": "South Africa",
    "crosshair": "CSZtVDdpYFR4PrmFK8t9uVG7kxhE4LVdaNiOvFse64E2ze",
+   "crosshair_at": 1796026571.192437,
    "demand": 1.6,
    "hltv_team": "Liquid",
    "name": "JT",
@@ -15583,8 +15948,10 @@
    "team": "Liquid"
   },
   {
+   "benched": false,
    "country": "Sweden",
    "crosshair": "CSGot6S9PMizPbafdzruAwJjYDzXTWCjfY4JJTjH6qv8FJ",
+   "crosshair_at": 1793189730.4134545,
    "demand": 6.4,
    "hltv_team": "",
    "name": "twist",
@@ -15658,8 +16025,10 @@
    "team": "Alliance"
   },
   {
+   "benched": false,
    "country": "Sweden",
    "crosshair": "CSMWVe7WyWtGUe4Xoep8ppvvXANPjkEQS4u4LfWeNuBEPJ",
+   "crosshair_at": 1793189730.4134545,
    "demand": 0.0,
    "hltv_team": "",
    "name": "eraa",
@@ -15733,8 +16102,10 @@
    "team": "Alliance"
   },
   {
+   "benched": false,
    "country": "Sweden",
    "crosshair": "CSnAObQEBhsLwhF7GaRvMxMQH54PbTMPNdYiNb43G9YSkY",
+   "crosshair_at": 1793189730.4134545,
    "demand": 0.0,
    "hltv_team": "",
    "name": "bobeksde",
@@ -15804,8 +16175,10 @@
    "team": "Alliance"
   },
   {
+   "benched": false,
    "country": "Sweden",
    "crosshair": "CSO776TttXVd3bpjvjX5B3ifYyVLuV8TOLJSnXarawRcnQ",
+   "crosshair_at": 1793189730.4134545,
    "demand": 0.0,
    "hltv_team": "",
    "name": "upE",
@@ -15875,8 +16248,10 @@
    "team": "Alliance"
   },
   {
+   "benched": false,
    "country": "Sweden",
    "crosshair": "CSv9jYU8LqPqznpRzJofhyDonnwxS6AEp7ruRsnRfj5otX",
+   "crosshair_at": 1793189730.4134545,
    "demand": 0.0,
    "hltv_team": "",
    "name": "avid",
@@ -15941,8 +16316,10 @@
    "team": "Alliance"
   },
   {
+   "benched": false,
    "country": "Ukraine",
    "crosshair": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF",
+   "crosshair_at": 1793293028.7453425,
    "demand": 2.5,
    "hltv_team": "",
    "name": "zeRRoFIX",
@@ -16009,11 +16386,13 @@
    "steamids": [
     "76561199121088563"
    ],
-   "team": "IC Esports"
+   "team": "Inner Circle"
   },
   {
+   "benched": false,
    "country": "Ukraine",
    "crosshair": "CSAEKdatyxyWi78fN5TjTKEMyJ3P59VHNqrVAW7yuKT4PF",
+   "crosshair_at": 1793293028.7453425,
    "demand": 0.0,
    "hltv_team": "",
    "name": "onic",
@@ -16081,11 +16460,13 @@
    "steamids": [
     "76561198300474132"
    ],
-   "team": "IC Esports"
+   "team": "Inner Circle"
   },
   {
+   "benched": false,
    "country": "Ukraine",
    "crosshair": "CSd3QqcALZVWDvVfNcYpTF9wLsHa4OTz2ncYdPfqeYvQYE",
+   "crosshair_at": 1793293028.7453425,
    "demand": 0.3,
    "hltv_team": "",
    "name": "Dawy",
@@ -16101,11 +16482,13 @@
    "steamids": [
     "76561198233474320"
    ],
-   "team": "IC Esports"
+   "team": "Inner Circle"
   },
   {
+   "benched": false,
    "country": "Poland",
    "crosshair": "CSdZFWJyPdozUcvJeHQMPqVQUdq9Q3bOuoCYHWowjtTSoN",
+   "crosshair_at": 1795526125.6019278,
    "demand": 0.0,
    "hltv_team": "",
    "name": "fr3nd",
@@ -16124,8 +16507,10 @@
    "team": "Wildcard"
   },
   {
+   "benched": false,
    "country": "Brazil",
    "crosshair": "CSZSTfpSUya74y5GPVvs3hfOwsVLAGbMGVvLuKcAZRLNnR",
+   "crosshair_at": 1795610174.9763656,
    "demand": 0.2,
    "hltv_team": "",
    "name": "doc",
@@ -16144,8 +16529,10 @@
    "team": "DENDELE"
   },
   {
+   "benched": false,
    "country": "Ukraine",
-   "crosshair": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF",
+   "crosshair": "CSefWRiudms6Q8PnBEu9OYOtVTQYtSXjTGY8qTGiOJL2vP",
+   "crosshair_at": 1797447328.667637,
    "demand": 1.0,
    "hltv_team": "Eternal Fire",
    "name": "Kvem",
@@ -16229,8 +16616,10 @@
    "team": "Eternal Fire"
   },
   {
+   "benched": false,
    "country": "Russia",
    "crosshair": "CSW36A9XjMFvpjiC4JAQHyCPOcmcdUjAcvWQMGM5QhC3ze",
+   "crosshair_at": 1792618630.2157283,
    "demand": 0.0,
    "hltv_team": "",
    "name": "H4SAN4TOR",
@@ -16249,10 +16638,12 @@
    "team": "PRIVATE"
   },
   {
+   "benched": false,
    "country": "Denmark",
    "crosshair": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF",
+   "crosshair_at": 1796398618.0533895,
    "demand": 20.9,
-   "hltv_team": "100-thieves",
+   "hltv_team": "100 Thieves",
    "name": "device",
    "playlist_id": "PLe08DwoGyv3Q",
    "prosettings": {
@@ -16335,13 +16726,15 @@
    "steamids": [
     "76561197987713664"
    ],
-   "team": "100-thieves"
+   "team": "100 Thieves"
   },
   {
+   "benched": false,
    "country": "United Kingdom",
    "crosshair": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF",
+   "crosshair_at": 1796398618.0533895,
    "demand": 29.5,
-   "hltv_team": "100-thieves",
+   "hltv_team": "100 Thieves",
    "name": "Gizmy",
    "playlist_id": "",
    "prosettings": {
@@ -16420,11 +16813,13 @@
    "steamids": [
     "76561198344226986"
    ],
-   "team": "100-thieves"
+   "team": "100 Thieves"
   },
   {
+   "benched": false,
    "country": "Poland",
    "crosshair": "CSxNamNvNf6tEfJchwOidtyr3NLKVvYy8tVBUpfvtmafVP",
+   "crosshair_at": 1797321305.8016794,
    "demand": 0.8,
    "hltv_team": "Astralis",
    "name": "siuhy",
@@ -16512,8 +16907,10 @@
    "team": "Astralis"
   },
   {
-   "country": "",
+   "benched": false,
+   "country": "Vietnam",
    "crosshair": "CSEdromTGM7ij4BWeDiWRhvP5pGSYTZoO3TFLyE2uKT4PF",
+   "crosshair_at": 1796390249.2111125,
    "demand": 0.0,
    "hltv_team": "",
    "name": "Anlelele",
@@ -16581,11 +16978,13 @@
    "steamids": [
     "76561198129799489"
    ],
-   "team": "Astralis"
+   "team": "Sashi"
   },
   {
+   "benched": false,
    "country": "Kazakhstan",
    "crosshair": "CSyupDXAiXvaHnCwDGk3Bfw5eaYbZW4hRU77pahRufoRyF",
+   "crosshair_at": 1793546128.3156362,
    "demand": 0.0,
    "hltv_team": "HOTU",
    "name": "kade0",
@@ -16604,8 +17003,10 @@
    "team": "HOTU"
   },
   {
+   "benched": true,
    "country": "Ukraine",
    "crosshair": "CSXzDtjbZjkLsDNXNe9YULfKbZ8TeeBb5WvHLp9NXySEQk",
+   "crosshair_at": 1793125058.5427852,
    "demand": 0.5,
    "hltv_team": "",
    "name": "cmtry",
@@ -16681,11 +17082,13 @@
     "76561198054122410",
     "76561199313968259"
    ],
-   "team": "Astralis"
+   "team": "FUT"
   },
   {
+   "benched": false,
    "country": "",
    "crosshair": "CScTaqda78ZAd3wDxa9dRuvZHVJNffhanJBUMJUjYiKbXH",
+   "crosshair_at": 1792509354.034406,
    "demand": 0.0,
    "hltv_team": "",
    "name": "RaY5ive",
@@ -16704,8 +17107,10 @@
    "team": "ASTRAL"
   },
   {
+   "benched": false,
    "country": "",
    "crosshair": "CSXD5JRTdz7zvden7B4icXMvuGCs34HzP4q7nkaAaJhO9C",
+   "crosshair_at": 1792509354.034406,
    "demand": 0.0,
    "hltv_team": "",
    "name": "meowpop",
@@ -16724,8 +17129,10 @@
    "team": "ASTRAL"
   },
   {
+   "benched": false,
    "country": "",
    "crosshair": "CSO4idwVuLht4wptpcxGDqSNrHwOynmcvwpGK5sMcwOAYF",
+   "crosshair_at": 1792509354.034406,
    "demand": 0.0,
    "hltv_team": "",
    "name": "Neqy",
@@ -16744,8 +17151,10 @@
    "team": "ASTRAL"
   },
   {
+   "benched": false,
    "country": "",
    "crosshair": "CSXKhVWtBZUQ3pMsFhVDFyjRGf2kaaUttdDnFQNRUHDfVP",
+   "crosshair_at": 1796651633.7330093,
    "demand": 0.0,
    "hltv_team": "",
    "name": "swiz",
@@ -16764,8 +17173,10 @@
    "team": "ASTRAL"
   },
   {
+   "benched": false,
    "country": "",
    "crosshair": "CSH78ne8KSVZhdDAbQ487yA9oRvYB5AD49QpXA2Evk8QoN",
+   "crosshair_at": 1792509354.034406,
    "demand": 0.0,
    "hltv_team": "",
    "name": "gxx-",
@@ -16784,8 +17195,10 @@
    "team": "ASTRAL"
   },
   {
+   "benched": false,
    "country": "Germany",
    "crosshair": "CSSuTceSwn6d6h95PcXDjWM9sb9Hpf9tMzhP55wJdmsO3Z",
+   "crosshair_at": 1795110927.7306674,
    "demand": 2.1,
    "hltv_team": "BIG",
    "name": "faveN",
@@ -16862,8 +17275,10 @@
    "team": "BIG"
   },
   {
+   "benched": false,
    "country": "Germany",
    "crosshair": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF",
+   "crosshair_at": 1795110927.7306674,
    "demand": 9.0,
    "hltv_team": "BIG",
    "name": "JDC",
@@ -16951,8 +17366,10 @@
    "team": "BIG"
   },
   {
+   "benched": false,
    "country": "Ukraine",
    "crosshair": "CSpouAZsNzaNbKE9fvAYvZ2PTnXhpEaHoJnHUNpBAEdduU",
+   "crosshair_at": 1794937253.6339033,
    "demand": 0.3,
    "hltv_team": "fnatic",
    "name": "fEAR",
@@ -17027,8 +17444,10 @@
    "team": "fnatic"
   },
   {
+   "benched": false,
    "country": "Palestine",
    "crosshair": "CSJZRHCC73JPZX8uFs9prRnfhCOyHVTJ6t4CM9qXHF4vyj",
+   "crosshair_at": 1792601251.1067483,
    "demand": 0.0,
    "hltv_team": "",
    "name": "0SAMAS",
@@ -17047,8 +17466,10 @@
    "team": "JiJieHao"
   },
   {
+   "benched": false,
    "country": "Lebanon",
    "crosshair": "CSekxbkOPvM6YEzuS8OqOEOkeqvFxq7E6fx6UApPNaMQfJ",
+   "crosshair_at": 1792601251.1067483,
    "demand": 0.0,
    "hltv_team": "",
    "name": "m1N1",
@@ -17067,8 +17488,10 @@
    "team": "JiJieHao"
   },
   {
+   "benched": false,
    "country": "",
    "crosshair": "CS9C4GLzV3RUqyw8De4n5dh9vGzkteBsJM9esDXNO8oFQk",
+   "crosshair_at": 1792601251.1067483,
    "demand": 0.0,
    "hltv_team": "",
    "name": "Sinnopsyy",
@@ -17087,8 +17510,10 @@
    "team": "JiJieHao"
   },
   {
+   "benched": false,
    "country": "",
    "crosshair": "CStLmGWwjzBrK84RGQeTkArGmNrWYe2cO7tBmvFAnXBEEQ",
+   "crosshair_at": 1792618630.2157283,
    "demand": 0.0,
    "hltv_team": "",
    "name": "1eeR",
@@ -17107,8 +17532,10 @@
    "team": "PRIVATE"
   },
   {
+   "benched": false,
    "country": "",
    "crosshair": "CSEdromTGM7ij4BWeDiWRhvP5pGSYTZoO3TFLyE2uKT4PF",
+   "crosshair_at": 1796651633.7330093,
    "demand": 0.0,
    "hltv_team": "",
    "name": "sh1nejezzz",
@@ -17127,8 +17554,10 @@
    "team": "PRIVATE"
   },
   {
+   "benched": false,
    "country": "",
    "crosshair": "CStFO3mPvidjzeSbYQXXXtFv8Shx6pd4Oi6saXsfxtqpzA",
+   "crosshair_at": 1792618630.2157283,
    "demand": 0.0,
    "hltv_team": "",
    "name": "z1k4",
@@ -17147,8 +17576,10 @@
    "team": "PRIVATE"
   },
   {
+   "benched": false,
    "country": "",
    "crosshair": "CSjRLJKOFkeGOexiebtUNkuJzDCV5Lop7nj4yGRzEYpX5R",
+   "crosshair_at": 1792618630.2157283,
    "demand": 0.0,
    "hltv_team": "",
    "name": "sowalio",
@@ -17167,8 +17598,10 @@
    "team": "PRIVATE"
   },
   {
-   "country": "",
-   "crosshair": "CSrSUSeb4VSYxmNKG64hKYC2nXKyi8mreHXdMYwcyiL5TV",
+   "benched": false,
+   "country": "Lithuania",
+   "crosshair": "CS62C8ZqWuKx7XoOLnEn75cdbdtMMJMBaH5AjAS63CFNqF",
+   "crosshair_at": 1797491628.1992013,
    "demand": 0.0,
    "hltv_team": "",
    "name": "jL",
@@ -17184,11 +17617,13 @@
    "steamids": [
     "76561198176878303"
    ],
-   "team": "Team Vitality"
+   "team": ""
   },
   {
+   "benched": false,
    "country": "",
    "crosshair": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF",
+   "crosshair_at": 1795610174.9763656,
    "demand": 0.0,
    "hltv_team": "",
    "name": "rdnzao",
@@ -17207,8 +17642,10 @@
    "team": "DENDELE"
   },
   {
+   "benched": false,
    "country": "",
    "crosshair": "CSA3ScCiu8mZvxefeGXq6RxyKpSrbtN6qpDNnAS63CFNqF",
+   "crosshair_at": 1795610174.9763656,
    "demand": 0.0,
    "hltv_team": "",
    "name": "maxxkor",
@@ -17227,8 +17664,10 @@
    "team": "DENDELE"
   },
   {
+   "benched": false,
    "country": "",
    "crosshair": "CSUxjvBKxbaTKG5sfdufqzDvzeAiaTuveQmT6XFOvWmvAc",
+   "crosshair_at": 1795610174.9763656,
    "demand": 0.0,
    "hltv_team": "",
    "name": "gafolo",
@@ -17247,8 +17686,10 @@
    "team": "DENDELE"
   },
   {
+   "benched": false,
    "country": "",
    "crosshair": "CSK6OkBVkhmciDB8JsB8ZStm5vjrbtN6qpDNnAS63CFNqF",
+   "crosshair_at": 1793125051.4458199,
    "demand": 0.0,
    "hltv_team": "",
    "name": "zhokiNg",
@@ -17264,31 +17705,13 @@
    "steamids": [
     "76561198059759920"
    ],
-   "team": "TYLOO"
+   "team": ""
   },
   {
-   "country": "",
-   "crosshair": "CSThwkEFs63W3UmOzk7raBHcXq8kx9NN25qGS3kH5yY7tW",
-   "demand": 0.0,
-   "hltv_team": "",
-   "name": "NAF-FLY",
-   "playlist_id": "",
-   "prosettings": {
-    "checked_at": 0.0,
-    "cvars": {},
-    "gear": {},
-    "settings": {}
-   },
-   "prosettings_url": "",
-   "steamid": "76561198198412539",
-   "steamids": [
-    "76561198198412539"
-   ],
-   "team": "Team Liquid"
-  },
-  {
+   "benched": false,
    "country": "Russia",
    "crosshair": "CSoYiFaZCTEUGi8PDYTC4aOpeTG5AnStbOf5knp8ZGpaGn",
+   "crosshair_at": 1793293024.4585044,
    "demand": 0.0,
    "hltv_team": "GamerLegion",
    "name": "shalfey",
@@ -17362,8 +17785,10 @@
    "team": "GamerLegion"
   },
   {
+   "benched": false,
    "country": "South Africa",
-   "crosshair": "CST6ci7L6sx7SjUe6h3LEyOhHvyC7M5RQKMJYMEOPyBHmV",
+   "crosshair": "CS4Dnfx6zdcreCprHhaAGosUrywGAuPfPF7v9wbsBwdPAe",
+   "crosshair_at": 1797447328.667637,
    "demand": 0.0,
    "hltv_team": "Eternal Fire",
    "name": "MisteM",
@@ -17426,8 +17851,10 @@
    "team": "Eternal Fire"
   },
   {
+   "benched": false,
    "country": "Romania",
-   "crosshair": "CSSE76VwqVMWZoJaypiovFiUKZntFPoXCVySN5sMcwOAYF",
+   "crosshair": "CSJwqGGYJaaehNZHQ9ox9Yc3d8OPDcYHvEwNZK4T7cGsKZ",
+   "crosshair_at": 1797447328.667637,
    "demand": 41.5,
    "hltv_team": "Eternal Fire",
    "name": "regali",
@@ -17514,8 +17941,10 @@
    "team": "Eternal Fire"
   },
   {
+   "benched": false,
    "country": "",
    "crosshair": "CST3s8Q9BxyAvXq5h7pApE6xXkCuRr6EuWkA7s48Cmrv6M",
+   "crosshair_at": 1795358073.986537,
    "demand": 0.0,
    "hltv_team": "",
    "name": "X5G7V",
@@ -17531,11 +17960,13 @@
    "steamids": [
     "76561198197951546"
    ],
-   "team": "k27"
+   "team": "K27"
   },
   {
-   "country": "",
+   "benched": false,
+   "country": "Bulgaria",
    "crosshair": "CSVGEWkCkCkiABD4w8jepOvn2BFVH3QEE24Vf33WQ5WQZf",
+   "crosshair_at": 1793135938.7225664,
    "demand": 0.0,
    "hltv_team": "",
    "name": "Grashog",
@@ -17551,11 +17982,13 @@
    "steamids": [
     "76561198039206916"
    ],
-   "team": "GamerLegion"
+   "team": ""
   },
   {
+   "benched": false,
    "country": "",
    "crosshair": "CSWksrMnAwVXkj3Qj9cHCHoEheTBr7Qzt8R22hs3EwzKRf",
+   "crosshair_at": 1793362508.3098803,
    "demand": 0.0,
    "hltv_team": "",
    "name": "Sobol",
@@ -17571,11 +18004,13 @@
    "steamids": [
     "76561198150625317"
    ],
-   "team": "Toobies"
+   "team": "Toobisie"
   },
   {
+   "benched": false,
    "country": "",
    "crosshair": "CSSyv4SAAC5FbQf3xwddVV96HOPvxrrjvuqrruRkr8tu6M",
+   "crosshair_at": 1793362508.3098803,
    "demand": 0.0,
    "hltv_team": "",
    "name": "byali",
@@ -17591,11 +18026,13 @@
    "steamids": [
     "76561197979126082"
    ],
-   "team": "Toobies"
+   "team": "Toobisie"
   },
   {
+   "benched": false,
    "country": "",
    "crosshair": "CScT6fPDUhLvuaVPzNKjp3DKymELDsC42ZiOnRR2EmDrNO",
+   "crosshair_at": 1793362508.3098803,
    "demand": 0.0,
    "hltv_team": "",
    "name": "hades",
@@ -17611,11 +18048,13 @@
    "steamids": [
     "76561198050922008"
    ],
-   "team": "Toobies"
+   "team": "Toobisie"
   },
   {
+   "benched": false,
    "country": "",
    "crosshair": "CScT6fPDUhLvuaVPzNKjp3DKymELDsC42ZiOnRR2EmDrNO",
+   "crosshair_at": 1793362508.3098803,
    "demand": 0.0,
    "hltv_team": "",
    "name": "mASKED",
@@ -17631,11 +18070,13 @@
    "steamids": [
     "76561198245773992"
    ],
-   "team": "Toobies"
+   "team": "Toobisie"
   },
   {
+   "benched": false,
    "country": "",
    "crosshair": "CSKXEFD8idTiHOOSmx7jCjjXK9PFFoCCPO575YOm4htnaa",
+   "crosshair_at": 1793362508.3098803,
    "demand": 0.0,
    "hltv_team": "",
    "name": "dycha",
@@ -17651,11 +18092,13 @@
    "steamids": [
     "76561198041416993"
    ],
-   "team": "Toobies"
+   "team": "Toobisie"
   },
   {
+   "benched": false,
    "country": "",
    "crosshair": "CSnEu8HzfO64rEAiExsHJXLTsWrQuo8ty3V6Yxx9Cmrv6M",
+   "crosshair_at": 1793460927.0879078,
    "demand": 0.0,
    "hltv_team": "",
    "name": "hoolig4n",
@@ -17674,8 +18117,10 @@
    "team": "5star"
   },
   {
+   "benched": false,
    "country": "",
    "crosshair": "CSOrscXLqUUwGpNt8p2NpxC2CoNqWXcRQwB8vhESkpATyF",
+   "crosshair_at": 1793460927.0879078,
    "demand": 0.0,
    "hltv_team": "",
    "name": "clouden",
@@ -17694,8 +18139,10 @@
    "team": "5star"
   },
   {
+   "benched": false,
    "country": "",
    "crosshair": "CSuZrHfMzjuHfs4bkSnXauNNAdGjtwXz9hshVC83qusjsb",
+   "crosshair_at": 1793460927.0879078,
    "demand": 0.0,
    "hltv_team": "",
    "name": "ariucle",
@@ -17714,8 +18161,10 @@
    "team": "5star"
   },
   {
+   "benched": false,
    "country": "",
    "crosshair": "CS5psSEofs3Ye4pcPbz2rpSBYXb59d2OmZmzScuMb628CU",
+   "crosshair_at": 1793460927.0879078,
    "demand": 0.0,
    "hltv_team": "",
    "name": "RATE",
@@ -17734,8 +18183,10 @@
    "team": "5star"
   },
   {
+   "benched": false,
    "country": "",
    "crosshair": "CSWnCypsOwNPWnRevJSuxxRk23sLSSFdRrWF9SYapAiUEP",
+   "crosshair_at": 1793460927.0879078,
    "demand": 0.0,
    "hltv_team": "",
    "name": "NEUZ",
@@ -17754,8 +18205,10 @@
    "team": "5star"
   },
   {
+   "benched": false,
    "country": "Brazil",
    "crosshair": "CSTqLGOBsJ9WTp2LUQ2uNHoVucw2rpXYJKajSEXrMf9dDS",
+   "crosshair_at": 1796551023.7512019,
    "demand": 0.9,
    "hltv_team": "Legacy",
    "name": "ksloks",
@@ -17839,8 +18292,10 @@
    "team": "Legacy"
   },
   {
+   "benched": false,
    "country": "Canada",
    "crosshair": "CS4wwehHqj9sAY2y9drMaEdfY3Jn7KP7Nb5uN22oSS6Y8F",
+   "crosshair_at": 1795526125.6019278,
    "demand": 31.5,
    "hltv_team": "",
    "name": "HexT",
@@ -17859,8 +18314,10 @@
    "team": "Wildcard"
   },
   {
+   "benched": false,
    "country": "",
    "crosshair": "CSVQ8vQ4whspNdf7oihe3H4uQqN7joGttbfmxDCUqJhOAe",
+   "crosshair_at": 1794483780.7914822,
    "demand": 0.0,
    "hltv_team": "",
    "name": "coolio",
@@ -17876,11 +18333,13 @@
    "steamids": [
     "76561198079275281"
    ],
-   "team": "FUT"
+   "team": ""
   },
   {
+   "benched": false,
    "country": "",
    "crosshair": "CStOcC8ZtFCmm7WAe349c6eCrMS7htGyOd6yAK8KFQYhVP",
+   "crosshair_at": 1794752139.2526813,
    "demand": 0.0,
    "hltv_team": "",
    "name": "enkay",
@@ -17899,8 +18358,10 @@
    "team": ""
   },
   {
+   "benched": false,
    "country": "",
    "crosshair": "CSUMoipz5Kc4rHsOERTzqZ2nGMip4XkAq7asQ3EiGUEbbX",
+   "crosshair_at": 1794756955.7224236,
    "demand": 0.0,
    "hltv_team": "",
    "name": "shg",
@@ -17919,8 +18380,10 @@
    "team": ""
   },
   {
+   "benched": false,
    "country": "",
    "crosshair": "CSrbsrXONBtB6pwJKFHRzaxfyvYzDwZzKE6wOJfFoPXFZB",
+   "crosshair_at": 1794756955.7224236,
    "demand": 0.0,
    "hltv_team": "",
    "name": "Raijin",
@@ -17939,8 +18402,10 @@
    "team": ""
   },
   {
+   "benched": false,
    "country": "",
    "crosshair": "CSzAxaDOrDrA3ZOzT8wJuVWmUkoUtL5UzTYC4DE2uKT4PF",
+   "crosshair_at": 1794756955.7224236,
    "demand": 0.0,
    "hltv_team": "",
    "name": "bluewh1te",
@@ -17959,8 +18424,10 @@
    "team": ""
   },
   {
+   "benched": false,
    "country": "",
    "crosshair": "CSiDnZBAGGG7h4sbNXouhFjP8RZmKL63RyYpVutHodzbjb",
+   "crosshair_at": 1794937250.2246466,
    "demand": 0.0,
    "hltv_team": "",
    "name": "M1key",
@@ -17979,8 +18446,10 @@
    "team": "UNiTY"
   },
   {
+   "benched": false,
    "country": "",
    "crosshair": "CSUBbUZCUDZyYMRP3PNysdYwCsM4soLbmYJ2FVoeYVdMbY",
+   "crosshair_at": 1794937250.2246466,
    "demand": 0.0,
    "hltv_team": "",
    "name": "2high",
@@ -17999,8 +18468,10 @@
    "team": "UNiTY"
   },
   {
+   "benched": false,
    "country": "",
    "crosshair": "CScmaXuut6f3E8TUsesZotReHSXu3nwhFnMLXuPQmddhSa",
+   "crosshair_at": 1794937250.2246466,
    "demand": 0.0,
    "hltv_team": "",
    "name": "Dytor",
@@ -18019,8 +18490,10 @@
    "team": "UNiTY"
   },
   {
+   "benched": false,
    "country": "",
    "crosshair": "CShXH66ZYpHHA2JHZpKHJYs3ezvMmr5e7vKNJymYpSjtxH",
+   "crosshair_at": 1794937250.2246466,
    "demand": 0.0,
    "hltv_team": "",
    "name": "sn0w",
@@ -18039,8 +18512,10 @@
    "team": "UNiTY"
   },
   {
+   "benched": false,
    "country": "",
    "crosshair": "CSNdttUOtTuRLZAYaLCJdpQcY3sxVPeTsqVeWsktnRhjyE",
+   "crosshair_at": 1796651633.7330093,
    "demand": 0.0,
    "hltv_team": "",
    "name": "KWERTZZ",
@@ -18059,10 +18534,12 @@
    "team": "UNiTY"
   },
   {
+   "benched": false,
    "country": "China",
    "crosshair": "CSGEemBOSKvQ32L8qfO8fdGBMo5rTmbhqkARASfsCo2QVQ",
+   "crosshair_at": 1795860883.7981122,
    "demand": 0.8,
-   "hltv_team": "lynn-vision",
+   "hltv_team": "Lynn Vision",
    "name": "Starry",
    "playlist_id": "",
    "prosettings": {
@@ -18144,13 +18621,15 @@
    "steamids": [
     "76561198880299543"
    ],
-   "team": "lynn-vision"
+   "team": "Lynn Vision"
   },
   {
+   "benched": false,
    "country": "China",
    "crosshair": "CSPE8KfDXhc2Vq3jkHzBidffJnvr4kDTekmWJaHSJ3iqQC",
+   "crosshair_at": 1795860883.7981122,
    "demand": 0.0,
-   "hltv_team": "lynn-vision",
+   "hltv_team": "Lynn Vision",
    "name": "C4LLM3SU3",
    "playlist_id": "",
    "prosettings": {
@@ -18228,13 +18707,15 @@
    "steamids": [
     "76561198416388144"
    ],
-   "team": "lynn-vision"
+   "team": "Lynn Vision"
   },
   {
+   "benched": false,
    "country": "China",
    "crosshair": "CSeEorPhbPSLxrcrApwReyVK5N2KZKVzw26C32PuXb8pqj",
+   "crosshair_at": 1795860883.7981122,
    "demand": 1.8,
-   "hltv_team": "lynn-vision",
+   "hltv_team": "Lynn Vision",
    "name": "Westmelon",
    "playlist_id": "",
    "prosettings": {
@@ -18305,13 +18786,15 @@
    "steamids": [
     "76561198107240040"
    ],
-   "team": "lynn-vision"
+   "team": "Lynn Vision"
   },
   {
+   "benched": false,
    "country": "China",
    "crosshair": "CSye8L7bMUaxxPNJ98fX9dsKRNtK9MdDmGYGi5LJFiZ7FJ",
+   "crosshair_at": 1795860883.7981122,
    "demand": 1.3,
-   "hltv_team": "lynn-vision",
+   "hltv_team": "Lynn Vision",
    "name": "EmiliaQAQ",
    "playlist_id": "",
    "prosettings": {
@@ -18389,11 +18872,13 @@
    "steamids": [
     "76561198816731401"
    ],
-   "team": "lynn-vision"
+   "team": "Lynn Vision"
   },
   {
-   "country": "",
+   "benched": false,
+   "country": "Brazil",
    "crosshair": "CSRmExWdOuJntSznzTTL57pEvhQCbxGYn9cC4nHSi7QQHj",
+   "crosshair_at": 1795698941.8642735,
    "demand": 0.0,
    "hltv_team": "",
    "name": "history",
@@ -18409,13 +18894,15 @@
    "steamids": [
     "76561198885430317"
    ],
-   "team": "9z Globant"
+   "team": ""
   },
   {
+   "benched": false,
    "country": "China",
    "crosshair": "CSRPOr45f3jxb2vdhFTuvSHJCP7LeeFdOu8RsTcXqyCjhj",
+   "crosshair_at": 1795860883.7981122,
    "demand": 15.4,
-   "hltv_team": "lynn-vision",
+   "hltv_team": "Lynn Vision",
    "name": "z4KR",
    "playlist_id": "",
    "prosettings": {
@@ -18497,11 +18984,13 @@
    "steamids": [
     "76561198137783463"
    ],
-   "team": "lynn-vision"
+   "team": "Lynn Vision"
   },
   {
+   "benched": false,
    "country": "",
    "crosshair": "CSH9vNGmptGZRzVVfiUcji9uHD3sa28RtpDy8P2Cjzwv3X",
+   "crosshair_at": 1795526125.6019278,
    "demand": 0.0,
    "hltv_team": "",
    "name": "reck",
@@ -18520,8 +19009,10 @@
    "team": "Wildcard"
   },
   {
+   "benched": false,
    "country": "",
    "crosshair": "CSEdromTGM7ij4BWeDiWRhvP5pGSYTZoO3TFLyE2uKT4PF",
+   "crosshair_at": 1795526125.6019278,
    "demand": 0.0,
    "hltv_team": "",
    "name": "Cxzi",
@@ -18540,8 +19031,10 @@
    "team": "Wildcard"
   },
   {
+   "benched": false,
    "country": "",
    "crosshair": "CSSHMNpjNHFT3KzDJkrUeALHw9j4awqhcc48v2Q3U7mLXJ",
+   "crosshair_at": 1795526125.6019278,
    "demand": 0.0,
    "hltv_team": "",
    "name": "nEMANHA",
@@ -18560,10 +19053,12 @@
    "team": "Wildcard"
   },
   {
+   "benched": false,
    "country": "Brazil",
    "crosshair": "CS3r5wO7L7veZc2z4TO2bJASxFEe8NqxywEkKtB6YXRivQ",
+   "crosshair_at": 1795961307.4475195,
    "demand": 23.4,
-   "hltv_team": "imperial",
+   "hltv_team": "Imperial",
    "name": "saadzin",
    "playlist_id": "PLVklgMhyDtX4",
    "prosettings": {
@@ -18635,13 +19130,15 @@
    "steamids": [
     "76561198100494962"
    ],
-   "team": "imperial"
+   "team": "Imperial"
   },
   {
+   "benched": false,
    "country": "Brazil",
    "crosshair": "CSoks4hhDW6rqd7en38BhZwAYt7Gj453P5oSPQTOyHeTHD",
+   "crosshair_at": 1795961307.4475195,
    "demand": 1.6,
-   "hltv_team": "imperial",
+   "hltv_team": "Imperial",
    "name": "VINI",
    "playlist_id": "",
    "prosettings": {
@@ -18724,13 +19221,15 @@
    "steamids": [
     "76561197996370184"
    ],
-   "team": "imperial"
+   "team": "Imperial"
   },
   {
+   "benched": false,
    "country": "Brazil",
    "crosshair": "CSE83y3sXYeOsFBZrHskPX8Q4svvSLEa43Kn2cRQOAh3HB",
+   "crosshair_at": 1795961307.4475195,
    "demand": 28.7,
-   "hltv_team": "imperial",
+   "hltv_team": "Imperial",
    "name": "decenty",
    "playlist_id": "",
    "prosettings": {
@@ -18809,13 +19308,15 @@
    "steamids": [
     "76561198307171910"
    ],
-   "team": "imperial"
+   "team": "Imperial"
   },
   {
+   "benched": false,
    "country": "Australia",
    "crosshair": "CSFvyKbciwWV49t3T4AOZAr2uQzi2L68sfj9krnVszwBAA",
+   "crosshair_at": 1796124928.0524342,
    "demand": 24.1,
-   "hltv_team": "flyquest",
+   "hltv_team": "FlyQuest",
    "name": "Vexite",
    "playlist_id": "PLPfeBWFs_Kpo",
    "prosettings": {
@@ -18898,13 +19399,15 @@
    "steamids": [
     "76561198052888143"
    ],
-   "team": "flyquest"
+   "team": "FlyQuest"
   },
   {
+   "benched": false,
    "country": "Australia",
    "crosshair": "CSRr9vkYvxysVvBtim8zbirJr5Rysuj7NT9CUFSHhUt9Gk",
+   "crosshair_at": 1796124928.0524342,
    "demand": 0.0,
-   "hltv_team": "flyquest",
+   "hltv_team": "FlyQuest",
    "name": "INS",
    "playlist_id": "",
    "prosettings": {
@@ -18986,13 +19489,15 @@
    "steamids": [
     "76561197987212623"
    ],
-   "team": "flyquest"
+   "team": "FlyQuest"
   },
   {
+   "benched": false,
    "country": "New Zealand",
    "crosshair": "CSOrscXLqUUwGpNt8p2NpxC2CoNqWXcRQwB8vhESkpATyF",
+   "crosshair_at": 1796124928.0524342,
    "demand": 2.6,
-   "hltv_team": "flyquest",
+   "hltv_team": "FlyQuest",
    "name": "nettik",
    "playlist_id": "",
    "prosettings": {
@@ -19063,13 +19568,15 @@
    "steamids": [
     "76561198332845251"
    ],
-   "team": "flyquest"
+   "team": "FlyQuest"
   },
   {
+   "benched": false,
    "country": "Australia",
    "crosshair": "CSnnQS9nGDmSTWcOUhhHYtmHapcCniCDV6sQJ72jcAh3Jc",
+   "crosshair_at": 1796124928.0524342,
    "demand": 62.5,
-   "hltv_team": "flyquest",
+   "hltv_team": "FlyQuest",
    "name": "jks",
    "playlist_id": "",
    "prosettings": {
@@ -19152,13 +19659,15 @@
    "steamids": [
     "76561197977105184"
    ],
-   "team": "flyquest"
+   "team": "FlyQuest"
   },
   {
+   "benched": false,
    "country": "Australia",
    "crosshair": "CSSMsYrpoCFmPZPpfsUnvKnEK9kQhZsVD6txU9bFtYZVJe",
+   "crosshair_at": 1796124928.0524342,
    "demand": 0.0,
-   "hltv_team": "flyquest",
+   "hltv_team": "FlyQuest",
    "name": "aliStair",
    "playlist_id": "",
    "prosettings": {
@@ -19234,13 +19743,15 @@
    "steamids": [
     "76561198098346710"
    ],
-   "team": "flyquest"
+   "team": "FlyQuest"
   },
   {
+   "benched": false,
    "country": "Brazil",
    "crosshair": "CSOe3b99kdHzTfusQ35TR7vdXKoH6HUFuvWxYMZXshvmPG",
+   "crosshair_at": 1795961307.4475195,
    "demand": 0.0,
-   "hltv_team": "imperial",
+   "hltv_team": "Imperial",
    "name": "chelo",
    "playlist_id": "",
    "prosettings": {
@@ -19316,13 +19827,15 @@
    "steamids": [
     "76561198067763828"
    ],
-   "team": "imperial"
+   "team": "Imperial"
   },
   {
+   "benched": false,
    "country": "Brazil",
    "crosshair": "CSAf7KCq9x968nYcMiERmpOnJC668LxnLL8cT3kH5yY7tW",
+   "crosshair_at": 1795961307.4475195,
    "demand": 4.0,
-   "hltv_team": "imperial",
+   "hltv_team": "Imperial",
    "name": "noway",
    "playlist_id": "",
    "prosettings": {
@@ -19393,13 +19906,15 @@
    "steamids": [
     "76561198800209567"
    ],
-   "team": "imperial"
+   "team": "Imperial"
   },
   {
+   "benched": false,
    "country": "China",
    "crosshair": "",
+   "crosshair_at": 0.0,
    "demand": 0.0,
-   "hltv_team": "tyloo",
+   "hltv_team": "TYLOO",
    "name": "L1haNg",
    "playlist_id": "",
    "prosettings": {
@@ -19478,30 +19993,151 @@
    "steamids": [
     "76561199016206318"
    ],
-   "team": "tyloo"
+   "team": "TYLOO"
+  },
+  {
+   "benched": false,
+   "country": "",
+   "crosshair": "CSepLVoksm3C6LSyXD889ffQ6rawDimQ7fqJkkaAaJhO9C",
+   "crosshair_at": 1797447328.667637,
+   "demand": 0.0,
+   "hltv_team": "",
+   "name": "Altekz",
+   "playlist_id": "",
+   "prosettings": {
+    "checked_at": 0.0,
+    "cvars": {},
+    "gear": {},
+    "settings": {}
+   },
+   "prosettings_url": "",
+   "steamid": "76561198209342312",
+   "steamids": [
+    "76561198209342312"
+   ],
+   "team": "STATE"
+  },
+  {
+   "benched": false,
+   "country": "",
+   "crosshair": "CSOmNsLuWbSVzB7WH8Epw8qCTsdzZAiZQuhbmzzhxtqpzA",
+   "crosshair_at": 1797447328.667637,
+   "demand": 0.0,
+   "hltv_team": "",
+   "name": "kwezz",
+   "playlist_id": "",
+   "prosettings": {
+    "checked_at": 0.0,
+    "cvars": {},
+    "gear": {},
+    "settings": {}
+   },
+   "prosettings_url": "",
+   "steamid": "76561198070459137",
+   "steamids": [
+    "76561198070459137"
+   ],
+   "team": "STATE"
+  },
+  {
+   "benched": false,
+   "country": "",
+   "crosshair": "CSQzr8Fszf5zoevoF8equwbHFLBKBdEtLpYDQonBB6zeGG",
+   "crosshair_at": 1797447328.667637,
+   "demand": 0.0,
+   "hltv_team": "",
+   "name": "Queenix",
+   "playlist_id": "",
+   "prosettings": {
+    "checked_at": 0.0,
+    "cvars": {},
+    "gear": {},
+    "settings": {}
+   },
+   "prosettings_url": "",
+   "steamid": "76561198030545997",
+   "steamids": [
+    "76561198030545997"
+   ],
+   "team": "STATE"
+  },
+  {
+   "benched": false,
+   "country": "",
+   "crosshair": "CSJwqGGYJaaehNZHQ9ox9Yc3d8OPDcYHvEwNZK4T7cGsKZ",
+   "crosshair_at": 1797447328.667637,
+   "demand": 0.0,
+   "hltv_team": "",
+   "name": "sL1m3",
+   "playlist_id": "",
+   "prosettings": {
+    "checked_at": 0.0,
+    "cvars": {},
+    "gear": {},
+    "settings": {}
+   },
+   "prosettings_url": "",
+   "steamid": "76561198271837152",
+   "steamids": [
+    "76561198271837152"
+   ],
+   "team": "STATE"
+  },
+  {
+   "benched": false,
+   "country": "",
+   "crosshair": "CS8JZeN59V7PbLpLXVUs2GV4ZkXTNRfxdGF6dXsfxtqpzA",
+   "crosshair_at": 1797447328.667637,
+   "demand": 0.0,
+   "hltv_team": "",
+   "name": "Zanto",
+   "playlist_id": "",
+   "prosettings": {
+    "checked_at": 0.0,
+    "cvars": {},
+    "gear": {},
+    "settings": {}
+   },
+   "prosettings_url": "",
+   "steamid": "76561198251751942",
+   "steamids": [
+    "76561198251751942"
+   ],
+   "team": "STATE"
   }
  ],
  "povs": [
   {
+   "crosshair_code": "CSnw62S58X9n6secj474tbzUvAa6rhpUfjifHqdcmGVuuT",
+   "event": "",
+   "map": "de_mirage",
+   "published_at": 1797494813.921982,
+   "source": "faceit",
+   "steamid": "76561198991278425",
+   "title": "Krabeni CS2 POV ⚡ 4K | Mirage (25-14, 1.86 Rating) | FACEIT 4,400 ELO | 16 Dec. 2026",
+   "views": 0,
+   "youtube_id": "vT3SyN_prvE"
+  },
+  {
    "crosshair_code": "CS2FiEE2R8adYwabVpOWsYLQUnGORd6o2A7PZbeiLZKGhF",
    "event": "",
    "map": "de_dust2",
-   "published_at": 1797419632.5371313,
+   "published_at": 1797433237.0,
    "source": "faceit",
    "steamid": "76561198309839541",
    "title": "SunPayus 4K | CS2 POV (20-10, 1.59 Rating) Dust2 | FACEIT 3,666 ELO | 15 Dec. 2026",
-   "views": 0,
+   "views": 9,
    "youtube_id": "ZxY_gQMXUZU"
   },
   {
    "crosshair_code": "CSYZ97k5Jqub8LZifa6NCGCMkfxJX47dDc3McN3Jodzbjb",
    "event": "",
    "map": "de_dust2",
-   "published_at": 1797407666.0841036,
+   "published_at": 1797408156.0,
    "source": "faceit",
    "steamid": "76561198193174134",
    "title": "⚡ xertioN CS2 POV 3x 4K (37-9, 3.22 Rating) | Dust2 | FACEIT 3,198 ELO | 15 Dec. 2026",
-   "views": 0,
+   "views": 2,
    "youtube_id": "MNrsl5-EJrw"
   },
   {
@@ -19512,7 +20148,7 @@
    "source": "inbox",
    "steamid": "76561197995817501",
    "title": "FL1T CS2 POV | Inferno (27-18, 1.53 Rating) | FACEIT",
-   "views": 1,
+   "views": 4,
    "youtube_id": "6_SgA4ISXwM"
   },
   {
@@ -19523,7 +20159,7 @@
    "source": "faceit",
    "steamid": "76561198305036904",
    "title": "npl 4K THROUGH SMOKE | CS2 POV vs asap (24-12, 1.69 Rating) Mirage | FACEIT 4,724 ELO | 14 Dec. 2026",
-   "views": 4,
+   "views": 6,
    "youtube_id": "DB_043_-7-k"
   },
   {
@@ -19534,7 +20170,7 @@
    "source": "faceit",
    "steamid": "76561198150673360",
    "title": "⚡ siuhy CS2 POV 2x 4K (23-14, 1.62 Rating) | Dust2 | FACEIT 3,334 ELO | 14 Dec. 2026",
-   "views": 8,
+   "views": 9,
    "youtube_id": "davtLKmeNDs"
   },
   {
@@ -19545,7 +20181,7 @@
    "source": "faceit",
    "steamid": "76561198098463229",
    "title": "regali CS2 POV 💨 4K THROUGH SMOKE | Dust2 (20-18, 1.33 Rating) | FACEIT 3,477 ELO | 14 Dec. 2026",
-   "views": 3,
+   "views": 4,
    "youtube_id": "-lxno-3OfLY"
   },
   {
@@ -19556,7 +20192,7 @@
    "source": "faceit",
    "steamid": "76561198370086461",
    "title": "MartinezSa ACE WALLBANG | CS2 POV (23-10, 2.11 Rating) Ancient | FACEIT 3,703 ELO | 14 Dec. 2026",
-   "views": 3,
+   "views": 6,
    "youtube_id": "ef37xbyrIMc"
   },
   {
@@ -19567,7 +20203,7 @@
    "source": "faceit",
    "steamid": "76561198362964332",
    "title": "🔥 xKacpersky CS2 POV ACE (29-22, 1.45 Rating) | Nuke | FACEIT 4,791 ELO | 13 Dec. 2026",
-   "views": 8,
+   "views": 11,
    "youtube_id": "4MhQyonOMX0"
   },
   {
@@ -19578,7 +20214,7 @@
    "source": "hltv",
    "steamid": "76561198200982290",
    "title": "molodoy CS2 POV | FURIA vs NATUS VINCERE (Dust2) | 21-7, 1.80 Rating | PGL Major Singapore 2026",
-   "views": 18,
+   "views": 19,
    "youtube_id": "4z3ow0iM4vE"
   },
   {
@@ -19600,7 +20236,7 @@
    "source": "hltv",
    "steamid": "76561198200982290",
    "title": "molodoy CS2 POV 1v3 CLUTCH 🧠 on Ancient | FURIA vs Natus Vincere (21-9, 1.56 Rating)",
-   "views": 14,
+   "views": 15,
    "youtube_id": "MhK_c_mjT2I"
   },
   {
@@ -19611,7 +20247,7 @@
    "source": "hltv",
    "steamid": "76561198053126645",
    "title": "NertZ CS2 POV (18-11, 1.50 Rating) 4K WALLBANG 🎯 | G2 ESPORTS vs THE ONE (Ancient)",
-   "views": 10,
+   "views": 11,
    "youtube_id": "TGfLhBScFmQ"
   },
   {
@@ -19622,7 +20258,7 @@
    "source": "hltv",
    "steamid": "76561199046478501",
    "title": "MATYS CS2 POV ⚡ 4K | G2 ESPORTS vs THE ONE (Ancient) | 19-12, 1.50 Rating | PGL Major Singapore 2026",
-   "views": 7,
+   "views": 13,
    "youtube_id": "C8v-5nlijUU"
   },
   {
@@ -19633,7 +20269,7 @@
    "source": "hltv",
    "steamid": "76561198058500492",
    "title": "KSCERATO CS2 POV 1v3 CLUTCH (17-12, 1.20 Rating) | FURIA vs THE ONE (Dust2)",
-   "views": 27,
+   "views": 29,
    "youtube_id": "yIbm10HUn4M"
   },
   {
@@ -19644,7 +20280,7 @@
    "source": "hltv",
    "steamid": "76561197960690195",
    "title": "FalleN CS2 POV 4K ⚡ on Cache | FURIA vs The One (16-10, 1.51 Rating) | PGL Major Singapore 2026",
-   "views": 28,
+   "views": 34,
    "youtube_id": "CUBkmaTZ6bU"
   },
   {
@@ -19666,7 +20302,7 @@
    "source": "hltv",
    "steamid": "76561198995880877",
    "title": "zont1x CS2 POV 🔥 ACE | TEAM SPIRIT vs FURIA (Ancient) | 17-16, 1.30 Rating",
-   "views": 11,
+   "views": 15,
    "youtube_id": "9bktI1QATMA"
   },
   {
@@ -19677,7 +20313,7 @@
    "source": "hltv",
    "steamid": "76561198200982290",
    "title": "molodoy CS2 POV (21-7, 1.63 Rating) | FURIA vs TEAM SPIRIT (Mirage) | PGL Major Singapore 2026",
-   "views": 25,
+   "views": 33,
    "youtube_id": "R-Cy_p_rY1k"
   },
   {
@@ -19688,7 +20324,7 @@
    "source": "hltv",
    "steamid": "76561198386265483",
    "title": "donk CS2 POV on Dust2 | Team Spirit vs FURIA (28-18, 1.44 Rating) | PGL Major Singapore 2026",
-   "views": 38,
+   "views": 47,
    "youtube_id": "yTckzfwnJjU"
   },
   {
@@ -19699,7 +20335,7 @@
    "source": "hltv",
    "steamid": "76561197978835160",
    "title": "flameZ CS2 POV (18-16, 1.17 Rating) | TEAM VITALITY vs THE ONE (Cache) | PGL Major Singapore 2026",
-   "views": 18,
+   "views": 22,
    "youtube_id": "9qtStbVhtEk"
   },
   {
@@ -19710,7 +20346,7 @@
    "source": "hltv",
    "steamid": "76561198113666193",
    "title": "ZywOo CS2 POV | TEAM VITALITY vs THE ONE (Inferno) | 17-14, 1.13 Rating | PGL Major Singapore 2026",
-   "views": 13,
+   "views": 22,
    "youtube_id": "HCZV0sNmi4o"
   },
   {
@@ -19721,7 +20357,7 @@
    "source": "hltv",
    "steamid": "76561198050250233",
    "title": "iM CS2 POV 4K (21-12, 1.46 Rating) | NATUS VINCERE vs FUT ESPORTS (Ancient)",
-   "views": 26,
+   "views": 27,
    "youtube_id": "9nr14UpH1WE"
   },
   {
@@ -19732,7 +20368,7 @@
    "source": "hltv",
    "steamid": "76561198246607476",
    "title": "b1t CS2 POV 4K WALLBANG 🎯 on Dust2 | Natus Vincere vs FUT ESPORTS (21-18, 1.20 Rating)",
-   "views": 19,
+   "views": 21,
    "youtube_id": "sm8STdkHOqY"
   },
   {
@@ -19754,7 +20390,7 @@
    "source": "hltv",
    "steamid": "76561198022365638",
    "title": "stavn CS2 POV ⚡ 4K | NINJAS IN PYJAMAS vs G2 ESPORTS (Anubis) | 21-16, 1.42 Rating",
-   "views": 21,
+   "views": 23,
    "youtube_id": "3lGWst6OgPU"
   },
   {
@@ -19765,7 +20401,7 @@
    "source": "faceit",
    "steamid": "76561197961491680",
    "title": "⚡ tabseN CS2 POV 4K (28-13, 2.01 Rating) | Dust2 | FACEIT 3,305 ELO | 9 Dec. 2026",
-   "views": 32,
+   "views": 33,
    "youtube_id": "wrnKUmumeeY"
   },
   {
@@ -19776,7 +20412,7 @@
    "source": "faceit",
    "steamid": "76561198080703143",
    "title": "malbsMd CS2 POV 💨 ACE THROUGH SMOKE | Mirage (25-16, 1.88 Rating) | FACEIT 3,513 ELO | 8 Dec. 2026",
-   "views": 10,
+   "views": 11,
    "youtube_id": "i5sN7sFmDQo"
   },
   {
@@ -19820,7 +20456,7 @@
    "source": "faceit",
    "steamid": "76561198184153575",
    "title": "JBa ACE | CS2 POV (26-17, 1.70 Rating) Dust2 | FACEIT 3,777 ELO | 6 Dec. 2026",
-   "views": 23,
+   "views": 31,
    "youtube_id": "ZJEj40GRnY8"
   },
   {
@@ -19831,7 +20467,7 @@
    "source": "faceit",
    "steamid": "76561198210626739",
    "title": "💨 zweih CS2 POV 4K THROUGH SMOKE (18-12, 1.59 Rating) | Dust2 | FACEIT 4,175 ELO | 6 Dec. 2026",
-   "views": 18,
+   "views": 21,
    "youtube_id": "fv_lczSooeg"
   },
   {
@@ -19842,7 +20478,7 @@
    "source": "hltv",
    "steamid": "76561198386265483",
    "title": "donk CS2 POV 🔥 ACE | TEAM SPIRIT vs MOUZ (Dust2) | 19-16, 1.34 Rating | PGL Major Singapore 2026",
-   "views": 137,
+   "views": 141,
    "youtube_id": "jxrdVFPLGcU"
   },
   {
@@ -19875,7 +20511,7 @@
    "source": "hltv",
    "steamid": "76561198044118796",
    "title": "XANTARES CS2 POV (20-17, 1.19 Rating) | AURORA GAMING vs TEAM FALCONS (Cache)",
-   "views": 53,
+   "views": 56,
    "youtube_id": "TDHjJOvy2GM"
   },
   {
@@ -19897,7 +20533,7 @@
    "source": "hltv",
    "steamid": "76561198050250233",
    "title": "iM CS2 POV ACE (28-18, 1.59 Rating) | NATUS VINCERE vs BB TEAM (Mirage) | PGL Major Singapore 2026",
-   "views": 99,
+   "views": 102,
    "youtube_id": "xyyqqWtZ0_g"
   },
   {
@@ -19952,7 +20588,7 @@
    "source": "hltv",
    "steamid": "76561198409543515",
    "title": "syph0 CS2 POV ACE 🔥 on Ancient | Nemiga Gaming vs MOUZ (17-18, 1.09 Rating)",
-   "views": 24,
+   "views": 27,
    "youtube_id": "Ck3owvo2x9Y"
   },
   {
@@ -20007,7 +20643,7 @@
    "source": "hltv",
    "steamid": "76561198998266210",
    "title": "xelex CS2 POV (18-12, 1.52 Rating) 4K ⚡ | MOUZ vs 100 THIEVES (Inferno) | PGL Major Singapore 2026",
-   "views": 14,
+   "views": 15,
    "youtube_id": "1LVkaxp0Ec0"
   },
   {
@@ -20018,7 +20654,7 @@
    "source": "hltv",
    "steamid": "76561198386265483",
    "title": "donk CS2 POV | TEAM SPIRIT vs NEMIGA GAMING (Cache) | 23-12, 1.57 Rating | PGL Major Singapore 2026",
-   "views": 36,
+   "views": 37,
    "youtube_id": "CNAevm5oGHo"
   },
   {
@@ -20029,7 +20665,7 @@
    "source": "hltv",
    "steamid": "76561198875633179",
    "title": "dem0n CS2 POV 4K WALLBANG 🎯 on Ancient | FUT ESPORTS vs MOUZ (19-10, 1.63 Rating)",
-   "views": 161,
+   "views": 164,
    "youtube_id": "Jm7iR32pYTU"
   },
   {
@@ -20040,7 +20676,7 @@
    "source": "hltv",
    "steamid": "76561198113666193",
    "title": "ZywOo CS2 POV 4K (25-17, 1.45 Rating) | TEAM VITALITY vs G2 ESPORTS (Inferno)",
-   "views": 72,
+   "views": 81,
    "youtube_id": "ju98iK5LqFA"
   },
   {
@@ -20062,7 +20698,7 @@
    "source": "hltv",
    "steamid": "76561198146207066",
    "title": "Boombl4 CS2 POV 💨 4K THROUGH SMOKE | BB TEAM vs NEMIGA GAMING (Dust2) | 20-16, 1.38 Rating",
-   "views": 16,
+   "views": 17,
    "youtube_id": "TpK8xN8rxcs"
   },
   {
@@ -20084,7 +20720,7 @@
    "source": "hltv",
    "steamid": "76561197997351207",
    "title": "rain CS2 POV on Ancient | 100 Thieves vs FlyQuest (23-3, 2.64 Rating)",
-   "views": 83,
+   "views": 89,
    "youtube_id": "zCCVuXkwTPs"
   },
   {
@@ -20095,7 +20731,7 @@
    "source": "hltv",
    "steamid": "76561198052888143",
    "title": "Vexite CS2 POV (23-14, 1.51 Rating) 4K ⚡ | FLYQUEST vs 100 THIEVES (Dust2)",
-   "views": 18,
+   "views": 20,
    "youtube_id": "-nx-rAFaevE"
   },
   {
@@ -20117,7 +20753,7 @@
    "source": "hltv",
    "steamid": "76561198141272052",
    "title": "xiELO CS2 POV 3x 4K (26-20, 1.50 Rating) | PVISION vs 100 THIEVES (Dust2)",
-   "views": 20,
+   "views": 21,
    "youtube_id": "NPSW-AIX5co"
   },
   {
@@ -20150,7 +20786,7 @@
    "source": "hltv",
    "steamid": "76561198080114546",
    "title": "fame CS2 POV ⚡ 2x 4K | THE ONE vs NEMIGA GAMING (Cache) | 24-11, 1.92 Rating",
-   "views": 74,
+   "views": 75,
    "youtube_id": "hdK9gRQymgE"
   },
   {
@@ -20161,7 +20797,7 @@
    "source": "hltv",
    "steamid": "76561198246607476",
    "title": "b1t CS2 POV 4K ⚡ on Mirage | Natus Vincere vs Team Liquid (20-5, 2.20 Rating)",
-   "views": 21,
+   "views": 22,
    "youtube_id": "-0Lk7ajMG0A"
   },
   {
@@ -20172,7 +20808,7 @@
    "source": "hltv",
    "steamid": "76561198851067539",
    "title": "adamb CS2 POV ACE THROUGH SMOKE (23-14, 1.61 Rating) | NINJAS IN PYJAMAS vs MIBR (Nuke)",
-   "views": 26,
+   "views": 27,
    "youtube_id": "QnUaXOFJQC8"
   },
   {
@@ -20205,7 +20841,7 @@
    "source": "hltv",
    "steamid": "76561199430871803",
    "title": "cobrazera CS2 POV ⚡ 4K | THE MONGOLZ vs LYNN VISION GAMING (Inferno) | 18-14, 1.19 Rating",
-   "views": 25,
+   "views": 26,
    "youtube_id": "92jGYyIIF9w"
   },
   {
@@ -20216,7 +20852,7 @@
    "source": "hltv",
    "steamid": "76561198100494962",
    "title": "saadzin CS2 POV 4K (27-17, 1.44 Rating) | IMPERIAL ESPORTS vs MIBR (Mirage)",
-   "views": 19,
+   "views": 20,
    "youtube_id": "Y49hnjP0e-8"
   },
   {
@@ -20227,7 +20863,7 @@
    "source": "hltv",
    "steamid": "76561198875633179",
    "title": "dem0n CS2 POV on Cache | FUT ESPORTS vs 100 Thieves (20-13, 1.33 Rating)",
-   "views": 146,
+   "views": 148,
    "youtube_id": "2mLITubz4d8"
   },
   {
@@ -20238,7 +20874,7 @@
    "source": "hltv",
    "steamid": "76561198068002993",
    "title": "HeavyGod CS2 POV (25-17, 1.45 Rating) | G2 ESPORTS vs NINJAS IN PYJAMAS (Ancient)",
-   "views": 49,
+   "views": 50,
    "youtube_id": "DOf71V6xQs8"
   },
   {
@@ -20304,7 +20940,7 @@
    "source": "hltv",
    "steamid": "76561198184153575",
    "title": "JBa CS2 POV 4K THROUGH SMOKE 💨 on Inferno | M80 vs HEROIC (18-11, 1.43 Rating)",
-   "views": 21,
+   "views": 22,
    "youtube_id": "OASAVbniQDQ"
   },
   {
@@ -20337,7 +20973,7 @@
    "source": "hltv",
    "steamid": "76561198016255205",
    "title": "Twistzz CS2 POV | FAZE CLAN vs GOSH (Mirage) | 21-7, 2.06 Rating | PGL Major Singapore 2026 Stage 1",
-   "views": 71,
+   "views": 73,
    "youtube_id": "-UiWFZbtEdw"
   },
   {
@@ -20436,7 +21072,7 @@
    "source": "faceit",
    "steamid": "76561199076189612",
    "title": "⚡ makazze CS2 POV 2x 4K (25-8, 2.39 Rating) | Ancient | FACEIT 3,456 ELO | 18 Nov. 2026",
-   "views": 104,
+   "views": 114,
    "youtube_id": "pZ5HNLVjckU"
   },
   {
@@ -20458,7 +21094,7 @@
    "source": "faceit",
    "steamid": "76561197989744167",
    "title": "⚡ apEX CS2 POV 4K (19-13, 1.53 Rating) | Dust2 | FACEIT 3,317 ELO | 17 Nov. 2026",
-   "views": 57,
+   "views": 61,
    "youtube_id": "YQOF_3uIkwQ"
   },
   {
@@ -20469,7 +21105,7 @@
    "source": "hltv",
    "steamid": "76561197997351207",
    "title": "rain CS2 POV 4K (18-12, 1.35 Rating) | FNATIC vs 100 THIEVES (Dust2)",
-   "views": 237,
+   "views": 239,
    "youtube_id": "jKgTvQ8vYpE"
   },
   {
@@ -20491,7 +21127,7 @@
    "source": "hltv",
    "steamid": "76561198853612047",
    "title": "tenzy CS2 POV (25-9, 2.05 Rating) 2x 4K ⚡ | MAGIC vs ETERNAL FIRE (Ancient)",
-   "views": 18,
+   "views": 19,
    "youtube_id": "GSuYHVtbxso"
   },
   {
@@ -20502,7 +21138,7 @@
    "source": "hltv",
    "steamid": "76561198210626739",
    "title": "zweih CS2 POV ⚡ 2x 4K | PARIVISION vs 100 THIEVES (Dust2) | 24-20, 1.43 Rating",
-   "views": 42,
+   "views": 43,
    "youtube_id": "tpjKNc0O9Y0"
   },
   {
@@ -20579,7 +21215,7 @@
    "source": "hltv",
    "steamid": "76561197978835160",
    "title": "flameZ CS2 POV (28-23, 1.24 Rating) | VITALITY vs MOUZ (Cache) | BLAST Rivals 2026 S2 | 13 Nov. 2026",
-   "views": 24,
+   "views": 25,
    "youtube_id": "T3A0Tq0PQq0"
   },
   {
@@ -20590,7 +21226,7 @@
    "source": "hltv",
    "steamid": "76561197991272318",
    "title": "ropz CS2 POV 🎯 ACE WALLBANG | VITALITY vs FURIA (Dust2) | 20-12, 1.42 Rating | BLAST Rivals 2026 S2",
-   "views": 445,
+   "views": 456,
    "youtube_id": "ku-TnZkBNfU"
   },
   {
@@ -20612,7 +21248,7 @@
    "source": "hltv",
    "steamid": "76561198200982290",
    "title": "molodoy CS2 POV 4K WALLBANG 🎯 on Mirage | FURIA vs Vitality (21-5, 2.57 Rating)",
-   "views": 140,
+   "views": 141,
    "youtube_id": "gNdoXf2q2eQ"
   },
   {
@@ -20700,7 +21336,7 @@
    "source": "hltv",
    "steamid": "76561198059614402",
    "title": "zorte CS2 POV ACE WALLBANG 🎯 on Ancient | BB TEAM vs FURIA (25-7, 2.24 Rating) | IEM Beijing 2026",
-   "views": 31,
+   "views": 32,
    "youtube_id": "-_ip3u_46rI"
   },
   {
@@ -20766,7 +21402,7 @@
    "source": "hltv",
    "steamid": "76561198364937038",
    "title": "JamYoung CS2 POV 💨 4K THROUGH SMOKE | TYLOO vs 9Z GLOBANT (Inferno) | 18-9, 1.66 Rating",
-   "views": 28,
+   "views": 29,
    "youtube_id": "xRm69j4e9YQ"
   },
   {
@@ -20777,7 +21413,7 @@
    "source": "hltv",
    "steamid": "76561198063336407",
    "title": "Spinx CS2 POV 4K WALLBANG (22-10, 1.78 Rating) | MOUZ vs TYLOO (Inferno) | IEM Beijing 2026",
-   "views": 58,
+   "views": 59,
    "youtube_id": "tOIeQcdb-SY"
   },
   {
@@ -20832,7 +21468,7 @@
    "source": "hltv",
    "steamid": "76561198128463598",
    "title": "nin9 POV 4K BLIND ⚡ on Dust2 | The MongolZ vs Legacy (19-9, 1.63 Rating) | IEM Beijing 2026",
-   "views": 278,
+   "views": 281,
    "youtube_id": "5wnExu_oCBE"
   },
   {
@@ -20865,7 +21501,7 @@
    "source": "hltv",
    "steamid": "76561198951467648",
    "title": "khaN POV 4K WALLBANG (19-9, 1.74 Rating) | NEMIGA vs FURIA (Dust2) | PGL Masters Bucharest 2026",
-   "views": 86,
+   "views": 88,
    "youtube_id": "S313lZp0wWs"
   },
   {
@@ -20876,7 +21512,7 @@
    "source": "hltv",
    "steamid": "76561197973140692",
    "title": "mezii POV (22-14, 1.45 Rating) 4K THROUGH SMOKE 💨 | TEAM VITALITY vs NEMIGA (Dust2)",
-   "views": 94,
+   "views": 97,
    "youtube_id": "3yhRBczU2sc"
   },
   {
@@ -20931,7 +21567,7 @@
    "source": "hltv",
    "steamid": "76561198200982290",
    "title": "molodoy POV 4K ⚡ on Dust2 | FURIA vs MOUZ (24-9, 1.94 Rating) | PGL Masters Bucharest 2026",
-   "views": 21,
+   "views": 23,
    "youtube_id": "3CyHXpgQ4ZQ"
   },
   {
@@ -20997,7 +21633,7 @@
    "source": "hltv",
    "steamid": "76561198959824088",
    "title": "bLitz POV (27-25, 1.14 Rating) | THE MONGOLZ vs NEMIGA (Dust2) | PGL Masters Bucharest 2026",
-   "views": 20,
+   "views": 21,
    "youtube_id": "R_i0gRCtL1E"
   },
   {
@@ -21228,7 +21864,7 @@
    "source": "faceit",
    "steamid": "76561198872013168",
    "title": "tN1R 4K | CS2 POV (30-21, 1.47 Rating) Dust2 | FACEIT 3,142 ELO | 22 Oct. 2026",
-   "views": 153,
+   "views": 155,
    "youtube_id": "FdhmCEdV6P4"
   },
   {
@@ -21272,7 +21908,7 @@
    "source": "hltv",
    "steamid": "76561198068422762",
    "title": "frozen POV 2x 4K (28-8, 2.46 Rating) | FAZE CLAN vs ENVY (Ancient) | Digital Crusade DraculaN S7",
-   "views": 6,
+   "views": 7,
    "youtube_id": "Se9L6wDl-Ug"
   },
   {
@@ -21316,7 +21952,7 @@
    "source": "faceit",
    "steamid": "76561198875633179",
    "title": "dem0n 4K WALLBANG | CS2 POV (31-16, 1.84 Rating) Dust2 | FACEIT 4,997 ELO | 19 Oct. 2026",
-   "views": 2221,
+   "views": 2263,
    "youtube_id": "snsLdRsUtpI"
   },
   {
@@ -21481,7 +22117,7 @@
    "source": "hltv",
    "steamid": "76561198005107817",
    "title": "Staehr ACE (19-9, 1.97 Rating) | ASTRALIS vs HOTU (Nuke) | Stake Pulse Beat III | 14 Oct. 2026",
-   "views": 315,
+   "views": 324,
    "youtube_id": "PuMqffUhosg"
   },
   {
@@ -21492,7 +22128,7 @@
    "source": "faceit",
    "steamid": "76561198998266210",
    "title": "xelex ACE | CS2 POV (21-8, 2.09 Rating) Mirage | FACEIT 4,125 ELO | 13 Oct. 2026",
-   "views": 55,
+   "views": 57,
    "youtube_id": "YstsAFHQ8ac"
   },
   {
@@ -21514,7 +22150,7 @@
    "source": "faceit",
    "steamid": "76561198184153575",
    "title": "JBa 2x 4K | CS2 POV (41-20, 1.88 Rating) Ancient | FACEIT 3,291 ELO | 12 Oct. 2026",
-   "views": 39,
+   "views": 48,
    "youtube_id": "8nta2EW-Dm8"
   },
   {
@@ -21591,7 +22227,7 @@
    "source": "hltv",
    "steamid": "76561198812513923",
    "title": "Wicadia ACE (25-13, 1.71 Rating) | AURORA GAMING vs TEAM SPIRIT (Mirage) | ESL Pro League S24",
-   "views": 9,
+   "views": 10,
    "youtube_id": "jTJaU96BrRE"
   },
   {
@@ -21712,7 +22348,7 @@
    "source": "faceit",
    "steamid": "76561198263656468",
    "title": "CacaNito ACE WALLBANG | CS2 POV (25-14, 1.71 Rating) Mirage | FACEIT 3,650 ELO | 8 Oct. 2026",
-   "views": 26,
+   "views": 28,
    "youtube_id": "Ctf4tkmE-Dg"
   },
   {
@@ -22053,7 +22689,7 @@
    "source": "inbox",
    "steamid": "76561198386265483",
    "title": "donk CS2 POV (19-16) Mirage | FACEIT",
-   "views": 32,
+   "views": 31,
    "youtube_id": "xkStqTIpTK0"
   },
   {
@@ -22103,14 +22739,14 @@
  "teams": [
   {
    "logo": "100-thieves.png",
-   "name": "100-thieves"
+   "name": "100 Thieves"
   },
   {
    "logo": "1win.png",
    "name": "1win"
   },
   {
-   "logo": "",
+   "logo": "5star.png",
    "name": "5star"
   },
   {
@@ -22118,15 +22754,11 @@
    "name": "9z"
   },
   {
-   "logo": "9z-globant.png",
-   "name": "9z Globant"
-  },
-  {
-   "logo": "",
+   "logo": "astral.png",
    "name": "ASTRAL"
   },
   {
-   "logo": "",
+   "logo": "alliance.png",
    "name": "Alliance"
   },
   {
@@ -22138,7 +22770,7 @@
    "name": "Aurora"
   },
   {
-   "logo": "",
+   "logo": "b8-esports.png",
    "name": "B8"
   },
   {
@@ -22150,11 +22782,11 @@
    "name": "BETBOOM"
   },
   {
-   "logo": "",
+   "logo": "big.png",
    "name": "BIG"
   },
   {
-   "logo": "",
+   "logo": "dendele.png",
    "name": "DENDELE"
   },
   {
@@ -22174,7 +22806,7 @@
    "name": "FUT"
   },
   {
-   "logo": "",
+   "logo": "faze-clan.png",
    "name": "FaZe"
   },
   {
@@ -22182,11 +22814,15 @@
    "name": "Falcons"
   },
   {
+   "logo": "flyquest.png",
+   "name": "FlyQuest"
+  },
+  {
    "logo": "g2.png",
    "name": "G2"
   },
   {
-   "logo": "",
+   "logo": "gamerlegion.png",
    "name": "GamerLegion"
   },
   {
@@ -22198,24 +22834,36 @@
    "name": "HOTU"
   },
   {
-   "logo": "",
-   "name": "IC Esports"
+   "logo": "imperial-esports.png",
+   "name": "Imperial"
   },
   {
-   "logo": "",
+   "logo": "inner-circle.png",
+   "name": "Inner Circle"
+  },
+  {
+   "logo": "jijiehao.png",
    "name": "JiJieHao"
+  },
+  {
+   "logo": "k27.png",
+   "name": "K27"
   },
   {
    "logo": "legacy.png",
    "name": "Legacy"
   },
   {
-   "logo": "",
+   "logo": "team-liquid.png",
    "name": "Liquid"
   },
   {
-   "logo": "",
+   "logo": "luminosity.png",
    "name": "Luminosity"
+  },
+  {
+   "logo": "lynn-vision-gaming.png",
+   "name": "Lynn Vision"
   },
   {
    "logo": "m80.png",
@@ -22246,8 +22894,16 @@
    "name": "PARIVISION"
   },
   {
-   "logo": "",
+   "logo": "private.png",
    "name": "PRIVATE"
+  },
+  {
+   "logo": "state.png",
+   "name": "STATE"
+  },
+  {
+   "logo": "sashi.png",
+   "name": "Sashi"
   },
   {
    "logo": "spirit.png",
@@ -22258,23 +22914,15 @@
    "name": "TYLOO"
   },
   {
-   "logo": "team-liquid.png",
-   "name": "Team Liquid"
-  },
-  {
-   "logo": "team-vitality.png",
-   "name": "Team Vitality"
-  },
-  {
    "logo": "the-mongolz.png",
    "name": "The MongolZ"
   },
   {
-   "logo": "",
-   "name": "Toobies"
+   "logo": "toobisie.png",
+   "name": "Toobisie"
   },
   {
-   "logo": "",
+   "logo": "unity.png",
    "name": "UNiTY"
   },
   {
@@ -22286,32 +22934,12 @@
    "name": "Wildcard"
   },
   {
-   "logo": "flyquest.png",
-   "name": "flyquest"
-  },
-  {
    "logo": "fnatic.png",
    "name": "fnatic"
   },
   {
-   "logo": "",
-   "name": "imperial"
-  },
-  {
-   "logo": "k27.png",
-   "name": "k27"
-  },
-  {
-   "logo": "",
-   "name": "lynn-vision"
-  },
-  {
    "logo": "magic.png",
    "name": "magic"
-  },
-  {
-   "logo": "tyloo.png",
-   "name": "tyloo"
   }
  ],
  "version": 1
