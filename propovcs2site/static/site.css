@@ -90,6 +90,9 @@ code, pre, .mono { font-family: Mono, ui-monospace, monospace; }
 .teams { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; padding: 14px; background: var(--soft); align-items: stretch; }
 .teams.flat .tcard { grid-column: 1 / -1; } .teams.flat .thead, .teams.flat .tcard > .bands { display: none; }
 .tcard { background: var(--card); border-radius: 14px; overflow: hidden; border: 1px solid #ECEAE5; }
+/* the players without a team: the whole width, in two columns */
+.tcard.free { grid-column: 1 / -1; } .teams:not(.flat) .tcard.free:not([hidden]) { display: grid; grid-template-columns: 1fr 1fr; align-content: start; }
+.tcard.free > .thead, .tcard.free > .bands { grid-column: 1 / -1; }
 .thead { display: flex; align-items: center; gap: 10px; padding: 12px 14px 10px; min-width: 0; }
 .tlogo { background: var(--graphite); border-radius: 7px; padding: 3px; object-fit: contain; }
 .thead .tlogo { width: 30px; height: 30px; flex: none; }
@@ -236,7 +239,7 @@ details.fold[open] > summary::after { content: "▴"; }
   .hero, .phead, .follow { grid-template-columns: minmax(0, 1fr); }
   .hero > *, .phead > *, .follow > * { min-width: 0; }
   .filters { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } .filters input { grid-column: 1 / -1; }
-  .teams { grid-template-columns: minmax(0, 1fr); padding: 10px; }
+  .teams, .teams:not(.flat) .tcard.free:not([hidden]) { grid-template-columns: minmax(0, 1fr); } .teams { padding: 10px; }
   h1 { overflow-wrap: anywhere; } .sortbar { gap: 6px 14px; }
   .row { grid-template-columns: 36px minmax(0, 1fr) 64px 32px; gap: 10px; padding: 8px 12px; }
   .row .pv { min-width: 0; width: 64px; padding: 0 6px; }

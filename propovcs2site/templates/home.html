@@ -9,7 +9,7 @@
   <div>
     <h1>{{ t('home_title') }}</h1>
     <p class="lead">{{ t('home_subtitle') }}</p>
-    <div class="stats"><div><b>{{ totals.players }}</b><span>{{ t('stat_players') | upper }}</span></div><div><b>{{ teams | length }}</b><span>{{ t('stat_teams') | upper }}</span></div><div><b>{{ totals.povs }}</b><span>{{ t('stat_povs') | upper }}</span></div></div>
+    <div class="stats"><div><b>{{ totals.players }}</b><span>{{ t('stat_players') | upper }}</span></div><div><b>{{ teams | selectattr("name") | list | length }}</b><span>{{ t('stat_teams') | upper }}</span></div><div><b>{{ totals.povs }}</b><span>{{ t('stat_povs') | upper }}</span></div></div>
     <div class="btns"><a class="pv big" href="{{ channel }}" rel="noopener"><span class="tri"></span>{{ t('watch_povs') }}</a><a class="cp big" href="{{ prefix }}/crosshairs/">{{ t('nav_crosshairs') }} ↗</a></div>
   </div>
   {% if daily %}
@@ -31,7 +31,7 @@
   <div class="sortbar"><span>{{ t('sort_by') }}</span><button type="button" class="on" data-sort="team">{{ t('team') }}</button><button type="button" data-sort="player">{{ t('player') }}</button><button type="button" data-sort="country">{{ t('country') }}</button><button type="button" data-sort="povs">{{ t('most_povs') }}</button><button type="button" data-sort="last">{{ t('last_pov') }}</button></div>
   <div class="teams">
   {% for team in teams %}
-    <div class="tcard">
+    <div class="tcard{% if not team.name %} free{% endif %}">
       <div class="thead">{{ mm.team_logo(team.logo, team.name) }}{{ mm.team_band(team.name) }}<span class="n">{{ team.pov_count }} POV</span></div>
       <div class="bands"></div>
       {% for p in team.players %}

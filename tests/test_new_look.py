@@ -39,6 +39,16 @@ def test_home_is_the_players_list(tmp_path):
     assert (out / "assets" / "teams" / "spirit.png").is_file()
 
 
+def test_home_players_without_a_team_close_the_list_in_two_columns(tmp_path):
+    feed = json.loads(FIXTURE.read_text(encoding="utf-8"))
+    feed["players"].append({**feed["players"][0], "name": "loner", "team": "", "hltv_team": "",
+                            "steamid": "1", "steamids": ["1"], "demand": 1e9})
+    page = read(build(tmp_path, feed), "index.html")
+    cards = re.split(r'(?=<div class="tcard)', page)[1:]
+    assert [c.startswith('<div class="tcard free"') for c in cards] == [False] * (len(cards) - 1) + [True]
+    assert 'data-name="loner"' in cards[-1]
+
+
 def test_home_daily_crosshair(tmp_path):
     page = read(build(tmp_path), "index.html")
     daily = page[page.index('class="daily"'):page.index('data-players')]
