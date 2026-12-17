@@ -24,7 +24,7 @@ def cfg_text(page: PlayerPage, site: str, when: str, code_when: str = "",
     lines = [f"// {_flat(page.name)}: CS2 config from propovcs2.com ({site}/players/{page.slug}/), {when}"]
     if page.crosshair_code:
         lines.append(f"// Crosshair code ({_line(page.code_source[0], code_when)}): {_flat(page.crosshair_code)}")
-    if page.crosshair or page.viewmodel:
+    if page.viewmodel or page.crosshair and not page.crosshair_from_code:
         lines.append(f"// Commands: {_line(page.commands_source[0], commands_when)}")
     pairs = [*page.crosshair, *page.viewmodel]
     sens = {"Sensitivity": "sensitivity", "Zoom Sensitivity": "zoom_sensitivity_ratio"}

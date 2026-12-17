@@ -115,6 +115,7 @@ class PlayerPage:
     changes: list[Change] = field(default_factory=list)
     socials: dict[str, str] = field(default_factory=dict)  # network -> their profile (prosettings.net)
     steam: str = ""  # their Steam profile, from their SteamID
+    crosshair_from_code: bool = False  # the crosshair's commands were read from its code
     country: str = ""  # in English, as the feed gives it
     team_logo: str = ""  # the feed's logo file name
     playlist: str = ""  # their POVs' YouTube playlist
@@ -255,6 +256,8 @@ def preview_cvars(cvars: dict[str, str]) -> dict[str, str]:
                              ("cl_crosshairgap", "cl_crosshair_gap", lambda v: v * 2 - 4)):
         if key in px:
             view[cvar] = f"{value(px[key]):g}"  # the current pixels over any old value
+    if px:  # CS2's current outline is one of those pixels
+        view["cl_crosshair_outlinethickness"] = f"{scale:g}"
     return view
 
 
