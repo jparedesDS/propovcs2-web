@@ -1,6 +1,13 @@
 {
  "changes": [
   {
+   "at": 1797585237.918198,
+   "key": "Mouse",
+   "name": "apEX",
+   "new": "ZOWIE EC2-EW",
+   "old": "ZOWIE EC2-EW (Unreleased)"
+  },
+  {
    "at": 1797416175.7486866,
    "key": "Scaling Mode",
    "name": "SunPayus",
@@ -1839,7 +1846,7 @@
    "country": "Russia",
    "crosshair": "CS8jZZdWiBtTRpTuaFr5r5WHNPfyxjSvYLifWAoKcGtozA",
    "crosshair_at": 1796458921.0098937,
-   "demand": 11.6,
+   "demand": 30.7,
    "hltv_team": "Nemiga",
    "name": "KaiR0N-",
    "playlist_id": "PLFgxjSAclVP0",
@@ -1930,7 +1937,7 @@
    "country": "Brazil",
    "crosshair": "CSOrscXLqUUwGpNt8p2NpxC2CoNqWXcRQwB8vhESkpATyF",
    "crosshair_at": 1797174946.0953243,
-   "demand": 6200.0,
+   "demand": 7435.4,
    "hltv_team": "FURIA",
    "name": "KSCERATO",
    "playlist_id": "PLSgBOXj_xx64",
@@ -2021,7 +2028,7 @@
    "country": "Brazil",
    "crosshair": "CSDnEmzG2nnusXh2PzbNvL8uW6n3xRGDi2dMcBsGpJyLnR",
    "crosshair_at": 1796116004.1727166,
-   "demand": 26.4,
+   "demand": 130.1,
    "hltv_team": "MIBR",
    "name": "insani",
    "playlist_id": "",
@@ -2113,7 +2120,7 @@
    "country": "Denmark",
    "crosshair": "CSEdromTGM7ij4BWeDiWRhvP5pGSYTZoO3TFLyE2uKT4PF",
    "crosshair_at": 1796390249.2111125,
-   "demand": 0.1,
+   "demand": 5.2,
    "hltv_team": "Astralis",
    "name": "Staehr",
    "playlist_id": "PLXNeSvEVb9-8",
@@ -2203,7 +2210,7 @@
    "country": "Brazil",
    "crosshair": "CSOrscXLqUUwGpNt8p2NpxC2CoNqWXcRQwB8vhESkpATyF",
    "crosshair_at": 1796551023.7512019,
-   "demand": 1.9,
+   "demand": 2.2,
    "hltv_team": "Legacy",
    "name": "latto",
    "playlist_id": "PLSAkqszN6syc",
@@ -2294,7 +2301,7 @@
    "country": "Canada",
    "crosshair": "CSFscmuTV5hDEztsry8cLXjfXSBRvkpYSpTFAnYxUrz4Qh",
    "crosshair_at": 1795683430.86464,
-   "demand": 168.9,
+   "demand": 186.0,
    "hltv_team": "FaZe",
    "name": "Twistzz",
    "playlist_id": "PLXKykeFDi2XE",
@@ -2385,7 +2392,7 @@
    "country": "Argentina",
    "crosshair": "CSBu37V3QBPmfsWZvdkZQA5BumyRYTZoO3TFLyE2uKT4PF",
    "crosshair_at": 1796551023.7512019,
-   "demand": 101.6,
+   "demand": 15.6,
    "hltv_team": "Legacy",
    "name": "try",
    "playlist_id": "PLUu7w6fl2X8k",
@@ -2476,7 +2483,7 @@
    "country": "Denmark",
    "crosshair": "CSN6x5FANfYyAoTdcit486FvOEHJCJtNrhNhh8NX5wPbUT",
    "crosshair_at": 1796723629.4935405,
-   "demand": 213.8,
+   "demand": 197.4,
    "hltv_team": "BIG",
    "name": "blameF",
    "playlist_id": "PLb-ygvSNXgNE",
@@ -2634,14 +2641,14 @@
    "steamids": [
     "76561198304064574"
    ],
-   "team": ""
+   "team": "BBL"
   },
   {
    "benched": false,
    "country": "Kazakhstan",
    "crosshair": "CSeu5v9iWy3VWz456e2Oy5uGEraxVPeTsqVeWsktnRhjyE",
    "crosshair_at": 1796458921.0098937,
-   "demand": 0.1,
+   "demand": 20.6,
    "hltv_team": "Nemiga",
    "name": "khaN",
    "playlist_id": "PLFZQBYv4WES0",
@@ -2722,7 +2729,7 @@
    "country": "Russia",
    "crosshair": "CSBxKrcaLUVjhUmOKLuKNiNL9ZnKVo475iaKFOGKEDDO3Z",
    "crosshair_at": 1797008143.9504545,
-   "demand": 178.4,
+   "demand": 263.6,
    "hltv_team": "Spirit",
    "name": "sh1ro",
    "playlist_id": "PLccqSDhbNwCk",
@@ -2813,7 +2820,7 @@
    "country": "Israel",
    "crosshair": "CSw3CaWmBcxS4tZpp7HSRmxQzQUkEyLP26WZeSfdVHvisb",
    "crosshair_at": 1797159567.5234745,
-   "demand": 68.2,
+   "demand": 68.6,
    "hltv_team": "G2",
    "name": "NertZ",
    "playlist_id": "PLC-GMZM4tXEI",
@@ -2904,7 +2911,7 @@
    "country": "Finland",
    "crosshair": "CSyPyLOSGxNCKGoH6EyOL4dYAtZsPLBdQtMycWzFfSjdrf",
    "crosshair_at": 1796559494.0890038,
-   "demand": 23.8,
+   "demand": 16.7,
    "hltv_team": "Aurora",
    "name": "Jimpphat",
    "playlist_id": "PLP6K01xpDb68",
@@ -2995,7 +3002,7 @@
    "country": "Ukraine",
    "crosshair": "CSdqA3VLOatFbPzE8xz2tth6F2XhokA96FF4KLLFs2y62a",
    "crosshair_at": 1797339279.118298,
-   "demand": 4.5,
+   "demand": 5.4,
    "hltv_team": "B8",
    "name": "npl",
    "playlist_id": "PLWOyzVEv7kPo",
@@ -3085,7 +3092,7 @@
    "country": "Russia",
    "crosshair": "CSwuiURW8hakMsqzsVO6AG55UXab5iEWQU2Ef3ftDeOSrB",
    "crosshair_at": 1793293024.4585044,
-   "demand": 0.1,
+   "demand": 0.0,
    "hltv_team": "GamerLegion",
    "name": "FL4MUS",
    "playlist_id": "PLUeMwoo7_-gg",
@@ -3164,7 +3171,7 @@
    "country": "Brazil",
    "crosshair": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF",
    "crosshair_at": 1796551023.7512019,
-   "demand": 12.2,
+   "demand": 15.0,
    "hltv_team": "Legacy",
    "name": "dumau",
    "playlist_id": "PLajg3dNNzKhY",
@@ -3514,7 +3521,7 @@
    "steamids": [
     "76561198829202374"
    ],
-   "team": ""
+   "team": "Nemesis"
   },
   {
    "benched": false,
@@ -6720,8 +6727,8 @@
   {
    "benched": false,
    "country": "France",
-   "crosshair": "CSxOWsu7Y2uFcDP9JvvvWsBEByEvb6oeBjiZMrtZSUF5WK",
-   "crosshair_at": 1793226903.7127087,
+   "crosshair": "CSjqf4nQQEXfkzA7AUzqnFRfF3ky4qnfH34tuofRvDHHih",
+   "crosshair_at": 1797521787.6234953,
    "demand": 0.0,
    "hltv_team": "",
    "name": "Maka",
@@ -7392,13 +7399,13 @@
    "steamids": [
     "76561198274726597"
    ],
-   "team": ""
+   "team": "FOKUS"
   },
   {
    "benched": false,
    "country": "France",
    "crosshair": "CSuVyQt5daE6VOBJFGVNkEiuiD3jRfxLcJZzybCG9YwsUS",
-   "crosshair_at": 1793226903.7127087,
+   "crosshair_at": 1797521787.6234953,
    "demand": 4.9,
    "hltv_team": "",
    "name": "Lucky",
@@ -8150,7 +8157,7 @@
    "benched": false,
    "country": "France",
    "crosshair": "CSEdromTGM7ij4BWeDiWRhvP5pGSYTZoO3TFLyE2uKT4PF",
-   "crosshair_at": 1793226903.7127087,
+   "crosshair_at": 1797521787.6234953,
    "demand": 0.0,
    "hltv_team": "",
    "name": "Kursy",
@@ -8318,8 +8325,8 @@
   {
    "benched": false,
    "country": "France",
-   "crosshair": "CSEdromTGM7ij4BWeDiWRhvP5pGSYTZoO3TFLyE2uKT4PF",
-   "crosshair_at": 1793226903.7127087,
+   "crosshair": "CSbaOdTdCfWA5FQZKZHYF2F4b2j5fLNfQhcGGwj4dePunP",
+   "crosshair_at": 1797521787.6234953,
    "demand": 0.0,
    "hltv_team": "",
    "name": "misutaaa",
@@ -8476,7 +8483,7 @@
    "name": "apEX",
    "playlist_id": "PLYN32fLBpwMs",
    "prosettings": {
-    "checked_at": 1794988543.7177148,
+    "checked_at": 1797585237.9171991,
     "cvars": {
      "cl_bob_lower_amt": "5",
      "cl_bobamt_lat": "0.4",
@@ -8495,9 +8502,9 @@
      "cl_crosshair_sniper_width": "0",
      "cl_crosshair_t": "0",
      "cl_crosshair_thickness": "2",
-     "cl_crosshaircolor_a": "159",
+     "cl_crosshaircolor_a": "255",
      "cl_crosshaircolor_b": "0",
-     "cl_crosshaircolor_g": "249",
+     "cl_crosshaircolor_g": "223",
      "cl_crosshaircolor_r": "255",
      "cl_crosshairdot": "0",
      "cl_crosshairoutline_a": "255",
@@ -8535,7 +8542,7 @@
      "Headset": "ASUS ROG Delta II Black",
      "Keyboard": "ASUS ROG Falchion Ace HFX Black",
      "Monitor": "ZOWIE XL2586X+",
-     "Mouse": "ZOWIE EC2-EW (Unreleased)",
+     "Mouse": "ZOWIE EC2-EW",
      "Mousepad": "ZOWIE G-TR"
     },
     "settings": {
@@ -10337,13 +10344,13 @@
    "benched": false,
    "country": "Russia",
    "crosshair": "CSARU9Djz2MhPGrrrrx8SumrHwasZb5KFkNzRwXvA8ABfK",
-   "crosshair_at": 1797509652.7734864,
+   "crosshair_at": 1797580432.1254144,
    "demand": 92.2,
    "hltv_team": "PARIVISION",
    "name": "zweih",
    "playlist_id": "PLSQAxMPv-0UY",
    "prosettings": {
-    "checked_at": 1796651652.984831,
+    "checked_at": 1797580448.8376234,
     "cvars": {
      "cl_crosshair_drawoutline": "0",
      "cl_crosshair_dynamic_maxdist_splitratio": "0.3",
@@ -10367,7 +10374,7 @@
      "cl_crosshairoutline_b": "0",
      "cl_crosshairoutline_g": "0",
      "cl_crosshairoutline_r": "0",
-     "cl_hud_color": "1",
+     "cl_hud_color": "10",
      "cl_hud_radar_scale": "1",
      "cl_ironsight_dot_scale": "0.99",
      "cl_ironsight_usecrosshaircolor": "0",
@@ -10375,7 +10382,7 @@
      "cl_radar_rotate": "1",
      "cl_radar_scale": "0.35",
      "cl_radar_square_with_scoreboard": "1",
-     "hud_scaling": "1",
+     "hud_scaling": "1.1",
      "r_player_visibility_mode": "1",
      "setting.msaa_samples": "4",
      "setting.r_csgo_cmaa_enable": "0",
@@ -12820,13 +12827,13 @@
    "steamids": [
     "76561198210763837"
    ],
-   "team": ""
+   "team": "ex-INOX"
   },
   {
    "benched": false,
    "country": "Türkiye",
    "crosshair": "CS4Dnfx6zdcreCprHhaAGosUrywGAuPfPF7v9wbsBwdPAe",
-   "crosshair_at": 1797447328.667637,
+   "crosshair_at": 1797533727.837792,
    "demand": 255.3,
    "hltv_team": "Eternal Fire",
    "name": "jottAAA",
@@ -12906,7 +12913,7 @@
    "benched": false,
    "country": "Türkiye",
    "crosshair": "CSW5wCD8kh6etzoHYNMZ22OoXvKNWFcVAaqs26vJ3ajFpK",
-   "crosshair_at": 1797447328.667637,
+   "crosshair_at": 1797533727.837792,
    "demand": 345.5,
    "hltv_team": "Eternal Fire",
    "name": "soulfly",
@@ -13357,11 +13364,11 @@
    "name": "cairne",
    "playlist_id": "PLVd13qN2yafQ",
    "prosettings": {
-    "checked_at": 1794937274.2229435,
+    "checked_at": 1797530035.6353152,
     "cvars": {
      "cl_crosshair_drawoutline": "0",
      "cl_crosshair_dynamic_maxdist_splitratio": "1",
-     "cl_crosshair_dynamic_splitalpha_innermod": "0.1",
+     "cl_crosshair_dynamic_splitalpha_innermod": "0",
      "cl_crosshair_dynamic_splitalpha_outermod": "1",
      "cl_crosshair_dynamic_splitdist": "3",
      "cl_crosshair_dynamic_spread_limit": "227",
@@ -13372,10 +13379,10 @@
      "cl_crosshair_sniper_width": "1",
      "cl_crosshair_t": "0",
      "cl_crosshair_thickness": "2",
-     "cl_crosshaircolor_a": "200",
-     "cl_crosshaircolor_b": "249",
-     "cl_crosshaircolor_g": "249",
-     "cl_crosshaircolor_r": "106",
+     "cl_crosshaircolor_a": "255",
+     "cl_crosshaircolor_b": "218",
+     "cl_crosshaircolor_g": "255",
+     "cl_crosshaircolor_r": "100",
      "cl_crosshairdot": "0",
      "cl_crosshairoutline_a": "255",
      "cl_crosshairoutline_b": "0",
@@ -13687,7 +13694,7 @@
    "steamids": [
     "76561199116332388"
    ],
-   "team": ""
+   "team": "Virtus.pro"
   },
   {
    "benched": false,
@@ -14826,7 +14833,7 @@
    "benched": false,
    "country": "France",
    "crosshair": "CSFxfDM6Wy7oNtshrsOXOURStsYyqVdHwkQny9jL2RMpie",
-   "crosshair_at": 1793226903.7127087,
+   "crosshair_at": 1797521787.6234953,
    "demand": 0.0,
    "hltv_team": "",
    "name": "Graviti",
@@ -16485,7 +16492,7 @@
    "team": "Inner Circle"
   },
   {
-   "benched": false,
+   "benched": true,
    "country": "Poland",
    "crosshair": "CSdZFWJyPdozUcvJeHQMPqVQUdq9Q3bOuoCYHWowjtTSoN",
    "crosshair_at": 1795526125.6019278,
@@ -16504,7 +16511,7 @@
    "steamids": [
     "76561198138034396"
    ],
-   "team": ""
+   "team": "PURE"
   },
   {
    "benched": false,
@@ -16532,7 +16539,7 @@
    "benched": false,
    "country": "Ukraine",
    "crosshair": "CSefWRiudms6Q8PnBEu9OYOtVTQYtSXjTGY8qTGiOJL2vP",
-   "crosshair_at": 1797447328.667637,
+   "crosshair_at": 1797533727.837792,
    "demand": 1.0,
    "hltv_team": "Eternal Fire",
    "name": "Kvem",
@@ -16820,7 +16827,7 @@
    "country": "Poland",
    "crosshair": "CSxNamNvNf6tEfJchwOidtyr3NLKVvYy8tVBUpfvtmafVP",
    "crosshair_at": 1797321305.8016794,
-   "demand": 0.8,
+   "demand": 3.0,
    "hltv_team": "Astralis",
    "name": "siuhy",
    "playlist_id": "PLNYAsRh6Zh20",
@@ -17787,8 +17794,8 @@
   {
    "benched": false,
    "country": "South Africa",
-   "crosshair": "CS4Dnfx6zdcreCprHhaAGosUrywGAuPfPF7v9wbsBwdPAe",
-   "crosshair_at": 1797447328.667637,
+   "crosshair": "CS6OcJkBizTKuf589aHs8p7NfRkVKmkexrkqoqoVUB7KNQ",
+   "crosshair_at": 1797533727.837792,
    "demand": 0.0,
    "hltv_team": "Eternal Fire",
    "name": "MisteM",
@@ -17854,7 +17861,7 @@
    "benched": false,
    "country": "Romania",
    "crosshair": "CSJwqGGYJaaehNZHQ9ox9Yc3d8OPDcYHvEwNZK4T7cGsKZ",
-   "crosshair_at": 1797447328.667637,
+   "crosshair_at": 1797533727.837792,
    "demand": 41.5,
    "hltv_team": "Eternal Fire",
    "name": "regali",
@@ -20106,6 +20113,116 @@
    "team": "STATE"
   },
   {
+   "benched": false,
+   "country": "",
+   "crosshair": "CSCktPODxnP6pMEwXYC2nR9oZuN3QDObCZGthj6Q9K889e",
+   "crosshair_at": 1797533727.837792,
+   "demand": 0.0,
+   "hltv_team": "",
+   "name": "mantuu",
+   "playlist_id": "",
+   "prosettings": {
+    "checked_at": 0.0,
+    "cvars": {},
+    "gear": {},
+    "settings": {}
+   },
+   "prosettings_url": "",
+   "steamid": "76561198016432560",
+   "steamids": [
+    "76561198016432560"
+   ],
+   "team": "Monte"
+  },
+  {
+   "benched": false,
+   "country": "",
+   "crosshair": "CS5zpkfBuHz6qGMuqhYyzTEjvF6xQH6trp4XZTHeJB6rRd",
+   "crosshair_at": 1797533727.837792,
+   "demand": 0.0,
+   "hltv_team": "",
+   "name": "sdy",
+   "playlist_id": "",
+   "prosettings": {
+    "checked_at": 0.0,
+    "cvars": {},
+    "gear": {},
+    "settings": {}
+   },
+   "prosettings_url": "",
+   "steamid": "76561198040577200",
+   "steamids": [
+    "76561198040577200"
+   ],
+   "team": "Monte"
+  },
+  {
+   "benched": false,
+   "country": "",
+   "crosshair": "CSa5seVheC9AEXYvQhAAFNhAVryPN6TJozPftBsPZPBsNO",
+   "crosshair_at": 1797533727.837792,
+   "demand": 0.0,
+   "hltv_team": "",
+   "name": "St0m4k",
+   "playlist_id": "",
+   "prosettings": {
+    "checked_at": 0.0,
+    "cvars": {},
+    "gear": {},
+    "settings": {}
+   },
+   "prosettings_url": "",
+   "steamid": "76561199237946991",
+   "steamids": [
+    "76561199237946991"
+   ],
+   "team": "Monte"
+  },
+  {
+   "benched": false,
+   "country": "",
+   "crosshair": "CSa5seVheC9AEXYvQhAAFNhAVryPN6TJozPftBsPZPBsNO",
+   "crosshair_at": 1797533727.837792,
+   "demand": 0.0,
+   "hltv_team": "",
+   "name": "br0",
+   "playlist_id": "",
+   "prosettings": {
+    "checked_at": 0.0,
+    "cvars": {},
+    "gear": {},
+    "settings": {}
+   },
+   "prosettings_url": "",
+   "steamid": "76561198060483793",
+   "steamids": [
+    "76561198060483793"
+   ],
+   "team": "Monte"
+  },
+  {
+   "benched": false,
+   "country": "",
+   "crosshair": "CSbTEaGDR5GhNAifhXfx8dnavVdRCvsLSCeTDvSS8ndJQE",
+   "crosshair_at": 1797533727.837792,
+   "demand": 0.0,
+   "hltv_team": "",
+   "name": "CYPHER",
+   "playlist_id": "",
+   "prosettings": {
+    "checked_at": 0.0,
+    "cvars": {},
+    "gear": {},
+    "settings": {}
+   },
+   "prosettings_url": "",
+   "steamid": "76561198251984554",
+   "steamids": [
+    "76561198251984554"
+   ],
+   "team": "Monte"
+  },
+  {
    "benched": true,
    "country": "Denmark",
    "crosshair": "",
@@ -20268,29 +20385,520 @@
    "steamid": "",
    "steamids": [],
    "team": "ASTRAL"
+  },
+  {
+   "benched": false,
+   "country": "Russia",
+   "crosshair": "",
+   "crosshair_at": 0.0,
+   "demand": 0.0,
+   "hltv_team": "",
+   "name": "b1st",
+   "playlist_id": "",
+   "prosettings": {
+    "checked_at": 0.0,
+    "cvars": {},
+    "gear": {},
+    "settings": {}
+   },
+   "prosettings_url": "",
+   "steamid": "",
+   "steamids": [],
+   "team": "Virtus.pro"
+  },
+  {
+   "benched": false,
+   "country": "Russia",
+   "crosshair": "",
+   "crosshair_at": 0.0,
+   "demand": 0.0,
+   "hltv_team": "",
+   "name": "mir",
+   "playlist_id": "",
+   "prosettings": {
+    "checked_at": 0.0,
+    "cvars": {},
+    "gear": {},
+    "settings": {}
+   },
+   "prosettings_url": "",
+   "steamid": "",
+   "steamids": [],
+   "team": "Virtus.pro"
+  },
+  {
+   "benched": false,
+   "country": "Russia",
+   "crosshair": "",
+   "crosshair_at": 0.0,
+   "demand": 0.0,
+   "hltv_team": "",
+   "name": "AquaRS",
+   "playlist_id": "",
+   "prosettings": {
+    "checked_at": 0.0,
+    "cvars": {},
+    "gear": {},
+    "settings": {}
+   },
+   "prosettings_url": "",
+   "steamid": "",
+   "steamids": [],
+   "team": "Virtus.pro"
+  },
+  {
+   "benched": false,
+   "country": "Russia",
+   "crosshair": "",
+   "crosshair_at": 0.0,
+   "demand": 0.0,
+   "hltv_team": "",
+   "name": "Patsi",
+   "playlist_id": "",
+   "prosettings": {
+    "checked_at": 0.0,
+    "cvars": {},
+    "gear": {},
+    "settings": {}
+   },
+   "prosettings_url": "",
+   "steamid": "",
+   "steamids": [],
+   "team": "Virtus.pro"
+  },
+  {
+   "benched": false,
+   "country": "Russia",
+   "crosshair": "",
+   "crosshair_at": 0.0,
+   "demand": 0.0,
+   "hltv_team": "",
+   "name": "finW",
+   "playlist_id": "",
+   "prosettings": {
+    "checked_at": 0.0,
+    "cvars": {},
+    "gear": {},
+    "settings": {}
+   },
+   "prosettings_url": "",
+   "steamid": "",
+   "steamids": [],
+   "team": "ex-INOX"
+  },
+  {
+   "benched": false,
+   "country": "Russia",
+   "crosshair": "",
+   "crosshair_at": 0.0,
+   "demand": 0.0,
+   "hltv_team": "",
+   "name": "k0s",
+   "playlist_id": "",
+   "prosettings": {
+    "checked_at": 0.0,
+    "cvars": {},
+    "gear": {},
+    "settings": {}
+   },
+   "prosettings_url": "",
+   "steamid": "",
+   "steamids": [],
+   "team": "ex-INOX"
+  },
+  {
+   "benched": false,
+   "country": "Belarus",
+   "crosshair": "",
+   "crosshair_at": 0.0,
+   "demand": 0.0,
+   "hltv_team": "",
+   "name": "m1QUSE",
+   "playlist_id": "",
+   "prosettings": {
+    "checked_at": 0.0,
+    "cvars": {},
+    "gear": {},
+    "settings": {}
+   },
+   "prosettings_url": "",
+   "steamid": "",
+   "steamids": [],
+   "team": "ex-INOX"
+  },
+  {
+   "benched": false,
+   "country": "Estonia",
+   "crosshair": "",
+   "crosshair_at": 0.0,
+   "demand": 0.0,
+   "hltv_team": "",
+   "name": "aNdu",
+   "playlist_id": "",
+   "prosettings": {
+    "checked_at": 0.0,
+    "cvars": {},
+    "gear": {},
+    "settings": {}
+   },
+   "prosettings_url": "",
+   "steamid": "",
+   "steamids": [],
+   "team": "PURE"
+  },
+  {
+   "benched": false,
+   "country": "Latvia",
+   "crosshair": "",
+   "crosshair_at": 0.0,
+   "demand": 0.0,
+   "hltv_team": "",
+   "name": "keen",
+   "playlist_id": "",
+   "prosettings": {
+    "checked_at": 0.0,
+    "cvars": {},
+    "gear": {},
+    "settings": {}
+   },
+   "prosettings_url": "",
+   "steamid": "",
+   "steamids": [],
+   "team": "PURE"
+  },
+  {
+   "benched": false,
+   "country": "Ukraine",
+   "crosshair": "",
+   "crosshair_at": 0.0,
+   "demand": 0.0,
+   "hltv_team": "",
+   "name": "Polbandana",
+   "playlist_id": "",
+   "prosettings": {
+    "checked_at": 0.0,
+    "cvars": {},
+    "gear": {},
+    "settings": {}
+   },
+   "prosettings_url": "",
+   "steamid": "",
+   "steamids": [],
+   "team": "PURE"
+  },
+  {
+   "benched": false,
+   "country": "Poland",
+   "crosshair": "",
+   "crosshair_at": 0.0,
+   "demand": 0.0,
+   "hltv_team": "",
+   "name": "tein",
+   "playlist_id": "",
+   "prosettings": {
+    "checked_at": 0.0,
+    "cvars": {},
+    "gear": {},
+    "settings": {}
+   },
+   "prosettings_url": "",
+   "steamid": "",
+   "steamids": [],
+   "team": "PURE"
+  },
+  {
+   "benched": false,
+   "country": "Poland",
+   "crosshair": "",
+   "crosshair_at": 0.0,
+   "demand": 0.0,
+   "hltv_team": "",
+   "name": "mwlky",
+   "playlist_id": "",
+   "prosettings": {
+    "checked_at": 0.0,
+    "cvars": {},
+    "gear": {},
+    "settings": {}
+   },
+   "prosettings_url": "",
+   "steamid": "",
+   "steamids": [],
+   "team": "PURE"
+  },
+  {
+   "benched": false,
+   "country": "Denmark",
+   "crosshair": "",
+   "crosshair_at": 0.0,
+   "demand": 0.0,
+   "hltv_team": "",
+   "name": "IceBerg",
+   "playlist_id": "",
+   "prosettings": {
+    "checked_at": 0.0,
+    "cvars": {},
+    "gear": {},
+    "settings": {}
+   },
+   "prosettings_url": "",
+   "steamid": "",
+   "steamids": [],
+   "team": "BBL"
+  },
+  {
+   "benched": false,
+   "country": "Denmark",
+   "crosshair": "",
+   "crosshair_at": 0.0,
+   "demand": 6.5,
+   "hltv_team": "",
+   "name": "NickyB",
+   "playlist_id": "",
+   "prosettings": {
+    "checked_at": 0.0,
+    "cvars": {},
+    "gear": {},
+    "settings": {}
+   },
+   "prosettings_url": "",
+   "steamid": "",
+   "steamids": [],
+   "team": "BBL"
+  },
+  {
+   "benched": false,
+   "country": "Denmark",
+   "crosshair": "",
+   "crosshair_at": 0.0,
+   "demand": 0.0,
+   "hltv_team": "",
+   "name": "salazar",
+   "playlist_id": "",
+   "prosettings": {
+    "checked_at": 0.0,
+    "cvars": {},
+    "gear": {},
+    "settings": {}
+   },
+   "prosettings_url": "",
+   "steamid": "",
+   "steamids": [],
+   "team": "BBL"
+  },
+  {
+   "benched": false,
+   "country": "Denmark",
+   "crosshair": "",
+   "crosshair_at": 0.0,
+   "demand": 0.0,
+   "hltv_team": "",
+   "name": "MistR",
+   "playlist_id": "",
+   "prosettings": {
+    "checked_at": 0.0,
+    "cvars": {},
+    "gear": {},
+    "settings": {}
+   },
+   "prosettings_url": "",
+   "steamid": "",
+   "steamids": [],
+   "team": "BBL"
+  },
+  {
+   "benched": false,
+   "country": "Finland",
+   "crosshair": "",
+   "crosshair_at": 0.0,
+   "demand": 0.0,
+   "hltv_team": "",
+   "name": "Banjo",
+   "playlist_id": "",
+   "prosettings": {
+    "checked_at": 0.0,
+    "cvars": {},
+    "gear": {},
+    "settings": {}
+   },
+   "prosettings_url": "",
+   "steamid": "",
+   "steamids": [],
+   "team": "FOKUS"
+  },
+  {
+   "benched": false,
+   "country": "Finland",
+   "crosshair": "",
+   "crosshair_at": 0.0,
+   "demand": 0.0,
+   "hltv_team": "",
+   "name": "podi",
+   "playlist_id": "",
+   "prosettings": {
+    "checked_at": 0.0,
+    "cvars": {},
+    "gear": {},
+    "settings": {}
+   },
+   "prosettings_url": "",
+   "steamid": "",
+   "steamids": [],
+   "team": "FOKUS"
+  },
+  {
+   "benched": false,
+   "country": "Sweden",
+   "crosshair": "",
+   "crosshair_at": 0.0,
+   "demand": 0.0,
+   "hltv_team": "",
+   "name": "jocab",
+   "playlist_id": "",
+   "prosettings": {
+    "checked_at": 0.0,
+    "cvars": {},
+    "gear": {},
+    "settings": {}
+   },
+   "prosettings_url": "",
+   "steamid": "",
+   "steamids": [],
+   "team": "FOKUS"
+  },
+  {
+   "benched": true,
+   "country": "Poland",
+   "crosshair": "",
+   "crosshair_at": 0.0,
+   "demand": 0.0,
+   "hltv_team": "",
+   "name": "kuben",
+   "playlist_id": "",
+   "prosettings": {
+    "checked_at": 0.0,
+    "cvars": {},
+    "gear": {},
+    "settings": {}
+   },
+   "prosettings_url": "",
+   "steamid": "",
+   "steamids": [],
+   "team": "FOKUS"
+  },
+  {
+   "benched": false,
+   "country": "Kazakhstan",
+   "crosshair": "",
+   "crosshair_at": 0.0,
+   "demand": 3.7,
+   "hltv_team": "",
+   "name": "mag1k3Y",
+   "playlist_id": "",
+   "prosettings": {
+    "checked_at": 0.0,
+    "cvars": {},
+    "gear": {},
+    "settings": {}
+   },
+   "prosettings_url": "",
+   "steamid": "",
+   "steamids": [],
+   "team": "Nemesis"
+  },
+  {
+   "benched": false,
+   "country": "Russia",
+   "crosshair": "",
+   "crosshair_at": 0.0,
+   "demand": 0.0,
+   "hltv_team": "",
+   "name": "SELLTER",
+   "playlist_id": "",
+   "prosettings": {
+    "checked_at": 0.0,
+    "cvars": {},
+    "gear": {},
+    "settings": {}
+   },
+   "prosettings_url": "",
+   "steamid": "",
+   "steamids": [],
+   "team": "Nemesis"
+  },
+  {
+   "benched": false,
+   "country": "Russia",
+   "crosshair": "",
+   "crosshair_at": 0.0,
+   "demand": 1.0,
+   "hltv_team": "",
+   "name": "tex1y",
+   "playlist_id": "",
+   "prosettings": {
+    "checked_at": 0.0,
+    "cvars": {},
+    "gear": {},
+    "settings": {}
+   },
+   "prosettings_url": "",
+   "steamid": "",
+   "steamids": [],
+   "team": "Nemesis"
+  },
+  {
+   "benched": false,
+   "country": "Russia",
+   "crosshair": "",
+   "crosshair_at": 0.0,
+   "demand": 28.6,
+   "hltv_team": "",
+   "name": "r3salt",
+   "playlist_id": "",
+   "prosettings": {
+    "checked_at": 0.0,
+    "cvars": {},
+    "gear": {},
+    "settings": {}
+   },
+   "prosettings_url": "",
+   "steamid": "",
+   "steamids": [],
+   "team": "Nemesis"
   }
  ],
  "povs": [
   {
+   "crosshair_code": "CSARU9Djz2MhPGrrrrx8SumrHwasZb5KFkNzRwXvA8ABfK",
+   "event": "",
+   "map": "de_dust2",
+   "published_at": 1797584254.7632403,
+   "source": "faceit",
+   "steamid": "76561198210626739",
+   "title": "zweih ACE KNIFE | CS2 POV (16-10, 1.67 Rating) Dust2 | FACEIT 4,141 ELO | 17 Dec. 2026",
+   "views": 0,
+   "youtube_id": "cSMdHiw6ZmQ"
+  },
+  {
    "crosshair_code": "CST2tOWtDMdP3OsX5EnztdeKOSh8jYCvEboxzeZoONzu3X",
    "event": "",
    "map": "de_dust2",
-   "published_at": 1797517455.4553525,
+   "published_at": 1797519614.0,
    "source": "faceit",
    "steamid": "76561198372023214",
    "title": "⚡ Magnojez CS2 POV 2x 4K (35-26, 1.41 Rating) | Dust2 | FACEIT 4,782 ELO | 16 Dec. 2026",
-   "views": 0,
+   "views": 3,
    "youtube_id": "5DgV93ZhoXk"
   },
   {
    "crosshair_code": "CSnw62S58X9n6secj474tbzUvAa6rhpUfjifHqdcmGVuuT",
    "event": "",
    "map": "de_mirage",
-   "published_at": 1797494813.921982,
+   "published_at": 1797495384.0,
    "source": "faceit",
    "steamid": "76561198991278425",
    "title": "Krabeni CS2 POV ⚡ 4K | Mirage (25-14, 1.86 Rating) | FACEIT 4,400 ELO | 16 Dec. 2026",
-   "views": 0,
+   "views": 8,
    "youtube_id": "vT3SyN_prvE"
   },
   {
@@ -20301,7 +20909,7 @@
    "source": "faceit",
    "steamid": "76561198309839541",
    "title": "SunPayus 4K | CS2 POV (20-10, 1.59 Rating) Dust2 | FACEIT 3,666 ELO | 15 Dec. 2026",
-   "views": 9,
+   "views": 19,
    "youtube_id": "ZxY_gQMXUZU"
   },
   {
@@ -20312,7 +20920,7 @@
    "source": "faceit",
    "steamid": "76561198193174134",
    "title": "⚡ xertioN CS2 POV 3x 4K (37-9, 3.22 Rating) | Dust2 | FACEIT 3,198 ELO | 15 Dec. 2026",
-   "views": 2,
+   "views": 3,
    "youtube_id": "MNrsl5-EJrw"
   },
   {
@@ -20378,7 +20986,7 @@
    "source": "faceit",
    "steamid": "76561198362964332",
    "title": "🔥 xKacpersky CS2 POV ACE (29-22, 1.45 Rating) | Nuke | FACEIT 4,791 ELO | 13 Dec. 2026",
-   "views": 11,
+   "views": 12,
    "youtube_id": "4MhQyonOMX0"
   },
   {
@@ -20389,7 +20997,7 @@
    "source": "hltv",
    "steamid": "76561198200982290",
    "title": "molodoy CS2 POV | FURIA vs NATUS VINCERE (Dust2) | 21-7, 1.80 Rating | PGL Major Singapore 2026",
-   "views": 19,
+   "views": 20,
    "youtube_id": "4z3ow0iM4vE"
   },
   {
@@ -20411,7 +21019,7 @@
    "source": "hltv",
    "steamid": "76561198200982290",
    "title": "molodoy CS2 POV 1v3 CLUTCH 🧠 on Ancient | FURIA vs Natus Vincere (21-9, 1.56 Rating)",
-   "views": 15,
+   "views": 18,
    "youtube_id": "MhK_c_mjT2I"
   },
   {
@@ -20422,7 +21030,7 @@
    "source": "hltv",
    "steamid": "76561198053126645",
    "title": "NertZ CS2 POV (18-11, 1.50 Rating) 4K WALLBANG 🎯 | G2 ESPORTS vs THE ONE (Ancient)",
-   "views": 11,
+   "views": 14,
    "youtube_id": "TGfLhBScFmQ"
   },
   {
@@ -20444,7 +21052,7 @@
    "source": "hltv",
    "steamid": "76561198058500492",
    "title": "KSCERATO CS2 POV 1v3 CLUTCH (17-12, 1.20 Rating) | FURIA vs THE ONE (Dust2)",
-   "views": 29,
+   "views": 30,
    "youtube_id": "yIbm10HUn4M"
   },
   {
@@ -20455,7 +21063,7 @@
    "source": "hltv",
    "steamid": "76561197960690195",
    "title": "FalleN CS2 POV 4K ⚡ on Cache | FURIA vs The One (16-10, 1.51 Rating) | PGL Major Singapore 2026",
-   "views": 34,
+   "views": 43,
    "youtube_id": "CUBkmaTZ6bU"
   },
   {
@@ -20488,7 +21096,7 @@
    "source": "hltv",
    "steamid": "76561198200982290",
    "title": "molodoy CS2 POV (21-7, 1.63 Rating) | FURIA vs TEAM SPIRIT (Mirage) | PGL Major Singapore 2026",
-   "views": 33,
+   "views": 40,
    "youtube_id": "R-Cy_p_rY1k"
   },
   {
@@ -20499,7 +21107,7 @@
    "source": "hltv",
    "steamid": "76561198386265483",
    "title": "donk CS2 POV on Dust2 | Team Spirit vs FURIA (28-18, 1.44 Rating) | PGL Major Singapore 2026",
-   "views": 47,
+   "views": 61,
    "youtube_id": "yTckzfwnJjU"
   },
   {
@@ -20521,7 +21129,7 @@
    "source": "hltv",
    "steamid": "76561198113666193",
    "title": "ZywOo CS2 POV | TEAM VITALITY vs THE ONE (Inferno) | 17-14, 1.13 Rating | PGL Major Singapore 2026",
-   "views": 22,
+   "views": 29,
    "youtube_id": "HCZV0sNmi4o"
   },
   {
@@ -20532,7 +21140,7 @@
    "source": "hltv",
    "steamid": "76561198050250233",
    "title": "iM CS2 POV 4K (21-12, 1.46 Rating) | NATUS VINCERE vs FUT ESPORTS (Ancient)",
-   "views": 27,
+   "views": 31,
    "youtube_id": "9nr14UpH1WE"
   },
   {
@@ -20565,7 +21173,7 @@
    "source": "hltv",
    "steamid": "76561198022365638",
    "title": "stavn CS2 POV ⚡ 4K | NINJAS IN PYJAMAS vs G2 ESPORTS (Anubis) | 21-16, 1.42 Rating",
-   "views": 23,
+   "views": 26,
    "youtube_id": "3lGWst6OgPU"
   },
   {
@@ -20576,7 +21184,7 @@
    "source": "faceit",
    "steamid": "76561197961491680",
    "title": "⚡ tabseN CS2 POV 4K (28-13, 2.01 Rating) | Dust2 | FACEIT 3,305 ELO | 9 Dec. 2026",
-   "views": 33,
+   "views": 35,
    "youtube_id": "wrnKUmumeeY"
   },
   {
@@ -20620,7 +21228,7 @@
    "source": "faceit",
    "steamid": "76561198028458803",
    "title": "blameF CS2 POV ⚡ 4K | Mirage (28-12, 2.11 Rating) | FACEIT 3,429 ELO | 7 Dec. 2026",
-   "views": 25,
+   "views": 26,
    "youtube_id": "pudduByXE_I"
   },
   {
@@ -20631,7 +21239,7 @@
    "source": "faceit",
    "steamid": "76561198184153575",
    "title": "JBa ACE | CS2 POV (26-17, 1.70 Rating) Dust2 | FACEIT 3,777 ELO | 6 Dec. 2026",
-   "views": 31,
+   "views": 34,
    "youtube_id": "ZJEj40GRnY8"
   },
   {
@@ -20653,7 +21261,7 @@
    "source": "hltv",
    "steamid": "76561198386265483",
    "title": "donk CS2 POV 🔥 ACE | TEAM SPIRIT vs MOUZ (Dust2) | 19-16, 1.34 Rating | PGL Major Singapore 2026",
-   "views": 141,
+   "views": 153,
    "youtube_id": "jxrdVFPLGcU"
   },
   {
@@ -20664,7 +21272,7 @@
    "source": "hltv",
    "steamid": "76561198246607476",
    "title": "b1t CS2 POV 4K (22-13, 1.57 Rating) | NATUS VINCERE vs AURORA GAMING (Mirage)",
-   "views": 19,
+   "views": 24,
    "youtube_id": "N0tLrTGTG_0"
   },
   {
@@ -20675,7 +21283,7 @@
    "source": "hltv",
    "steamid": "76561198850020186",
    "title": "latto CS2 POV on Inferno | Legacy vs Ninjas in Pyjamas (15-8, 1.34 Rating)",
-   "views": 17,
+   "views": 18,
    "youtube_id": "BLMlE5BAcp4"
   },
   {
@@ -20686,7 +21294,7 @@
    "source": "hltv",
    "steamid": "76561198044118796",
    "title": "XANTARES CS2 POV (20-17, 1.19 Rating) | AURORA GAMING vs TEAM FALCONS (Cache)",
-   "views": 56,
+   "views": 60,
    "youtube_id": "TDHjJOvy2GM"
   },
   {
@@ -20697,7 +21305,7 @@
    "source": "hltv",
    "steamid": "76561198074762801",
    "title": "m0NESY CS2 POV | TEAM FALCONS vs AURORA GAMING (Dust2) | 26-8, 1.84 Rating",
-   "views": 58,
+   "views": 59,
    "youtube_id": "Q5P-kIYK6mU"
   },
   {
@@ -20708,7 +21316,7 @@
    "source": "hltv",
    "steamid": "76561198050250233",
    "title": "iM CS2 POV ACE (28-18, 1.59 Rating) | NATUS VINCERE vs BB TEAM (Mirage) | PGL Major Singapore 2026",
-   "views": 102,
+   "views": 112,
    "youtube_id": "xyyqqWtZ0_g"
   },
   {
@@ -20741,7 +21349,7 @@
    "source": "hltv",
    "steamid": "76561198855375325",
    "title": "Jimpphat CS2 POV 💨 4K THROUGH SMOKE | AURORA GAMING vs 100 THIEVES (Nuke) | 23-11, 1.51 Rating",
-   "views": 25,
+   "views": 27,
    "youtube_id": "cYx2Py-9Huc"
   },
   {
@@ -20763,7 +21371,7 @@
    "source": "hltv",
    "steamid": "76561198409543515",
    "title": "syph0 CS2 POV ACE 🔥 on Ancient | Nemiga Gaming vs MOUZ (17-18, 1.09 Rating)",
-   "views": 27,
+   "views": 29,
    "youtube_id": "Ck3owvo2x9Y"
   },
   {
@@ -20840,7 +21448,7 @@
    "source": "hltv",
    "steamid": "76561198875633179",
    "title": "dem0n CS2 POV 4K WALLBANG 🎯 on Ancient | FUT ESPORTS vs MOUZ (19-10, 1.63 Rating)",
-   "views": 164,
+   "views": 176,
    "youtube_id": "Jm7iR32pYTU"
   },
   {
@@ -20851,7 +21459,7 @@
    "source": "hltv",
    "steamid": "76561198113666193",
    "title": "ZywOo CS2 POV 4K (25-17, 1.45 Rating) | TEAM VITALITY vs G2 ESPORTS (Inferno)",
-   "views": 81,
+   "views": 84,
    "youtube_id": "ju98iK5LqFA"
   },
   {
@@ -20895,7 +21503,7 @@
    "source": "hltv",
    "steamid": "76561197997351207",
    "title": "rain CS2 POV on Ancient | 100 Thieves vs FlyQuest (23-3, 2.64 Rating)",
-   "views": 89,
+   "views": 92,
    "youtube_id": "zCCVuXkwTPs"
   },
   {
@@ -20928,7 +21536,7 @@
    "source": "hltv",
    "steamid": "76561198141272052",
    "title": "xiELO CS2 POV 3x 4K (26-20, 1.50 Rating) | PVISION vs 100 THIEVES (Dust2)",
-   "views": 21,
+   "views": 22,
    "youtube_id": "NPSW-AIX5co"
   },
   {
@@ -20950,7 +21558,7 @@
    "source": "hltv",
    "steamid": "76561198066693739",
    "title": "EliGE CS2 POV (15-13, 1.28 Rating) 4K ⚡ | TEAM LIQUID vs MIBR (Cache)",
-   "views": 18,
+   "views": 21,
    "youtube_id": "rkazlyeMI18"
   },
   {
@@ -20961,7 +21569,7 @@
    "source": "hltv",
    "steamid": "76561198080114546",
    "title": "fame CS2 POV ⚡ 2x 4K | THE ONE vs NEMIGA GAMING (Cache) | 24-11, 1.92 Rating",
-   "views": 75,
+   "views": 79,
    "youtube_id": "hdK9gRQymgE"
   },
   {
@@ -20972,7 +21580,7 @@
    "source": "hltv",
    "steamid": "76561198246607476",
    "title": "b1t CS2 POV 4K ⚡ on Mirage | Natus Vincere vs Team Liquid (20-5, 2.20 Rating)",
-   "views": 22,
+   "views": 23,
    "youtube_id": "-0Lk7ajMG0A"
   },
   {
@@ -21027,7 +21635,7 @@
    "source": "hltv",
    "steamid": "76561198100494962",
    "title": "saadzin CS2 POV 4K (27-17, 1.44 Rating) | IMPERIAL ESPORTS vs MIBR (Mirage)",
-   "views": 20,
+   "views": 21,
    "youtube_id": "Y49hnjP0e-8"
   },
   {
@@ -21038,7 +21646,7 @@
    "source": "hltv",
    "steamid": "76561198875633179",
    "title": "dem0n CS2 POV on Cache | FUT ESPORTS vs 100 Thieves (20-13, 1.33 Rating)",
-   "views": 148,
+   "views": 153,
    "youtube_id": "2mLITubz4d8"
   },
   {
@@ -21049,7 +21657,7 @@
    "source": "hltv",
    "steamid": "76561198068002993",
    "title": "HeavyGod CS2 POV (25-17, 1.45 Rating) | G2 ESPORTS vs NINJAS IN PYJAMAS (Ancient)",
-   "views": 50,
+   "views": 52,
    "youtube_id": "DOf71V6xQs8"
   },
   {
@@ -21104,7 +21712,7 @@
    "source": "hltv",
    "steamid": "76561198022365638",
    "title": "stavn CS2 POV 2x 4K (22-11, 1.79 Rating) | NINJAS IN PYJAMAS vs TEAM LIQUID (Ancient)",
-   "views": 116,
+   "views": 118,
    "youtube_id": "kLWiuHzcjJc"
   },
   {
@@ -21148,7 +21756,7 @@
    "source": "hltv",
    "steamid": "76561198016255205",
    "title": "Twistzz CS2 POV | FAZE CLAN vs GOSH (Mirage) | 21-7, 2.06 Rating | PGL Major Singapore 2026 Stage 1",
-   "views": 73,
+   "views": 79,
    "youtube_id": "-UiWFZbtEdw"
   },
   {
@@ -21170,7 +21778,7 @@
    "source": "faceit",
    "steamid": "76561197989744167",
    "title": "⚡ apEX CS2 POV 4K (29-15, 1.89 Rating) | Ancient | FACEIT 3,291 ELO | 22 Nov. 2026",
-   "views": 17,
+   "views": 20,
    "youtube_id": "-edriSlUQak"
   },
   {
@@ -21192,7 +21800,7 @@
    "source": "faceit",
    "steamid": "76561199167176654",
    "title": "kashl1d 2x 4K | CS2 POV (30-8, 2.59 Rating) Nuke | FACEIT 4,641 ELO | 22 Nov. 2026",
-   "views": 31,
+   "views": 32,
    "youtube_id": "1lEnuqI-N7A"
   },
   {
@@ -21203,7 +21811,7 @@
    "source": "faceit",
    "steamid": "76561198310561479",
    "title": "PR CS2 POV 💨 4K THROUGH SMOKE | Mirage (42-28, 1.44 Rating) | FACEIT 4,248 ELO | 20 Nov. 2026",
-   "views": 32,
+   "views": 33,
    "youtube_id": "2zaov-0NtzU"
   },
   {
@@ -21214,7 +21822,7 @@
    "source": "faceit",
    "steamid": "76561199430871803",
    "title": "💨 cobrazera CS2 POV 4K THROUGH SMOKE (16-17, 1.01 Rating) | Mirage | FACEIT 3,680 ELO | 21 Nov. 2026",
-   "views": 29,
+   "views": 30,
    "youtube_id": "2qXSHduwKvs"
   },
   {
@@ -21225,7 +21833,7 @@
    "source": "faceit",
    "steamid": "76561198067722198",
    "title": "luchov 1v4 CLUTCH | CS2 POV (23-12, 1.72 Rating) Mirage | FACEIT 3,898 ELO | 18 Nov. 2026",
-   "views": 55,
+   "views": 56,
    "youtube_id": "Jol4fKiIo7Q"
   },
   {
@@ -21247,7 +21855,7 @@
    "source": "faceit",
    "steamid": "76561199076189612",
    "title": "⚡ makazze CS2 POV 2x 4K (25-8, 2.39 Rating) | Ancient | FACEIT 3,456 ELO | 18 Nov. 2026",
-   "views": 114,
+   "views": 121,
    "youtube_id": "pZ5HNLVjckU"
   },
   {
@@ -21269,7 +21877,7 @@
    "source": "faceit",
    "steamid": "76561197989744167",
    "title": "⚡ apEX CS2 POV 4K (19-13, 1.53 Rating) | Dust2 | FACEIT 3,317 ELO | 17 Nov. 2026",
-   "views": 61,
+   "views": 67,
    "youtube_id": "YQOF_3uIkwQ"
   },
   {
@@ -21280,7 +21888,7 @@
    "source": "hltv",
    "steamid": "76561197997351207",
    "title": "rain CS2 POV 4K (18-12, 1.35 Rating) | FNATIC vs 100 THIEVES (Dust2)",
-   "views": 239,
+   "views": 240,
    "youtube_id": "jKgTvQ8vYpE"
   },
   {
@@ -21291,7 +21899,7 @@
    "source": "hltv",
    "steamid": "76561198884121016",
    "title": "cairne CS2 POV 2x 4K ⚡ on Ancient | fnatic vs 100 Thieves (22-7, 2.23 Rating)",
-   "views": 24,
+   "views": 25,
    "youtube_id": "kFn4ZfjblFs"
   },
   {
@@ -21302,7 +21910,7 @@
    "source": "hltv",
    "steamid": "76561198853612047",
    "title": "tenzy CS2 POV (25-9, 2.05 Rating) 2x 4K ⚡ | MAGIC vs ETERNAL FIRE (Ancient)",
-   "views": 19,
+   "views": 21,
    "youtube_id": "GSuYHVtbxso"
   },
   {
@@ -21401,7 +22009,7 @@
    "source": "hltv",
    "steamid": "76561197991272318",
    "title": "ropz CS2 POV 🎯 ACE WALLBANG | VITALITY vs FURIA (Dust2) | 20-12, 1.42 Rating | BLAST Rivals 2026 S2",
-   "views": 456,
+   "views": 462,
    "youtube_id": "ku-TnZkBNfU"
   },
   {
@@ -21423,7 +22031,7 @@
    "source": "hltv",
    "steamid": "76561198200982290",
    "title": "molodoy CS2 POV 4K WALLBANG 🎯 on Mirage | FURIA vs Vitality (21-5, 2.57 Rating)",
-   "views": 141,
+   "views": 147,
    "youtube_id": "gNdoXf2q2eQ"
   },
   {
@@ -21434,7 +22042,7 @@
    "source": "hltv",
    "steamid": "76561198113666193",
    "title": "ZywOo CS2 POV 🎯 4K WALLBANG | VITALITY vs FALCONS (Dust2) | 20-10, 1.47 Rating",
-   "views": 130,
+   "views": 131,
    "youtube_id": "yex534BQH8o"
   },
   {
@@ -21478,7 +22086,7 @@
    "source": "hltv",
    "steamid": "76561199063068840",
    "title": "w0nderful CS2 POV (20-8, 1.57 Rating) | NATUS VINCERE vs BB TEAM (Mirage) | IEM Beijing 2026",
-   "views": 79,
+   "views": 82,
    "youtube_id": "HDqDm3ATFHU"
   },
   {
@@ -21511,7 +22119,7 @@
    "source": "hltv",
    "steamid": "76561198059614402",
    "title": "zorte CS2 POV ACE WALLBANG 🎯 on Ancient | BB TEAM vs FURIA (25-7, 2.24 Rating) | IEM Beijing 2026",
-   "views": 32,
+   "views": 33,
    "youtube_id": "-_ip3u_46rI"
   },
   {
@@ -21555,7 +22163,7 @@
    "source": "hltv",
    "steamid": "76561198044118796",
    "title": "XANTARES CS2 POV on Cache | Aurora Gaming vs BB TEAM (18-13, 1.38 Rating) | IEM Beijing 2026",
-   "views": 69,
+   "views": 71,
    "youtube_id": "BF6vTR3Mwe8"
   },
   {
@@ -21643,7 +22251,7 @@
    "source": "hltv",
    "steamid": "76561198128463598",
    "title": "nin9 POV 4K BLIND ⚡ on Dust2 | The MongolZ vs Legacy (19-9, 1.63 Rating) | IEM Beijing 2026",
-   "views": 281,
+   "views": 284,
    "youtube_id": "5wnExu_oCBE"
   },
   {
@@ -21676,7 +22284,7 @@
    "source": "hltv",
    "steamid": "76561198951467648",
    "title": "khaN POV 4K WALLBANG (19-9, 1.74 Rating) | NEMIGA vs FURIA (Dust2) | PGL Masters Bucharest 2026",
-   "views": 88,
+   "views": 91,
    "youtube_id": "S313lZp0wWs"
   },
   {
@@ -21687,7 +22295,7 @@
    "source": "hltv",
    "steamid": "76561197973140692",
    "title": "mezii POV (22-14, 1.45 Rating) 4K THROUGH SMOKE 💨 | TEAM VITALITY vs NEMIGA (Dust2)",
-   "views": 97,
+   "views": 100,
    "youtube_id": "3yhRBczU2sc"
   },
   {
@@ -21819,7 +22427,7 @@
    "source": "hltv",
    "steamid": "76561199063068840",
    "title": "w0nderful POV 4K THROUGH SMOKE 💨 on Anubis | Natus Vincere vs Team Spirit (17-6, 1.87 Rating)",
-   "views": 63,
+   "views": 64,
    "youtube_id": "XTO88RoThi8"
   },
   {
@@ -21863,7 +22471,7 @@
    "source": "hltv",
    "steamid": "76561198044118796",
    "title": "XANTARES POV 4K WALLBANG 🎯 on Inferno | Aurora Gaming vs Team Liquid (18-14, 1.23 Rating)",
-   "views": 98,
+   "views": 99,
    "youtube_id": "4GFW6arQNU8"
   },
   {
@@ -22039,7 +22647,7 @@
    "source": "faceit",
    "steamid": "76561198872013168",
    "title": "tN1R 4K | CS2 POV (30-21, 1.47 Rating) Dust2 | FACEIT 3,142 ELO | 22 Oct. 2026",
-   "views": 155,
+   "views": 160,
    "youtube_id": "FdhmCEdV6P4"
   },
   {
@@ -22050,7 +22658,7 @@
    "source": "hltv",
    "steamid": "76561198034202275",
    "title": "s1mple POV 4K WALLBANG (25-20, 1.16 Rating) | BC.GAME vs FAZE CLAN (Nuke)",
-   "views": 44,
+   "views": 45,
    "youtube_id": "ldvTLt9-Ktw"
   },
   {
@@ -22127,7 +22735,7 @@
    "source": "faceit",
    "steamid": "76561198875633179",
    "title": "dem0n 4K WALLBANG | CS2 POV (31-16, 1.84 Rating) Dust2 | FACEIT 4,997 ELO | 19 Oct. 2026",
-   "views": 2263,
+   "views": 2301,
    "youtube_id": "snsLdRsUtpI"
   },
   {
@@ -22149,7 +22757,7 @@
    "source": "inbox",
    "steamid": "76561198216891576",
    "title": "dgt ACE THROUGH SMOKE | CS2 POV (19-10, 1.86 Rating) Nuke | FACEIT",
-   "views": 36,
+   "views": 37,
    "youtube_id": "4OtyhIIG6jo"
   },
   {
@@ -22292,7 +22900,7 @@
    "source": "hltv",
    "steamid": "76561198005107817",
    "title": "Staehr ACE (19-9, 1.97 Rating) | ASTRALIS vs HOTU (Nuke) | Stake Pulse Beat III | 14 Oct. 2026",
-   "views": 324,
+   "views": 326,
    "youtube_id": "PuMqffUhosg"
   },
   {
@@ -22710,7 +23318,7 @@
    "source": "hltv",
    "steamid": "76561198041683378",
    "title": "NiKo 4K | CS2 POV vs TYLOO (22-13) Anubis | ESL Pro League Season 24 | Oct 3",
-   "views": 8,
+   "views": 9,
    "youtube_id": "PF0hgizBi0c"
   },
   {
@@ -22754,7 +23362,7 @@
    "source": "faceit",
    "steamid": "76561198063336407",
    "title": "Spinx 4K | CS2 POV + VOICE COMMS (26-11) Mirage | FACEIT | Oct 2",
-   "views": 36,
+   "views": 37,
    "youtube_id": "mU8RWq-YUII"
   },
   {
@@ -22953,6 +23561,10 @@
    "name": "B8"
   },
   {
+   "logo": "",
+   "name": "BBL"
+  },
+  {
    "logo": "bc-game.png",
    "name": "BC.Game"
   },
@@ -22975,6 +23587,10 @@
   {
    "logo": "eternal-fire.png",
    "name": "Eternal Fire"
+  },
+  {
+   "logo": "",
+   "name": "FOKUS"
   },
   {
    "logo": "furia.png",
@@ -23057,8 +23673,16 @@
    "name": "MOUZ"
   },
   {
+   "logo": "monte.png",
+   "name": "Monte"
+  },
+  {
    "logo": "natus-vincere.png",
    "name": "Natus Vincere"
+  },
+  {
+   "logo": "",
+   "name": "Nemesis"
   },
   {
    "logo": "nemiga.png",
@@ -23075,6 +23699,10 @@
   {
    "logo": "private.png",
    "name": "PRIVATE"
+  },
+  {
+   "logo": "",
+   "name": "PURE"
   },
   {
    "logo": "state.png",
@@ -23105,12 +23733,20 @@
    "name": "UNiTY"
   },
   {
+   "logo": "",
+   "name": "Virtus.pro"
+  },
+  {
    "logo": "vitality.png",
    "name": "Vitality"
   },
   {
    "logo": "wildcard.png",
    "name": "Wildcard"
+  },
+  {
+   "logo": "",
+   "name": "ex-INOX"
   },
   {
    "logo": "fnatic.png",
