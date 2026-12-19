@@ -1,6 +1,20 @@
 {
  "changes": [
   {
+   "at": 1797689689.5046234,
+   "key": "Keyboard",
+   "name": "s1mple",
+   "new": "Logitech G Pro X TKL Keyboard Black (GX Brown Tactile)",
+   "old": "Logitech G Pro X TKL Keyboard Black (Gx Brown Tactile)"
+  },
+  {
+   "at": 1797687234.1396682,
+   "key": "Mousepad",
+   "name": "esenthial",
+   "new": "Zowie G-SR 4",
+   "old": "Zowie Mousepad (Unreleased)"
+  },
+  {
    "at": 1797677644.8256457,
    "key": "Mousepad",
    "name": "soulfly",
@@ -5916,7 +5930,7 @@
    "name": "esenthial",
    "playlist_id": "",
    "prosettings": {
-    "checked_at": 1795094033.9804852,
+    "checked_at": 1797687234.0815308,
     "cvars": {
      "cl_crosshair_drawoutline": "0",
      "cl_crosshair_dynamic_maxdist_splitratio": "1",
@@ -5933,7 +5947,7 @@
      "cl_crosshair_thickness": "2",
      "cl_crosshaircolor_a": "255",
      "cl_crosshaircolor_b": "255",
-     "cl_crosshaircolor_g": "255",
+     "cl_crosshaircolor_g": "252",
      "cl_crosshaircolor_r": "0",
      "cl_crosshairdot": "0",
      "cl_crosshairoutline_a": "255",
@@ -5942,9 +5956,9 @@
      "cl_crosshairoutline_r": "0",
      "cl_ironsight_dot_scale": "1",
      "cl_ironsight_usecrosshaircolor": "0",
-     "viewmodel_fov": "68",
+     "viewmodel_fov": "67",
      "viewmodel_offset_x": "2.5",
-     "viewmodel_offset_y": "0",
+     "viewmodel_offset_y": "-0.5",
      "viewmodel_offset_z": "-1.5"
     },
     "gear": {
@@ -5952,7 +5966,7 @@
      "Keyboard": "ASUS ROG Falchion Ace 75 HE White",
      "Monitor": "ZOWIE XL2566K",
      "Mouse": "Logitech G Pro X Superlight 2 White",
-     "Mousepad": "Zowie Mousepad (Unreleased)"
+     "Mousepad": "Zowie G-SR 4"
     },
     "settings": {
      "Aspect Ratio": "4:3",
@@ -9850,14 +9864,14 @@
   {
    "benched": false,
    "country": "Ukraine",
-   "crosshair": "CS44tQrbM4sQHOtNe58UdB5kDcNfrmB2i2Ucr6d4eWmv9A",
-   "crosshair_at": 1795526128.7354407,
+   "crosshair": "CStd7kL4NHNKO3VZkL8XbqadmXZpquWuDZFP62PuXb8pqj",
+   "crosshair_at": 1797689661.3447208,
    "demand": 16304.4,
    "hltv_team": "BC.Game",
    "name": "s1mple",
    "playlist_id": "PLKpzEK1HCqDg",
    "prosettings": {
-    "checked_at": 1796673236.6383493,
+    "checked_at": 1797689689.5035672,
     "cvars": {
      "cl_bob_lower_amt": "21",
      "cl_bobamt_lat": "0.33",
@@ -9868,16 +9882,16 @@
      "cl_crosshair_dynamic_splitalpha_innermod": "0",
      "cl_crosshair_dynamic_splitalpha_outermod": "1",
      "cl_crosshair_dynamic_splitdist": "3",
-     "cl_crosshair_dynamic_spread_limit": "226",
-     "cl_crosshair_gap": "2",
-     "cl_crosshair_length": "3",
+     "cl_crosshair_dynamic_spread_limit": "170",
+     "cl_crosshair_gap": "1",
+     "cl_crosshair_length": "2",
      "cl_crosshair_recoil": "0",
      "cl_crosshair_screen_height": "960",
      "cl_crosshair_sniper_width": "0",
      "cl_crosshair_t": "0",
      "cl_crosshair_thickness": "2",
      "cl_crosshaircolor_a": "255",
-     "cl_crosshaircolor_b": "223",
+     "cl_crosshaircolor_b": "255",
      "cl_crosshaircolor_g": "255",
      "cl_crosshaircolor_r": "0",
      "cl_crosshairdot": "0",
@@ -9914,7 +9928,7 @@
     "gear": {
      "Earphones": "Razer Moray Black",
      "Headset": "SteelSeries Arctis Nova Pro Wireless",
-     "Keyboard": "Logitech G Pro X TKL Keyboard Black (Gx Brown Tactile)",
+     "Keyboard": "Logitech G Pro X TKL Keyboard Black (GX Brown Tactile)",
      "Monitor": "ZOWIE XL2586X+",
      "Mouse": "Logitech G Pro X Superlight 2 Cyan",
      "Mousepad": "Hator It’s nice to be s1mple"
@@ -10028,8 +10042,8 @@
   {
    "benched": false,
    "country": "Australia",
-   "crosshair": "CSUfRNHzBeQNSSPWK5twXkzUZrCB7RwsMx6ocXsfxtqpzA",
-   "crosshair_at": 1797339279.118298,
+   "crosshair": "CSS9h9qEqFs6Jb9LZFdwWHNfuSXNXwH8U3GGDF9NB2xOym",
+   "crosshair_at": 1797689661.3447208,
    "demand": 2.8,
    "hltv_team": "BC.Game",
    "name": "asap",
@@ -10110,13 +10124,13 @@
    "name": "Senzu",
    "playlist_id": "",
    "prosettings": {
-    "checked_at": 1795092833.8265355,
+    "checked_at": 1797686034.2263129,
     "cvars": {
      "cl_crosshair_drawoutline": "0",
-     "cl_crosshair_dynamic_maxdist_splitratio": "1",
-     "cl_crosshair_dynamic_splitalpha_innermod": "0",
-     "cl_crosshair_dynamic_splitalpha_outermod": "1",
-     "cl_crosshair_dynamic_splitdist": "3",
+     "cl_crosshair_dynamic_maxdist_splitratio": "0.3",
+     "cl_crosshair_dynamic_splitalpha_innermod": "1",
+     "cl_crosshair_dynamic_splitalpha_outermod": "0.5",
+     "cl_crosshair_dynamic_splitdist": "8",
      "cl_crosshair_dynamic_spread_limit": "227",
      "cl_crosshair_gap": "1",
      "cl_crosshair_length": "2",
@@ -10126,9 +10140,9 @@
      "cl_crosshair_t": "0",
      "cl_crosshair_thickness": "2",
      "cl_crosshaircolor_a": "255",
-     "cl_crosshaircolor_b": "0",
-     "cl_crosshaircolor_g": "250",
-     "cl_crosshaircolor_r": "50",
+     "cl_crosshaircolor_b": "154",
+     "cl_crosshaircolor_g": "255",
+     "cl_crosshaircolor_r": "0",
      "cl_crosshairdot": "0",
      "cl_crosshairoutline_a": "255",
      "cl_crosshairoutline_b": "0",
@@ -10136,7 +10150,7 @@
      "cl_crosshairoutline_r": "0",
      "cl_hud_color": "0",
      "cl_hud_radar_scale": "1",
-     "cl_ironsight_dot_scale": "1",
+     "cl_ironsight_dot_scale": "2",
      "cl_ironsight_usecrosshaircolor": "0",
      "cl_radar_always_centered": "1",
      "cl_radar_rotate": "1",
@@ -21358,6 +21372,17 @@
   }
  ],
  "povs": [
+  {
+   "crosshair_code": "CStd7kL4NHNKO3VZkL8XbqadmXZpquWuDZFP62PuXb8pqj",
+   "event": "",
+   "map": "de_dust2",
+   "published_at": 1797698579.1522748,
+   "source": "faceit",
+   "steamid": "76561198034202275",
+   "title": "s1mple CS2 POV ⚡ 4K | Dust2 (39-17, 1.94 Rating) | FACEIT 3,669 ELO | 19 Dec. 2026",
+   "views": 0,
+   "youtube_id": "jAAHYMZzd_w"
+  },
   {
    "crosshair_code": "CS7MWCp3Erz2zZMhRF7J9e2dVrUpBmUUJdtecfcRxvzKQE",
    "event": "",
