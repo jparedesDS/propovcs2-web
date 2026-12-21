@@ -2964,14 +2964,14 @@
   {
    "benched": false,
    "country": "Denmark",
-   "crosshair": "CSN6x5FANfYyAoTdcit486FvOEHJCJtNrhNhh8NX5wPbUT",
-   "crosshair_at": 1796723629.4935405,
+   "crosshair": "CStv6y9e2NFafcZUk778vQrZz6V39noxECoMUBW342iaKa",
+   "crosshair_at": 1797875678.6684375,
    "demand": 197.4,
    "hltv_team": "BIG",
    "name": "blameF",
    "playlist_id": "PLb-ygvSNXgNE",
    "prosettings": {
-    "checked_at": 1796679234.1592631,
+    "checked_at": 1797875712.1210647,
     "cvars": {
      "cl_bob_lower_amt": "5",
      "cl_bobamt_lat": "0.1",
@@ -21379,6 +21379,17 @@
   }
  ],
  "povs": [
+  {
+   "crosshair_code": "CStv6y9e2NFafcZUk778vQrZz6V39noxECoMUBW342iaKa",
+   "event": "",
+   "map": "de_mirage",
+   "published_at": 1797883878.6526613,
+   "source": "faceit",
+   "steamid": "76561198028458803",
+   "title": "blameF CS2 POV 💨 4K THROUGH SMOKE | Mirage (56-22, 1.99 Rating) | FACEIT 3,170 ELO | 21 Dec. 2026",
+   "views": 0,
+   "youtube_id": "AT0DV-roIhE"
+  },
   {
    "crosshair_code": "CSEaP4XwaTQ4Lq5ZxqXuh7KAWhfAX3NthRrcn55z2RyfcT",
    "event": "",
