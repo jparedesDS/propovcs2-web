@@ -9612,8 +9612,8 @@
   {
    "benched": false,
    "country": "Czech Republic",
-   "crosshair": "CSQLSQnN7JUPt7DVEaUdCXEiFdkpzdoNmU982zydJxfY9h",
-   "crosshair_at": 1796572561.965491,
+   "crosshair": "CSEaP4XwaTQ4Lq5ZxqXuh7KAWhfAX3NthRrcn55z2RyfcT",
+   "crosshair_at": 1797862481.2631238,
    "demand": 2.5,
    "hltv_team": "MOUZ",
    "name": "PR",
@@ -21379,6 +21379,17 @@
   }
  ],
  "povs": [
+  {
+   "crosshair_code": "CSEaP4XwaTQ4Lq5ZxqXuh7KAWhfAX3NthRrcn55z2RyfcT",
+   "event": "",
+   "map": "de_anubis",
+   "published_at": 1797867383.9212525,
+   "source": "faceit",
+   "steamid": "76561198310561479",
+   "title": "PR 4K | CS2 POV (25-12, 1.95 Rating) Anubis | FACEIT 4,321 ELO | 20 Dec. 2026",
+   "views": 0,
+   "youtube_id": "r9pDhUOQdHg"
+  },
   {
    "crosshair_code": "CSNiQ2iKDOkWsRACi7S7D39TKKxr7kqTpBbqyQHkxtqpzA",
    "event": "",
