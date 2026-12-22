@@ -1955,9 +1955,9 @@
   }
  ],
  "daily": {
-  "at": 1797855282.431281,
-  "code": "CSYZ97k5Jqub8LZifa6NCGCMkfxJX47dDc3McN3Jodzbjb",
-  "name": "xertioN"
+  "at": 1797941806.2662077,
+  "code": "CSw3CaWmBcxS4tZpp7HSRmxQzQUkEyLP26WZeSfdVHvisb",
+  "name": "NertZ"
  },
  "players": [
   {
@@ -5490,8 +5490,8 @@
   {
    "benched": false,
    "country": "Bulgaria",
-   "crosshair": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF",
-   "crosshair_at": 1796026571.192437,
+   "crosshair": "CSRduAHGrYukzrEUXKdHj8rVjQD3wFnqzh3tyXaGTMtnQi",
+   "crosshair_at": 1797942846.0516312,
    "demand": 38.4,
    "hltv_team": "Liquid",
    "name": "Jorko",
@@ -24313,7 +24313,7 @@
    "name": "Natus Vincere"
   },
   {
-   "logo": "",
+   "logo": "nemesis.png",
    "name": "Nemesis"
   },
   {
@@ -24333,7 +24333,7 @@
    "name": "PRIVATE"
   },
   {
-   "logo": "",
+   "logo": "pure.png",
    "name": "PURE"
   },
   {
@@ -24365,7 +24365,7 @@
    "name": "UNiTY"
   },
   {
-   "logo": "",
+   "logo": "virtus-pro.png",
    "name": "Virtus.pro"
   },
   {
@@ -24377,7 +24377,7 @@
    "name": "Wildcard"
   },
   {
-   "logo": "",
+   "logo": "ex-inox.png",
    "name": "ex-INOX"
   },
   {
