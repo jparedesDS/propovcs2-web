@@ -11114,14 +11114,14 @@
   {
    "benched": false,
    "country": "Russia",
-   "crosshair": "CShRKw4iuRavYQumGNHdDN7dsnFhRoENMYG6L4bkXrwZCW",
-   "crosshair_at": 1796050178.0766013,
+   "crosshair": "CSVLGnmQnzVNiTdxhk3sR7zRoXc7M4dhUsqpOnWZ6yY7tW",
+   "crosshair_at": 1797924941.819503,
    "demand": 67.1,
    "hltv_team": "PARIVISION",
    "name": "Jame",
    "playlist_id": "PLGDzrIn0cPBs",
    "prosettings": {
-    "checked_at": 1795692013.7388601,
+    "checked_at": 1797925150.0415726,
     "cvars": {
      "cl_bob_lower_amt": "21",
      "cl_bobamt_lat": "0.33",
@@ -18877,7 +18877,7 @@
   },
   {
    "benched": false,
-   "country": "",
+   "country": "Russia",
    "crosshair": "CSUMoipz5Kc4rHsOERTzqZ2nGMip4XkAq7asQ3EiGUEbbX",
    "crosshair_at": 1794756955.7224236,
    "demand": 0.0,
@@ -18895,11 +18895,11 @@
    "steamids": [
     "76561198136042266"
    ],
-   "team": ""
+   "team": "33"
   },
   {
    "benched": false,
-   "country": "",
+   "country": "Russia",
    "crosshair": "CSrbsrXONBtB6pwJKFHRzaxfyvYzDwZzKE6wOJfFoPXFZB",
    "crosshair_at": 1794756955.7224236,
    "demand": 0.0,
@@ -18917,11 +18917,11 @@
    "steamids": [
     "76561198176456023"
    ],
-   "team": ""
+   "team": "33"
   },
   {
    "benched": false,
-   "country": "",
+   "country": "Russia",
    "crosshair": "CSzAxaDOrDrA3ZOzT8wJuVWmUkoUtL5UzTYC4DE2uKT4PF",
    "crosshair_at": 1794756955.7224236,
    "demand": 0.0,
@@ -18939,7 +18939,7 @@
    "steamids": [
     "76561198976881234"
    ],
-   "team": ""
+   "team": "33"
   },
   {
    "benched": false,
@@ -21379,6 +21379,17 @@
   }
  ],
  "povs": [
+  {
+   "crosshair_code": "CSVLGnmQnzVNiTdxhk3sR7zRoXc7M4dhUsqpOnWZ6yY7tW",
+   "event": "",
+   "map": "de_dust2",
+   "published_at": 1797933947.2346358,
+   "source": "faceit",
+   "steamid": "76561198036125584",
+   "title": "⚡ Jame CS2 POV 2x 4K (32-14, 1.74 Rating) | Dust2 | FACEIT 3,286 ELO | 21 Dec. 2026",
+   "views": 0,
+   "youtube_id": "xlx6sHBHbrk"
+  },
   {
    "crosshair_code": "CStv6y9e2NFafcZUk778vQrZz6V39noxECoMUBW342iaKa",
    "event": "",
@@ -24182,7 +24193,7 @@
    "name": "B8"
   },
   {
-   "logo": "",
+   "logo": "bbl.png",
    "name": "BBL"
   },
   {
@@ -24210,7 +24221,7 @@
    "name": "Eternal Fire"
   },
   {
-   "logo": "",
+   "logo": "fokus.png",
    "name": "FOKUS"
   },
   {
