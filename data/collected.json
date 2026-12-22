@@ -1,6 +1,13 @@
 {
  "changes": [
   {
+   "at": 1797936275.2578201,
+   "key": "Mousepad",
+   "name": "z4KR",
+   "new": "Zowie G-SR 4",
+   "old": "Zowie Mousepad (Unreleased)"
+  },
+  {
    "at": 1797910729.4088933,
    "key": "Mouse",
    "name": "kashl1d",
@@ -1221,7 +1228,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1797843385.1521933,
+    "cybershoke": 1797936275.2578201,
     "prosettings": 1797868552.9583032
    }
   },
@@ -2205,25 +2212,25 @@
   },
   "aw": {
    "prosettings": {
-    "checked_at": 1797257924.8391008,
+    "checked_at": 1797936275.2578201,
     "cvars": {
      "cl_crosshair_drawoutline": "0",
      "cl_crosshair_dynamic_maxdist_splitratio": "1",
      "cl_crosshair_dynamic_splitalpha_innermod": "0",
      "cl_crosshair_dynamic_splitalpha_outermod": "1",
      "cl_crosshair_dynamic_splitdist": "3",
-     "cl_crosshair_dynamic_spread_limit": "227",
-     "cl_crosshair_gap": "1",
-     "cl_crosshair_length": "2",
+     "cl_crosshair_dynamic_spread_limit": "242",
+     "cl_crosshair_gap": "2",
+     "cl_crosshair_length": "1",
      "cl_crosshair_recoil": "0",
-     "cl_crosshair_screen_height": "960",
+     "cl_crosshair_screen_height": "1024",
      "cl_crosshair_sniper_width": "1",
      "cl_crosshair_t": "0",
-     "cl_crosshair_thickness": "2",
+     "cl_crosshair_thickness": "1",
      "cl_crosshaircolor_a": "255",
      "cl_crosshaircolor_b": "255",
      "cl_crosshaircolor_g": "255",
-     "cl_crosshaircolor_r": "255",
+     "cl_crosshaircolor_r": "0",
      "cl_crosshairdot": "0",
      "cl_crosshairoutline_a": "255",
      "cl_crosshairoutline_b": "0",
@@ -2238,10 +2245,10 @@
      "cl_radar_scale": "0.4",
      "cl_radar_square_with_scoreboard": "1",
      "hud_scaling": "1",
-     "viewmodel_fov": "68",
+     "viewmodel_fov": "60",
      "viewmodel_offset_x": "2.5",
-     "viewmodel_offset_y": "0",
-     "viewmodel_offset_z": "-1.5"
+     "viewmodel_offset_y": "-2",
+     "viewmodel_offset_z": "-2"
     },
     "gear": {
      "Earphones": "Logitech G333 White",
@@ -2275,7 +2282,7 @@
     }
    },
    "tried": {
-    "prosettings": 1797257924.8391008
+    "prosettings": 1797936275.2578201
    }
   },
   "ax1le": {
@@ -2899,7 +2906,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1797843385.1521933,
+    "cybershoke": 1797936275.2578201,
     "prosettings": 1797339328.849918
    }
   },
@@ -3679,7 +3686,7 @@
   },
   "cobrazera": {
    "tried": {
-    "cybershoke": 1797843385.1521933
+    "cybershoke": 1797936275.2578201
    }
   },
   "cptkurtka023": {
@@ -6038,7 +6045,7 @@
   },
   "gr1ks": {
    "prosettings": {
-    "checked_at": 1797257924.8391008,
+    "checked_at": 1797936275.2578201,
     "cvars": {
      "cl_crosshair_drawoutline": "0",
      "cl_crosshair_dynamic_maxdist_splitratio": "1",
@@ -6120,7 +6127,7 @@
     }
    },
    "tried": {
-    "prosettings": 1797257924.8391008
+    "prosettings": 1797936275.2578201
    }
   },
   "graviti": {
@@ -7435,17 +7442,17 @@
   },
   "jamyoung": {
    "prosettings": {
-    "checked_at": 1797257924.8391008,
+    "checked_at": 1797936275.2578201,
     "cvars": {
      "cl_bob_lower_amt": "15",
      "cl_bobamt_lat": "0.33",
      "cl_bobamt_vert": "0.14",
      "cl_bobcycle": "0.98",
      "cl_crosshair_drawoutline": "0",
-     "cl_crosshair_dynamic_maxdist_splitratio": "0.3",
-     "cl_crosshair_dynamic_splitalpha_innermod": "1",
-     "cl_crosshair_dynamic_splitalpha_outermod": "0.5",
-     "cl_crosshair_dynamic_splitdist": "7",
+     "cl_crosshair_dynamic_maxdist_splitratio": "0",
+     "cl_crosshair_dynamic_splitalpha_innermod": "0.1",
+     "cl_crosshair_dynamic_splitalpha_outermod": "1",
+     "cl_crosshair_dynamic_splitdist": "3",
      "cl_crosshair_dynamic_spread_limit": "227",
      "cl_crosshair_gap": "2",
      "cl_crosshair_length": "3",
@@ -7455,7 +7462,7 @@
      "cl_crosshair_t": "0",
      "cl_crosshair_thickness": "2",
      "cl_crosshaircolor_a": "255",
-     "cl_crosshaircolor_b": "154",
+     "cl_crosshaircolor_b": "145",
      "cl_crosshaircolor_g": "255",
      "cl_crosshaircolor_r": "0",
      "cl_crosshairdot": "0",
@@ -7465,7 +7472,7 @@
      "cl_crosshairoutline_r": "0",
      "cl_hud_color": "9",
      "cl_hud_radar_scale": "1",
-     "cl_ironsight_dot_scale": "2",
+     "cl_ironsight_dot_scale": "1",
      "cl_ironsight_usecrosshaircolor": "0",
      "cl_radar_always_centered": "1",
      "cl_radar_rotate": "1",
@@ -7519,12 +7526,12 @@
     }
    },
    "tried": {
-    "prosettings": 1797257924.8391008
+    "prosettings": 1797936275.2578201
    }
   },
   "jba": {
    "prosettings": {
-    "checked_at": 1797259239.1778429,
+    "checked_at": 1797936275.2578201,
     "cvars": {
      "cl_crosshair_drawoutline": "0",
      "cl_crosshair_dynamic_maxdist_splitratio": "1",
@@ -7605,7 +7612,7 @@
     }
    },
    "tried": {
-    "prosettings": 1797259239.1778429
+    "prosettings": 1797936275.2578201
    }
   },
   "jboen": {
@@ -7885,7 +7892,7 @@
     "updated": "2026-12-03"
    },
    "prosettings": {
-    "checked_at": 1797257924.8391008,
+    "checked_at": 1797936275.2578201,
     "cvars": {
      "cl_bob_lower_amt": "0",
      "cl_bobamt_lat": "0.1",
@@ -7974,7 +7981,7 @@
    },
    "tried": {
     "cybershoke": 1797530547.220524,
-    "prosettings": 1797257924.8391008
+    "prosettings": 1797936275.2578201
    }
   },
   "jee": {
@@ -9592,7 +9599,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1797843385.1521933,
+    "cybershoke": 1797936275.2578201,
     "prosettings": 1797868552.9583032
    }
   },
@@ -10752,7 +10759,7 @@
   },
   "lucky": {
    "prosettings": {
-    "checked_at": 1797257924.8391008,
+    "checked_at": 1797936275.2578201,
     "cvars": {
      "cl_bob_lower_amt": "21",
      "cl_bobamt_lat": "0.4",
@@ -10839,7 +10846,7 @@
    },
    "tried": {
     "cybershoke": 1797259530.922298,
-    "prosettings": 1797257924.8391008
+    "prosettings": 1797936275.2578201
    }
   },
   "lux": {
@@ -14285,12 +14292,12 @@
   },
   "noway": {
    "prosettings": {
-    "checked_at": 1797257924.8391008,
+    "checked_at": 1797936275.2578201,
     "cvars": {
      "cl_crosshair_drawoutline": "0",
      "cl_crosshair_dynamic_maxdist_splitratio": "0.3",
      "cl_crosshair_dynamic_splitalpha_innermod": "1",
-     "cl_crosshair_dynamic_splitalpha_outermod": "0.5",
+     "cl_crosshair_dynamic_splitalpha_outermod": "0.4",
      "cl_crosshair_dynamic_splitdist": "7",
      "cl_crosshair_dynamic_spread_limit": "227",
      "cl_crosshair_gap": "1",
@@ -14300,8 +14307,8 @@
      "cl_crosshair_sniper_width": "1",
      "cl_crosshair_t": "0",
      "cl_crosshair_thickness": "2",
-     "cl_crosshaircolor_a": "145",
-     "cl_crosshaircolor_b": "255",
+     "cl_crosshaircolor_a": "255",
+     "cl_crosshaircolor_b": "145",
      "cl_crosshaircolor_g": "255",
      "cl_crosshaircolor_r": "0",
      "cl_crosshairdot": "0",
@@ -14361,7 +14368,7 @@
     }
    },
    "tried": {
-    "prosettings": 1797257924.8391008
+    "prosettings": 1797936275.2578201
    }
   },
   "npl": {
@@ -15935,7 +15942,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1797843385.1521933,
+    "cybershoke": 1797936275.2578201,
     "prosettings": 1797259239.1778429
    }
   },
@@ -18109,7 +18116,7 @@
   },
   "swisher": {
    "prosettings": {
-    "checked_at": 1797257924.8391008,
+    "checked_at": 1797936275.2578201,
     "cvars": {
      "cl_bob_lower_amt": "5",
      "cl_bobamt_lat": "0.33",
@@ -18196,7 +18203,7 @@
     }
    },
    "tried": {
-    "prosettings": 1797257924.8391008
+    "prosettings": 1797936275.2578201
    }
   },
   "syph0": {
@@ -18336,7 +18343,7 @@
   },
   "tabsen": {
    "prosettings": {
-    "checked_at": 1797259239.1778429,
+    "checked_at": 1797936275.2578201,
     "cvars": {
      "cl_bob_lower_amt": "5",
      "cl_bobamt_lat": "0.1",
@@ -18424,7 +18431,7 @@
     }
    },
    "tried": {
-    "prosettings": 1797259239.1778429
+    "prosettings": 1797936275.2578201
    }
   },
   "tauson": {
@@ -19125,17 +19132,17 @@
   },
   "twist": {
    "prosettings": {
-    "checked_at": 1797257924.8391008,
+    "checked_at": 1797936275.2578201,
     "cvars": {
      "cl_bob_lower_amt": "21",
      "cl_bobamt_lat": "0.4",
      "cl_bobamt_vert": "0.25",
      "cl_bobcycle": "0.98",
      "cl_crosshair_drawoutline": "0",
-     "cl_crosshair_dynamic_maxdist_splitratio": "1",
-     "cl_crosshair_dynamic_splitalpha_innermod": "0.1",
-     "cl_crosshair_dynamic_splitalpha_outermod": "1",
-     "cl_crosshair_dynamic_splitdist": "3",
+     "cl_crosshair_dynamic_maxdist_splitratio": "0.3",
+     "cl_crosshair_dynamic_splitalpha_innermod": "1",
+     "cl_crosshair_dynamic_splitalpha_outermod": "0.45",
+     "cl_crosshair_dynamic_splitdist": "7",
      "cl_crosshair_dynamic_spread_limit": "227",
      "cl_crosshair_gap": "2",
      "cl_crosshair_length": "4",
@@ -19145,7 +19152,7 @@
      "cl_crosshair_t": "0",
      "cl_crosshair_thickness": "1",
      "cl_crosshaircolor_a": "255",
-     "cl_crosshaircolor_b": "23",
+     "cl_crosshaircolor_b": "0",
      "cl_crosshaircolor_g": "255",
      "cl_crosshaircolor_r": "0",
      "cl_crosshairdot": "0",
@@ -19200,7 +19207,7 @@
     }
    },
    "tried": {
-    "prosettings": 1797257924.8391008
+    "prosettings": 1797936275.2578201
    }
   },
   "twistzz": {
@@ -20152,7 +20159,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1797843385.1521933,
+    "cybershoke": 1797936275.2578201,
     "prosettings": 1797339328.849918
    }
   },
@@ -21461,7 +21468,7 @@
   },
   "z4kr": {
    "prosettings": {
-    "checked_at": 1797257924.8391008,
+    "checked_at": 1797936275.2578201,
     "cvars": {
      "cl_bob_lower_amt": "10",
      "cl_bobamt_lat": "0.33",
@@ -21520,7 +21527,7 @@
      "Keyboard": "Wooting 80HE+ Dark",
      "Monitor": "ZOWIE XL2566X+",
      "Mouse": "Logitech G Pro X2 SUPERSTRIKE Lunar Eclipse",
-     "Mousepad": "Zowie Mousepad (Unreleased)"
+     "Mousepad": "Zowie G-SR 4"
     },
     "parser": 2,
     "settings": {
@@ -21546,7 +21553,7 @@
    },
    "tried": {
     "cybershoke": 1797707835.7496104,
-    "prosettings": 1797257924.8391008
+    "prosettings": 1797936275.2578201
    }
   },
   "zero": {
@@ -21832,7 +21839,7 @@
   },
   "zorte": {
    "prosettings": {
-    "checked_at": 1797257924.8391008,
+    "checked_at": 1797936275.2578201,
     "cvars": {
      "cl_bob_lower_amt": "21",
      "cl_bobamt_lat": "0.33",
@@ -21919,7 +21926,7 @@
     }
    },
    "tried": {
-    "prosettings": 1797257924.8391008
+    "prosettings": 1797936275.2578201
    }
   },
   "zweih": {
