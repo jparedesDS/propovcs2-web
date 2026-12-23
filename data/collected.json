@@ -1823,7 +1823,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1797773739.9153595,
+    "cybershoke": 1798052786.5150487,
     "prosettings": 1797907890.4731915
    }
   },
@@ -3263,7 +3263,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1797804915.453234,
+    "cybershoke": 1798052786.5150487,
     "prosettings": 1797907890.4731915
    }
   },
@@ -6129,7 +6129,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1797813739.3936436,
+    "cybershoke": 1798052786.5150487,
     "prosettings": 1797257924.8391008
    }
   },
@@ -8678,7 +8678,7 @@
   },
   "kair0n": {
    "cybershoke": {
-    "checked_at": 1797424483.5326438,
+    "checked_at": 1798052786.5150487,
     "code": "CS8jZZdWiBtTRpTuaFr5r5WHNPfyxjSvYLifWAoKcGtozA",
     "cvars": {
      "cl_crosshair_drawoutline": "1",
@@ -8815,7 +8815,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1797424483.5326438,
+    "cybershoke": 1798052786.5150487,
     "prosettings": 1797257924.8391008
    }
   },
@@ -11859,7 +11859,7 @@
   },
   "martinezsa": {
    "cybershoke": {
-    "checked_at": 1797257548.2789786,
+    "checked_at": 1798052786.5150487,
     "code": "CSRbc5XZtQfEtqZ5yaGaHrJGwb3Dkf5QeU3WVxRftokBvS",
     "cvars": {
      "cl_crosshair_drawoutline": "0",
@@ -11899,13 +11899,13 @@
      "sensitivity": "2",
      "viewmodel_fov": "68",
      "viewmodel_offset_x": "2.5",
-     "viewmodel_offset_y": "1.5",
+     "viewmodel_offset_y": "0",
      "viewmodel_offset_z": "-1.5",
      "viewmodel_presetpos": "1",
      "zoom_sensitivity_ratio": "1"
     },
     "steamid": "76561198370086461",
-    "updated": "2026-12-12"
+    "updated": "2026-12-22"
    },
    "prosettings": {
     "checked_at": 1797907890.4731915,
@@ -11983,7 +11983,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1797257548.2789786,
+    "cybershoke": 1798052786.5150487,
     "prosettings": 1797907890.4731915
    }
   },
@@ -14554,7 +14554,7 @@
   },
   "nqz": {
    "cybershoke": {
-    "checked_at": 1797273320.2173612,
+    "checked_at": 1798052786.5150487,
     "code": "CScHO65rtkqHMJDVCk6kzNW22CECm4KhjENRbJ2rLpmcrf",
     "cvars": {
      "cl_crosshair_drawoutline": "0",
@@ -14686,7 +14686,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1797273320.2173612,
+    "cybershoke": 1798052786.5150487,
     "prosettings": 1797257924.8391008
    }
   },
