@@ -1,6 +1,13 @@
 {
  "changes": [
   {
+   "at": 1797990192.5823784,
+   "key": "Monitor",
+   "name": "slaxz-",
+   "new": "ASUS ROG Swift PG259QWS Ace",
+   "old": "ZOWIE XL2586X+"
+  },
+  {
    "at": 1797968233.701324,
    "key": "Monitor",
    "name": "Lake",
@@ -1897,7 +1904,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1797886535.1958914,
+    "cybershoke": 1797990192.5823784,
     "prosettings": 1797257924.8391008
    }
   },
@@ -8579,7 +8586,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1797887800.6865802,
+    "cybershoke": 1797990192.5823784,
     "prosettings": 1797257924.8391008
    }
   },
@@ -12663,7 +12670,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1797886535.1958914,
+    "cybershoke": 1797990192.5823784,
     "prosettings": 1797886535.1958914
    }
   },
@@ -12916,7 +12923,7 @@
   },
   "mo0n": {
    "prosettings": {
-    "checked_at": 1797257548.2789786,
+    "checked_at": 1797990192.5823784,
     "cvars": {
      "cl_crosshair_drawoutline": "0",
      "cl_crosshair_dynamic_maxdist_splitratio": "0.3",
@@ -12992,7 +12999,7 @@
     }
    },
    "tried": {
-    "prosettings": 1797257548.2789786
+    "prosettings": 1797990192.5823784
    }
   },
   "molodoy": {
@@ -13312,7 +13319,7 @@
   },
   "n0rb3r7": {
    "prosettings": {
-    "checked_at": 1797257548.2789786,
+    "checked_at": 1797990192.5823784,
     "cvars": {
      "cl_bob_lower_amt": "5",
      "cl_bobamt_lat": "0.33",
@@ -13324,13 +13331,13 @@
      "cl_crosshair_dynamic_splitalpha_outermod": "0.5",
      "cl_crosshair_dynamic_splitdist": "5",
      "cl_crosshair_dynamic_spread_limit": "142",
-     "cl_crosshair_gap": "2",
-     "cl_crosshair_length": "3",
+     "cl_crosshair_gap": "1",
+     "cl_crosshair_length": "2",
      "cl_crosshair_recoil": "0",
      "cl_crosshair_screen_height": "800",
      "cl_crosshair_sniper_width": "0",
      "cl_crosshair_t": "0",
-     "cl_crosshair_thickness": "1",
+     "cl_crosshair_thickness": "2",
      "cl_crosshaircolor_a": "255",
      "cl_crosshaircolor_b": "255",
      "cl_crosshaircolor_g": "255",
@@ -13399,12 +13406,12 @@
     }
    },
    "tried": {
-    "prosettings": 1797257548.2789786
+    "prosettings": 1797990192.5823784
    }
   },
   "n1ssim": {
    "prosettings": {
-    "checked_at": 1797257924.8391008,
+    "checked_at": 1797990192.5823784,
     "cvars": {
      "cl_crosshair_drawoutline": "0",
      "cl_crosshair_dynamic_maxdist_splitratio": "1",
@@ -13469,7 +13476,7 @@
     }
    },
    "tried": {
-    "prosettings": 1797257924.8391008
+    "prosettings": 1797990192.5823784
    }
   },
   "naf": {
@@ -14109,7 +14116,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1797886535.1958914,
+    "cybershoke": 1797990192.5823784,
     "prosettings": 1797257924.8391008
    }
   },
@@ -14671,7 +14678,7 @@
   },
   "onic": {
    "prosettings": {
-    "checked_at": 1797257924.8391008,
+    "checked_at": 1797990192.5823784,
     "cvars": {
      "cl_crosshair_drawoutline": "0",
      "cl_crosshair_dynamic_maxdist_splitratio": "1",
@@ -14755,7 +14762,7 @@
     }
    },
    "tried": {
-    "prosettings": 1797257924.8391008
+    "prosettings": 1797990192.5823784
    }
   },
   "phzy": {
@@ -15850,7 +15857,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1797886535.1958914,
+    "cybershoke": 1797990192.5823784,
     "prosettings": 1797886535.1958914
    }
   },
@@ -16017,7 +16024,7 @@
   },
   "s1n": {
    "prosettings": {
-    "checked_at": 1797257924.8391008,
+    "checked_at": 1797990192.5823784,
     "cvars": {
      "cl_bob_lower_amt": "21",
      "cl_bobamt_lat": "0.33",
@@ -16105,7 +16112,7 @@
     }
    },
    "tried": {
-    "prosettings": 1797257924.8391008
+    "prosettings": 1797990192.5823784
    }
   },
   "s1ren": {
@@ -16424,7 +16431,7 @@
   },
   "sdaim": {
    "prosettings": {
-    "checked_at": 1797257924.8391008,
+    "checked_at": 1797990192.5823784,
     "cvars": {
      "cl_crosshair_drawoutline": "0",
      "cl_crosshair_dynamic_maxdist_splitratio": "1",
@@ -16433,7 +16440,7 @@
      "cl_crosshair_dynamic_splitdist": "3",
      "cl_crosshair_dynamic_spread_limit": "227",
      "cl_crosshair_gap": "0",
-     "cl_crosshair_length": "2",
+     "cl_crosshair_length": "1",
      "cl_crosshair_recoil": "0",
      "cl_crosshair_screen_height": "960",
      "cl_crosshair_sniper_width": "1",
@@ -16504,7 +16511,7 @@
     }
    },
    "tried": {
-    "prosettings": 1797257924.8391008
+    "prosettings": 1797990192.5823784
    }
   },
   "senzu": {
@@ -16789,7 +16796,7 @@
   },
   "shalfey": {
    "prosettings": {
-    "checked_at": 1797257924.8391008,
+    "checked_at": 1797990192.5823784,
     "cvars": {
      "cl_bob_lower_amt": "5",
      "cl_bobamt_lat": "0.33",
@@ -16871,7 +16878,7 @@
     }
    },
    "tried": {
-    "prosettings": 1797257924.8391008
+    "prosettings": 1797990192.5823784
    }
   },
   "sirah": {
@@ -17175,7 +17182,7 @@
   },
   "slaxz": {
    "prosettings": {
-    "checked_at": 1797257924.8391008,
+    "checked_at": 1797990192.5823784,
     "cvars": {
      "cl_bob_lower_amt": "0",
      "cl_bobamt_lat": "0",
@@ -17233,7 +17240,7 @@
      "Earphones": "Zowie Earphones (Unreleased)",
      "Headset": "Logitech G PRO X 2 Headset White",
      "Keyboard": "Wooting 60HE v2 Silver",
-     "Monitor": "ZOWIE XL2586X+",
+     "Monitor": "ASUS ROG Swift PG259QWS Ace",
      "Mouse": "Finalmouse Ultralight X Frostlord Medium",
      "Mousepad": "ZOWIE G-SR III"
     },
@@ -17264,12 +17271,12 @@
     }
    },
    "tried": {
-    "prosettings": 1797257924.8391008
+    "prosettings": 1797990192.5823784
    }
   },
   "snax": {
    "prosettings": {
-    "checked_at": 1797257924.8391008,
+    "checked_at": 1797990192.5823784,
     "cvars": {
      "cl_bob_lower_amt": "5",
      "cl_bobamt_lat": "0.33",
@@ -17356,7 +17363,7 @@
     }
    },
    "tried": {
-    "prosettings": 1797257924.8391008
+    "prosettings": 1797990192.5823784
    }
   },
   "soulfly": {
@@ -17497,7 +17504,7 @@
   },
   "spinx": {
    "cybershoke": {
-    "checked_at": 1797259530.922298,
+    "checked_at": 1797990192.5823784,
     "code": "CSSYTVpP24WcyR48NOEZYXRe5RXhJzN5zWTyXueyqEOPLX",
     "cvars": {
      "cl_crosshair_drawoutline": "0",
@@ -17634,7 +17641,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1797259530.922298,
+    "cybershoke": 1797990192.5823784,
     "prosettings": 1797907890.4731915
    }
   },
@@ -19425,25 +19432,25 @@
   },
   "upe": {
    "prosettings": {
-    "checked_at": 1797257924.8391008,
+    "checked_at": 1797990192.5823784,
     "cvars": {
      "cl_crosshair_drawoutline": "0",
-     "cl_crosshair_dynamic_maxdist_splitratio": "0.5",
+     "cl_crosshair_dynamic_maxdist_splitratio": "0.3",
      "cl_crosshair_dynamic_splitalpha_innermod": "1",
      "cl_crosshair_dynamic_splitalpha_outermod": "0.5",
-     "cl_crosshair_dynamic_splitdist": "8",
+     "cl_crosshair_dynamic_splitdist": "7",
      "cl_crosshair_dynamic_spread_limit": "255",
-     "cl_crosshair_gap": "2",
-     "cl_crosshair_length": "5",
+     "cl_crosshair_gap": "1",
+     "cl_crosshair_length": "2",
      "cl_crosshair_recoil": "0",
      "cl_crosshair_screen_height": "1080",
      "cl_crosshair_sniper_width": "1",
      "cl_crosshair_t": "0",
      "cl_crosshair_thickness": "2",
      "cl_crosshaircolor_a": "255",
-     "cl_crosshaircolor_b": "0",
+     "cl_crosshaircolor_b": "255",
      "cl_crosshaircolor_g": "255",
-     "cl_crosshaircolor_r": "252",
+     "cl_crosshaircolor_r": "255",
      "cl_crosshairdot": "0",
      "cl_crosshairoutline_a": "255",
      "cl_crosshairoutline_b": "0",
@@ -19508,7 +19515,7 @@
     }
    },
    "tried": {
-    "prosettings": 1797257924.8391008
+    "prosettings": 1797990192.5823784
    }
   },
   "venomzera": {
