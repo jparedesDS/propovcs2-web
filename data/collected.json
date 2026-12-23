@@ -1319,7 +1319,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1797936275.2578201,
+    "cybershoke": 1798023019.1975815,
     "prosettings": 1797868552.9583032
    }
   },
@@ -2997,7 +2997,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1797936275.2578201,
+    "cybershoke": 1798023019.1975815,
     "prosettings": 1797951768.207632
    }
   },
@@ -3776,7 +3776,7 @@
   },
   "cobrazera": {
    "tried": {
-    "cybershoke": 1797936275.2578201
+    "cybershoke": 1798023019.1975815
    }
   },
   "cptkurtka023": {
@@ -9689,7 +9689,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1797936275.2578201,
+    "cybershoke": 1798023019.1975815,
     "prosettings": 1797868552.9583032
    }
   },
@@ -16032,7 +16032,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1797936275.2578201,
+    "cybershoke": 1798023019.1975815,
     "prosettings": 1797259239.1778429
    }
   },
@@ -18032,7 +18032,7 @@
     "updated": "2026-12-15"
    },
    "prosettings": {
-    "checked_at": 1797257924.8391008,
+    "checked_at": 1798023019.1975815,
     "cvars": {
      "cl_bob_lower_amt": "5",
      "cl_bobamt_lat": "0.1",
@@ -18086,7 +18086,7 @@
      "Keyboard": "Logitech G Pro X2 RAPID White",
      "Monitor": "ASUS ROG Swift PG259QWS Ace",
      "Mouse": "Logitech G Pro X Superlight 2 White",
-     "Mousepad": "Zowie Mousepad (Unreleased)"
+     "Mousepad": "Zowie G-SR 4"
     },
     "parser": 2,
     "settings": {
@@ -18115,7 +18115,7 @@
    },
    "tried": {
     "cybershoke": 1798016146.5071373,
-    "prosettings": 1797257924.8391008
+    "prosettings": 1798023019.1975815
    }
   },
   "susp": {
@@ -20249,7 +20249,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1797936275.2578201,
+    "cybershoke": 1798023019.1975815,
     "prosettings": 1797339328.849918
    }
   },
