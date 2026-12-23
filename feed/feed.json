@@ -1991,14 +1991,14 @@
   {
    "benched": false,
    "country": "Russia",
-   "crosshair": "CSGNEeqn4GjWExbuYBxJPx5DsYYqONGV7S3jWGvCB6zeGG",
-   "crosshair_at": 1797008143.9504545,
+   "crosshair": "CS9NzvU33CWskJpexizO9naD5SAVzEDV2ZJhjVsSXiKbXH",
+   "crosshair_at": 1798030501.4743447,
    "demand": 22809.7,
    "hltv_team": "Spirit",
    "name": "donk",
    "playlist_id": "PLaCmFFENtP_k",
    "prosettings": {
-    "checked_at": 1797008981.5396378,
+    "checked_at": 1798030520.9476397,
     "cvars": {
      "cl_bob_lower_amt": "5",
      "cl_bobamt_lat": "0.33",
@@ -12886,7 +12886,7 @@
    "benched": false,
    "country": "Russia",
    "crosshair": "CST2tOWtDMdP3OsX5EnztdeKOSh8jYCvEboxzeZoONzu3X",
-   "crosshair_at": 1797509652.7734864,
+   "crosshair_at": 1798030501.4743447,
    "demand": 82.7,
    "hltv_team": "BETBOOM",
    "name": "Magnojez",
@@ -21420,6 +21420,17 @@
   }
  ],
  "povs": [
+  {
+   "crosshair_code": "CS9NzvU33CWskJpexizO9naD5SAVzEDV2ZJhjVsSXiKbXH",
+   "event": "",
+   "map": "de_dust2",
+   "published_at": 1798052696.3075712,
+   "source": "faceit",
+   "steamid": "76561198386265483",
+   "title": "donk CS2 POV (25-19, 1.43 Rating) | Dust2 | FACEIT 5,299 ELO | 22 Dec. 2026",
+   "views": 0,
+   "youtube_id": "k0oHUOjJjcw"
+  },
   {
    "crosshair_code": "CSLRddo76wD8bV6G4yFHrrW8HK7ziZQOpDC5ddqhxtqpzA",
    "event": "",
