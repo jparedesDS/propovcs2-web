@@ -1,6 +1,20 @@
 {
  "changes": [
   {
+   "at": 1798119240.5009892,
+   "key": "Keyboard",
+   "name": "Twistzz",
+   "new": "Wooting 60HE v2 Silver (Split)",
+   "old": "Wooting 60HE v2 Silver"
+  },
+  {
+   "at": 1798116867.4559088,
+   "key": "Mousepad",
+   "name": "saadzin",
+   "new": "Zowie G-SR 4",
+   "old": "Zowie Mousepad (Unreleased)"
+  },
+  {
    "at": 1797951615.3917568,
    "key": "Mouse",
    "name": "kashl1d",
@@ -1992,7 +2006,7 @@
    "benched": false,
    "country": "Russia",
    "crosshair": "CS9NzvU33CWskJpexizO9naD5SAVzEDV2ZJhjVsSXiKbXH",
-   "crosshair_at": 1798030501.4743447,
+   "crosshair_at": 1798125282.6695023,
    "demand": 22809.7,
    "hltv_team": "Spirit",
    "name": "donk",
@@ -2817,7 +2831,7 @@
    "name": "Twistzz",
    "playlist_id": "PLXKykeFDi2XE",
    "prosettings": {
-    "checked_at": 1795526232.9244084,
+    "checked_at": 1798119240.4993043,
     "cvars": {
      "cl_bob_lower_amt": "21",
      "cl_bobamt_lat": "0.33",
@@ -2874,7 +2888,7 @@
     "gear": {
      "Earphones": "Simgot SuperMix 4",
      "Headset": "SteelSeries Arctis Nova Elite Sage Gold",
-     "Keyboard": "Wooting 60HE v2 Silver",
+     "Keyboard": "Wooting 60HE v2 Silver (Split)",
      "Monitor": "ZOWIE XL2546K",
      "Mouse": "Logitech G Pro X3 SUPERSTRIKE Magenta Eclipse",
      "Mousepad": "Corsair MM Pro Control"
@@ -4553,14 +4567,14 @@
   {
    "benched": false,
    "country": "Kazakhstan",
-   "crosshair": "CSkEEut83SiR87Ksr2LuvHVPcTtCfWtjtMOfdXsfxtqpzA",
-   "crosshair_at": 1797596058.1981351,
+   "crosshair": "CSh6cDwObZ4jahyG8EJtLvFxpLssOsqXkt4KnrpqoGCySZ",
+   "crosshair_at": 1798121683.6408327,
    "demand": 14718.0,
    "hltv_team": "FURIA",
    "name": "molodoy",
    "playlist_id": "PLLqKOXFjiA04",
    "prosettings": {
-    "checked_at": 1797021421.2150195,
+    "checked_at": 1798121698.743594,
     "cvars": {
      "cl_crosshair_drawoutline": "0",
      "cl_crosshair_dynamic_maxdist_splitratio": "0.3",
@@ -7069,7 +7083,7 @@
    "name": "gr1ks",
    "playlist_id": "",
    "prosettings": {
-    "checked_at": 1795523973.8304384,
+    "checked_at": 1798116847.446525,
     "cvars": {
      "cl_crosshair_drawoutline": "0",
      "cl_crosshair_dynamic_maxdist_splitratio": "1",
@@ -7077,15 +7091,15 @@
      "cl_crosshair_dynamic_splitalpha_outermod": "1",
      "cl_crosshair_dynamic_splitdist": "3",
      "cl_crosshair_dynamic_spread_limit": "227",
-     "cl_crosshair_gap": "1",
-     "cl_crosshair_length": "2",
+     "cl_crosshair_gap": "2",
+     "cl_crosshair_length": "4",
      "cl_crosshair_recoil": "0",
      "cl_crosshair_screen_height": "960",
      "cl_crosshair_sniper_width": "1",
      "cl_crosshair_t": "0",
-     "cl_crosshair_thickness": "2",
+     "cl_crosshair_thickness": "1",
      "cl_crosshaircolor_a": "255",
-     "cl_crosshaircolor_b": "0",
+     "cl_crosshaircolor_b": "255",
      "cl_crosshaircolor_g": "255",
      "cl_crosshaircolor_r": "0",
      "cl_crosshairdot": "0",
@@ -7269,7 +7283,7 @@
    "name": "Maka",
    "playlist_id": "",
    "prosettings": {
-    "checked_at": 1795526034.323734,
+    "checked_at": 1798119250.3513427,
     "cvars": {
      "cl_bob_lower_amt": "21",
      "cl_bobamt_lat": "0.33",
@@ -7281,7 +7295,7 @@
      "cl_crosshair_dynamic_splitalpha_outermod": "1",
      "cl_crosshair_dynamic_splitdist": "2",
      "cl_crosshair_dynamic_spread_limit": "255",
-     "cl_crosshair_gap": "1",
+     "cl_crosshair_gap": "2",
      "cl_crosshair_length": "2",
      "cl_crosshair_recoil": "0",
      "cl_crosshair_screen_height": "960",
@@ -7289,9 +7303,9 @@
      "cl_crosshair_t": "0",
      "cl_crosshair_thickness": "2",
      "cl_crosshaircolor_a": "255",
-     "cl_crosshaircolor_b": "100",
+     "cl_crosshaircolor_b": "155",
      "cl_crosshaircolor_g": "255",
-     "cl_crosshaircolor_r": "100",
+     "cl_crosshaircolor_r": "0",
      "cl_crosshairdot": "0",
      "cl_crosshairoutline_a": "255",
      "cl_crosshairoutline_b": "0",
@@ -12886,7 +12900,7 @@
    "benched": false,
    "country": "Russia",
    "crosshair": "CST2tOWtDMdP3OsX5EnztdeKOSh8jYCvEboxzeZoONzu3X",
-   "crosshair_at": 1798030501.4743447,
+   "crosshair_at": 1798125282.6695023,
    "demand": 82.7,
    "hltv_team": "BETBOOM",
    "name": "Magnojez",
@@ -17194,7 +17208,7 @@
    "steamids": [
     "76561199001109911"
    ],
-   "team": "PRIVATE (loan) Loaned by Nuclear TigeRES"
+   "team": "PRIVATE"
   },
   {
    "benched": false,
@@ -17763,29 +17777,29 @@
    "name": "faveN",
    "playlist_id": "",
    "prosettings": {
-    "checked_at": 1795523963.1553633,
+    "checked_at": 1798116837.5151892,
     "cvars": {
      "cl_bob_lower_amt": "21",
      "cl_bobamt_lat": "0.4",
      "cl_bobamt_vert": "0.25",
      "cl_bobcycle": "0.98",
      "cl_crosshair_drawoutline": "0",
-     "cl_crosshair_dynamic_maxdist_splitratio": "0.3",
-     "cl_crosshair_dynamic_splitalpha_innermod": "1",
-     "cl_crosshair_dynamic_splitalpha_outermod": "0.5",
-     "cl_crosshair_dynamic_splitdist": "6",
+     "cl_crosshair_dynamic_maxdist_splitratio": "1",
+     "cl_crosshair_dynamic_splitalpha_innermod": "0",
+     "cl_crosshair_dynamic_splitalpha_outermod": "1",
+     "cl_crosshair_dynamic_splitdist": "3",
      "cl_crosshair_dynamic_spread_limit": "227",
      "cl_crosshair_gap": "1",
-     "cl_crosshair_length": "5",
+     "cl_crosshair_length": "4",
      "cl_crosshair_recoil": "0",
      "cl_crosshair_screen_height": "960",
      "cl_crosshair_sniper_width": "0",
      "cl_crosshair_t": "0",
      "cl_crosshair_thickness": "2",
      "cl_crosshaircolor_a": "255",
-     "cl_crosshaircolor_b": "165",
+     "cl_crosshaircolor_b": "201",
      "cl_crosshaircolor_g": "255",
-     "cl_crosshaircolor_r": "0",
+     "cl_crosshaircolor_r": "161",
      "cl_crosshairdot": "0",
      "cl_crosshairoutline_a": "255",
      "cl_crosshairoutline_b": "0",
@@ -17843,20 +17857,20 @@
    "name": "JDC",
    "playlist_id": "",
    "prosettings": {
-    "checked_at": 1795523983.2174165,
+    "checked_at": 1798116857.500554,
     "cvars": {
      "cl_bob_lower_amt": "0",
      "cl_bobamt_lat": "0.1",
      "cl_bobamt_vert": "0.1",
      "cl_bobcycle": "0.98",
-     "cl_crosshair_drawoutline": "0",
+     "cl_crosshair_drawoutline": "1",
      "cl_crosshair_dynamic_maxdist_splitratio": "1",
      "cl_crosshair_dynamic_splitalpha_innermod": "0",
      "cl_crosshair_dynamic_splitalpha_outermod": "1",
      "cl_crosshair_dynamic_splitdist": "3",
-     "cl_crosshair_dynamic_spread_limit": "227",
-     "cl_crosshair_gap": "1",
-     "cl_crosshair_length": "2",
+     "cl_crosshair_dynamic_spread_limit": "0",
+     "cl_crosshair_gap": "4",
+     "cl_crosshair_length": "7",
      "cl_crosshair_recoil": "0",
      "cl_crosshair_screen_height": "960",
      "cl_crosshair_sniper_width": "0",
@@ -17871,15 +17885,15 @@
      "cl_crosshairoutline_b": "0",
      "cl_crosshairoutline_g": "0",
      "cl_crosshairoutline_r": "0",
-     "cl_hud_color": "3",
+     "cl_hud_color": "0",
      "cl_hud_radar_scale": "1",
      "cl_ironsight_dot_scale": "1",
      "cl_ironsight_usecrosshaircolor": "0",
      "cl_radar_always_centered": "1",
      "cl_radar_rotate": "1",
-     "cl_radar_scale": "0.41",
+     "cl_radar_scale": "0.35",
      "cl_radar_square_with_scoreboard": "1",
-     "hud_scaling": "0.85",
+     "hud_scaling": "1",
      "r_player_visibility_mode": "1",
      "setting.msaa_samples": "8",
      "setting.r_csgo_cmaa_enable": "0",
@@ -18088,7 +18102,7 @@
    "steamids": [
     "76561198837117408"
    ],
-   "team": "PRIVATE (loan) Loaned by Nuclear TigeRES"
+   "team": "PRIVATE"
   },
   {
    "benched": false,
@@ -18110,7 +18124,7 @@
    "steamids": [
     "76561198396570413"
    ],
-   "team": "PRIVATE (loan) Loaned by Nuclear TigeRES"
+   "team": "PRIVATE"
   },
   {
    "benched": false,
@@ -18132,7 +18146,7 @@
    "steamids": [
     "76561198156774221"
    ],
-   "team": "PRIVATE (loan) Loaned by Nuclear TigeRES"
+   "team": "PRIVATE"
   },
   {
    "benched": false,
@@ -18154,7 +18168,7 @@
    "steamids": [
     "76561199034495166"
    ],
-   "team": "PRIVATE (loan) Loaned by Nuclear TigeRES"
+   "team": "PRIVATE"
   },
   {
    "benched": false,
@@ -19621,26 +19635,26 @@
    "name": "saadzin",
    "playlist_id": "PLVklgMhyDtX4",
    "prosettings": {
-    "checked_at": 1795524005.399311,
+    "checked_at": 1798116867.4549117,
     "cvars": {
      "cl_crosshair_drawoutline": "0",
      "cl_crosshair_dynamic_maxdist_splitratio": "0.3",
      "cl_crosshair_dynamic_splitalpha_innermod": "1",
-     "cl_crosshair_dynamic_splitalpha_outermod": "0.5",
-     "cl_crosshair_dynamic_splitdist": "7",
+     "cl_crosshair_dynamic_splitalpha_outermod": "0.45",
+     "cl_crosshair_dynamic_splitdist": "6",
      "cl_crosshair_dynamic_spread_limit": "242",
      "cl_crosshair_gap": "2",
-     "cl_crosshair_length": "1",
+     "cl_crosshair_length": "2",
      "cl_crosshair_recoil": "0",
      "cl_crosshair_screen_height": "1024",
      "cl_crosshair_sniper_width": "1",
      "cl_crosshair_t": "0",
      "cl_crosshair_thickness": "2",
      "cl_crosshaircolor_a": "255",
-     "cl_crosshaircolor_b": "159",
-     "cl_crosshaircolor_g": "255",
+     "cl_crosshaircolor_b": "255",
+     "cl_crosshaircolor_g": "229",
      "cl_crosshaircolor_r": "0",
-     "cl_crosshairdot": "1",
+     "cl_crosshairdot": "0",
      "cl_crosshairoutline_a": "255",
      "cl_crosshairoutline_b": "0",
      "cl_crosshairoutline_g": "0",
@@ -19670,7 +19684,7 @@
      "Keyboard": "Logitech G Pro X TKL RAPID Black",
      "Monitor": "ZOWIE XL2586X+",
      "Mouse": "ZOWIE EC2-DW Black",
-     "Mousepad": "Zowie Mousepad (Unreleased)"
+     "Mousepad": "Zowie G-SR 4"
     },
     "settings": {
      "Aspect Ratio": "5:4",
@@ -21400,6 +21414,17 @@
   }
  ],
  "povs": [
+  {
+   "crosshair_code": "CSh6cDwObZ4jahyG8EJtLvFxpLssOsqXkt4KnrpqoGCySZ",
+   "event": "",
+   "map": "de_mirage",
+   "published_at": 1798124192.7075052,
+   "source": "faceit",
+   "steamid": "76561198200982290",
+   "title": "molodoy 2x 4K | CS2 POV (22-10, 2.21 Rating) Mirage | FACEIT 3,931 ELO | 23 Dec. 2026",
+   "views": 0,
+   "youtube_id": "bUsIr7kPSxU"
+  },
   {
    "crosshair_code": "CS9NzvU33CWskJpexizO9naD5SAVzEDV2ZJhjVsSXiKbXH",
    "event": "",
@@ -24383,8 +24408,8 @@
    "name": "PARIVISION"
   },
   {
-   "logo": "private-loan-loaned-by-nuclear-tigeres.png",
-   "name": "PRIVATE (loan) Loaned by Nuclear TigeRES"
+   "logo": "private.png",
+   "name": "PRIVATE"
   },
   {
    "logo": "pure.png",
