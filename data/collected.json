@@ -1326,7 +1326,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1798023019.1975815,
+    "cybershoke": 1798109609.922486,
     "prosettings": 1797868552.9583032
    }
   },
@@ -3004,7 +3004,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1798023019.1975815,
+    "cybershoke": 1798109609.922486,
     "prosettings": 1797951768.207632
    }
   },
@@ -3783,7 +3783,7 @@
   },
   "cobrazera": {
    "tried": {
-    "cybershoke": 1798023019.1975815
+    "cybershoke": 1798109609.922486
    }
   },
   "cptkurtka023": {
@@ -9377,7 +9377,7 @@
   },
   "krabeni": {
    "prosettings": {
-    "checked_at": 1797259239.1778429,
+    "checked_at": 1798109609.922486,
     "cvars": {
      "cl_crosshair_drawoutline": "0",
      "cl_crosshair_dynamic_maxdist_splitratio": "0.3",
@@ -9461,7 +9461,7 @@
    },
    "tried": {
     "cybershoke": 1797998083.7455976,
-    "prosettings": 1797259239.1778429
+    "prosettings": 1798109609.922486
    }
   },
   "krimbo": {
@@ -9696,7 +9696,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1798023019.1975815,
+    "cybershoke": 1798109609.922486,
     "prosettings": 1797868552.9583032
    }
   },
@@ -16039,7 +16039,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1798023019.1975815,
+    "cybershoke": 1798109609.922486,
     "prosettings": 1797259239.1778429
    }
   },
@@ -20256,7 +20256,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1798023019.1975815,
+    "cybershoke": 1798109609.922486,
     "prosettings": 1797339328.849918
    }
   },
