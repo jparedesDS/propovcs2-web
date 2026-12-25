@@ -1633,7 +1633,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1798115686.9273114,
+    "cybershoke": 1798202286.504456,
     "prosettings": 1797257924.8391008
    }
   },
@@ -2515,7 +2515,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1798115686.9273114,
+    "cybershoke": 1798202286.504456,
     "prosettings": 1798196527.8987937
    }
   },
@@ -2959,7 +2959,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1798115686.9273114,
+    "cybershoke": 1798202286.504456,
     "prosettings": 1797259239.1778429
    }
   },
@@ -3956,7 +3956,7 @@
   },
   "d1ledez": {
    "prosettings": {
-    "checked_at": 1797256647.2726371,
+    "checked_at": 1798202286.504456,
     "cvars": {
      "cl_crosshair_drawoutline": "0",
      "cl_crosshair_dynamic_maxdist_splitratio": "1",
@@ -4001,7 +4001,7 @@
      "Keyboard": "Wooting 80HE Ghost",
      "Monitor": "ZOWIE XL2546K",
      "Mouse": "Logitech G Pro X2 SUPERSTRIKE Lunar Eclipse",
-     "Mousepad": "Zowie Mousepad (Unreleased)"
+     "Mousepad": "Zowie G-SR 4"
     },
     "parser": 2,
     "settings": {
@@ -4029,7 +4029,7 @@
     }
    },
    "tried": {
-    "prosettings": 1797256647.2726371
+    "prosettings": 1798202286.504456
    }
   },
   "decenty": {
@@ -4775,7 +4775,7 @@
     "updated": "2026-11-10"
    },
    "prosettings": {
-    "checked_at": 1797257924.8391008,
+    "checked_at": 1798202286.504456,
     "cvars": {
      "cl_crosshair_drawoutline": "0",
      "cl_crosshair_dynamic_maxdist_splitratio": "1",
@@ -4859,7 +4859,7 @@
    },
    "tried": {
     "cybershoke": 1797951768.207632,
-    "prosettings": 1797257924.8391008
+    "prosettings": 1798202286.504456
    }
   },
   "el1an": {
@@ -7068,7 +7068,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1798115686.9273114,
+    "cybershoke": 1798202286.504456,
     "prosettings": 1797887800.6865802
    }
   },
@@ -7806,7 +7806,7 @@
   },
   "jboen": {
    "prosettings": {
-    "checked_at": 1797257924.8391008,
+    "checked_at": 1798202286.504456,
     "cvars": {
      "cl_crosshair_drawoutline": "0",
      "cl_crosshair_dynamic_maxdist_splitratio": "1",
@@ -7890,7 +7890,7 @@
     }
    },
    "tried": {
-    "prosettings": 1797257924.8391008
+    "prosettings": 1798202286.504456
    }
   },
   "jcobbb": {
@@ -8699,7 +8699,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1798115686.9273114,
+    "cybershoke": 1798202286.504456,
     "prosettings": 1797257924.8391008
    }
   },
@@ -9552,7 +9552,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1798115686.9273114,
+    "cybershoke": 1798202286.504456,
     "prosettings": 1798109609.922486
    }
   },
@@ -13825,7 +13825,7 @@
     "updated": "2026-12-21"
    },
    "prosettings": {
-    "checked_at": 1797257924.8391008,
+    "checked_at": 1798202286.504456,
     "cvars": {
      "cl_bob_lower_amt": "21",
      "cl_bobamt_lat": "0.1",
@@ -13913,7 +13913,7 @@
    },
    "tried": {
     "cybershoke": 1798163066.415944,
-    "prosettings": 1797257924.8391008
+    "prosettings": 1798202286.504456
    }
   },
   "nertz": {
@@ -16230,7 +16230,7 @@
   },
   "s1ren": {
    "prosettings": {
-    "checked_at": 1797256370.9300232,
+    "checked_at": 1798202286.504456,
     "cvars": {
      "cl_bob_lower_amt": "5",
      "cl_bobamt_lat": "0.33",
@@ -16318,7 +16318,7 @@
     }
    },
    "tried": {
-    "prosettings": 1797256370.9300232
+    "prosettings": 1798202286.504456
    }
   },
   "s1zzi": {
@@ -20960,7 +20960,7 @@
     "updated": "2026-12-10"
    },
    "prosettings": {
-    "checked_at": 1797257924.8391008,
+    "checked_at": 1798202286.504456,
     "cvars": {
      "cl_bob_lower_amt": "14",
      "cl_bobamt_lat": "0.4",
@@ -21049,7 +21049,7 @@
    },
    "tried": {
     "cybershoke": 1797887800.6865802,
-    "prosettings": 1797257924.8391008
+    "prosettings": 1798202286.504456
    }
   },
   "xielo": {
@@ -21376,7 +21376,7 @@
   },
   "yuurih": {
    "prosettings": {
-    "checked_at": 1797257924.8391008,
+    "checked_at": 1798202286.504456,
     "cvars": {
      "cl_bob_lower_amt": "10",
      "cl_bobamt_lat": "0.33",
@@ -21465,7 +21465,7 @@
    },
    "tried": {
     "cybershoke": 1798145716.2090518,
-    "prosettings": 1797257924.8391008
+    "prosettings": 1798202286.504456
    }
   },
   "yxngstxr": {
