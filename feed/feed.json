@@ -1,6 +1,27 @@
 {
  "changes": [
   {
+   "at": 1798208043.7354586,
+   "key": "Sensitivity",
+   "name": "syph0",
+   "new": "1.05",
+   "old": "1.03"
+  },
+  {
+   "at": 1798208043.7354586,
+   "key": "eDPI",
+   "name": "syph0",
+   "new": "840",
+   "old": "824"
+  },
+  {
+   "at": 1798208043.7354586,
+   "key": "Keyboard",
+   "name": "syph0",
+   "new": "Wooting 80HE+ Frost",
+   "old": "ICONIKA ERF80HE FLOW"
+  },
+  {
    "at": 1798119240.5009892,
    "key": "Keyboard",
    "name": "Twistzz",
@@ -4305,14 +4326,14 @@
   {
    "benched": false,
    "country": "Kazakhstan",
-   "crosshair": "CSHd7zrN8febbGS9hfuXX84sSnu5jjeBejqTfnypEUsfLW",
-   "crosshair_at": 1796458921.0098937,
+   "crosshair": "CSeQx2QnzMwNepkP7q4zoN2tFUnyBCPhpa88Rz6KGHvirA",
+   "crosshair_at": 1798208029.579954,
    "demand": 75.3,
    "hltv_team": "Nemiga",
    "name": "syph0",
    "playlist_id": "PLOMg28B_dKjE",
    "prosettings": {
-    "checked_at": 1796391328.7395902,
+    "checked_at": 1798208043.733035,
     "cvars": {
      "cl_crosshair_drawoutline": "0",
      "cl_crosshair_dynamic_maxdist_splitratio": "1",
@@ -4363,7 +4384,7 @@
     "gear": {
      "Earphones": "Shure SE215 Clear",
      "Headset": "HyperX Cloud II",
-     "Keyboard": "ICONIKA ERF80HE FLOW",
+     "Keyboard": "Wooting 80HE+ Frost",
      "Monitor": "ZOWIE XL2546K",
      "Mouse": "ZOWIE U2-DW Black",
      "Mousepad": "Zowie G-SR II"
@@ -4374,10 +4395,10 @@
      "Hz": "1000",
      "Resolution": "1280x960",
      "Scaling Mode": "Stretched",
-     "Sensitivity": "1.03",
+     "Sensitivity": "1.05",
      "Windows Sensitivity": "6",
      "Zoom Sensitivity": "1",
-     "eDPI": "824"
+     "eDPI": "840"
     }
    },
    "prosettings_url": "https://prosettings.net/players/syph0/",
@@ -21414,6 +21435,17 @@
   }
  ],
  "povs": [
+  {
+   "crosshair_code": "CSeQx2QnzMwNepkP7q4zoN2tFUnyBCPhpa88Rz6KGHvirA",
+   "event": "",
+   "map": "de_mirage",
+   "published_at": 1798211945.4611275,
+   "source": "faceit",
+   "steamid": "76561198409543515",
+   "title": "syph0 CS2 POV ⚡ 2x 4K | Mirage (27-17, 1.79 Rating) | FACEIT 3,833 ELO | 24 Dec. 2026",
+   "views": 0,
+   "youtube_id": "pzelZ-x6Ocg"
+  },
   {
    "crosshair_code": "CS3UpYVf8DXtYhNxTRkrfv4R556pvpEpx58WjfTMZieWpJ",
    "event": "",
