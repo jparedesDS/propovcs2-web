@@ -1,6 +1,20 @@
 {
  "changes": [
   {
+   "at": 1798294438.7271345,
+   "key": "Resolution",
+   "name": "rain",
+   "new": "1600x1024",
+   "old": "1600x900"
+  },
+  {
+   "at": 1798294438.7271345,
+   "key": "Aspect Ratio",
+   "name": "rain",
+   "new": "16:10",
+   "old": "16:9"
+  },
+  {
    "at": 1798287265.0557394,
    "key": "Headset",
    "name": "shalfey",
@@ -2054,8 +2068,8 @@
   {
    "benched": false,
    "country": "Russia",
-   "crosshair": "CS9NzvU33CWskJpexizO9naD5SAVzEDV2ZJhjVsSXiKbXH",
-   "crosshair_at": 1798125282.6695023,
+   "crosshair": "CS68Od5mNVHhfYaqArh2FiJ8qA9e5nKbVZ37OA7hWpn6mS",
+   "crosshair_at": 1798300430.9600987,
    "demand": 22809.7,
    "hltv_team": "Spirit",
    "name": "donk",
@@ -5766,7 +5780,7 @@
    "name": "rain",
    "playlist_id": "PLeayjyFlzoBU",
    "prosettings": {
-    "checked_at": 1795701397.2390907,
+    "checked_at": 1798294438.7271345,
     "cvars": {
      "cl_bob_lower_amt": "5",
      "cl_bobamt_lat": "0.1",
@@ -5804,7 +5818,7 @@
      "cl_radar_square_with_scoreboard": "1",
      "hud_scaling": "0.95",
      "r_player_visibility_mode": "1",
-     "setting.msaa_samples": "4",
+     "setting.msaa_samples": "8",
      "setting.r_csgo_cmaa_enable": "0",
      "setting.r_texturefilteringquality": "4",
      "setting.shaderquality": "0",
@@ -5829,10 +5843,10 @@
      "Mousepad": "Pulsar eS Saturn Pro Black"
     },
     "settings": {
-     "Aspect Ratio": "16:9",
+     "Aspect Ratio": "16:10",
      "DPI": "800",
      "Hz": "1000",
-     "Resolution": "1600x900",
+     "Resolution": "1600x1024",
      "Scaling Mode": "Stretched",
      "Sensitivity": "0.92",
      "Windows Sensitivity": "6",
@@ -21486,6 +21500,17 @@
   }
  ],
  "povs": [
+  {
+   "crosshair_code": "CS68Od5mNVHhfYaqArh2FiJ8qA9e5nKbVZ37OA7hWpn6mS",
+   "event": "",
+   "map": "de_mirage",
+   "published_at": 1798304409.6159937,
+   "source": "faceit",
+   "steamid": "76561198386265483",
+   "title": "donk CS2 POV 🔥 ACE | Mirage (32-13, 2.10 Rating) | FACEIT 4,217 ELO | 25 Dec. 2026",
+   "views": 0,
+   "youtube_id": "UkLNLlIGlJY"
+  },
   {
    "crosshair_code": "CS7OUHLFkK5XZqANxWHXh4tKymopbbFjjPwO2veyqEOPLX",
    "event": "",
