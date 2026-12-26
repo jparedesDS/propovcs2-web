@@ -1,6 +1,13 @@
 {
  "changes": [
   {
+   "at": 1798292148.0073895,
+   "key": "Mouse",
+   "name": "Senzu",
+   "new": "Logitech G Pro X Superlight 2 Dex White",
+   "old": "Logitech G Pro X2 SUPERSTRIKE Lunar Eclipse"
+  },
+  {
    "at": 1798225101.4976187,
    "key": "Crosshair",
    "name": "Krimbo",
@@ -1640,7 +1647,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1798202286.504456,
+    "cybershoke": 1798292148.0073895,
     "prosettings": 1798225101.4976187
    }
   },
@@ -1974,7 +1981,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1798197321.3201349,
+    "cybershoke": 1798292148.0073895,
     "prosettings": 1798196527.8987937
    }
   },
@@ -5271,11 +5278,11 @@
   },
   "esenthial": {
    "prosettings": {
-    "checked_at": 1797256647.2726371,
+    "checked_at": 1798292148.0073895,
     "cvars": {
      "cl_crosshair_drawoutline": "0",
      "cl_crosshair_dynamic_maxdist_splitratio": "1",
-     "cl_crosshair_dynamic_splitalpha_innermod": "0.1",
+     "cl_crosshair_dynamic_splitalpha_innermod": "0",
      "cl_crosshair_dynamic_splitalpha_outermod": "1",
      "cl_crosshair_dynamic_splitdist": "3",
      "cl_crosshair_dynamic_spread_limit": "227",
@@ -5287,8 +5294,8 @@
      "cl_crosshair_t": "0",
      "cl_crosshair_thickness": "2",
      "cl_crosshaircolor_a": "255",
-     "cl_crosshaircolor_b": "0",
-     "cl_crosshaircolor_g": "255",
+     "cl_crosshaircolor_b": "255",
+     "cl_crosshaircolor_g": "252",
      "cl_crosshaircolor_r": "0",
      "cl_crosshairdot": "0",
      "cl_crosshairoutline_a": "255",
@@ -5307,7 +5314,7 @@
      "Keyboard": "ASUS ROG Falchion Ace 75 HE White",
      "Monitor": "ZOWIE XL2566K",
      "Mouse": "Logitech G Pro X Superlight 2 White",
-     "Mousepad": "Zowie Mousepad (Unreleased)"
+     "Mousepad": "Zowie G-SR 4"
     },
     "parser": 2,
     "settings": {
@@ -5333,7 +5340,7 @@
     }
    },
    "tried": {
-    "prosettings": 1797256647.2726371
+    "prosettings": 1798292148.0073895
    }
   },
   "fallen": {
@@ -5944,7 +5951,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1798197321.3201349,
+    "cybershoke": 1798292148.0073895,
     "prosettings": 1797886535.1958914
    }
   },
@@ -14236,7 +14243,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1798197321.3201349,
+    "cybershoke": 1798292148.0073895,
     "prosettings": 1798225101.4976187
    }
   },
@@ -15977,7 +15984,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1798197321.3201349,
+    "cybershoke": 1798292148.0073895,
     "prosettings": 1797886535.1958914
    }
   },
@@ -16685,21 +16692,21 @@
     "updated": "2026-11-25"
    },
    "prosettings": {
-    "checked_at": 1797257924.8391008,
+    "checked_at": 1798292148.0073895,
     "cvars": {
      "cl_crosshair_drawoutline": "0",
-     "cl_crosshair_dynamic_maxdist_splitratio": "1",
-     "cl_crosshair_dynamic_splitalpha_innermod": "0",
-     "cl_crosshair_dynamic_splitalpha_outermod": "1",
-     "cl_crosshair_dynamic_splitdist": "3",
-     "cl_crosshair_dynamic_spread_limit": "227",
-     "cl_crosshair_gap": "2",
-     "cl_crosshair_length": "3",
+     "cl_crosshair_dynamic_maxdist_splitratio": "0.3",
+     "cl_crosshair_dynamic_splitalpha_innermod": "1",
+     "cl_crosshair_dynamic_splitalpha_outermod": "0.4",
+     "cl_crosshair_dynamic_splitdist": "0",
+     "cl_crosshair_dynamic_spread_limit": "170",
+     "cl_crosshair_gap": "1",
+     "cl_crosshair_length": "2",
      "cl_crosshair_recoil": "0",
      "cl_crosshair_screen_height": "960",
      "cl_crosshair_sniper_width": "1",
      "cl_crosshair_t": "0",
-     "cl_crosshair_thickness": "1",
+     "cl_crosshair_thickness": "2",
      "cl_crosshaircolor_a": "255",
      "cl_crosshaircolor_b": "255",
      "cl_crosshaircolor_g": "255",
@@ -16740,7 +16747,7 @@
      "Headset": "HyperX Cloud II",
      "Keyboard": "SteelSeries Apex Pro TKL Gen 3 White",
      "Monitor": "ZOWIE XL2566K",
-     "Mouse": "Logitech G Pro X2 SUPERSTRIKE Lunar Eclipse",
+     "Mouse": "Logitech G Pro X Superlight 2 Dex White",
      "Mousepad": "SteelSeries QcK Performance Balance"
     },
     "parser": 2,
@@ -16768,7 +16775,7 @@
    },
    "tried": {
     "cybershoke": 1797868552.9583032,
-    "prosettings": 1797257924.8391008
+    "prosettings": 1798292148.0073895
    }
   },
   "sh1ro": {
@@ -21377,7 +21384,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1798197321.3201349,
+    "cybershoke": 1798292148.0073895,
     "prosettings": 1797886535.1958914
    }
   },
