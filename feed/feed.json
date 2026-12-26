@@ -2046,9 +2046,9 @@
   }
  ],
  "daily": {
-  "at": 1798200833.6595228,
-  "code": "CS8jZZdWiBtTRpTuaFr5r5WHNPfyxjSvYLifWAoKcGtozA",
-  "name": "KaiR0N-"
+  "at": 1798287403.0798712,
+  "code": "CS4S4QvbLLrha7FwnjOTKuz8c68TmPzqFZpYyXn5eWmv9A",
+  "name": "latto"
  },
  "players": [
   {
@@ -9619,7 +9619,7 @@
    "name": "magixx",
    "playlist_id": "PLOsB9ROlFRLA",
    "prosettings": {
-    "checked_at": 1797249234.5674076,
+    "checked_at": 1798287613.124728,
     "cvars": {
      "cl_bob_lower_amt": "5",
      "cl_bobamt_lat": "0.1",
@@ -21486,6 +21486,17 @@
   }
  ],
  "povs": [
+  {
+   "crosshair_code": "CS7OUHLFkK5XZqANxWHXh4tKymopbbFjjPwO2veyqEOPLX",
+   "event": "",
+   "map": "de_mirage",
+   "published_at": 1798290431.433191,
+   "source": "faceit",
+   "steamid": "76561199063238565",
+   "title": "magixx 2x 4K | CS2 POV (20-12, 1.74 Rating) Mirage | FACEIT 3,473 ELO | 26 Dec. 2026",
+   "views": 0,
+   "youtube_id": "aZZr6yFD91Q"
+  },
   {
    "crosshair_code": "CSFqhePMHiJq3OjYBiXv7VUdGRMZ4w7kVPqcUORzTtQ24T",
    "event": "",
