@@ -1375,7 +1375,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1798196527.8987937,
+    "cybershoke": 1798287381.1725488,
     "prosettings": 1797868552.9583032
    }
   },
@@ -3053,7 +3053,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1798196527.8987937,
+    "cybershoke": 1798287381.1725488,
     "prosettings": 1797951768.207632
    }
   },
@@ -3882,7 +3882,7 @@
   },
   "cobrazera": {
    "tried": {
-    "cybershoke": 1798196527.8987937
+    "cybershoke": 1798287381.1725488
    }
   },
   "cptkurtka023": {
@@ -8629,13 +8629,13 @@
   },
   "jottaaa": {
    "prosettings": {
-    "checked_at": 1797257924.8391008,
+    "checked_at": 1798287381.1725488,
     "cvars": {
      "cl_crosshair_drawoutline": "0",
-     "cl_crosshair_dynamic_maxdist_splitratio": "0.3",
-     "cl_crosshair_dynamic_splitalpha_innermod": "1",
-     "cl_crosshair_dynamic_splitalpha_outermod": "0.5",
-     "cl_crosshair_dynamic_splitdist": "6",
+     "cl_crosshair_dynamic_maxdist_splitratio": "1",
+     "cl_crosshair_dynamic_splitalpha_innermod": "0",
+     "cl_crosshair_dynamic_splitalpha_outermod": "1",
+     "cl_crosshair_dynamic_splitdist": "3",
      "cl_crosshair_dynamic_spread_limit": "227",
      "cl_crosshair_gap": "1",
      "cl_crosshair_length": "2",
@@ -8707,7 +8707,7 @@
    },
    "tried": {
     "cybershoke": 1798202286.504456,
-    "prosettings": 1797257924.8391008
+    "prosettings": 1798287381.1725488
    }
   },
   "jt": {
@@ -9795,7 +9795,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1798196527.8987937,
+    "cybershoke": 1798287381.1725488,
     "prosettings": 1797868552.9583032
    }
   },
@@ -16138,7 +16138,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1798196527.8987937,
+    "cybershoke": 1798287381.1725488,
     "prosettings": 1797259239.1778429
    }
   },
@@ -17537,21 +17537,21 @@
     "updated": "2026-12-17"
    },
    "prosettings": {
-    "checked_at": 1797257924.8391008,
+    "checked_at": 1798287381.1725488,
     "cvars": {
      "cl_crosshair_drawoutline": "0",
      "cl_crosshair_dynamic_maxdist_splitratio": "1",
      "cl_crosshair_dynamic_splitalpha_innermod": "0",
      "cl_crosshair_dynamic_splitalpha_outermod": "1",
-     "cl_crosshair_dynamic_splitdist": "3",
-     "cl_crosshair_dynamic_spread_limit": "227",
+     "cl_crosshair_dynamic_splitdist": "2",
+     "cl_crosshair_dynamic_spread_limit": "181",
      "cl_crosshair_gap": "1",
-     "cl_crosshair_length": "2",
+     "cl_crosshair_length": "1",
      "cl_crosshair_recoil": "0",
-     "cl_crosshair_screen_height": "960",
+     "cl_crosshair_screen_height": "768",
      "cl_crosshair_sniper_width": "1",
      "cl_crosshair_t": "0",
-     "cl_crosshair_thickness": "2",
+     "cl_crosshair_thickness": "1",
      "cl_crosshaircolor_a": "255",
      "cl_crosshaircolor_b": "14",
      "cl_crosshaircolor_g": "255",
@@ -17592,7 +17592,7 @@
      "Keyboard": "Wooting 80HE+ Frost",
      "Monitor": "ZOWIE XL2546K",
      "Mouse": "Zowie ZA12-DW",
-     "Mousepad": "Zowie Mousepad (Unreleased)"
+     "Mousepad": "Zowie G-SR 4"
     },
     "parser": 2,
     "settings": {
@@ -17619,7 +17619,7 @@
    },
    "tried": {
     "cybershoke": 1797887800.6865802,
-    "prosettings": 1797257924.8391008
+    "prosettings": 1798287381.1725488
    }
   },
   "spinx": {
@@ -20360,7 +20360,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1798196527.8987937,
+    "cybershoke": 1798287381.1725488,
     "prosettings": 1798225101.4976187
    }
   },
