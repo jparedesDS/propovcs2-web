@@ -2070,7 +2070,7 @@
    "country": "Russia",
    "crosshair": "CS68Od5mNVHhfYaqArh2FiJ8qA9e5nKbVZ37OA7hWpn6mS",
    "crosshair_at": 1798300430.9600987,
-   "demand": 22809.7,
+   "demand": 17335.4,
    "hltv_team": "Spirit",
    "name": "donk",
    "playlist_id": "PLaCmFFENtP_k",
@@ -2161,7 +2161,7 @@
    "country": "France",
    "crosshair": "CS2Rt4R9q329wNbsO5xJAcn9kNyNmtMAYwd9f3xsmsM8NN",
    "crosshair_at": 1796988906.321362,
-   "demand": 5326.8,
+   "demand": 907.4,
    "hltv_team": "Vitality",
    "name": "ZywOo",
    "playlist_id": "PLCzpdpkfehKc",
@@ -2343,7 +2343,7 @@
    "country": "United States",
    "crosshair": "CSCB5iAWxudyYWuvJQcdj2sf6OXesJSQ9MFzthpzpN2Nym",
    "crosshair_at": 1796026571.192437,
-   "demand": 106.0,
+   "demand": 43.7,
    "hltv_team": "Liquid",
    "name": "EliGE",
    "playlist_id": "PLJLwAAe_qTl8",
@@ -2434,7 +2434,7 @@
    "country": "Russia",
    "crosshair": "CS8jZZdWiBtTRpTuaFr5r5WHNPfyxjSvYLifWAoKcGtozA",
    "crosshair_at": 1797768829.2654283,
-   "demand": 30.7,
+   "demand": 34.3,
    "hltv_team": "Nemiga",
    "name": "KaiR0N-",
    "playlist_id": "PLFgxjSAclVP0",
@@ -2525,7 +2525,7 @@
    "country": "Brazil",
    "crosshair": "CSLRddo76wD8bV6G4yFHrrW8HK7ziZQOpDC5ddqhxtqpzA",
    "crosshair_at": 1798010031.3143969,
-   "demand": 7435.4,
+   "demand": 7989.7,
    "hltv_team": "FURIA",
    "name": "KSCERATO",
    "playlist_id": "PLSgBOXj_xx64",
@@ -2616,7 +2616,7 @@
    "country": "Brazil",
    "crosshair": "CSDnEmzG2nnusXh2PzbNvL8uW6n3xRGDi2dMcBsGpJyLnR",
    "crosshair_at": 1796116004.1727166,
-   "demand": 130.1,
+   "demand": 341.9,
    "hltv_team": "MIBR",
    "name": "insani",
    "playlist_id": "",
@@ -2889,7 +2889,7 @@
    "country": "Canada",
    "crosshair": "CSFscmuTV5hDEztsry8cLXjfXSBRvkpYSpTFAnYxUrz4Qh",
    "crosshair_at": 1795683430.86464,
-   "demand": 186.0,
+   "demand": 37.7,
    "hltv_team": "FaZe",
    "name": "Twistzz",
    "playlist_id": "PLXKykeFDi2XE",
@@ -9796,7 +9796,7 @@
    "country": "Brazil",
    "crosshair": "CSTzoOeGZ9NB77HpY8rkXe9ASWE3MfQrxaSJRtAVuOn3EN",
    "crosshair_at": 1797174946.0953243,
-   "demand": 5043.2,
+   "demand": 4135.5,
    "hltv_team": "FURIA",
    "name": "FalleN",
    "playlist_id": "PLBCvP9fd8w04",
@@ -9887,7 +9887,7 @@
    "country": "Brazil",
    "crosshair": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF",
    "crosshair_at": 1797174946.0953243,
-   "demand": 25.6,
+   "demand": 45.7,
    "hltv_team": "FURIA",
    "name": "yuurih",
    "playlist_id": "",
@@ -9978,7 +9978,7 @@
    "country": "Ukraine",
    "crosshair": "CStd7kL4NHNKO3VZkL8XbqadmXZpquWuDZFP62PuXb8pqj",
    "crosshair_at": 1797689661.3447208,
-   "demand": 16304.4,
+   "demand": 5018.8,
    "hltv_team": "BC.Game",
    "name": "s1mple",
    "playlist_id": "PLKpzEK1HCqDg",
@@ -10069,7 +10069,7 @@
    "country": "Denmark",
    "crosshair": "CSLzULuoitXauus43638YvBWFdSiwzkQjVZWSryAkMb6tW",
    "crosshair_at": 1796742914.9479597,
-   "demand": 1.6,
+   "demand": 3.9,
    "hltv_team": "BC.Game",
    "name": "Magisk",
    "playlist_id": "PLEYX6vPDgxjU",
@@ -10156,7 +10156,7 @@
    "country": "Australia",
    "crosshair": "CSS9h9qEqFs6Jb9LZFdwWHNfuSXNXwH8U3GGDF9NB2xOym",
    "crosshair_at": 1797689661.3447208,
-   "demand": 2.8,
+   "demand": 2.0,
    "hltv_team": "BC.Game",
    "name": "asap",
    "playlist_id": "",
@@ -10231,7 +10231,7 @@
    "country": "Mongolia",
    "crosshair": "CS3UpYVf8DXtYhNxTRkrfv4R556pvpEpx58WjfTMZieWpJ",
    "crosshair_at": 1798192429.455705,
-   "demand": 1155.5,
+   "demand": 2154.9,
    "hltv_team": "BC.Game",
    "name": "Senzu",
    "playlist_id": "PLWIWFhSHKzaI",
@@ -10318,7 +10318,7 @@
    "country": "Mongolia",
    "crosshair": "CSfUwyvLtARFJuQDtqfWmAua8OyHTCeyUrXLDOpcQoOohD",
    "crosshair_at": 1795526128.7354407,
-   "demand": 43.4,
+   "demand": 256.8,
    "hltv_team": "BC.Game",
    "name": "mzinho",
    "playlist_id": "",
@@ -10481,7 +10481,7 @@
    "country": "China",
    "crosshair": "CSjopb9MTCdAsHoMcQxVFbmiRXXaDmJ2QOvQ5B46p6OVPH",
    "crosshair_at": 1793765729.8458433,
-   "demand": 3.6,
+   "demand": 2.5,
    "hltv_team": "TYLOO",
    "name": "JamYoung",
    "playlist_id": "PLPObdwB4-gh0",
@@ -11045,21 +11045,21 @@
   {
    "benched": false,
    "country": "Russia",
-   "crosshair": "CST2p6kSYLuaLtnmQRu97JodVCYH4BXBoxKESO5oQjMWQj",
-   "crosshair_at": 1796050178.0766013,
+   "crosshair": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF",
+   "crosshair_at": 1798368841.608654,
    "demand": 54.4,
    "hltv_team": "PARIVISION",
    "name": "xiELO",
    "playlist_id": "PLJqexjuloBdE",
    "prosettings": {
-    "checked_at": 1796061363.0775535,
+    "checked_at": 1798368871.8785138,
     "cvars": {
      "cl_crosshair_drawoutline": "0",
-     "cl_crosshair_dynamic_maxdist_splitratio": "1",
-     "cl_crosshair_dynamic_splitalpha_innermod": "0",
-     "cl_crosshair_dynamic_splitalpha_outermod": "1",
-     "cl_crosshair_dynamic_splitdist": "3",
-     "cl_crosshair_dynamic_spread_limit": "227",
+     "cl_crosshair_dynamic_maxdist_splitratio": "0.3",
+     "cl_crosshair_dynamic_splitalpha_innermod": "1",
+     "cl_crosshair_dynamic_splitalpha_outermod": "0.5",
+     "cl_crosshair_dynamic_splitdist": "6",
+     "cl_crosshair_dynamic_spread_limit": "226",
      "cl_crosshair_gap": "1",
      "cl_crosshair_length": "2",
      "cl_crosshair_recoil": "0",
@@ -11068,9 +11068,9 @@
      "cl_crosshair_t": "0",
      "cl_crosshair_thickness": "2",
      "cl_crosshaircolor_a": "255",
-     "cl_crosshaircolor_b": "0",
-     "cl_crosshaircolor_g": "249",
-     "cl_crosshaircolor_r": "3",
+     "cl_crosshaircolor_b": "229",
+     "cl_crosshaircolor_g": "255",
+     "cl_crosshaircolor_r": "0",
      "cl_crosshairdot": "0",
      "cl_crosshairoutline_a": "255",
      "cl_crosshairoutline_b": "0",
@@ -11078,7 +11078,7 @@
      "cl_crosshairoutline_r": "0",
      "cl_hud_color": "11",
      "cl_hud_radar_scale": "1",
-     "cl_ironsight_dot_scale": "1",
+     "cl_ironsight_dot_scale": "0.99",
      "cl_ironsight_usecrosshaircolor": "0",
      "cl_radar_always_centered": "1",
      "cl_radar_rotate": "1",
@@ -11103,7 +11103,7 @@
      "viewmodel_offset_z": "-1.5"
     },
     "gear": {
-     "Earphones": "WLMouse Huan IEM",
+     "Earphones": "WLMouse Huan IEM Black",
      "Headset": "ASUS ROG Delta II Black",
      "Keyboard": "ASUS ROG Falchion Ace 75 HE White",
      "Monitor": "ZOWIE XL2546K",
@@ -12251,7 +12251,7 @@
    "country": "Ukraine",
    "crosshair": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF",
    "crosshair_at": 1797174946.0953243,
-   "demand": 1726.3,
+   "demand": 1226.5,
    "hltv_team": "Natus Vincere",
    "name": "b1t",
    "playlist_id": "PLH744TABuZXw",
@@ -13142,7 +13142,7 @@
    "country": "Russia",
    "crosshair": "CSjuCFxmyMDR7eFaXevyQRbJBCEZcrOJUWJ2neYxx3TodP",
    "crosshair_at": 1796471825.2030556,
-   "demand": 0.4,
+   "demand": 2.1,
    "hltv_team": "BETBOOM",
    "name": "d1Ledez",
    "playlist_id": "",
@@ -14510,7 +14510,7 @@
    "country": "Lithuania",
    "crosshair": "CSOrscXLqUUwGpNt8p2NpxC2CoNqWXcRQwB8vhESkpATyF",
    "crosshair_at": 1796919338.9662533,
-   "demand": 63.9,
+   "demand": 68.0,
    "hltv_team": "FUT",
    "name": "dziugss",
    "playlist_id": "",
@@ -21501,36 +21501,47 @@
  ],
  "povs": [
   {
+   "crosshair_code": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF",
+   "event": "",
+   "map": "de_ancient",
+   "published_at": 1798372414.0128129,
+   "source": "faceit",
+   "steamid": "76561198141272052",
+   "title": "⚡ xiELO CS2 POV 2x 4K (24-16, 1.61 Rating) | Ancient | FACEIT 3,276 ELO | 26 Dec. 2026",
+   "views": 0,
+   "youtube_id": "5s2iBWkGF4I"
+  },
+  {
    "crosshair_code": "CS68Od5mNVHhfYaqArh2FiJ8qA9e5nKbVZ37OA7hWpn6mS",
    "event": "",
    "map": "de_mirage",
-   "published_at": 1798304409.6159937,
+   "published_at": 1798315211.0,
    "source": "faceit",
    "steamid": "76561198386265483",
    "title": "donk CS2 POV 🔥 ACE | Mirage (32-13, 2.10 Rating) | FACEIT 4,217 ELO | 25 Dec. 2026",
-   "views": 0,
+   "views": 6,
    "youtube_id": "UkLNLlIGlJY"
   },
   {
    "crosshair_code": "CS7OUHLFkK5XZqANxWHXh4tKymopbbFjjPwO2veyqEOPLX",
    "event": "",
    "map": "de_mirage",
-   "published_at": 1798290431.433191,
+   "published_at": 1798306216.0,
    "source": "faceit",
    "steamid": "76561199063238565",
    "title": "magixx 2x 4K | CS2 POV (20-12, 1.74 Rating) Mirage | FACEIT 3,473 ELO | 26 Dec. 2026",
-   "views": 0,
+   "views": 2,
    "youtube_id": "aZZr6yFD91Q"
   },
   {
    "crosshair_code": "CSFqhePMHiJq3OjYBiXv7VUdGRMZ4w7kVPqcUORzTtQ24T",
    "event": "",
    "map": "de_cache",
-   "published_at": 1798286099.8888,
+   "published_at": 1798297228.0,
    "source": "inbox",
    "steamid": "76561198991278425",
    "title": "⚡ Krabeni CS2 POV 4K (24-13, 1.63 Rating) | Cache | FACEIT",
-   "views": 0,
+   "views": 7,
    "youtube_id": "fmDoDStEDiE"
   },
   {
@@ -21541,7 +21552,7 @@
    "source": "faceit",
    "steamid": "76561198409543515",
    "title": "syph0 CS2 POV ⚡ 2x 4K | Mirage (27-17, 1.79 Rating) | FACEIT 3,833 ELO | 24 Dec. 2026",
-   "views": 13,
+   "views": 42,
    "youtube_id": "pzelZ-x6Ocg"
   },
   {
@@ -21552,7 +21563,7 @@
    "source": "faceit",
    "steamid": "76561198920720017",
    "title": "Senzu 4K | CS2 POV (27-7, 2.46 Rating) Dust2 | FACEIT 3,702 ELO | 25 Dec. 2026",
-   "views": 2,
+   "views": 5,
    "youtube_id": "t7jDaAd_Fvg"
   },
   {
@@ -21563,7 +21574,7 @@
    "source": "faceit",
    "steamid": "76561198171689321",
    "title": "🔥 smooya CS2 POV 2x ACE (19-7, 2.35 Rating) | Ancient | FACEIT 3,420 ELO | 24 Dec. 2026",
-   "views": 1,
+   "views": 2,
    "youtube_id": "SzDEDwfPJIw"
   },
   {
@@ -21574,7 +21585,7 @@
    "source": "faceit",
    "steamid": "76561198386265483",
    "title": "donk CS2 POV ⚡ 2x 4K | Anubis (41-22, 1.92 Rating) | FACEIT 5,299 ELO | 23 Dec. 2026",
-   "views": 4,
+   "views": 7,
    "youtube_id": "7tzyuC4b3Os"
   },
   {
@@ -21585,7 +21596,7 @@
    "source": "faceit",
    "steamid": "76561198200982290",
    "title": "molodoy 2x 4K | CS2 POV (22-10, 2.21 Rating) Mirage | FACEIT 3,931 ELO | 23 Dec. 2026",
-   "views": 5,
+   "views": 9,
    "youtube_id": "bUsIr7kPSxU"
   },
   {
@@ -21596,7 +21607,7 @@
    "source": "faceit",
    "steamid": "76561198386265483",
    "title": "donk CS2 POV (25-19, 1.43 Rating) | Dust2 | FACEIT 5,299 ELO | 22 Dec. 2026",
-   "views": 10,
+   "views": 17,
    "youtube_id": "k0oHUOjJjcw"
   },
   {
@@ -21607,7 +21618,7 @@
    "source": "faceit",
    "steamid": "76561198058500492",
    "title": "KSCERATO CS2 POV 💨 4K THROUGH SMOKE | Nuke (16-5, 1.82 Rating) | FACEIT 2,856 ELO | 23 Dec. 2026",
-   "views": 10,
+   "views": 20,
    "youtube_id": "gwjjlq9vogI"
   },
   {
@@ -21618,7 +21629,7 @@
    "source": "faceit",
    "steamid": "76561198178386506",
    "title": "Jorko 2x 4K | CS2 POV (24-11, 1.95 Rating) Nuke | FACEIT 3,607 ELO | 21 Dec. 2026",
-   "views": 15,
+   "views": 16,
    "youtube_id": "0tEn2hce-6U"
   },
   {
@@ -21629,7 +21640,7 @@
    "source": "faceit",
    "steamid": "76561198028458803",
    "title": "blameF CS2 POV 💨 4K THROUGH SMOKE | Mirage (56-22, 1.99 Rating) | FACEIT 3,170 ELO | 21 Dec. 2026",
-   "views": 12,
+   "views": 15,
    "youtube_id": "AT0DV-roIhE"
   },
   {
@@ -21640,7 +21651,7 @@
    "source": "faceit",
    "steamid": "76561198036125584",
    "title": "⚡ Jame CS2 POV 2x 4K (32-14, 1.74 Rating) | Dust2 | FACEIT 3,286 ELO | 21 Dec. 2026",
-   "views": 9,
+   "views": 10,
    "youtube_id": "xlx6sHBHbrk"
   },
   {
@@ -21651,7 +21662,7 @@
    "source": "faceit",
    "steamid": "76561198310561479",
    "title": "PR 4K | CS2 POV (25-12, 1.95 Rating) Anubis | FACEIT 4,321 ELO | 20 Dec. 2026",
-   "views": 38,
+   "views": 44,
    "youtube_id": "r9pDhUOQdHg"
   },
   {
@@ -21662,7 +21673,7 @@
    "source": "faceit",
    "steamid": "76561198850020186",
    "title": "latto CS2 POV 💨 4K THROUGH SMOKE | Mirage (31-21, 1.46 Rating) | FACEIT 3,088 ELO | 20 Dec. 2026",
-   "views": 7,
+   "views": 24,
    "youtube_id": "IPp88dt4qis"
   },
   {
@@ -21684,7 +21695,7 @@
    "source": "faceit",
    "steamid": "76561198157151718",
    "title": "KaiR0N- ACE | CS2 POV (28-12, 2.21 Rating) Anubis | FACEIT 3,528 ELO | 20 Dec. 2026",
-   "views": 15,
+   "views": 16,
    "youtube_id": "ziQbdGcOBL0"
   },
   {
@@ -21695,7 +21706,7 @@
    "source": "faceit",
    "steamid": "76561198005107817",
    "title": "🔥 Staehr CS2 POV ACE (28-14, 1.94 Rating) | Cache | FACEIT 3,993 ELO | 19 Dec. 2026",
-   "views": 18,
+   "views": 26,
    "youtube_id": "DcvXr7g3da0"
   },
   {
@@ -21717,7 +21728,7 @@
    "source": "faceit",
    "steamid": "76561198068422762",
    "title": "frozen ACE | CS2 POV (25-12, 1.74 Rating) Anubis | FACEIT 3,894 ELO | 18 Dec. 2026",
-   "views": 26,
+   "views": 31,
    "youtube_id": "LTQuCjIaiis"
   },
   {
@@ -21728,7 +21739,7 @@
    "source": "faceit",
    "steamid": "76561199076189612",
    "title": "💨 makazze CS2 POV ACE THROUGH SMOKE (25-7, 2.64 Rating) | Mirage | FACEIT 3,671 ELO | 18 Dec. 2026",
-   "views": 16,
+   "views": 18,
    "youtube_id": "_nGNxxF39MI"
   },
   {
@@ -21761,7 +21772,7 @@
    "source": "faceit",
    "steamid": "76561198372023214",
    "title": "⚡ Magnojez CS2 POV 2x 4K (35-26, 1.41 Rating) | Dust2 | FACEIT 4,782 ELO | 16 Dec. 2026",
-   "views": 43,
+   "views": 47,
    "youtube_id": "5DgV93ZhoXk"
   },
   {
@@ -21772,7 +21783,7 @@
    "source": "faceit",
    "steamid": "76561198991278425",
    "title": "Krabeni CS2 POV ⚡ 4K | Mirage (25-14, 1.86 Rating) | FACEIT 4,400 ELO | 16 Dec. 2026",
-   "views": 22,
+   "views": 24,
    "youtube_id": "vT3SyN_prvE"
   },
   {
@@ -21783,7 +21794,7 @@
    "source": "faceit",
    "steamid": "76561198309839541",
    "title": "SunPayus 4K | CS2 POV (20-10, 1.59 Rating) Dust2 | FACEIT 3,666 ELO | 15 Dec. 2026",
-   "views": 29,
+   "views": 32,
    "youtube_id": "ZxY_gQMXUZU"
   },
   {
@@ -21794,7 +21805,7 @@
    "source": "faceit",
    "steamid": "76561198193174134",
    "title": "⚡ xertioN CS2 POV 3x 4K (37-9, 3.22 Rating) | Dust2 | FACEIT 3,198 ELO | 15 Dec. 2026",
-   "views": 24,
+   "views": 28,
    "youtube_id": "MNrsl5-EJrw"
   },
   {
@@ -21805,7 +21816,7 @@
    "source": "inbox",
    "steamid": "76561197995817501",
    "title": "FL1T CS2 POV | Inferno (27-18, 1.53 Rating) | FACEIT",
-   "views": 19,
+   "views": 20,
    "youtube_id": "6_SgA4ISXwM"
   },
   {
@@ -21860,7 +21871,7 @@
    "source": "faceit",
    "steamid": "76561198362964332",
    "title": "🔥 xKacpersky CS2 POV ACE (29-22, 1.45 Rating) | Nuke | FACEIT 4,791 ELO | 13 Dec. 2026",
-   "views": 18,
+   "views": 21,
    "youtube_id": "4MhQyonOMX0"
   },
   {
@@ -21904,7 +21915,7 @@
    "source": "hltv",
    "steamid": "76561198053126645",
    "title": "NertZ CS2 POV (18-11, 1.50 Rating) 4K WALLBANG 🎯 | G2 ESPORTS vs THE ONE (Ancient)",
-   "views": 18,
+   "views": 19,
    "youtube_id": "TGfLhBScFmQ"
   },
   {
@@ -21926,7 +21937,7 @@
    "source": "hltv",
    "steamid": "76561198058500492",
    "title": "KSCERATO CS2 POV 1v3 CLUTCH (17-12, 1.20 Rating) | FURIA vs THE ONE (Dust2)",
-   "views": 51,
+   "views": 53,
    "youtube_id": "yIbm10HUn4M"
   },
   {
@@ -21937,7 +21948,7 @@
    "source": "hltv",
    "steamid": "76561197960690195",
    "title": "FalleN CS2 POV 4K ⚡ on Cache | FURIA vs The One (16-10, 1.51 Rating) | PGL Major Singapore 2026",
-   "views": 92,
+   "views": 95,
    "youtube_id": "CUBkmaTZ6bU"
   },
   {
@@ -21948,7 +21959,7 @@
    "source": "hltv",
    "steamid": "76561199063068840",
    "title": "w0nderful CS2 POV (23-9, 1.96 Rating) 4K ⚡ | NATUS VINCERE vs G2 ESPORTS (Dust2)",
-   "views": 10,
+   "views": 11,
    "youtube_id": "iUMBCv1UCu4"
   },
   {
@@ -21959,7 +21970,7 @@
    "source": "hltv",
    "steamid": "76561198995880877",
    "title": "zont1x CS2 POV 🔥 ACE | TEAM SPIRIT vs FURIA (Ancient) | 17-16, 1.30 Rating",
-   "views": 23,
+   "views": 26,
    "youtube_id": "9bktI1QATMA"
   },
   {
@@ -21970,7 +21981,7 @@
    "source": "hltv",
    "steamid": "76561198200982290",
    "title": "molodoy CS2 POV (21-7, 1.63 Rating) | FURIA vs TEAM SPIRIT (Mirage) | PGL Major Singapore 2026",
-   "views": 51,
+   "views": 52,
    "youtube_id": "R-Cy_p_rY1k"
   },
   {
@@ -21981,7 +21992,7 @@
    "source": "hltv",
    "steamid": "76561198386265483",
    "title": "donk CS2 POV on Dust2 | Team Spirit vs FURIA (28-18, 1.44 Rating) | PGL Major Singapore 2026",
-   "views": 94,
+   "views": 101,
    "youtube_id": "yTckzfwnJjU"
   },
   {
@@ -21992,7 +22003,7 @@
    "source": "hltv",
    "steamid": "76561197978835160",
    "title": "flameZ CS2 POV (18-16, 1.17 Rating) | TEAM VITALITY vs THE ONE (Cache) | PGL Major Singapore 2026",
-   "views": 46,
+   "views": 48,
    "youtube_id": "9qtStbVhtEk"
   },
   {
@@ -22003,7 +22014,7 @@
    "source": "hltv",
    "steamid": "76561198113666193",
    "title": "ZywOo CS2 POV | TEAM VITALITY vs THE ONE (Inferno) | 17-14, 1.13 Rating | PGL Major Singapore 2026",
-   "views": 79,
+   "views": 92,
    "youtube_id": "HCZV0sNmi4o"
   },
   {
@@ -22058,7 +22069,7 @@
    "source": "faceit",
    "steamid": "76561197961491680",
    "title": "⚡ tabseN CS2 POV 4K (28-13, 2.01 Rating) | Dust2 | FACEIT 3,305 ELO | 9 Dec. 2026",
-   "views": 49,
+   "views": 50,
    "youtube_id": "wrnKUmumeeY"
   },
   {
@@ -22091,7 +22102,7 @@
    "source": "faceit",
    "steamid": "76561197983956651",
    "title": "🎯 Magisk CS2 POV ACE WALLBANG (23-14, 1.79 Rating) | Nuke | FACEIT 3,203 ELO | 7 Dec. 2026",
-   "views": 19,
+   "views": 20,
    "youtube_id": "SWDucXJCMUA"
   },
   {
@@ -22124,7 +22135,7 @@
    "source": "faceit",
    "steamid": "76561198210626739",
    "title": "💨 zweih CS2 POV 4K THROUGH SMOKE (18-12, 1.59 Rating) | Dust2 | FACEIT 4,175 ELO | 6 Dec. 2026",
-   "views": 29,
+   "views": 31,
    "youtube_id": "fv_lczSooeg"
   },
   {
@@ -22135,7 +22146,7 @@
    "source": "hltv",
    "steamid": "76561198386265483",
    "title": "donk CS2 POV 🔥 ACE | TEAM SPIRIT vs MOUZ (Dust2) | 19-16, 1.34 Rating | PGL Major Singapore 2026",
-   "views": 178,
+   "views": 181,
    "youtube_id": "jxrdVFPLGcU"
   },
   {
@@ -22157,7 +22168,7 @@
    "source": "hltv",
    "steamid": "76561198850020186",
    "title": "latto CS2 POV on Inferno | Legacy vs Ninjas in Pyjamas (15-8, 1.34 Rating)",
-   "views": 23,
+   "views": 24,
    "youtube_id": "BLMlE5BAcp4"
   },
   {
@@ -22168,7 +22179,7 @@
    "source": "hltv",
    "steamid": "76561198044118796",
    "title": "XANTARES CS2 POV (20-17, 1.19 Rating) | AURORA GAMING vs TEAM FALCONS (Cache)",
-   "views": 66,
+   "views": 68,
    "youtube_id": "TDHjJOvy2GM"
   },
   {
@@ -22179,7 +22190,7 @@
    "source": "hltv",
    "steamid": "76561198074762801",
    "title": "m0NESY CS2 POV | TEAM FALCONS vs AURORA GAMING (Dust2) | 26-8, 1.84 Rating",
-   "views": 93,
+   "views": 101,
    "youtube_id": "Q5P-kIYK6mU"
   },
   {
@@ -22190,7 +22201,7 @@
    "source": "hltv",
    "steamid": "76561198050250233",
    "title": "iM CS2 POV ACE (28-18, 1.59 Rating) | NATUS VINCERE vs BB TEAM (Mirage) | PGL Major Singapore 2026",
-   "views": 139,
+   "views": 141,
    "youtube_id": "xyyqqWtZ0_g"
   },
   {
@@ -22201,7 +22212,7 @@
    "source": "hltv",
    "steamid": "76561197978835160",
    "title": "flameZ CS2 POV 4K THROUGH SMOKE 💨 on Dust2 | Team Vitality vs Ninjas in Pyjamas (18-12, 1.46 Rating)",
-   "views": 17,
+   "views": 18,
    "youtube_id": "eQnZXqobyN8"
   },
   {
@@ -22223,7 +22234,7 @@
    "source": "hltv",
    "steamid": "76561198855375325",
    "title": "Jimpphat CS2 POV 💨 4K THROUGH SMOKE | AURORA GAMING vs 100 THIEVES (Nuke) | 23-11, 1.51 Rating",
-   "views": 28,
+   "views": 32,
    "youtube_id": "cYx2Py-9Huc"
   },
   {
@@ -22245,7 +22256,7 @@
    "source": "hltv",
    "steamid": "76561198409543515",
    "title": "syph0 CS2 POV ACE 🔥 on Ancient | Nemiga Gaming vs MOUZ (17-18, 1.09 Rating)",
-   "views": 55,
+   "views": 61,
    "youtube_id": "Ck3owvo2x9Y"
   },
   {
@@ -22267,7 +22278,7 @@
    "source": "hltv",
    "steamid": "76561198194325317",
    "title": "dumau CS2 POV 💨 4K THROUGH SMOKE | LEGACY vs G2 ESPORTS (Dust2) | 21-13, 1.57 Rating",
-   "views": 47,
+   "views": 50,
    "youtube_id": "O4NaCP34SFY"
   },
   {
@@ -22278,7 +22289,7 @@
    "source": "hltv",
    "steamid": "76561198200982290",
    "title": "molodoy CS2 POV (23-4, 2.34 Rating) | FURIA vs NATUS VINCERE (Mirage) | PGL Major Singapore 2026",
-   "views": 24,
+   "views": 25,
    "youtube_id": "UQSdYg55EVc"
   },
   {
@@ -22300,7 +22311,7 @@
    "source": "hltv",
    "steamid": "76561198998266210",
    "title": "xelex CS2 POV (18-12, 1.52 Rating) 4K ⚡ | MOUZ vs 100 THIEVES (Inferno) | PGL Major Singapore 2026",
-   "views": 16,
+   "views": 17,
    "youtube_id": "1LVkaxp0Ec0"
   },
   {
@@ -22322,7 +22333,7 @@
    "source": "hltv",
    "steamid": "76561198875633179",
    "title": "dem0n CS2 POV 4K WALLBANG 🎯 on Ancient | FUT ESPORTS vs MOUZ (19-10, 1.63 Rating)",
-   "views": 223,
+   "views": 229,
    "youtube_id": "Jm7iR32pYTU"
   },
   {
@@ -22333,7 +22344,7 @@
    "source": "hltv",
    "steamid": "76561198113666193",
    "title": "ZywOo CS2 POV 4K (25-17, 1.45 Rating) | TEAM VITALITY vs G2 ESPORTS (Inferno)",
-   "views": 133,
+   "views": 141,
    "youtube_id": "ju98iK5LqFA"
   },
   {
@@ -22377,7 +22388,7 @@
    "source": "hltv",
    "steamid": "76561197997351207",
    "title": "rain CS2 POV on Ancient | 100 Thieves vs FlyQuest (23-3, 2.64 Rating)",
-   "views": 146,
+   "views": 150,
    "youtube_id": "zCCVuXkwTPs"
   },
   {
@@ -22410,7 +22421,7 @@
    "source": "hltv",
    "steamid": "76561198141272052",
    "title": "xiELO CS2 POV 3x 4K (26-20, 1.50 Rating) | PVISION vs 100 THIEVES (Dust2)",
-   "views": 31,
+   "views": 32,
    "youtube_id": "NPSW-AIX5co"
   },
   {
@@ -22487,7 +22498,7 @@
    "source": "hltv",
    "steamid": "76561197987713664",
    "title": "device CS2 POV ⚡ 4K | 100 THIEVES vs NEMIGA GAMING (Nuke) | 32-15, 1.88 Rating",
-   "views": 26,
+   "views": 27,
    "youtube_id": "81dEENPZQ2k"
   },
   {
@@ -22498,7 +22509,7 @@
    "source": "hltv",
    "steamid": "76561199430871803",
    "title": "cobrazera CS2 POV ⚡ 4K | THE MONGOLZ vs LYNN VISION GAMING (Inferno) | 18-14, 1.19 Rating",
-   "views": 29,
+   "views": 30,
    "youtube_id": "92jGYyIIF9w"
   },
   {
@@ -22520,7 +22531,7 @@
    "source": "hltv",
    "steamid": "76561198875633179",
    "title": "dem0n CS2 POV on Cache | FUT ESPORTS vs 100 Thieves (20-13, 1.33 Rating)",
-   "views": 166,
+   "views": 165,
    "youtube_id": "2mLITubz4d8"
   },
   {
@@ -22575,7 +22586,7 @@
    "source": "hltv",
    "steamid": "76561198138828475",
    "title": "Brollan CS2 POV | HEROIC vs FAZE CLAN (Nuke) | 15-10, 1.23 Rating | PGL Major Singapore 2026 Stage 1",
-   "views": 22,
+   "views": 25,
    "youtube_id": "WSKpCy2o8ao"
   },
   {
@@ -22619,7 +22630,7 @@
    "source": "hltv",
    "steamid": "76561198362964332",
    "title": "xKacpersky CS2 POV (23-15, 1.42 Rating) 4K ⚡ | NINJAS IN PYJAMAS vs M80 (Mirage)",
-   "views": 27,
+   "views": 28,
    "youtube_id": "wjo1jcCZAeQ"
   },
   {
@@ -22630,7 +22641,7 @@
    "source": "hltv",
    "steamid": "76561198016255205",
    "title": "Twistzz CS2 POV | FAZE CLAN vs GOSH (Mirage) | 21-7, 2.06 Rating | PGL Major Singapore 2026 Stage 1",
-   "views": 120,
+   "views": 117,
    "youtube_id": "-UiWFZbtEdw"
   },
   {
@@ -22707,7 +22718,7 @@
    "source": "faceit",
    "steamid": "76561198067722198",
    "title": "luchov 1v4 CLUTCH | CS2 POV (23-12, 1.72 Rating) Mirage | FACEIT 3,898 ELO | 18 Nov. 2026",
-   "views": 73,
+   "views": 75,
    "youtube_id": "Jol4fKiIo7Q"
   },
   {
@@ -22729,7 +22740,7 @@
    "source": "faceit",
    "steamid": "76561199076189612",
    "title": "⚡ makazze CS2 POV 2x 4K (25-8, 2.39 Rating) | Ancient | FACEIT 3,456 ELO | 18 Nov. 2026",
-   "views": 127,
+   "views": 129,
    "youtube_id": "pZ5HNLVjckU"
   },
   {
@@ -22740,7 +22751,7 @@
    "source": "faceit",
    "steamid": "76561198309839541",
    "title": "SunPayus ACE BLIND | CS2 POV (24-9, 2.04 Rating) Cache | FACEIT 3,772 ELO | 17 Nov. 2026",
-   "views": 40,
+   "views": 41,
    "youtube_id": "vIjkKIvCZzs"
   },
   {
@@ -22751,7 +22762,7 @@
    "source": "faceit",
    "steamid": "76561197989744167",
    "title": "⚡ apEX CS2 POV 4K (19-13, 1.53 Rating) | Dust2 | FACEIT 3,317 ELO | 17 Nov. 2026",
-   "views": 84,
+   "views": 87,
    "youtube_id": "YQOF_3uIkwQ"
   },
   {
@@ -22762,7 +22773,7 @@
    "source": "hltv",
    "steamid": "76561197997351207",
    "title": "rain CS2 POV 4K (18-12, 1.35 Rating) | FNATIC vs 100 THIEVES (Dust2)",
-   "views": 250,
+   "views": 253,
    "youtube_id": "jKgTvQ8vYpE"
   },
   {
@@ -22806,7 +22817,7 @@
    "source": "hltv",
    "steamid": "76561198138828475",
    "title": "Brollan CS2 POV ACE THROUGH SMOKE (16-13, 1.50 Rating) | HEROIC vs MAGIC (Cache)",
-   "views": 23,
+   "views": 24,
    "youtube_id": "VhPsAdBi-oE"
   },
   {
@@ -22883,7 +22894,7 @@
    "source": "hltv",
    "steamid": "76561197991272318",
    "title": "ropz CS2 POV 🎯 ACE WALLBANG | VITALITY vs FURIA (Dust2) | 20-12, 1.42 Rating | BLAST Rivals 2026 S2",
-   "views": 509,
+   "views": 512,
    "youtube_id": "ku-TnZkBNfU"
   },
   {
@@ -22894,7 +22905,7 @@
    "source": "hltv",
    "steamid": "76561199032006224",
    "title": "kyousuke CS2 POV 3x 4K (24-12, 2.03 Rating) | FALCONS vs LEGACY (Mirage) | BLAST Rivals 2026 S2",
-   "views": 87,
+   "views": 88,
    "youtube_id": "lQy-slgm8OI"
   },
   {
@@ -22905,7 +22916,7 @@
    "source": "hltv",
    "steamid": "76561198200982290",
    "title": "molodoy CS2 POV 4K WALLBANG 🎯 on Mirage | FURIA vs Vitality (21-5, 2.57 Rating)",
-   "views": 153,
+   "views": 152,
    "youtube_id": "gNdoXf2q2eQ"
   },
   {
@@ -22916,7 +22927,7 @@
    "source": "hltv",
    "steamid": "76561198113666193",
    "title": "ZywOo CS2 POV 🎯 4K WALLBANG | VITALITY vs FALCONS (Dust2) | 20-10, 1.47 Rating",
-   "views": 133,
+   "views": 135,
    "youtube_id": "yex534BQH8o"
   },
   {
@@ -22960,7 +22971,7 @@
    "source": "hltv",
    "steamid": "76561199063068840",
    "title": "w0nderful CS2 POV (20-8, 1.57 Rating) | NATUS VINCERE vs BB TEAM (Mirage) | IEM Beijing 2026",
-   "views": 91,
+   "views": 94,
    "youtube_id": "HDqDm3ATFHU"
   },
   {
@@ -23015,7 +23026,7 @@
    "source": "hltv",
    "steamid": "76561199203563345",
    "title": "910 CS2 POV ⚡ 3x 4K | THE MONGOLZ vs FURIA (Dust2) | 26-9, 2.00 Rating | IEM Beijing 2026",
-   "views": 77,
+   "views": 78,
    "youtube_id": "tKnFcacJcXY"
   },
   {
@@ -23048,7 +23059,7 @@
    "source": "hltv",
    "steamid": "76561199063068840",
    "title": "w0nderful CS2 POV (25-16, 1.54 Rating) 4K ⚡ | NATUS VINCERE vs FURIA (Cache) | IEM Beijing 2026",
-   "views": 42,
+   "views": 44,
    "youtube_id": "6cl9Jurg_xY"
   },
   {
@@ -23103,7 +23114,7 @@
    "source": "hltv",
    "steamid": "76561198372023214",
    "title": "Magnojez POV ⚡ 4K | BB TEAM vs 9Z GLOBANT (Ancient) | 23-13, 1.60 Rating | IEM Beijing 2026",
-   "views": 43,
+   "views": 44,
    "youtube_id": "YfnTHh0C-74"
   },
   {
@@ -23158,7 +23169,7 @@
    "source": "hltv",
    "steamid": "76561198951467648",
    "title": "khaN POV 4K WALLBANG (19-9, 1.74 Rating) | NEMIGA vs FURIA (Dust2) | PGL Masters Bucharest 2026",
-   "views": 102,
+   "views": 103,
    "youtube_id": "S313lZp0wWs"
   },
   {
@@ -23169,7 +23180,7 @@
    "source": "hltv",
    "steamid": "76561197973140692",
    "title": "mezii POV (22-14, 1.45 Rating) 4K THROUGH SMOKE 💨 | TEAM VITALITY vs NEMIGA (Dust2)",
-   "views": 137,
+   "views": 140,
    "youtube_id": "3yhRBczU2sc"
   },
   {
@@ -23312,7 +23323,7 @@
    "source": "hltv",
    "steamid": "76561198016255205",
    "title": "Twistzz POV (24-13, 1.81 Rating) ACE THROUGH SMOKE 💨 | FAZE CLAN vs K27 (Dust2) | RLG Tesla Cup 2026",
-   "views": 155,
+   "views": 158,
    "youtube_id": "MkIVxPjncr4"
   },
   {
@@ -23345,7 +23356,7 @@
    "source": "hltv",
    "steamid": "76561198044118796",
    "title": "XANTARES POV 4K WALLBANG 🎯 on Inferno | Aurora Gaming vs Team Liquid (18-14, 1.23 Rating)",
-   "views": 127,
+   "views": 128,
    "youtube_id": "4GFW6arQNU8"
   },
   {
@@ -23466,7 +23477,7 @@
    "source": "inbox",
    "steamid": "76561197996678278",
    "title": "TeSeS 4K THROUGH SMOKE | CS2 POV (30-14, 1.89 Rating) Cache | FACEIT",
-   "views": 41,
+   "views": 42,
    "youtube_id": "zw5w86MIv6c"
   },
   {
@@ -23521,7 +23532,7 @@
    "source": "faceit",
    "steamid": "76561198872013168",
    "title": "tN1R 4K | CS2 POV (30-21, 1.47 Rating) Dust2 | FACEIT 3,142 ELO | 22 Oct. 2026",
-   "views": 179,
+   "views": 181,
    "youtube_id": "FdhmCEdV6P4"
   },
   {
@@ -23609,7 +23620,7 @@
    "source": "faceit",
    "steamid": "76561198875633179",
    "title": "dem0n 4K WALLBANG | CS2 POV (31-16, 1.84 Rating) Dust2 | FACEIT 4,997 ELO | 19 Oct. 2026",
-   "views": 2489,
+   "views": 2503,
    "youtube_id": "snsLdRsUtpI"
   },
   {
@@ -23774,7 +23785,7 @@
    "source": "hltv",
    "steamid": "76561198005107817",
    "title": "Staehr ACE (19-9, 1.97 Rating) | ASTRALIS vs HOTU (Nuke) | Stake Pulse Beat III | 14 Oct. 2026",
-   "views": 375,
+   "views": 378,
    "youtube_id": "PuMqffUhosg"
   },
   {
@@ -23807,7 +23818,7 @@
    "source": "faceit",
    "steamid": "76561198184153575",
    "title": "JBa 2x 4K | CS2 POV (41-20, 1.88 Rating) Ancient | FACEIT 3,291 ELO | 12 Oct. 2026",
-   "views": 54,
+   "views": 55,
    "youtube_id": "8nta2EW-Dm8"
   },
   {
@@ -24005,7 +24016,7 @@
    "source": "faceit",
    "steamid": "76561198263656468",
    "title": "CacaNito ACE WALLBANG | CS2 POV (25-14, 1.71 Rating) Mirage | FACEIT 3,650 ELO | 8 Oct. 2026",
-   "views": 28,
+   "views": 31,
    "youtube_id": "Ctf4tkmE-Dg"
   },
   {
@@ -24181,7 +24192,7 @@
    "source": "hltv",
    "steamid": "76561198200982290",
    "title": "molodoy CS2 POV vs BetBoom Team (26-18) Cache | ESL Pro League Season 24 | Oct 3",
-   "views": 23,
+   "views": 24,
    "youtube_id": "TpMqbA1byBE"
   },
   {
@@ -24203,7 +24214,7 @@
    "source": "hltv",
    "steamid": "76561198113666193",
    "title": "ZywOo 2x 4K | CS2 POV vs 1win (17-5) Dust2 | ESL Pro League Season 24 | Oct 3",
-   "views": 14,
+   "views": 15,
    "youtube_id": "CsoUAZZ1QGA"
   },
   {
@@ -24357,7 +24368,7 @@
    "source": "inbox",
    "steamid": "76561198386265483",
    "title": "donk CS2 POV (21-17) Ancient | FACEIT",
-   "views": 25,
+   "views": 28,
    "youtube_id": "XhRdrEpC2zM"
   }
  ],
