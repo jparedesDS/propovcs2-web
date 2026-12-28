@@ -1,6 +1,13 @@
 {
  "changes": [
   {
+   "at": 1798456465.797725,
+   "key": "Mouse",
+   "name": "jcobbb",
+   "new": "ZOWIE U2-EW",
+   "old": "Dareu A950 Pro"
+  },
+  {
    "at": 1798294438.7271345,
    "key": "Resolution",
    "name": "rain",
@@ -5021,7 +5028,7 @@
    "name": "HeavyGod",
    "playlist_id": "PLLuXG0cGVJqM",
    "prosettings": {
-    "checked_at": 1795863450.5871723,
+    "checked_at": 1798456434.6878002,
     "cvars": {
      "cl_crosshair_drawoutline": "0",
      "cl_crosshair_dynamic_maxdist_splitratio": "0",
@@ -5949,14 +5956,14 @@
   {
    "benched": false,
    "country": "Poland",
-   "crosshair": "CSC6ezAOXQSejRKRHpBwPtDSFY7ot9AtVCkK2xH6xw4pzA",
-   "crosshair_at": 1795683430.86464,
+   "crosshair": "CSHDAB4S3QzsMks9q3v6obt9RixFkxCnmuJVHCEn6mb9QB",
+   "crosshair_at": 1798456438.9572704,
    "demand": 344.7,
    "hltv_team": "FaZe",
    "name": "jcobbb",
    "playlist_id": "PLDQqmhjfYKRU",
    "prosettings": {
-    "checked_at": 1796235279.5301182,
+    "checked_at": 1798456465.702177,
     "cvars": {
      "cl_crosshair_dynamic_maxdist_splitratio": "1",
      "cl_crosshair_dynamic_splitalpha_innermod": "0",
@@ -6010,7 +6017,7 @@
      "Headset": "SteelSeries Arctis Nova Elite Sage Gold",
      "Keyboard": "Razer Blackwidow V4 75%",
      "Monitor": "AOC AG246FK",
-     "Mouse": "Dareu A950 Pro",
+     "Mouse": "ZOWIE U2-EW",
      "Mousepad": "Corsair MM Anti-fray"
     },
     "settings": {
@@ -21500,6 +21507,17 @@
   }
  ],
  "povs": [
+  {
+   "crosshair_code": "CSHDAB4S3QzsMks9q3v6obt9RixFkxCnmuJVHCEn6mb9QB",
+   "event": "",
+   "map": "de_anubis",
+   "published_at": 1798459888.412125,
+   "source": "faceit",
+   "steamid": "76561198178737429",
+   "title": "jcobbb ACE | CS2 POV (20-17, 1.34 Rating) Anubis | FACEIT 3,594 ELO | 27 Dec. 2026",
+   "views": 0,
+   "youtube_id": "LyHesOzGkK8"
+  },
   {
    "crosshair_code": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF",
    "event": "",
