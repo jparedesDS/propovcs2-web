@@ -1,6 +1,27 @@
 {
  "changes": [
   {
+   "at": 1798469636.341379,
+   "key": "Keyboard",
+   "name": "venomzera",
+   "new": "Wooting 80HE+ Frost",
+   "old": "Wooting 80HE Ghost"
+  },
+  {
+   "at": 1798463636.308953,
+   "key": "Monitor",
+   "name": "dem0n",
+   "new": "ASUS ROG Swift PG259QWS Ace",
+   "old": "ZOWIE XL2586X+"
+  },
+  {
+   "at": 1798463636.308953,
+   "key": "Mousepad",
+   "name": "dem0n",
+   "new": "Artisan Ninja FX Zero Mid",
+   "old": "Artisan Key-83 Mid Purple"
+  },
+  {
    "at": 1798456465.797725,
    "key": "Mouse",
    "name": "jcobbb",
@@ -6533,13 +6554,13 @@
    "benched": false,
    "country": "Russia",
    "crosshair": "CSVTeQrTomPiGSFMaqZfqHqGhVAmQSusqKLXRrCM2swqQC",
-   "crosshair_at": 1797700557.4175246,
+   "crosshair_at": 1798473276.8284626,
    "demand": 0.0,
    "hltv_team": "",
    "name": "n0rb3r7",
-   "playlist_id": "",
+   "playlist_id": "PLZYnyW5UV4aE",
    "prosettings": {
-    "checked_at": 1796297951.3984442,
+    "checked_at": 1798473321.5058107,
     "cvars": {
      "cl_bob_lower_amt": "5",
      "cl_bobamt_lat": "0.33",
@@ -6551,13 +6572,13 @@
      "cl_crosshair_dynamic_splitalpha_outermod": "0.5",
      "cl_crosshair_dynamic_splitdist": "5",
      "cl_crosshair_dynamic_spread_limit": "142",
-     "cl_crosshair_gap": "2",
-     "cl_crosshair_length": "3",
+     "cl_crosshair_gap": "1",
+     "cl_crosshair_length": "2",
      "cl_crosshair_recoil": "0",
      "cl_crosshair_screen_height": "800",
      "cl_crosshair_sniper_width": "0",
      "cl_crosshair_t": "0",
-     "cl_crosshair_thickness": "1",
+     "cl_crosshair_thickness": "2",
      "cl_crosshaircolor_a": "255",
      "cl_crosshaircolor_b": "255",
      "cl_crosshaircolor_g": "255",
@@ -7793,7 +7814,7 @@
    "name": "venomzera",
    "playlist_id": "PLSa1A-vpkZj4",
    "prosettings": {
-    "checked_at": 1795876863.199522,
+    "checked_at": 1798469636.341379,
     "cvars": {
      "cl_crosshair_drawoutline": "0",
      "cl_crosshair_dynamic_maxdist_splitratio": "1",
@@ -7801,13 +7822,13 @@
      "cl_crosshair_dynamic_splitalpha_outermod": "1",
      "cl_crosshair_dynamic_splitdist": "3",
      "cl_crosshair_dynamic_spread_limit": "242",
-     "cl_crosshair_gap": "1",
-     "cl_crosshair_length": "2",
+     "cl_crosshair_gap": "2",
+     "cl_crosshair_length": "4",
      "cl_crosshair_recoil": "0",
      "cl_crosshair_screen_height": "1024",
      "cl_crosshair_sniper_width": "1",
      "cl_crosshair_t": "0",
-     "cl_crosshair_thickness": "2",
+     "cl_crosshair_thickness": "1",
      "cl_crosshaircolor_a": "255",
      "cl_crosshaircolor_b": "165",
      "cl_crosshaircolor_g": "255",
@@ -7833,7 +7854,7 @@
     },
     "gear": {
      "Headset": "Razer BlackShark V3 Pro Green",
-     "Keyboard": "Wooting 80HE Ghost",
+     "Keyboard": "Wooting 80HE+ Frost",
      "Monitor": "ZOWIE XL2566K",
      "Mouse": "Logitech G Pro X2 SUPERSTRIKE Lunar Eclipse",
      "Mousepad": "ZOWIE H-SR-SE BLUE II"
@@ -11140,7 +11161,7 @@
    "benched": false,
    "country": "Russia",
    "crosshair": "CSDoHL8A3iPTm5U8X9qR5ACf8hf5mUeARbKBEBpmzpATzh",
-   "crosshair_at": 1797351316.5515301,
+   "crosshair_at": 1798473276.8284626,
    "demand": 4.4,
    "hltv_team": "PARIVISION",
    "name": "FL1T",
@@ -13230,7 +13251,7 @@
    "name": "dem0n",
    "playlist_id": "PLYep7TfA-s58",
    "prosettings": {
-    "checked_at": 1795871547.586876,
+    "checked_at": 1798463636.3004746,
     "cvars": {
      "cl_crosshair_drawoutline": "0",
      "cl_crosshair_dynamic_maxdist_splitratio": "0.3",
@@ -13278,14 +13299,14 @@
      "Earphones": "Razer Moray Green (Unreleased)",
      "Headset": "Logitech G Pro X Headset",
      "Keyboard": "Wooting 60HE v2 Black",
-     "Monitor": "ZOWIE XL2586X+",
+     "Monitor": "ASUS ROG Swift PG259QWS Ace",
      "Mouse": "Finalmouse Ultralight X Prophecy Tfue Medium",
-     "Mousepad": "Artisan Key-83 Mid Purple"
+     "Mousepad": "Artisan Ninja FX Zero Mid"
     },
     "settings": {
      "Aspect Ratio": "4:3",
      "DPI": "800",
-     "Hz": "4000",
+     "Hz": "1000",
      "Resolution": "1280x960",
      "Scaling Mode": "Stretched",
      "Sensitivity": "0.75",
@@ -21507,6 +21528,17 @@
   }
  ],
  "povs": [
+  {
+   "crosshair_code": "CSVTeQrTomPiGSFMaqZfqHqGhVAmQSusqKLXRrCM2swqQC",
+   "event": "",
+   "map": "de_ancient",
+   "published_at": 1798478099.295739,
+   "source": "faceit",
+   "steamid": "76561198222442504",
+   "title": "n0rb3r7 CS2 POV ⚡ 2x 4K | Ancient (29-18, 1.79 Rating) | FACEIT 3,349 ELO | 27 Dec. 2026",
+   "views": 0,
+   "youtube_id": "Ok_9sUJk_Kg"
+  },
   {
    "crosshair_code": "CSHDAB4S3QzsMks9q3v6obt9RixFkxCnmuJVHCEn6mb9QB",
    "event": "",
