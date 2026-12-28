@@ -4062,23 +4062,23 @@
   },
   "decenty": {
    "prosettings": {
-    "checked_at": 1797257924.8391008,
+    "checked_at": 1798448124.0253515,
     "cvars": {
-     "cl_crosshair_drawoutline": "0",
-     "cl_crosshair_dynamic_maxdist_splitratio": "0.3",
-     "cl_crosshair_dynamic_splitalpha_innermod": "1",
-     "cl_crosshair_dynamic_splitalpha_outermod": "0.5",
-     "cl_crosshair_dynamic_splitdist": "7",
+     "cl_crosshair_drawoutline": "1",
+     "cl_crosshair_dynamic_maxdist_splitratio": "1",
+     "cl_crosshair_dynamic_splitalpha_innermod": "0.1",
+     "cl_crosshair_dynamic_splitalpha_outermod": "1",
+     "cl_crosshair_dynamic_splitdist": "3",
      "cl_crosshair_dynamic_spread_limit": "227",
-     "cl_crosshair_gap": "1",
-     "cl_crosshair_length": "2",
+     "cl_crosshair_gap": "2",
+     "cl_crosshair_length": "3",
      "cl_crosshair_recoil": "0",
      "cl_crosshair_screen_height": "960",
      "cl_crosshair_sniper_width": "1",
      "cl_crosshair_t": "0",
      "cl_crosshair_thickness": "2",
      "cl_crosshaircolor_a": "255",
-     "cl_crosshaircolor_b": "0",
+     "cl_crosshaircolor_b": "255",
      "cl_crosshaircolor_g": "255",
      "cl_crosshaircolor_r": "0",
      "cl_crosshairdot": "0",
@@ -4147,7 +4147,7 @@
    },
    "tried": {
     "cybershoke": 1798145716.2090518,
-    "prosettings": 1797257924.8391008
+    "prosettings": 1798448124.0253515
    }
   },
   "dem0n": {
@@ -4748,7 +4748,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1798225101.4976187,
+    "cybershoke": 1798448124.0253515,
     "prosettings": 1797910729.4088933
    }
   },
@@ -8060,7 +8060,7 @@
   },
   "jdc": {
    "cybershoke": {
-    "checked_at": 1797530547.220524,
+    "checked_at": 1798448124.0253515,
     "code": "CSMMAPBLdtJfj7G2Pa4ztomGHwOmtk5bxq93ZZ25x79hkX",
     "cvars": {
      "cl_crosshair_drawoutline": "0",
@@ -8197,7 +8197,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1797530547.220524,
+    "cybershoke": 1798448124.0253515,
     "prosettings": 1797936275.2578201
    }
   },
@@ -8504,7 +8504,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1798352915.0861628,
+    "cybershoke": 1798448124.0253515,
     "prosettings": 1797907890.4731915
    }
   },
@@ -13454,7 +13454,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1798352915.0861628,
+    "cybershoke": 1798448124.0253515,
     "prosettings": 1798196527.8987937
    }
   },
@@ -13798,7 +13798,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1798352915.0861628,
+    "cybershoke": 1798448124.0253515,
     "prosettings": 1798196527.8987937
    }
   },
@@ -18741,7 +18741,7 @@
   },
   "techno": {
    "tried": {
-    "cybershoke": 1798352915.0861628
+    "cybershoke": 1798448124.0253515
    }
   },
   "teses": {
