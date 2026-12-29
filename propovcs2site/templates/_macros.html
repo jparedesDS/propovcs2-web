@@ -16,6 +16,9 @@
 
 {% macro vid(v, show_code=False) %}<div class="vidw"><a class="vid" href="https://www.youtube.com/watch?v={{ v.youtube_id }}" rel="noopener"><div class="th" style="background-image:url(https://i.ytimg.com/vi/{{ v.youtube_id }}/mqdefault.jpg)"></div><div><p>{{ v.title }}</p><small>{{ t('n_views', n=v.views) }} · {{ v.published | human(lang) }}</small></div></a>{% if show_code and v.crosshair_code %}<button type="button" class="code" data-copy="{{ v.crosshair_code }}" title="{{ v.crosshair_code }}">⌖ {{ t('copy_this_crosshair') }}</button>{% endif %}</div>{% endmacro %}
 
+{# A POV as a picture to press; the large picture over the small one, there at once. #}
+{% macro povpic(v, label='') %}<a class="povpic" href="https://www.youtube.com/watch?v={{ v.youtube_id }}" rel="noopener" aria-label="{{ v.title }}" style="background-image:url(https://i.ytimg.com/vi/{{ v.youtube_id }}/maxresdefault.jpg),url(https://i.ytimg.com/vi/{{ v.youtube_id }}/mqdefault.jpg)"><span class="play"></span>{% if label %}<span class="tag">{{ label }}</span>{% endif %}</a>{% endmacro %}
+
 {% macro net(s) %}<a class="net" data-net="{{ s.key }}" href="{{ s.url }}" rel="noopener" target="_blank" style="--brand: {{ s.colour or '#F3F1EC' }}"><span class="net-ico">{{ s.icon | safe }}</span><span>{{ s.label }}</span>{% if s.always %}<em>{{ t('always_on') }}</em>{% endif %}</a>{% endmacro %}
 
 {% macro moved(c) %}{% if c.key == 'Crosshair' %}<span class="moved">{{ tile(code_view(c.old), 's') }} → {{ tile(code_view(c.new), 's') }}</span>{% else %}<s>{{ val(c.old) }}</s> → {{ val(c.new) }}{% endif %}{% endmacro %}

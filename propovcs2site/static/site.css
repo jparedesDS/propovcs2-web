@@ -79,6 +79,21 @@ code, pre, .mono { font-family: Mono, ui-monospace, monospace; }
 .daily a { text-decoration: none; } .daily small { color: var(--stone); display: block; }
 .daily code { display: block; margin-top: 8px; font-size: 11px; color: var(--stone); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 170px; }
 .daily .foot2 { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-top: 14px; font-size: 12.5px; color: var(--stone); }
+.povpic { display: block; position: relative; aspect-ratio: 16 / 9; border-radius: 12px; overflow: hidden; background: var(--graphite3) center / cover; }
+.povpic .play { position: absolute; inset: 0; margin: auto; width: 54px; height: 38px; border-radius: 10px; background: var(--yellow); box-shadow: 0 4px 14px rgba(0,0,0,.45); transition: transform .15s; }
+.povpic .play::after { content: ""; position: absolute; inset: 0; margin: auto; width: 0; height: 0; border-left: 15px solid var(--graphite); border-top: 9px solid transparent; border-bottom: 9px solid transparent; }
+.povpic:hover .play { transform: scale(1.12); }
+.povpic .tag { position: absolute; right: 10px; bottom: 10px; background: rgba(18,19,22,.88); color: var(--bone); border-radius: 7px; padding: 5px 9px; font: 700 12px/1.2 system-ui, "Segoe UI", sans-serif; }
+.hero:has(.with-pov) { grid-template-columns: minmax(0, 1fr) 400px; }
+.daily .povpic { margin: -16px -16px 14px; border-radius: 20px 20px 0 0; }
+.daily.with-pov .tile.m { width: 76px; height: 76px; } .daily .in > div { min-width: 0; } .daily.with-pov code { max-width: min(260px, 100%); }
+.latest { margin: 6px 0 24px; } .latest .hd { display: flex; align-items: baseline; gap: 14px; margin-bottom: 10px; } .latest h2 { margin: 0; }
+.latest .hd a { margin-left: auto; font-weight: 700; font-size: 14px; white-space: nowrap; }
+.strip { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+.strip .play { width: 42px; height: 30px; border-radius: 8px; } .strip .play::after { border-left-width: 12px; border-top-width: 7px; border-bottom-width: 7px; }
+.strip .nm { display: flex; align-items: center; gap: 9px; margin-top: 8px; text-decoration: none; min-width: 0; }
+.strip .nm .tile { width: 32px; height: 32px; } .strip .nm b, .strip .nm small { display: block; } .strip .nm small { font: 500 11px Mono, monospace; color: var(--dim); }
+.side { min-width: 0; } .side .povpic { margin-bottom: 12px; }
 .panel { background: var(--card); border-radius: 18px; overflow: hidden; box-shadow: 0 2px 0 var(--line); }
 .filters { display: grid; grid-template-columns: 1fr 200px 200px; gap: 12px; padding: 16px 18px 8px; }
 .filters input, .filters select { width: 100%; border: 1px solid #DAD7D0; border-radius: 10px; padding: 11px 14px; font: inherit; background: var(--card); color: var(--ink); }
@@ -242,6 +257,9 @@ details.fold[open] > summary::after { content: "▴"; }
   .yt { padding: 4px 10px; } .yt .t { display: none; }
   .hero, .phead, .follow { grid-template-columns: minmax(0, 1fr); }
   .hero > *, .phead > *, .follow > * { min-width: 0; }
+  .wide-only { display: none !important; }
+  .hero:has(.with-pov) { grid-template-columns: minmax(0, 1fr); }
+  .strip { display: flex; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; margin: 0 -14px; padding: 0 14px 6px; } .strip > div { flex: 0 0 62%; scroll-snap-align: center; }
   .filters { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } .filters input { grid-column: 1 / -1; }
   .teams, .teams:not(.flat) .tcard.free:not([hidden]) { grid-template-columns: minmax(0, 1fr); } .teams { padding: 10px; }
   h1 { overflow-wrap: anywhere; } .sortbar { gap: 6px 14px; }

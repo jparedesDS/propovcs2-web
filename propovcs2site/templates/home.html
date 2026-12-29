@@ -10,16 +10,24 @@
     <h1>{{ t('home_title') }}</h1>
     <p class="lead">{{ t('home_subtitle') }}</p>
     <div class="stats"><div><b>{{ totals.players }}</b><span>{{ t('stat_players') | upper }}</span></div><div><b>{{ teams | selectattr("name") | list | length }}</b><span>{{ t('stat_teams') | upper }}</span></div><div><b>{{ totals.povs }}</b><span>{{ t('stat_povs') | upper }}</span></div></div>
-    <div class="btns"><a class="pv big" href="{{ channel }}" rel="noopener"><span class="tri"></span>{{ t('watch_povs') }}</a><a class="cp big" href="{{ prefix }}/crosshairs/">{{ t('nav_crosshairs') }} ↗</a></div>
+    <div class="btns"><a class="pv big" href="{{ channel }}" rel="noopener"><span class="tri"></span>{{ t('watch_povs') }}</a><a class="cp big" href="{{ prefix }}/crosshairs/">{{ t('nav_crosshairs') }} ↗</a><a class="cp big wide-only" href="#" data-focus-search>⌕ {{ t('search') }}</a></div>
   </div>
   {% if daily %}
-  <div class="daily">
+  <div class="daily{% if daily_pov %} with-pov{% endif %}">
+    {% if daily_pov %}{{ mm.povpic(daily_pov, t('watch_pov')) }}{% endif %}
     <div class="label">⌖ {{ t('daily_crosshair') }}</div>
     <div class="in">{{ mm.tile(daily.crosshair_view, 'm') }}<div><a href="{{ prefix }}/players/{{ daily.slug }}/"><b>{{ daily.name }}</b></a><small>{{ daily.team }}</small>{% if daily.crosshair_code %}<code>{{ daily.crosshair_code }}</code>{% endif %}</div></div>
-    <div class="foot2">{{ mm.copy_button(daily.crosshair_code, t('copy_code')) }}{% if daily_pov %}<a href="https://www.youtube.com/watch?v={{ daily_pov.youtube_id }}" rel="noopener">{{ t('seen_in') }} ▶</a>{% endif %}</div>
+    <div class="foot2">{{ mm.copy_button(daily.crosshair_code, t('copy_code')) }}</div>
   </div>
   {% endif %}
 </section>
+
+{% if latest %}
+<section class="latest" data-latest>
+  <div class="hd"><h2>{{ t('latest_povs') }}</h2><a href="{{ prefix }}/videos/">{{ t('see_all_povs') }} →</a></div>
+  <div class="strip">{% for p, v in latest %}<div>{{ mm.povpic(v) }}<a class="nm" href="{{ prefix }}/players/{{ p.slug }}/">{{ mm.tile(p.crosshair_view, 's') }}<span><b>{{ p.name }}</b><small>{{ v.published | human(lang) }}</small></span></a></div>{% endfor %}</div>
+</section>
+{% endif %}
 
 <section class="panel" data-players>
   <div class="filters">

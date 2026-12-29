@@ -147,8 +147,9 @@
         apply();
       });
     });
-    var searchTo = document.querySelector('[data-focus-search]');
-    if (searchTo && search) searchTo.addEventListener('click', function (event) { event.preventDefault(); search.focus(); search.scrollIntoView({block: 'center'}); });
+    document.querySelectorAll('[data-focus-search]').forEach(function (button) {
+      button.addEventListener('click', function (event) { event.preventDefault(); search.focus(); search.scrollIntoView({block: 'center'}); });
+    });
     apply();
   }
 })();
