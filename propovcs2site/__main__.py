@@ -37,7 +37,7 @@ def collect(args) -> int:
         run(feed, data, time.time(), prosettings_page=page,
             cybershoke_config=lambda name, ids: cybershoke.fetch_config(
                 name, ids, prosettings.render_with_chrome),
-            views=lambda ids: youtube.fetch_views(ids, key),
+            views=lambda ids: youtube.fetch_views(ids, key), modified=client.modified,
             max_prosettings=args.max_prosettings, max_cybershoke=args.max_cybershoke)
     except Exception:  # never stop the build: what was read so far is kept
         logging.getLogger(__name__).exception("Collector run stopped early")
@@ -64,7 +64,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--data", default="", help="the collector's store (data/collected.json)")
     parser.add_argument("--config", default=str(ROOT / "site.yaml"), help="the site's settings")
     parser.add_argument("--max-prosettings", type=int, default=12)
-    parser.add_argument("--max-cybershoke", type=int, default=6)
+    parser.add_argument("--max-cybershoke", type=int, default=20)
     args = parser.parse_args(argv)
     if args.action == "collect":
         args.data = args.data or "data/collected.json"

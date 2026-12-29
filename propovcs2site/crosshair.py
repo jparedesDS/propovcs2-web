@@ -25,18 +25,67 @@ LETTERS = "ABCDEFGHJKLMNOPQRSTUVWXYZabcdefhijkmnopqrstuvwxyz23456789"
 UNKNOWN = 0xB0  # bits of byte 4 never seen set (the T style must be one of them)
 
 
-def decode(code: str) -> dict[str, str]:
-    """The code's commands; {} for an old or broken code, or one with something
-    not known here: never a guess."""
+def _raw(code: str) -> bytes:
+    """The code's 32 bytes; b"" for one that decode() does not read."""
     if not CODE.fullmatch(code or ""):
-        return {}
+        return b""
     number = 0
     for letter in reversed(code[2:]):
         number = number * 57 + LETTERS.index(letter)
     if number.bit_length() > 256:
-        return {}
+        return b""
     raw = number.to_bytes(32, "big")
     if sum(raw[1:]) & 0xFF != raw[0] or raw[1] != 1 or raw[4] & UNKNOWN:
+        return b""
+    return raw
+
+
+def at_height(code: str, height: str) -> str:
+    """The same crosshair for a `height` pixels high screen: cybershoke.net writes
+    1080 in every code (69 of 69, 29/12/2026) whatever the player plays at, and
+    the game scales by it. With the demo's height, its codes of an unchanged
+    crosshair are the demo's to the letter (24 of 24)."""
+    raw = bytearray(_raw(code))
+    if not raw or not str(height).isdigit():
+        return code
+    raw[2:4] = int(height).to_bytes(2, "little")
+    raw[0] = sum(raw[1:]) & 0xFF
+    number, letters = int.from_bytes(raw, "big"), ""
+    for _ in range(44):
+        number, letter = divmod(number, 57)
+        letters += LETTERS[letter]
+    return "CS" + letters
+
+
+def look(code: str) -> str | tuple:
+    """What is seen of the crosshair, to tell a new one from the same one written
+    again: not the screen height, nor a static one's (style 4) movement."""
+    values = decode(code)
+    if not values:
+        return code
+    still = values["cl_crosshairstyle"] == "4"
+    return tuple(sorted((k, v) for k, v in values.items() if k != "cl_crosshair_screen_height"
+                        and not (still and "_dynamic_" in k)))
+
+
+def newest(demo: tuple[str, float], shoke: tuple[str, float]) -> tuple[str, str, float]:
+    """(code, source, when) of the player's crosshair now, from their last demo's
+    and cybershoke.net's (code, when): the newer one. A cybershoke code that
+    cannot be read never takes a demo's place."""
+    if not demo[0]:
+        return (shoke[0], "cybershoke", shoke[1]) if shoke[0] else ("", "", 0.0)
+    height = decode(demo[0]).get("cl_crosshair_screen_height", "")
+    if (shoke[1] > demo[1] and height and decode(shoke[0])
+            and look(shoke[0]) != look(demo[0])):
+        return at_height(shoke[0], height), "cybershoke", shoke[1]
+    return demo[0], "demo", demo[1]
+
+
+def decode(code: str) -> dict[str, str]:
+    """The code's commands; {} for an old or broken code, or one with something
+    not known here: never a guess."""
+    raw = _raw(code)
+    if not raw:
         return {}
     split = int.from_bytes(raw[18:22], "little")
     values = {"cl_crosshairstyle": raw[4] & 0x0F, "cl_crosshairdot": raw[4] >> 6 & 1,
