@@ -5041,12 +5041,53 @@
    "name": "tenzy",
    "playlist_id": "PLcV4ZW8oIyVA",
    "prosettings": {
-    "checked_at": 1794861424.8253126,
-    "cvars": {},
-    "gear": {},
-    "settings": {}
+    "checked_at": 1798559646.6976743,
+    "cvars": {
+     "cl_crosshair_drawoutline": "0",
+     "cl_crosshair_dynamic_maxdist_splitratio": "1",
+     "cl_crosshair_dynamic_splitalpha_innermod": "0",
+     "cl_crosshair_dynamic_splitalpha_outermod": "1",
+     "cl_crosshair_dynamic_splitdist": "3",
+     "cl_crosshair_dynamic_spread_limit": "227",
+     "cl_crosshair_gap": "1",
+     "cl_crosshair_length": "2",
+     "cl_crosshair_recoil": "0",
+     "cl_crosshair_screen_height": "960",
+     "cl_crosshair_t": "0",
+     "cl_crosshair_thickness": "2",
+     "cl_crosshaircolor_a": "255",
+     "cl_crosshaircolor_b": "218",
+     "cl_crosshaircolor_g": "255",
+     "cl_crosshaircolor_r": "100",
+     "cl_crosshairdot": "0",
+     "cl_crosshairoutline_a": "255",
+     "cl_crosshairoutline_b": "0",
+     "cl_crosshairoutline_g": "0",
+     "cl_crosshairoutline_r": "0",
+     "cl_ironsight_dot_scale": "1",
+     "cl_ironsight_usecrosshaircolor": "0",
+     "viewmodel_fov": "68",
+     "viewmodel_offset_x": "2.5",
+     "viewmodel_offset_y": "0",
+     "viewmodel_offset_z": "-1.5"
+    },
+    "gear": {
+     "Mouse": "Logitech G Pro X2 SUPERSTRIKE Lunar Eclipse",
+     "Mousepad": "SteelSeries QcK Aqua"
+    },
+    "settings": {
+     "Aspect Ratio": "4:3",
+     "DPI": "800",
+     "Hz": "1000",
+     "Resolution": "1280x960",
+     "Scaling Mode": "Stretched",
+     "Sensitivity": "1.2",
+     "Windows Sensitivity": "6",
+     "Zoom Sensitivity": "0.99",
+     "eDPI": "960"
+    }
    },
-   "prosettings_url": "",
+   "prosettings_url": "https://prosettings.net/players/tenzy/",
    "steamid": "76561198853612047",
    "steamids": [
     "76561198853612047"
@@ -16345,12 +16386,50 @@
    "name": "sFade8",
    "playlist_id": "",
    "prosettings": {
-    "checked_at": 1795019653.901255,
-    "cvars": {},
+    "checked_at": 1798559636.7384264,
+    "cvars": {
+     "cl_crosshair_drawoutline": "0",
+     "cl_crosshair_dynamic_maxdist_splitratio": "0.3",
+     "cl_crosshair_dynamic_splitalpha_innermod": "1",
+     "cl_crosshair_dynamic_splitalpha_outermod": "0.5",
+     "cl_crosshair_dynamic_splitdist": "7",
+     "cl_crosshair_dynamic_spread_limit": "255",
+     "cl_crosshair_gap": "2",
+     "cl_crosshair_length": "2",
+     "cl_crosshair_recoil": "0",
+     "cl_crosshair_screen_height": "1080",
+     "cl_crosshair_t": "0",
+     "cl_crosshair_thickness": "1",
+     "cl_crosshaircolor_a": "255",
+     "cl_crosshaircolor_b": "255",
+     "cl_crosshaircolor_g": "255",
+     "cl_crosshaircolor_r": "0",
+     "cl_crosshairdot": "0",
+     "cl_crosshairoutline_a": "255",
+     "cl_crosshairoutline_b": "0",
+     "cl_crosshairoutline_g": "0",
+     "cl_crosshairoutline_r": "0",
+     "cl_ironsight_dot_scale": "1",
+     "cl_ironsight_usecrosshaircolor": "0",
+     "viewmodel_fov": "68",
+     "viewmodel_offset_x": "2.3",
+     "viewmodel_offset_y": "2",
+     "viewmodel_offset_z": "-2"
+    },
     "gear": {},
-    "settings": {}
+    "settings": {
+     "Aspect Ratio": "Unknown",
+     "DPI": "Unknown",
+     "Hz": "Unknown",
+     "Resolution": "Unknown",
+     "Scaling Mode": "Unknown",
+     "Sensitivity": "Unknown",
+     "Windows Sensitivity": "Unknown",
+     "Zoom Sensitivity": "Unknown",
+     "eDPI": "Unknown"
+    }
    },
-   "prosettings_url": "",
+   "prosettings_url": "https://prosettings.net/players/sfade8/",
    "steamid": "76561198964621199",
    "steamids": [
     "76561198964621199"
@@ -21001,13 +21080,13 @@
    "name": "L1haNg",
    "playlist_id": "",
    "prosettings": {
-    "checked_at": 1795958503.793155,
+    "checked_at": 1798559656.7859564,
     "cvars": {
      "cl_crosshair_drawoutline": "0",
-     "cl_crosshair_dynamic_maxdist_splitratio": "1",
-     "cl_crosshair_dynamic_splitalpha_innermod": "1",
-     "cl_crosshair_dynamic_splitalpha_outermod": "0.5",
-     "cl_crosshair_dynamic_splitdist": "7",
+     "cl_crosshair_dynamic_maxdist_splitratio": "0",
+     "cl_crosshair_dynamic_splitalpha_innermod": "0",
+     "cl_crosshair_dynamic_splitalpha_outermod": "0.3",
+     "cl_crosshair_dynamic_splitdist": "0",
      "cl_crosshair_dynamic_spread_limit": "227",
      "cl_crosshair_gap": "1",
      "cl_crosshair_length": "2",
@@ -21018,7 +21097,7 @@
      "cl_crosshair_thickness": "2",
      "cl_crosshaircolor_a": "255",
      "cl_crosshaircolor_b": "255",
-     "cl_crosshaircolor_g": "255",
+     "cl_crosshaircolor_g": "249",
      "cl_crosshaircolor_r": "0",
      "cl_crosshairdot": "0",
      "cl_crosshairoutline_a": "255",
@@ -21984,6 +22063,17 @@
   }
  ],
  "povs": [
+  {
+   "crosshair_code": "CS62C8ZqWuKx7XoOLnEn75cdbdtMMJMBaH5AjAS63CFNqF",
+   "event": "",
+   "map": "de_mirage",
+   "published_at": 1798565400.0,
+   "source": "faceit",
+   "steamid": "76561198176878303",
+   "title": "jL ACE | CS2 POV (22-7, 2.23 Rating) Mirage | FACEIT 3,906 ELO | 28 Dec. 2026",
+   "views": 0,
+   "youtube_id": "lPYFpjAt2zU"
+  },
   {
    "crosshair_code": "CSDbpCkznP6KJyXpHCx5yqu5F8SxeAGYzWuSr6D5rmFmEO",
    "event": "",
