@@ -1,6 +1,34 @@
 {
  "changes": [
   {
+   "at": 1798557612.8209503,
+   "key": "Keyboard",
+   "name": "Westmelon",
+   "new": "Wooting 80HE+ Frost",
+   "old": "ASUS ROG Falchion Ace 75 HE Red"
+  },
+  {
+   "at": 1798557602.8974578,
+   "key": "Sensitivity",
+   "name": "Starry",
+   "new": "0.7",
+   "old": "0.725"
+  },
+  {
+   "at": 1798557602.8974578,
+   "key": "eDPI",
+   "name": "Starry",
+   "new": "560",
+   "old": "580"
+  },
+  {
+   "at": 1798557602.8974578,
+   "key": "Keyboard",
+   "name": "Starry",
+   "new": "Wooting 80HE+ Frost",
+   "old": "ASUS ROG Falchion Ace 75 HE White"
+  },
+  {
    "at": 1798556176.9921832,
    "key": "Keyboard",
    "name": "EmiliaQAQ",
@@ -2071,34 +2099,6 @@
    "name": "SunPayus",
    "new": "1.9",
    "old": "1.7"
-  },
-  {
-   "at": 1794998104.4636898,
-   "key": "eDPI",
-   "name": "SunPayus",
-   "new": "760",
-   "old": "680"
-  },
-  {
-   "at": 1794998104.4636898,
-   "key": "Mouse",
-   "name": "SunPayus",
-   "new": "Logitech G Pro X Superlight 2 White",
-   "old": "Logitech G Pro X2 SUPERSTRIKE Lunar Eclipse"
-  },
-  {
-   "at": 1794998073.5290382,
-   "key": "Mousepad",
-   "name": "mzinho",
-   "new": "SteelSeries QcK Performance Speed",
-   "old": "SteelSeries QcK Performance Balance"
-  },
-  {
-   "at": 1794998073.5290382,
-   "key": "Keyboard",
-   "name": "mzinho",
-   "new": "Logitech G Pro X TKL Keyboard Black",
-   "old": "Logitech G Pro X TKL Keyboard White"
   }
  ],
  "daily": {
@@ -4017,7 +4017,7 @@
    "crosshair": "CSdp5HFntw4fQHz5fdMHqNeHunFWBoXb5jYq7JkaHHvirA",
    "crosshair_at": 1795698941.8642735,
    "demand": 17.5,
-   "hltv_team": "",
+   "hltv_team": "Legacy",
    "name": "HUASOPEEK",
    "playlist_id": "",
    "prosettings": {
@@ -4413,7 +4413,7 @@
    "crosshair": "CSeQx2QnzMwNepkP7q4zoN2tFUnyBCPhpa88Rz6KGHvirA",
    "crosshair_at": 1798208029.579954,
    "demand": 188.8,
-   "hltv_team": "Nemiga",
+   "hltv_team": "",
    "name": "syph0",
    "playlist_id": "PLOMg28B_dKjE",
    "prosettings": {
@@ -5037,7 +5037,7 @@
    "crosshair": "CSvA37Mou5tyXnWY3mN5u6UpZsmo8ryb5XW8b4wJdmsO3Z",
    "crosshair_at": 1794937253.6339033,
    "demand": 1.9,
-   "hltv_team": "",
+   "hltv_team": "magic",
    "name": "tenzy",
    "playlist_id": "PLcV4ZW8oIyVA",
    "prosettings": {
@@ -6321,6 +6321,92 @@
   },
   {
    "benched": false,
+   "country": "",
+   "crosshair": "",
+   "crosshair_at": 0.0,
+   "demand": 7.0,
+   "hltv_team": "",
+   "name": "MoDo",
+   "playlist_id": "",
+   "prosettings": {
+    "checked_at": 1798557582.8284109,
+    "cvars": {
+     "cl_crosshair_drawoutline": "0",
+     "cl_crosshair_dynamic_maxdist_splitratio": "1",
+     "cl_crosshair_dynamic_splitalpha_innermod": "0",
+     "cl_crosshair_dynamic_splitalpha_outermod": "1",
+     "cl_crosshair_dynamic_splitdist": "2",
+     "cl_crosshair_dynamic_spread_limit": "181",
+     "cl_crosshair_gap": "2",
+     "cl_crosshair_length": "2",
+     "cl_crosshair_recoil": "0",
+     "cl_crosshair_screen_height": "768",
+     "cl_crosshair_sniper_width": "1",
+     "cl_crosshair_t": "0",
+     "cl_crosshair_thickness": "2",
+     "cl_crosshaircolor_a": "255",
+     "cl_crosshaircolor_b": "255",
+     "cl_crosshaircolor_g": "255",
+     "cl_crosshaircolor_r": "0",
+     "cl_crosshairdot": "0",
+     "cl_crosshairoutline_a": "255",
+     "cl_crosshairoutline_b": "0",
+     "cl_crosshairoutline_g": "0",
+     "cl_crosshairoutline_r": "0",
+     "cl_hud_color": "8",
+     "cl_hud_radar_scale": "1",
+     "cl_ironsight_dot_scale": "1",
+     "cl_ironsight_usecrosshaircolor": "0",
+     "cl_radar_always_centered": "1",
+     "cl_radar_rotate": "1",
+     "cl_radar_scale": "0.4",
+     "cl_radar_square_with_scoreboard": "1",
+     "hud_scaling": "1",
+     "r_player_visibility_mode": "0",
+     "setting.msaa_samples": "8",
+     "setting.r_csgo_cmaa_enable": "0",
+     "setting.r_texturefilteringquality": "0",
+     "setting.shaderquality": "0",
+     "setting.videocfg_ao_detail": "0",
+     "setting.videocfg_dynamic_shadows": "1",
+     "setting.videocfg_fsr_detail": "0",
+     "setting.videocfg_hdr_detail": "-1",
+     "setting.videocfg_particle_detail": "0",
+     "setting.videocfg_shadow_quality": "0",
+     "setting.videocfg_texture_detail": "0",
+     "viewmodel_fov": "68",
+     "viewmodel_offset_x": "2.5",
+     "viewmodel_offset_y": "0",
+     "viewmodel_offset_z": "-1.5"
+    },
+    "gear": {
+     "Headset": "Razer BlackShark V3 Pro Green",
+     "Keyboard": "ASUS ROG Falchion Ace 75 HE Black",
+     "Monitor": "ZOWIE XL2586X+",
+     "Mouse": "ZOWIE U2-DW Black",
+     "Mousepad": "Artisan Ninja FX Zero XSoft Orange"
+    },
+    "settings": {
+     "Aspect Ratio": "4:3",
+     "DPI": "800",
+     "Hz": "1000",
+     "Resolution": "1280x960",
+     "Scaling Mode": "Stretched",
+     "Sensitivity": "1",
+     "Windows Sensitivity": "6",
+     "Zoom Sensitivity": "1",
+     "eDPI": "800.00"
+    }
+   },
+   "prosettings_url": "https://prosettings.net/players/modo/",
+   "steamid": "76561198350221098",
+   "steamids": [
+    "76561198350221098"
+   ],
+   "team": ""
+  },
+  {
+   "benched": false,
    "country": "Türkiye",
    "crosshair": "CSOrscXLqUUwGpNt8p2NpxC2CoNqWXcRQwB8vhESkpATyF",
    "crosshair_at": 1796559494.0890038,
@@ -6740,7 +6826,7 @@
    "crosshair": "CSK8V6xZaEYov33UMkkZC2iyUhn8BVDAPupfJXyLmx9MuV",
    "crosshair_at": 1796390249.2111125,
    "demand": 4.7,
-   "hltv_team": "Astralis",
+   "hltv_team": "",
    "name": "phzy",
    "playlist_id": "",
    "prosettings": {
@@ -7470,6 +7556,90 @@
   },
   {
    "benched": false,
+   "country": "",
+   "crosshair": "",
+   "crosshair_at": 0.0,
+   "demand": 4.5,
+   "hltv_team": "",
+   "name": "stressarN",
+   "playlist_id": "",
+   "prosettings": {
+    "checked_at": 1798557593.3768125,
+    "cvars": {
+     "cl_crosshair_drawoutline": "0",
+     "cl_crosshair_dynamic_maxdist_splitratio": "0",
+     "cl_crosshair_dynamic_splitalpha_innermod": "0",
+     "cl_crosshair_dynamic_splitalpha_outermod": "1",
+     "cl_crosshair_dynamic_splitdist": "3",
+     "cl_crosshair_dynamic_spread_limit": "227",
+     "cl_crosshair_gap": "2",
+     "cl_crosshair_length": "3",
+     "cl_crosshair_recoil": "0",
+     "cl_crosshair_screen_height": "960",
+     "cl_crosshair_sniper_width": "1",
+     "cl_crosshair_t": "0",
+     "cl_crosshair_thickness": "1",
+     "cl_crosshaircolor_a": "255",
+     "cl_crosshaircolor_b": "0",
+     "cl_crosshaircolor_g": "232",
+     "cl_crosshaircolor_r": "0",
+     "cl_crosshairdot": "0",
+     "cl_crosshairoutline_a": "255",
+     "cl_crosshairoutline_b": "0",
+     "cl_crosshairoutline_g": "0",
+     "cl_crosshairoutline_r": "0",
+     "cl_hud_color": "4",
+     "cl_hud_radar_scale": "1",
+     "cl_ironsight_dot_scale": "1",
+     "cl_ironsight_usecrosshaircolor": "0",
+     "cl_radar_always_centered": "1",
+     "cl_radar_rotate": "1",
+     "cl_radar_scale": "0.7",
+     "cl_radar_square_with_scoreboard": "1",
+     "hud_scaling": "1",
+     "r_player_visibility_mode": "1",
+     "setting.msaa_samples": "4",
+     "setting.r_csgo_cmaa_enable": "0",
+     "setting.r_texturefilteringquality": "2",
+     "setting.shaderquality": "0",
+     "setting.videocfg_ao_detail": "0",
+     "setting.videocfg_dynamic_shadows": "0",
+     "setting.videocfg_fsr_detail": "0",
+     "setting.videocfg_hdr_detail": "3",
+     "setting.videocfg_particle_detail": "0",
+     "setting.videocfg_shadow_quality": "0",
+     "setting.videocfg_texture_detail": "0",
+     "viewmodel_fov": "68",
+     "viewmodel_offset_x": "2.5",
+     "viewmodel_offset_y": "0",
+     "viewmodel_offset_z": "-1.5"
+    },
+    "gear": {
+     "Headset": "Razer BlackShark V3 Pro Green",
+     "Keyboard": "ASUS ROG Falchion Ace 75 HE Black",
+     "Monitor": "ZOWIE XL2566X+",
+     "Mouse": "ZOWIE EC1-DW Black",
+     "Mousepad": "BanKs Collection Heavy Claw by ESPTIGER (China Exclusive)"
+    },
+    "settings": {
+     "Aspect Ratio": "4:3",
+     "DPI": "800",
+     "Hz": "4000",
+     "Resolution": "1280x960",
+     "Scaling Mode": "Stretched",
+     "Sensitivity": "1.3",
+     "Windows Sensitivity": "6",
+     "Zoom Sensitivity": "1",
+     "eDPI": "1040.00"
+    }
+   },
+   "prosettings_url": "https://prosettings.net/players/stressarn/",
+   "steamid": "",
+   "steamids": [],
+   "team": ""
+  },
+  {
+   "benched": false,
    "country": "Hungary",
    "crosshair": "CSWdKS87ENmh5wSFHrTwXY8JGLocAazobeohNkFn5uF85P",
    "crosshair_at": 1796572561.965491,
@@ -7561,7 +7731,7 @@
    "crosshair": "CSQ9CMUfnUraY6XF6TzYqTPOUEAUCffZn82GqZpt8fSWif",
    "crosshair_at": 1794937253.6339033,
    "demand": 18.0,
-   "hltv_team": "",
+   "hltv_team": "magic",
    "name": "MaSvAl",
    "playlist_id": "",
    "prosettings": {
@@ -7583,7 +7753,7 @@
    "crosshair": "CSnssUnTv2ULTWsKnQkv7uNfnXXTZ9iU7VQid5u46uF85P",
    "crosshair_at": 1796390249.2111125,
    "demand": 0.8,
-   "hltv_team": "Astralis",
+   "hltv_team": "",
    "name": "ryu",
    "playlist_id": "",
    "prosettings": {
@@ -8553,7 +8723,7 @@
    "crosshair": "CSjUSNNAY5RBt2uVjLwEDEBz9ZBtWnA8Of6HWRuZpSjtxH",
    "crosshair_at": 1797008143.9504545,
    "demand": 729.5,
-   "hltv_team": "Spirit",
+   "hltv_team": "",
    "name": "zont1x",
    "playlist_id": "PLQFRX6B8KwWs",
    "prosettings": {
@@ -8644,7 +8814,7 @@
    "crosshair": "CSHMaMsuZ4tkuSMkpx6ajXU9XyuWcjcxMG5nKQKj8STPGH",
    "crosshair_at": 1794937253.6339033,
    "demand": 3.2,
-   "hltv_team": "",
+   "hltv_team": "magic",
    "name": "AW",
    "playlist_id": "",
    "prosettings": {
@@ -10847,7 +11017,7 @@
    "crosshair": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF",
    "crosshair_at": 1793765729.8458433,
    "demand": 0.0,
-   "hltv_team": "TYLOO",
+   "hltv_team": "",
    "name": "Jee",
    "playlist_id": "",
    "prosettings": {
@@ -16020,7 +16190,7 @@
    "crosshair": "CSney6PaVPS2OQvOqGFUuV2B2qjwXfxEUvM3r6d4eWmv9A",
    "crosshair_at": 1794937253.6339033,
    "demand": 51.4,
-   "hltv_team": "",
+   "hltv_team": "magic",
    "name": "lattykk",
    "playlist_id": "",
    "prosettings": {
@@ -16110,7 +16280,7 @@
    "crosshair": "CS4deZ5nu9MaWeVQEyKafV36oiWpbbFjjPwO2veyqEOPLX",
    "crosshair_at": 1794937253.6339033,
    "demand": 0.0,
-   "hltv_team": "",
+   "hltv_team": "magic",
    "name": "sFade8",
    "playlist_id": "",
    "prosettings": {
@@ -17499,7 +17669,7 @@
    "crosshair": "CSxNamNvNf6tEfJchwOidtyr3NLKVvYy8tVBUpfvtmafVP",
    "crosshair_at": 1797321305.8016794,
    "demand": 3.1,
-   "hltv_team": "Astralis",
+   "hltv_team": "",
    "name": "siuhy",
    "playlist_id": "PLNYAsRh6Zh20",
    "prosettings": {
@@ -19086,6 +19256,88 @@
   {
    "benched": false,
    "country": "",
+   "crosshair": "",
+   "crosshair_at": 0.0,
+   "demand": 0.0,
+   "hltv_team": "",
+   "name": "SHOCK",
+   "playlist_id": "",
+   "prosettings": {
+    "checked_at": 1798557573.405465,
+    "cvars": {
+     "cl_bob_lower_amt": "21",
+     "cl_bobamt_lat": "0.33",
+     "cl_bobamt_vert": "0.14",
+     "cl_bobcycle": "0.98",
+     "cl_crosshair_drawoutline": "0",
+     "cl_crosshair_dynamic_maxdist_splitratio": "0.35",
+     "cl_crosshair_dynamic_splitalpha_innermod": "1",
+     "cl_crosshair_dynamic_splitalpha_outermod": "1",
+     "cl_crosshair_dynamic_splitdist": "4",
+     "cl_crosshair_dynamic_spread_limit": "255",
+     "cl_crosshair_gap": "2",
+     "cl_crosshair_length": "3",
+     "cl_crosshair_recoil": "0",
+     "cl_crosshair_screen_height": "1080",
+     "cl_crosshair_t": "0",
+     "cl_crosshair_thickness": "3",
+     "cl_crosshaircolor_a": "255",
+     "cl_crosshaircolor_b": "0",
+     "cl_crosshaircolor_g": "255",
+     "cl_crosshaircolor_r": "135",
+     "cl_crosshairdot": "0",
+     "cl_crosshairoutline_a": "255",
+     "cl_crosshairoutline_b": "0",
+     "cl_crosshairoutline_g": "0",
+     "cl_crosshairoutline_r": "0",
+     "cl_ironsight_dot_scale": "1",
+     "cl_ironsight_usecrosshaircolor": "0",
+     "r_player_visibility_mode": "0",
+     "setting.msaa_samples": "0",
+     "setting.r_csgo_cmaa_enable": "0",
+     "setting.r_texturefilteringquality": "0",
+     "setting.shaderquality": "0",
+     "setting.videocfg_ao_detail": "0",
+     "setting.videocfg_dynamic_shadows": "1",
+     "setting.videocfg_fsr_detail": "0",
+     "setting.videocfg_hdr_detail": "-1",
+     "setting.videocfg_particle_detail": "0",
+     "setting.videocfg_shadow_quality": "0",
+     "setting.videocfg_texture_detail": "0",
+     "viewmodel_fov": "68",
+     "viewmodel_offset_x": "2.5",
+     "viewmodel_offset_y": "0",
+     "viewmodel_offset_z": "-1.5"
+    },
+    "gear": {
+     "Headset": "HyperX Cloud II",
+     "Keyboard": "ASUS ROG Falchion Ace 75 HE Black",
+     "Monitor": "ZOWIE XL2546K",
+     "Mouse": "ZOWIE EC2 Black",
+     "Mousepad": "Zowie G-SR II"
+    },
+    "settings": {
+     "Aspect Ratio": "16:9",
+     "DPI": "400",
+     "Hz": "1000",
+     "Resolution": "1920x1080",
+     "Scaling Mode": "Native",
+     "Sensitivity": "1.55",
+     "Windows Sensitivity": "6",
+     "Zoom Sensitivity": "0.80",
+     "eDPI": "620.00"
+    }
+   },
+   "prosettings_url": "https://prosettings.net/players/shock/",
+   "steamid": "76561198169560297",
+   "steamids": [
+    "76561198169560297"
+   ],
+   "team": ""
+  },
+  {
+   "benched": false,
+   "country": "",
    "crosshair": "CSVQ8vQ4whspNdf7oihe3H4uQqN7joGttbfmxDCUqJhOAe",
    "crosshair_at": 1794483780.7914822,
    "demand": 0.0,
@@ -19313,7 +19565,7 @@
    "name": "Starry",
    "playlist_id": "",
    "prosettings": {
-    "checked_at": 1795958473.4866376,
+    "checked_at": 1798557602.8937926,
     "cvars": {
      "cl_bob_lower_amt": "5",
      "cl_bobamt_lat": "0.33",
@@ -19335,7 +19587,7 @@
      "cl_crosshaircolor_a": "255",
      "cl_crosshaircolor_b": "0",
      "cl_crosshaircolor_g": "255",
-     "cl_crosshaircolor_r": "20",
+     "cl_crosshaircolor_r": "11",
      "cl_crosshairdot": "0",
      "cl_crosshairoutline_a": "255",
      "cl_crosshairoutline_b": "0",
@@ -19353,7 +19605,7 @@
      "r_player_visibility_mode": "1",
      "setting.msaa_samples": "8",
      "setting.r_csgo_cmaa_enable": "0",
-     "setting.r_texturefilteringquality": "1",
+     "setting.r_texturefilteringquality": "0",
      "setting.shaderquality": "0",
      "setting.videocfg_ao_detail": "0",
      "setting.videocfg_dynamic_shadows": "1",
@@ -19361,7 +19613,7 @@
      "setting.videocfg_hdr_detail": "-1",
      "setting.videocfg_particle_detail": "0",
      "setting.videocfg_shadow_quality": "2",
-     "setting.videocfg_texture_detail": "0",
+     "setting.videocfg_texture_detail": "1",
      "viewmodel_fov": "68",
      "viewmodel_offset_x": "2.5",
      "viewmodel_offset_y": "0",
@@ -19369,7 +19621,7 @@
     },
     "gear": {
      "Headset": "HyperX Cloud III Wireless",
-     "Keyboard": "ASUS ROG Falchion Ace 75 HE White",
+     "Keyboard": "Wooting 80HE+ Frost",
      "Monitor": "ZOWIE XL2566X+",
      "Mouse": "Logitech G Pro X2 SUPERSTRIKE Lunar Eclipse",
      "Mousepad": "SteelSeries QcK Heavy White"
@@ -19380,10 +19632,10 @@
      "Hz": "2000",
      "Resolution": "1280x960",
      "Scaling Mode": "Stretched",
-     "Sensitivity": "0.725",
+     "Sensitivity": "0.7",
      "Windows Sensitivity": "6",
      "Zoom Sensitivity": "1",
-     "eDPI": "580"
+     "eDPI": "560"
     }
    },
    "prosettings_url": "https://prosettings.net/players/starry/",
@@ -19489,14 +19741,14 @@
    "name": "Westmelon",
    "playlist_id": "",
    "prosettings": {
-    "checked_at": 1795958483.7356462,
+    "checked_at": 1798557612.81896,
     "cvars": {
      "cl_crosshair_drawoutline": "0",
      "cl_crosshair_dynamic_maxdist_splitratio": "1",
      "cl_crosshair_dynamic_splitalpha_innermod": "1",
      "cl_crosshair_dynamic_splitalpha_outermod": "0.5",
      "cl_crosshair_dynamic_splitdist": "7",
-     "cl_crosshair_dynamic_spread_limit": "255",
+     "cl_crosshair_dynamic_spread_limit": "227",
      "cl_crosshair_gap": "1",
      "cl_crosshair_length": "2",
      "cl_crosshair_recoil": "0",
@@ -19505,9 +19757,9 @@
      "cl_crosshair_t": "0",
      "cl_crosshair_thickness": "2",
      "cl_crosshaircolor_a": "255",
-     "cl_crosshaircolor_b": "0",
+     "cl_crosshaircolor_b": "255",
      "cl_crosshaircolor_g": "255",
-     "cl_crosshaircolor_r": "0",
+     "cl_crosshaircolor_r": "255",
      "cl_crosshairdot": "0",
      "cl_crosshairoutline_a": "255",
      "cl_crosshairoutline_b": "0",
@@ -19534,7 +19786,7 @@
     },
     "gear": {
      "Headset": "HyperX Cloud II Wireless",
-     "Keyboard": "ASUS ROG Falchion Ace 75 HE Red",
+     "Keyboard": "Wooting 80HE+ Frost",
      "Monitor": "ZOWIE XL2566X+",
      "Mouse": "ZOWIE FK2-DW Grey (Unreleased)",
      "Mousepad": "ZOWIE G-SR-SE BLUE II"
@@ -21631,6 +21883,17 @@
   }
  ],
  "povs": [
+  {
+   "crosshair_code": "CSDbpCkznP6KJyXpHCx5yqu5F8SxeAGYzWuSr6D5rmFmEO",
+   "event": "",
+   "map": "de_mirage",
+   "published_at": 1798556400.0,
+   "source": "faceit",
+   "steamid": "76561199430871803",
+   "title": "💨 cobrazera CS2 POV 4K THROUGH SMOKE (23-18, 1.37 Rating) | Mirage | FACEIT 3,479 ELO | 28 Dec. 2026",
+   "views": 0,
+   "youtube_id": "0xmaVWk3Lao"
+  },
   {
    "crosshair_code": "CSVTeQrTomPiGSFMaqZfqHqGhVAmQSusqKLXRrCM2swqQC",
    "event": "",
@@ -24528,17 +24791,17 @@
  "ranking": [
   "FURIA",
   "MOUZ",
-  "Spirit",
   "Vitality",
   "Natus Vincere",
+  "Spirit",
   "G2",
   "FUT",
   "Aurora",
   "BETBOOM",
   "1win",
   "The MongolZ",
-  "Nemiga",
   "Falcons",
+  "Nemiga",
   "Ninjas in Pyjamas",
   "PARIVISION",
   "Legacy",
@@ -24548,14 +24811,14 @@
   "Eternal Fire",
   "B8",
   "HEROIC",
-  "Astralis",
   "FaZe",
-  "9z",
   "BIG",
   "fnatic",
   "HOTU",
   "FlyQuest",
-  "GamerLegion"
+  "9z",
+  "GamerLegion",
+  "magic"
  ],
  "teams": [
   {
