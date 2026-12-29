@@ -12,6 +12,7 @@ import time
 import urllib.robotparser
 from collections.abc import Callable
 from dataclasses import dataclass, field
+from datetime import datetime
 
 import requests
 from bs4 import BeautifulSoup, Tag
@@ -265,6 +266,8 @@ def steam_link(soup: BeautifulSoup) -> str:
 # --- this repo's own ---------------------------------------------------------
 
 DELAY_SECONDS = 10.0
+SITEMAP_DELAY = 1.0  # between sitemap files: small, and made for programs
+SITEMAP_RE = re.compile(r"<loc>\s*([^<\s]+)\s*</loc>\s*<lastmod>\s*([^<\s]+)\s*</lastmod>")
 REFUSED = {403, 429, 503}
 NETWORKS = {"twitter": "x", "x": "x", "instagram": "instagram", "twitch": "twitch",
             "youtube": "youtube", "kick": "kick", "tiktok": "tiktok", "steam": "steam"}
@@ -318,6 +321,37 @@ class Client:
             except Exception:  # no robots.txt: nothing is disallowed
                 self._robots.parse([])
         return self._robots.can_fetch(USER_AGENT, url)
+
+    def _sitemap(self, url: str) -> dict[str, float] | None:
+        """The addresses of a sitemap file with their last edit; None: not read."""
+        self.sleep(SITEMAP_DELAY)
+        try:
+            got = self.get(url, headers={"User-Agent": USER_AGENT}, timeout=30)
+            if got.status_code != 200:
+                return None
+            return {loc.rstrip("/"): datetime.fromisoformat(when).timestamp()
+                    for loc, when in SITEMAP_RE.findall(got.text)}
+        except (requests.RequestException, OSError, ValueError):
+            return None
+
+    def modified(self, since: float) -> tuple[dict[str, float], float]:
+        """The players' pages edited after `since` (address without the last "/" ->
+        when), from the sitemap's files changed after it, and the `since` of the
+        next time: the same one when a file could not be read."""
+        index = self._sitemap(f"{BASE_URL}/sitemap_index.xml")
+        if not index:
+            log.warning("prosettings.net: no sitemap, pages read by age")
+            return {}, since
+        files = {url: when for url, when in index.items()
+                 if re.search(r"/player-sitemap\d*\.xml$", url) and when > since}
+        found, whole = {}, True
+        for url in files:
+            pages = self._sitemap(url)
+            if pages is None:
+                whole = False
+                continue
+            found |= {page: when for page, when in pages.items() if when > since}
+        return found, max(files.values(), default=since) if whole else since
 
     def page(self, url: str) -> str | None:
         if not self.allowed(url):
