@@ -31,6 +31,7 @@ TROPHY_ICONS = {"event": "🏆", "top20": "⭐", "mvp": "🥇"}
 # A settings change's key (cs2pov.roster.CHANGED_SETTINGS/CHANGED_GEAR) -> its label key.
 CHANGE_LABELS = {"Crosshair": "crosshair", "Zoom Sensitivity": "Zoom Sensitivity", "Resolution": "resolution",
                  "Aspect Ratio": "aspect", "Scaling Mode": "scaling"}
+LATEST = 4  # POVs in home's strip
 HOME_TOP = 8  # players in "Most searched"
 GEAR_KINDS = ["Mouse", "Mousepad", "Monitor", "Keyboard", "Headset"]  # the gear page's order
 GEAR_TOP = 10  # products per kind on the gear page
@@ -123,6 +124,13 @@ def page_texts(page: PlayerPage, t, month: str) -> dict[str, str]:
     lead = t(f"lead_{kind}", name=page.name) + (" " + t("lead_povs") if page.povs else "")
     return {"title": t(f"title_{kind}", name=page.name, month=month), "lead": lead,
             "description": lead}
+
+
+def latest_povs(players: list[PlayerPage], shown: str = "", n: int = LATEST) -> list[tuple]:
+    """(player, their newest POV) of the last `n` players with one, `shown` (a slug: the
+    day's, already on top) aside: one each, not one player's four."""
+    newest = [(p, p.povs[0]) for p in players if p.povs and p.slug != shown]
+    return sorted(newest, key=lambda pair: -pair[1].published)[:n]
 
 
 def cm360(page: PlayerPage) -> str:
@@ -493,6 +501,7 @@ def build(data: SiteData, cfg: SiteConfig, out: Path, fonts_dir: Path,
         common = {"players": players, "changes": data.changes, "news": news}
         site.page("home.html", lang, "", nav="players", teams=data.teams, daily=daily,
                   daily_pov=data.daily_pov, show_live=True,
+                  latest=latest_povs(players, data.daily if data.daily_pov else ""),
                   countries=sorted({p.country for p in players if p.country},
                                    key=lambda c: countries_name(c, lang)), **common)
         site.page("crosshairs.html", lang, "crosshairs/", nav="crosshairs", figures=figures,

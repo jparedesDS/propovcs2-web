@@ -66,7 +66,7 @@ def test_benched_players_close_their_team_with_a_label(tmp_path):
 
 def test_home_daily_crosshair(tmp_path):
     page = read(build(tmp_path), "index.html")
-    daily = page[page.index('class="daily"'):page.index('data-players')]
+    daily = page[page.index('class="daily'):page.index('data-players')]
     assert "donk" in daily and "watch?v=vid9" in daily
 
 
