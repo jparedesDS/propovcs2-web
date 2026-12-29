@@ -182,7 +182,7 @@ def test_cybershoke_reads_who_has_a_config_daily_and_the_rest_weekly():
 # --- what counts as a change -------------------------------------------------------
 
 def test_every_setting_is_followed():
-    from propovcs2site.collect.changes import diff
+    from propovcs2site.collect.changes import diff, shown
 
     old = {"settings": {"V-Sync": "Disabled", "Hz": "1000"}, "cvars": {
         "viewmodel_fov": "60", "viewmodel_offset_x": "2.50", "cl_radar_scale": "0.4",
@@ -191,7 +191,8 @@ def test_every_setting_is_followed():
         "viewmodel_fov": "68", "viewmodel_offset_x": "2.5", "cl_radar_scale": "0.7",
         "setting.videocfg_shadow_quality": "2", "cl_crosshair_length": "2",
         "viewmodel_offset_y": "0"}}
-    found = {c["key"]: (c["old"], c["new"]) for c in diff("donk", old, new, 1.0)}
+    found = {c["key"]: (c["old"], c["new"]) for c in 
+        diff("donk", old, new, 1.0) + shown("donk", old["cvars"], new["cvars"], 1.0)}
     assert found.pop("Hz") == ("1000", "4000") and found.pop("vsync") == ("Disabled", "Enabled")
     assert found.pop("viewmodel") == ("fov 60", "fov 68")  # 2.50 is 2.5; y: a first read
     assert found.pop("hud") == ("radar_scale 0.4", "radar_scale 0.7")
@@ -225,3 +226,25 @@ def test_a_crosshair_change_is_drawn_and_home_shows_different_players(tmp_path):
     listed = donk[donk.index('class="changes"'):]
     listed = listed[:listed.index("</ul>")]
     assert listed.count("<svg") == 2 and "fov 60" in listed
+
+
+def test_the_viewmodel_followed_is_the_one_shown():
+    """29/12/2026: prosettings.net published the y 1 donk had just left, the day his
+    own config (cybershoke.net) went back to 0: one change, not two opposite ones."""
+    from datetime import UTC, datetime
+
+    today = datetime.fromtimestamp(NOW, UTC).strftime("%Y-%m-%d")
+    data = empty()
+    data["players"]["donk"] = {
+        "prosettings": {"checked_at": NOW - 8 * DAY, "parser": 2, "settings": {"DPI": "800"},
+                        "cvars": {"viewmodel_offset_y": "0"}},
+        "cybershoke": {"checked_at": NOW - DAY, "code": "", "cvars": {"viewmodel_offset_y": "1"},
+                       "updated": datetime.fromtimestamp(NOW - 2 * DAY, UTC).strftime("%Y-%m-%d")}}
+    published = {"settings": {"DPI": "800"}, "cvars": {"viewmodel_offset_y": "1"}, "gear": {},
+                 "socials": {}}
+    config = {"code": "", "updated": today, "cvars": {"viewmodel_offset_y": "0"}, "steamid": "1"}
+    data, read = run({"players": [player("donk", 1)], "povs": []}, data,
+                     pages={"donk": published}, configs={"donk": config})
+    assert read == ["donk"]
+    assert [(c["key"], c["old"], c["new"]) for c in data["changes"]] == [
+        ("viewmodel", "offset_y 1", "offset_y 0")]
