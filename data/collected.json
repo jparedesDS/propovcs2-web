@@ -1,6 +1,97 @@
 {
  "changes": [
   {
+   "at": 1798550367.4607203,
+   "key": "viewmodel",
+   "name": "donk",
+   "new": "offset_y 1",
+   "old": "offset_y 0"
+  },
+  {
+   "at": 1798550367.4607203,
+   "key": "Mouse",
+   "name": "C4LLM3SU3",
+   "new": "Logitech G Pro X3 SUPERSTRIKE Midnight Black",
+   "old": "Logitech G Pro X2 SUPERSTRIKE Lunar Eclipse"
+  },
+  {
+   "at": 1798550367.4607203,
+   "key": "Mousepad",
+   "name": "C4LLM3SU3",
+   "new": "SteelSeries QcK Heavy White",
+   "old": "ZOWIE G-SR-SE Orange"
+  },
+  {
+   "at": 1798550367.4607203,
+   "key": "Sensitivity",
+   "name": "chelo",
+   "new": "3.3",
+   "old": "4"
+  },
+  {
+   "at": 1798550367.4607203,
+   "key": "eDPI",
+   "name": "chelo",
+   "new": "1320.00",
+   "old": "1600.00"
+  },
+  {
+   "at": 1798550367.4607203,
+   "key": "Mouse",
+   "name": "chelo",
+   "new": "Pulsar X2 CrazyLight",
+   "old": "Pulsar Xlite V3 Es Black"
+  },
+  {
+   "at": 1798550367.4607203,
+   "key": "Mousepad",
+   "name": "chelo",
+   "new": "Razer Gigantus V2",
+   "old": "ZOWIE G-SR-SE Bi"
+  },
+  {
+   "at": 1798550367.4607203,
+   "key": "Headset",
+   "name": "chelo",
+   "new": "AceZone A-Spire Wireless",
+   "old": "Fallen Gear Morcego Pro Wireless White"
+  },
+  {
+   "at": 1798550367.4607203,
+   "key": "Earphones",
+   "name": "chelo",
+   "new": "KZ ZS10 Pro X",
+   "old": "Sennheiser IE40 Pro"
+  },
+  {
+   "at": 1798550367.4607203,
+   "key": "Resolution",
+   "name": "dgt",
+   "new": "1280x960",
+   "old": "1280x800"
+  },
+  {
+   "at": 1798550367.4607203,
+   "key": "Aspect Ratio",
+   "name": "dgt",
+   "new": "4:3",
+   "old": "16:10"
+  },
+  {
+   "at": 1798550367.4607203,
+   "key": "viewmodel",
+   "name": "donk",
+   "new": "offset_y 0",
+   "old": "offset_y 1"
+  },
+  {
+   "at": 1798550367.4607203,
+   "key": "hud",
+   "name": "Jame",
+   "new": "radar_scale 0.25",
+   "old": "radar_scale 1"
+  },
+  {
    "at": 1798544151.0844917,
    "key": "Monitor",
    "name": "Jame",
@@ -57,6 +148,13 @@
    "old": "CSzpEPiyrScwYGNpfYYVNQA7PF7EPfJ9YFOmdEHYobq8KY"
   },
   {
+   "at": 1798502400.0,
+   "key": "Crosshair",
+   "name": "donk",
+   "new": "CSp2X7tPNrep5eRKoqtY9ZfqkUjuPjz7ySEBsGi3V9vpwM",
+   "old": "CS68Od5mNVHhfYaqArh2FiJ8qA9e5nKbVZ37OA7hWpn6mS"
+  },
+  {
    "at": 1798479337.7997231,
    "key": "Crosshair",
    "name": "Senzu",
@@ -92,6 +190,13 @@
    "old": "CSiWdd8vm2KEoGmyRyQdcGpJ48LZaUCjvFhSv4zPK5aODT"
   },
   {
+   "at": 1798329600.0,
+   "key": "Crosshair",
+   "name": "Wicadia",
+   "new": "CSpy72PuoCxCpyWFOoJfh8We4EaFKNMyAxHQ7nJHJxmyfG",
+   "old": "CSOrscXLqUUwGpNt8p2NpxC2CoNqWXcRQwB8vhESkpATyF"
+  },
+  {
    "at": 1798323786.0831108,
    "key": "Crosshair",
    "name": "ArtFr0st",
@@ -111,6 +216,13 @@
    "name": "Senzu",
    "new": "Logitech G Pro X Superlight 2 Dex White",
    "old": "Logitech G Pro X2 SUPERSTRIKE Lunar Eclipse"
+  },
+  {
+   "at": 1798243200.0,
+   "key": "Crosshair",
+   "name": "NertZ",
+   "new": "CS4UPwrcvkcUb29bDHmOyPqTXaUHSYvaXGYx5DCUqJhOAe",
+   "old": "CSw3CaWmBcxS4tZpp7HSRmxQzQUkEyLP26WZeSfdVHvisb"
   },
   {
    "at": 1798225101.4976187,
@@ -160,6 +272,13 @@
    "name": "Jimpphat",
    "new": "CSsGjSakZurLiNOH2ZNPNYTEHWetZe2DdVwJYbqBK7ksbW",
    "old": "CSw636Mu6O43wz8PMNH4oOL7FRcOan8XkBAoERaoONzu3X"
+  },
+  {
+   "at": 1798156800.0,
+   "key": "Crosshair",
+   "name": "Jame",
+   "new": "CSDzTj42AXtH2UV8ZoDiePUmQnuy7U5k6NYCtd3tCyotYi",
+   "old": "CSVLGnmQnzVNiTdxhk3sR7zRoXc7M4dhUsqpOnWZ6yY7tW"
   },
   {
    "at": 1798053428.4030502,
@@ -461,6 +580,20 @@
    "name": "donk",
    "new": "CSRSYY8CY422q6h8TMVnA82BXQN6CmXbwiqK6W84oiKbYj",
    "old": "CSFd266iKbVXabnrPvBMRWo3xcNuXhvwOAOZavRSTcExSZ"
+  },
+  {
+   "at": 1797811200.0,
+   "key": "Crosshair",
+   "name": "rain",
+   "new": "CSwLtHxqUGmSHJ5nppNPdwuB7ppFVoBjvxXAiAccXnGTHD",
+   "old": "CSnBAzYp5uNERqbePBrROJnWAHTV5Lop7nj4yGRzEYpX5R"
+  },
+  {
+   "at": 1797465600.0,
+   "key": "Crosshair",
+   "name": "qw1nk1",
+   "new": "CSJwqGGYJaaehNZHQ9ox9Yc3d8OPDcYHvEwNZK4T7cGsKZ",
+   "old": "CSvtONF2tvxEj5PwGvO3RdXmHRDpEQhyxWPNrK4T7cGsKZ"
   },
   {
    "at": 1797339328.849918,
@@ -1399,10 +1532,54 @@
    "name": "NiKo",
    "new": "Razer Viper V4 Pro Green",
    "old": "Razer Viper V4 Pro White"
+  },
+  {
+   "at": 1797033600.0,
+   "key": "Crosshair",
+   "name": "Xant3r",
+   "new": "CSyTTOH2cctU9bGCnJpH6tsRZnsNDBSMY9cweZx4dePunP",
+   "old": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF"
+  },
+  {
+   "at": 1796774400.0,
+   "key": "Crosshair",
+   "name": "kashl1d",
+   "new": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF",
+   "old": "CSJwqGGYJaaehNZHQ9ox9Yc3d8OPDcYHvEwNZK4T7cGsKZ"
+  },
+  {
+   "at": 1796256000.0,
+   "key": "Crosshair",
+   "name": "JDC",
+   "new": "CSO4idwVuLht4wptpcxGDqSNrHwOynmcvwpGK5sMcwOAYF",
+   "old": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF"
   }
  ],
  "players": {
+  "0samas": {
+   "crosshair": {
+    "at": 1792601251.1067483,
+    "code": "CSJZRHCC73JPZX8uFs9prRnfhCOyHVTJ6t4CM9qXHF4vyj"
+   }
+  },
+  "1eer": {
+   "crosshair": {
+    "at": 1792618630.2157283,
+    "code": "CStLmGWwjzBrK84RGQeTkArGmNrWYe2cO7tBmvFAnXBEEQ"
+   }
+  },
+  "2high": {
+   "crosshair": {
+    "at": 1794937250.2246466,
+    "code": "CSUBbUZCUDZyYMRP3PNysdYwCsM4soLbmYJ2FVoeYVdMbY"
+   }
+  },
   "910": {
+   "crosshair": {
+    "at": 1796138179.445348,
+    "code": "CSEdromTGM7ij4BWeDiWRhvP5pGSYTZoO3TFLyE2uKT4PF"
+   },
+   "modified": 1796138948.0,
    "prosettings": {
     "checked_at": 1798479337.7997231,
     "cvars": {
@@ -1492,6 +1669,11 @@
    }
   },
   "adamb": {
+   "crosshair": {
+    "at": 1796902479.2919824,
+    "code": "CSQ7sT3tOeARif5HTSFPp3BfpbMoW2PvkffiOdaJsj6GpK"
+   },
+   "modified": 1797701202.0,
    "prosettings": {
     "checked_at": 1798544151.0844917,
     "cvars": {
@@ -1571,6 +1753,11 @@
    }
   },
   "afro": {
+   "crosshair": {
+    "at": 1795036521.727566,
+    "code": "CSPvkRNwMXED6BowQZUpUKZ8sFyQeeubtqA2wQpUuOn3EN"
+   },
+   "modified": 1797604394.0,
    "prosettings": {
     "checked_at": 1797942905.6237092,
     "cvars": {
@@ -1663,6 +1850,11 @@
    }
   },
   "aleksib": {
+   "crosshair": {
+    "at": 1797174946.0953243,
+    "code": "CSDcomrJBKpqwRGP3676xoNKTGhHdCOaZ6xY5v5wUQHzyD"
+   },
+   "modified": 1797175636.0,
    "prosettings": {
     "checked_at": 1798225101.4976187,
     "cvars": {
@@ -1757,6 +1949,11 @@
    }
   },
   "alex666": {
+   "crosshair": {
+    "at": 1797796497.974712,
+    "code": "CSAEKdatyxyWi78fN5TjTKEMyJ3P59VHNqrVAW7yuKT4PF"
+   },
+   "modified": 1797798431.0,
    "prosettings": {
     "checked_at": 1798197321.3201349,
     "cvars": {
@@ -1836,6 +2033,11 @@
    }
   },
   "alistair": {
+   "crosshair": {
+    "at": 1796124928.0524342,
+    "code": "CSSMsYrpoCFmPZPpfsUnvKnEK9kQhZsVD6txU9bFtYZVJe"
+   },
+   "modified": 1797758883.0,
    "prosettings": {
     "checked_at": 1797951768.207632,
     "cvars": {
@@ -1921,7 +2123,18 @@
     "prosettings": 1797951768.207632
    }
   },
+  "altekz": {
+   "crosshair": {
+    "at": 1797447328.667637,
+    "code": "CSepLVoksm3C6LSyXD889ffQ6rawDimQ7fqJkkaAaJhO9C"
+   }
+  },
   "anlelele": {
+   "crosshair": {
+    "at": 1796390249.2111125,
+    "code": "CSEdromTGM7ij4BWeDiWRhvP5pGSYTZoO3TFLyE2uKT4PF"
+   },
+   "modified": 1797867984.0,
    "prosettings": {
     "checked_at": 1798544151.0844917,
     "cvars": {
@@ -1996,6 +2209,11 @@
    }
   },
   "apex": {
+   "crosshair": {
+    "at": 1796988906.321362,
+    "code": "CSssh7Eq7kTu7WGZrLuXeiHKnYBeYVafwmHrO5YROAh3HB"
+   },
+   "modified": 1796390886.0,
    "prosettings": {
     "checked_at": 1798196527.8987937,
     "cvars": {
@@ -2090,7 +2308,18 @@
     "prosettings": 1798196527.8987937
    }
   },
+  "ariucle": {
+   "crosshair": {
+    "at": 1793460927.0879078,
+    "code": "CSuZrHfMzjuHfs4bkSnXauNNAdGjtwXz9hshVC83qusjsb"
+   }
+  },
   "art": {
+   "crosshair": {
+    "at": 1796551023.7512019,
+    "code": "CSvfsMCShd5uL4nTGYcUtuSqy4PJRHmCU6UoT9q5FK6DHE"
+   },
+   "modified": 1797167489.0,
    "prosettings": {
     "checked_at": 1798212936.5955887,
     "cvars": {
@@ -2183,6 +2412,10 @@
    }
   },
   "artfr0st": {
+   "crosshair": {
+    "at": 1798243200.0,
+    "code": "CSMSeDfTWYopzrt5Gtp2xrcsweTsQxuiEAexn75JecFQOM"
+   },
    "cybershoke": {
     "checked_at": 1798323786.0831108,
     "code": "CSKk6wtHG8Pbf2LCrqukeqwmNLvFMvDiG4xj5bD3znzxZd",
@@ -2232,6 +2465,7 @@
     "steamid": "76561198156778414",
     "updated": "2026-12-26"
    },
+   "modified": 1797157690.0,
    "prosettings": {
     "checked_at": 1798196527.8987937,
     "cvars": {
@@ -2326,6 +2560,11 @@
    }
   },
   "asap": {
+   "crosshair": {
+    "at": 1797689661.3447208,
+    "code": "CSS9h9qEqFs6Jb9LZFdwWHNfuSXNXwH8U3GGDF9NB2xOym"
+   },
+   "modified": 1797758851.0,
    "prosettings": {
     "checked_at": 1798197321.3201349,
     "cvars": {
@@ -2402,6 +2641,11 @@
    }
   },
   "avid": {
+   "crosshair": {
+    "at": 1793189730.4134545,
+    "code": "CSv9jYU8LqPqznpRzJofhyDonnwxS6AEp7ruRsnRfj5otX"
+   },
+   "modified": 1797715724.0,
    "prosettings": {
     "checked_at": 1797951768.207632,
     "cvars": {
@@ -2470,6 +2714,11 @@
    }
   },
   "aw": {
+   "crosshair": {
+    "at": 1794937253.6339033,
+    "code": "CSHMaMsuZ4tkuSMkpx6ajXU9XyuWcjcxMG5nKQKj8STPGH"
+   },
+   "modified": 1797636492.0,
    "prosettings": {
     "checked_at": 1798547692.7544057,
     "cvars": {
@@ -2545,6 +2794,11 @@
    }
   },
   "ax1le": {
+   "crosshair": {
+    "at": 1797159567.5234745,
+    "code": "CSahuKeJUFyOX2SPGB9cKJpVL5qGydZHG4G42CJcb4rcnQ"
+   },
+   "modified": 1797157675.0,
    "prosettings": {
     "checked_at": 1798196527.8987937,
     "cvars": {
@@ -2639,6 +2893,11 @@
    }
   },
   "azuwu": {
+   "crosshair": {
+    "at": 1795036521.727566,
+    "code": "CS8JZeN59V7PbLpLXVUs2GV4ZkXTNRfxdGF6dXsfxtqpzA"
+   },
+   "modified": 1797604357.0,
    "prosettings": {
     "checked_at": 1797936947.4985607,
     "cvars": {
@@ -2727,8 +2986,12 @@
    }
   },
   "b1t": {
+   "crosshair": {
+    "at": 1797174946.0953243,
+    "code": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF"
+   },
    "cybershoke": {
-    "checked_at": 1798462463.9660404,
+    "checked_at": 1798550367.4607203,
     "code": "CSoEm37an4SifbLwqFUs7hGQbDAG6zMtnVGzn8nRfj5otX",
     "cvars": {
      "cl_crosshair_drawoutline": "0",
@@ -2776,6 +3039,7 @@
     "steamid": "76561198246607476",
     "updated": "2026-11-12"
    },
+   "modified": 1797175707.0,
    "prosettings": {
     "checked_at": 1798498612.5025902,
     "cvars": {
@@ -2865,11 +3129,15 @@
     }
    },
    "tried": {
-    "cybershoke": 1798462463.9660404,
+    "cybershoke": 1798550367.4607203,
     "prosettings": 1798498612.5025902
    }
   },
   "belchonokk": {
+   "crosshair": {
+    "at": 1797159567.5234745,
+    "code": "CSq52VSX32MDT7BG7XZo6d3Y6R6oZxDycCthfvxfvB8mJd"
+   },
    "cybershoke": {
     "checked_at": 1798053428.4030502,
     "code": "CSDRPhrEG49ifvT2XUD94rcMOTY39xAGxMqC7uQMZieWpJ",
@@ -2919,6 +3187,7 @@
     "steamid": "76561198253670517",
     "updated": "2026-11-22"
    },
+   "modified": 1796225205.0,
    "prosettings": {
     "checked_at": 1798196527.8987937,
     "cvars": {
@@ -2988,7 +3257,18 @@
     "prosettings": 1798196527.8987937
    }
   },
+  "bibu": {
+   "crosshair": {
+    "at": 1792601251.1067483,
+    "code": "CSQzr8Fszf5zoevoF8equwbHFLBKBdEtLpYDQonBB6zeGG"
+   }
+  },
   "blamef": {
+   "crosshair": {
+    "at": 1797875678.6684375,
+    "code": "CStv6y9e2NFafcZUk778vQrZz6V39noxECoMUBW342iaKa"
+   },
+   "modified": 1796304532.0,
    "prosettings": {
     "checked_at": 1798498612.5025902,
     "cvars": {
@@ -3083,6 +3363,11 @@
    }
   },
   "blitz": {
+   "crosshair": {
+    "at": 1796138179.445348,
+    "code": "CSBteVSVHmb2ARuMo6AqPGmQ3X35SmKjjDH6nczHpJyLnR"
+   },
+   "modified": 1796981593.0,
    "prosettings": {
     "checked_at": 1797951768.207632,
     "cvars": {
@@ -3169,7 +3454,18 @@
     "prosettings": 1797951768.207632
    }
   },
+  "bluewh1te": {
+   "crosshair": {
+    "at": 1794756955.7224236,
+    "code": "CSzAxaDOrDrA3ZOzT8wJuVWmUkoUtL5UzTYC4DE2uKT4PF"
+   }
+  },
   "bobeksde": {
+   "crosshair": {
+    "at": 1793189730.4134545,
+    "code": "CSnAObQEBhsLwhF7GaRvMxMQH54PbTMPNdYiNb43G9YSkY"
+   },
+   "modified": 1797715712.0,
    "prosettings": {
     "checked_at": 1797951768.207632,
     "cvars": {
@@ -3255,6 +3551,10 @@
    }
   },
   "boombl4": {
+   "crosshair": {
+    "at": 1796471825.2030556,
+    "code": "CSNPRU57bvYRiQjtazKWibCC2qjwXfxEUvM3r6d4eWmv9A"
+   },
    "cybershoke": {
     "checked_at": 1798145716.2090518,
     "code": "CSpUDrS3L7DOSrXJSBqy5WiWALRkMbOo44PCr8nRfj5otX",
@@ -3304,6 +3604,7 @@
     "steamid": "76561198146207066",
     "updated": "2026-12-17"
    },
+   "modified": 1796469972.0,
    "prosettings": {
     "checked_at": 1798544151.0844917,
     "cvars": {
@@ -3391,7 +3692,18 @@
     "prosettings": 1798544151.0844917
    }
   },
+  "br0": {
+   "crosshair": {
+    "at": 1797533727.837792,
+    "code": "CSa5seVheC9AEXYvQhAAFNhAVryPN6TJozPftBsPZPBsNO"
+   }
+  },
   "brollan": {
+   "crosshair": {
+    "at": 1797796497.974712,
+    "code": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF"
+   },
+   "modified": 1797618737.0,
    "prosettings": {
     "checked_at": 1797907890.4731915,
     "cvars": {
@@ -3485,9 +3797,20 @@
     "prosettings": 1797907890.4731915
    }
   },
+  "byali": {
+   "crosshair": {
+    "at": 1793362508.3098803,
+    "code": "CSSyv4SAAC5FbQf3xwddVV96HOPvxrrjvuqrruRkr8tu6M"
+   }
+  },
   "c4llm3su3": {
+   "crosshair": {
+    "at": 1795860883.7981122,
+    "code": "CSPE8KfDXhc2Vq3jkHzBidffJnvr4kDTekmWJaHSJ3iqQC"
+   },
+   "modified": 1798529198.0,
    "prosettings": {
-    "checked_at": 1797951768.207632,
+    "checked_at": 1798550367.4607203,
     "cvars": {
      "cl_crosshair_drawoutline": "0",
      "cl_crosshair_dynamic_maxdist_splitratio": "1",
@@ -3503,9 +3826,9 @@
      "cl_crosshair_t": "0",
      "cl_crosshair_thickness": "2",
      "cl_crosshaircolor_a": "255",
-     "cl_crosshaircolor_b": "161",
+     "cl_crosshaircolor_b": "95",
      "cl_crosshaircolor_g": "255",
-     "cl_crosshaircolor_r": "78",
+     "cl_crosshaircolor_r": "0",
      "cl_crosshairdot": "0",
      "cl_crosshairoutline_a": "255",
      "cl_crosshairoutline_b": "0",
@@ -3541,8 +3864,8 @@
      "Earphones": "Apple EarPods",
      "Keyboard": "Wooting 80HE+ Dark",
      "Monitor": "ZOWIE XL2566X+",
-     "Mouse": "Logitech G Pro X2 SUPERSTRIKE Lunar Eclipse",
-     "Mousepad": "ZOWIE G-SR-SE Orange"
+     "Mouse": "Logitech G Pro X3 SUPERSTRIKE Midnight Black",
+     "Mousepad": "SteelSeries QcK Heavy White"
     },
     "parser": 2,
     "settings": {
@@ -3568,10 +3891,15 @@
     }
    },
    "tried": {
-    "prosettings": 1797951768.207632
+    "prosettings": 1798550367.4607203
    }
   },
   "cacanito": {
+   "crosshair": {
+    "at": 1792601251.1067483,
+    "code": "CSvfsMCShd5uL4nTGYcUtuSqy4PJRHmCU6UoT9q5FK6DHE"
+   },
+   "modified": 1793570252.0,
    "prosettings": {
     "checked_at": 1797942905.6237092,
     "cvars": {
@@ -3664,6 +3992,11 @@
    }
   },
   "cairne": {
+   "crosshair": {
+    "at": 1794937253.6339033,
+    "code": "CSnkBbzRW2crCvvLOZGeU9TpeHOC8txkQpm9XwjPnV2ioM"
+   },
+   "modified": 1797636514.0,
    "prosettings": {
     "checked_at": 1798138779.5779426,
     "cvars": {
@@ -3738,8 +4071,13 @@
    }
   },
   "chelo": {
+   "crosshair": {
+    "at": 1795961307.4475195,
+    "code": "CSOe3b99kdHzTfusQ35TR7vdXKoH6HUFuvWxYMZXshvmPG"
+   },
+   "modified": 1798515369.0,
    "prosettings": {
-    "checked_at": 1797951768.207632,
+    "checked_at": 1798550367.4607203,
     "cvars": {
      "cl_bob_lower_amt": "5",
      "cl_bobamt_lat": "0.4",
@@ -3787,12 +4125,12 @@
      "viewmodel_offset_z": "-1.5"
     },
     "gear": {
-     "Earphones": "Sennheiser IE40 Pro",
-     "Headset": "Fallen Gear Morcego Pro Wireless White",
+     "Earphones": "KZ ZS10 Pro X",
+     "Headset": "AceZone A-Spire Wireless",
      "Keyboard": "Wooting 80HE Ghost",
      "Monitor": "ZOWIE XL2586X+",
-     "Mouse": "Pulsar Xlite V3 Es Black",
-     "Mousepad": "ZOWIE G-SR-SE Bi"
+     "Mouse": "Pulsar X2 CrazyLight",
+     "Mousepad": "Razer Gigantus V2"
     },
     "parser": 2,
     "settings": {
@@ -3806,11 +4144,11 @@
      "NVIDIA Reflex": "Unknown",
      "Resolution": "1280x960",
      "Scaling Mode": "Black Bars",
-     "Sensitivity": "4",
+     "Sensitivity": "3.3",
      "V-Sync": "Disabled",
      "Windows Sensitivity": "6",
      "Zoom Sensitivity": "1.00",
-     "eDPI": "1600.00"
+     "eDPI": "1320.00"
     },
     "socials": {
      "instagram": "https://www.instagram.com/chelok1ng/",
@@ -3820,10 +4158,15 @@
     }
    },
    "tried": {
-    "prosettings": 1797951768.207632
+    "prosettings": 1798550367.4607203
    }
   },
   "chr1zn": {
+   "crosshair": {
+    "at": 1797796497.974712,
+    "code": "CS7CdGv4eTranhhMGjLdKCdxKJFHBN7WEPJFdZ25x79hkX"
+   },
+   "modified": 1797798442.0,
    "prosettings": {
     "checked_at": 1798212936.5955887,
     "cvars": {
@@ -3910,7 +4253,24 @@
     "prosettings": 1798212936.5955887
    }
   },
+  "clax": {
+   "crosshair": {
+    "at": 1795358073.986537,
+    "code": "CSqLwm5XGbpbsK5xddxHqMzs5XjOvjac6yKNwXRVQ6zeHi"
+   }
+  },
+  "clouden": {
+   "crosshair": {
+    "at": 1793460927.0879078,
+    "code": "CSOrscXLqUUwGpNt8p2NpxC2CoNqWXcRQwB8vhESkpATyF"
+   }
+  },
   "cmtry": {
+   "crosshair": {
+    "at": 1793125058.5427852,
+    "code": "CSXzDtjbZjkLsDNXNe9YULfKbZ8TeeBb5WvHLp9NXySEQk"
+   },
+   "modified": 1794993730.0,
    "prosettings": {
     "checked_at": 1797942905.6237092,
     "cvars": {
@@ -3993,11 +4353,26 @@
    }
   },
   "cobrazera": {
+   "crosshair": {
+    "at": 1798539272.6974812,
+    "code": "CSDbpCkznP6KJyXpHCx5yqu5F8SxeAGYzWuSr6D5rmFmEO"
+   },
    "tried": {
     "cybershoke": 1798461356.1816435
    }
   },
+  "coolio": {
+   "crosshair": {
+    "at": 1794483780.7914822,
+    "code": "CSVQ8vQ4whspNdf7oihe3H4uQqN7joGttbfmxDCUqJhOAe"
+   }
+  },
   "cptkurtka023": {
+   "crosshair": {
+    "at": 1793293028.7453425,
+    "code": "CSWP2PBwOoFExCviG8ddQum4RSQG6zjZyUOQ7idmH36xVO"
+   },
+   "modified": 1797621998.0,
    "prosettings": {
     "checked_at": 1797951768.207632,
     "cvars": {
@@ -4073,7 +4448,24 @@
     "prosettings": 1797951768.207632
    }
   },
+  "cxzi": {
+   "crosshair": {
+    "at": 1795526125.6019278,
+    "code": "CSEdromTGM7ij4BWeDiWRhvP5pGSYTZoO3TFLyE2uKT4PF"
+   }
+  },
+  "cypher": {
+   "crosshair": {
+    "at": 1797533727.837792,
+    "code": "CSbTEaGDR5GhNAifhXfx8dnavVdRCvsLSCeTDvSS8ndJQE"
+   }
+  },
   "d1ledez": {
+   "crosshair": {
+    "at": 1796471825.2030556,
+    "code": "CSjuCFxmyMDR7eFaXevyQRbJBCEZcrOJUWJ2neYxx3TodP"
+   },
+   "modified": 1796196410.0,
    "prosettings": {
     "checked_at": 1798202286.504456,
     "cvars": {
@@ -4151,7 +4543,18 @@
     "prosettings": 1798202286.504456
    }
   },
+  "dawy": {
+   "crosshair": {
+    "at": 1793293028.7453425,
+    "code": "CSd3QqcALZVWDvVfNcYpTF9wLsHa4OTz2ncYdPfqeYvQYE"
+   }
+  },
   "decenty": {
+   "crosshair": {
+    "at": 1797837405.6103616,
+    "code": "CSNiQ2iKDOkWsRACi7S7D39TKKxr7kqTpBbqyQHkxtqpzA"
+   },
+   "modified": 1797553751.0,
    "prosettings": {
     "checked_at": 1798448124.0253515,
     "cvars": {
@@ -4242,6 +4645,10 @@
    }
   },
   "dem0n": {
+   "crosshair": {
+    "at": 1796919338.9662533,
+    "code": "CSM9yeif5somwBWXz5xPknj5SjSSH6vKEODqo6d4eWmv9A"
+   },
    "cybershoke": {
     "checked_at": 1798479337.7997231,
     "code": "CSOnU8GjVTyx2DKOJbK43fE2WsJzPQum46Mc8Naqk3SMjc",
@@ -4287,6 +4694,7 @@
     "steamid": "76561198875633179",
     "updated": "2025-07-27"
    },
+   "modified": 1797362793.0,
    "prosettings": {
     "checked_at": 1797886535.1958914,
     "cvars": {
@@ -4370,6 +4778,10 @@
    }
   },
   "device": {
+   "crosshair": {
+    "at": 1796398618.0533895,
+    "code": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF"
+   },
    "cybershoke": {
     "checked_at": 1798138779.5779426,
     "code": "CSuMs3VWzANonKZAKScDBi4Eq73sutPQ3pKxVxRftokBvS",
@@ -4514,8 +4926,13 @@
    }
   },
   "dgt": {
+   "crosshair": {
+    "at": 1795698941.8642735,
+    "code": "CScMrY46GdNQmN3ZvGdKEPWa6P4OGDHb4sHqPXhzhDcCyG"
+   },
+   "modified": 1798514869.0,
    "prosettings": {
-    "checked_at": 1798197321.3201349,
+    "checked_at": 1798550367.4607203,
     "cvars": {
      "cl_bob_lower_amt": "5",
      "cl_bobamt_lat": "0.1",
@@ -4579,7 +4996,7 @@
     },
     "parser": 2,
     "settings": {
-     "Aspect Ratio": "16:10",
+     "Aspect Ratio": "4:3",
      "Brightness": "83%",
      "DPI": "800",
      "Display Mode": "Fullscreen",
@@ -4587,7 +5004,7 @@
      "Max FPS": "0",
      "NVIDIA G-Sync": "Disabled",
      "NVIDIA Reflex": "Enabled",
-     "Resolution": "1280x800",
+     "Resolution": "1280x960",
      "Scaling Mode": "Black Bars",
      "Sensitivity": "0.75",
      "V-Sync": "Disabled",
@@ -4603,13 +5020,23 @@
     }
    },
    "tried": {
-    "prosettings": 1798197321.3201349
+    "prosettings": 1798550367.4607203
+   }
+  },
+  "doc": {
+   "crosshair": {
+    "at": 1795610174.9763656,
+    "code": "CSZSTfpSUya74y5GPVvs3hfOwsVLAGbMGVvLuKcAZRLNnR"
    }
   },
   "donk": {
+   "crosshair": {
+    "at": 1798502400.0,
+    "code": "CSp2X7tPNrep5eRKoqtY9ZfqkUjuPjz7ySEBsGi3V9vpwM"
+   },
    "cybershoke": {
-    "checked_at": 1798460527.209475,
-    "code": "CSoNqZQYnLQy2EsHW4PSpHm57ODDjptTOJTe8svX4bDVWM",
+    "checked_at": 1798550367.4607203,
+    "code": "CSnKyq8D7PHbkpsQOoyJqYzjBACJLhJ72MXw9mqkrJhOAe",
     "cvars": {
      "cl_crosshair_drawoutline": "0",
      "cl_crosshair_dynamic_maxdist_splitratio": "0.5",
@@ -4624,7 +5051,7 @@
      "cl_crosshair_thickness": "2",
      "cl_crosshairalpha": "255",
      "cl_crosshaircolor_a": "255",
-     "cl_crosshaircolor_b": "131",
+     "cl_crosshaircolor_b": "255",
      "cl_crosshaircolor_g": "255",
      "cl_crosshaircolor_r": "0",
      "cl_crosshairdot": "1",
@@ -4648,16 +5075,17 @@
      "sensitivity": "1.25",
      "viewmodel_fov": "68",
      "viewmodel_offset_x": "2.5",
-     "viewmodel_offset_y": "1",
+     "viewmodel_offset_y": "0",
      "viewmodel_offset_z": "-1.5",
      "viewmodel_presetpos": "2",
      "zoom_sensitivity_ratio": "1"
     },
     "steamid": "76561198386265483",
-    "updated": "2026-12-27"
+    "updated": "2026-12-29"
    },
+   "modified": 1798385576.0,
    "prosettings": {
-    "checked_at": 1797868552.9583032,
+    "checked_at": 1798550367.4607203,
     "cvars": {
      "cl_bob_lower_amt": "5",
      "cl_bobamt_lat": "0.33",
@@ -4708,7 +5136,7 @@
      "setting.videocfg_texture_detail": "0",
      "viewmodel_fov": "68",
      "viewmodel_offset_x": "2.5",
-     "viewmodel_offset_y": "0",
+     "viewmodel_offset_y": "1",
      "viewmodel_offset_z": "-1.5"
     },
     "gear": {
@@ -4745,11 +5173,16 @@
     }
    },
    "tried": {
-    "cybershoke": 1798460527.209475,
-    "prosettings": 1797868552.9583032
+    "cybershoke": 1798550367.4607203,
+    "prosettings": 1798550367.4607203
    }
   },
   "dumau": {
+   "crosshair": {
+    "at": 1796551023.7512019,
+    "code": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF"
+   },
+   "modified": 1796552897.0,
    "prosettings": {
     "checked_at": 1798529949.5906255,
     "cvars": {
@@ -4843,7 +5276,29 @@
     "prosettings": 1798529949.5906255
    }
   },
+  "dwushka": {
+   "crosshair": {
+    "at": 1797700557.4175246,
+    "code": "CSAVzmnC2EnL4V3B8OXZ5hfwFCY4ifuTrSYOFOepDcVeyk"
+   }
+  },
+  "dycha": {
+   "crosshair": {
+    "at": 1793362508.3098803,
+    "code": "CSKXEFD8idTiHOOSmx7jCjjXK9PFFoCCPO575YOm4htnaa"
+   }
+  },
+  "dytor": {
+   "crosshair": {
+    "at": 1794937250.2246466,
+    "code": "CScmaXuut6f3E8TUsesZotReHSXu3nwhFnMLXuPQmddhSa"
+   }
+  },
   "dziugss": {
+   "crosshair": {
+    "at": 1796919338.9662533,
+    "code": "CSOrscXLqUUwGpNt8p2NpxC2CoNqWXcRQwB8vhESkpATyF"
+   },
    "cybershoke": {
     "checked_at": 1797951768.207632,
     "code": "CSMAKOm9Y46iwxozhn77VwVubSpDSVvQSqUtDENB7yu2BY",
@@ -4893,6 +5348,7 @@
     "steamid": "76561199100725838",
     "updated": "2026-11-10"
    },
+   "modified": 1797755181.0,
    "prosettings": {
     "checked_at": 1798202286.504456,
     "cvars": {
@@ -4982,6 +5438,7 @@
    }
   },
   "el1an": {
+   "modified": 1797360173.0,
    "prosettings": {
     "checked_at": 1797951768.207632,
     "cvars": {
@@ -5068,6 +5525,10 @@
    }
   },
   "elige": {
+   "crosshair": {
+    "at": 1797552000.0,
+    "code": "CSKYJSWc9GVwFmYkquKJn2JhqRyjpq34mGmvoBuwShXwHh"
+   },
    "cybershoke": {
     "checked_at": 1797936947.4985607,
     "code": "CSKYJSWc9GVwFmYkquKJn2JhqRyjpq34mGmvoBuwShXwHh",
@@ -5117,6 +5578,7 @@
     "steamid": "76561198066693739",
     "updated": "2026-12-18"
    },
+   "modified": 1796990058.0,
    "prosettings": {
     "checked_at": 1798544151.0844917,
     "cvars": {
@@ -5212,8 +5674,13 @@
    }
   },
   "emiliaqaq": {
+   "crosshair": {
+    "at": 1795860883.7981122,
+    "code": "CSye8L7bMUaxxPNJ98fX9dsKRNtK9MdDmGYGi5LJFiZ7FJ"
+   },
+   "modified": 1798449977.0,
    "prosettings": {
-    "checked_at": 1797942905.6237092,
+    "checked_at": 1798550367.4607203,
     "cvars": {
      "cl_crosshair_drawoutline": "0",
      "cl_crosshair_dynamic_maxdist_splitratio": "1",
@@ -5293,10 +5760,21 @@
     }
    },
    "tried": {
-    "prosettings": 1797942905.6237092
+    "prosettings": 1798550367.4607203
+   }
+  },
+  "enkay": {
+   "crosshair": {
+    "at": 1794752139.2526813,
+    "code": "CStOcC8ZtFCmm7WAe349c6eCrMS7htGyOd6yAK8KFQYhVP"
    }
   },
   "eraa": {
+   "crosshair": {
+    "at": 1793189730.4134545,
+    "code": "CSMWVe7WyWtGUe4Xoep8ppvvXANPjkEQS4u4LfWeNuBEPJ"
+   },
+   "modified": 1797715799.0,
    "prosettings": {
     "checked_at": 1797951768.207632,
     "cvars": {
@@ -5382,6 +5860,11 @@
    }
   },
   "esenthial": {
+   "crosshair": {
+    "at": 1797796497.974712,
+    "code": "CS6X7OvtzymyRxuxewXcLmrGQtcrAt3MVi3yYQXGV5bq8E"
+   },
+   "modified": 1797798370.0,
    "prosettings": {
     "checked_at": 1798292148.0073895,
     "cvars": {
@@ -5448,7 +5931,18 @@
     "prosettings": 1798292148.0073895
    }
   },
+  "executor": {
+   "crosshair": {
+    "at": 1795259643.0340047,
+    "code": "CSxYc53TtOJSy7jC2zyB3eWY96TOvVYDzVUtmsUOGHvirA"
+   }
+  },
   "fallen": {
+   "crosshair": {
+    "at": 1797174946.0953243,
+    "code": "CSTzoOeGZ9NB77HpY8rkXe9ASWE3MfQrxaSJRtAVuOn3EN"
+   },
+   "modified": 1797364416.0,
    "prosettings": {
     "checked_at": 1798479337.7997231,
     "cvars": {
@@ -5544,6 +6038,11 @@
    }
   },
   "fame": {
+   "crosshair": {
+    "at": 1797159567.5234745,
+    "code": "CSr7iWfnsDYJpFY4i6MPUXnHnjLf59p2XYffChWhi5Gvre"
+   },
+   "modified": 1797590574.0,
    "prosettings": {
     "checked_at": 1798529949.5906255,
     "cvars": {
@@ -5637,6 +6136,11 @@
    }
   },
   "faven": {
+   "crosshair": {
+    "at": 1795110927.7306674,
+    "code": "CSSuTceSwn6d6h95PcXDjWM9sb9Hpf9tMzhP55wJdmsO3Z"
+   },
+   "modified": 1796506181.0,
    "prosettings": {
     "checked_at": 1797936947.4985607,
     "cvars": {
@@ -5719,6 +6223,11 @@
    }
   },
   "fear": {
+   "crosshair": {
+    "at": 1794937253.6339033,
+    "code": "CSpouAZsNzaNbKE9fvAYvZ2PTnXhpEaHoJnHUNpBAEdduU"
+   },
+   "modified": 1797636458.0,
    "prosettings": {
     "checked_at": 1797942905.6237092,
     "cvars": {
@@ -5800,6 +6309,11 @@
    }
   },
   "fl1t": {
+   "crosshair": {
+    "at": 1798473276.8284626,
+    "code": "CSDoHL8A3iPTm5U8X9qR5ACf8hf5mUeARbKBEBpmzpATzh"
+   },
+   "modified": 1796155687.0,
    "prosettings": {
     "checked_at": 1797968233.701324,
     "cvars": {
@@ -5889,6 +6403,11 @@
    }
   },
   "fl4mus": {
+   "crosshair": {
+    "at": 1793293024.4585044,
+    "code": "CSwuiURW8hakMsqzsVO6AG55UXab5iEWQU2Ef3ftDeOSrB"
+   },
+   "modified": 1796802622.0,
    "prosettings": {
     "checked_at": 1798212936.5955887,
     "cvars": {
@@ -5968,6 +6487,11 @@
    }
   },
   "flamez": {
+   "crosshair": {
+    "at": 1796988906.321362,
+    "code": "CSCTWJSVydL9ecJ292AFNuNd7tj4qfJTDzV34iQqryCjhj"
+   },
+   "modified": 1797362714.0,
    "prosettings": {
     "checked_at": 1798498612.5025902,
     "cvars": {
@@ -6060,7 +6584,18 @@
     "prosettings": 1798498612.5025902
    }
   },
+  "fr3nd": {
+   "crosshair": {
+    "at": 1795526125.6019278,
+    "code": "CSdZFWJyPdozUcvJeHQMPqVQUdq9Q3bOuoCYHWowjtTSoN"
+   }
+  },
   "frontales": {
+   "crosshair": {
+    "at": 1797700557.4175246,
+    "code": "CSKGKvaGQ9ibGTF6rbF4xS7NR7L8GYzz3jH7DF9NB2xOym"
+   },
+   "modified": 1797697898.0,
    "prosettings": {
     "checked_at": 1798249348.4340062,
     "cvars": {
@@ -6121,6 +6656,10 @@
    }
   },
   "frozen": {
+   "crosshair": {
+    "at": 1797672857.0712588,
+    "code": "CS7MWCp3Erz2zZMhRF7J9e2dVrUpBmUUJdtecfcRxvzKQE"
+   },
    "cybershoke": {
     "checked_at": 1798498612.5025902,
     "code": "CS5dwv3qxPbofjno2CC4pdLYvVwC7inTLXDSuCmAK7ksbW",
@@ -6170,6 +6709,7 @@
     "steamid": "76561198068422762",
     "updated": "2026-12-06"
    },
+   "modified": 1796638117.0,
    "prosettings": {
     "checked_at": 1798281251.129407,
     "cvars": {
@@ -6262,7 +6802,18 @@
     "prosettings": 1798281251.129407
    }
   },
+  "gafolo": {
+   "crosshair": {
+    "at": 1795610174.9763656,
+    "code": "CSUxjvBKxbaTKG5sfdufqzDvzeAiaTuveQmT6XFOvWmvAc"
+   }
+  },
   "gizmy": {
+   "crosshair": {
+    "at": 1796398618.0533895,
+    "code": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF"
+   },
+   "modified": 1796282909.0,
    "prosettings": {
     "checked_at": 1798196527.8987937,
     "cvars": {
@@ -6352,6 +6903,11 @@
    }
   },
   "gr1ks": {
+   "crosshair": {
+    "at": 1795110927.7306674,
+    "code": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF"
+   },
+   "modified": 1796506101.0,
    "prosettings": {
     "checked_at": 1797936275.2578201,
     "cvars": {
@@ -6438,7 +6994,18 @@
     "prosettings": 1797936275.2578201
    }
   },
+  "grashog": {
+   "crosshair": {
+    "at": 1793135938.7225664,
+    "code": "CSVGEWkCkCkiABD4w8jepOvn2BFVH3QEE24Vf33WQ5WQZf"
+   }
+  },
   "graviti": {
+   "crosshair": {
+    "at": 1797521787.6234953,
+    "code": "CSFxfDM6Wy7oNtshrsOXOURStsYyqVdHwkQny9jL2RMpie"
+   },
+   "modified": 1797546703.0,
    "prosettings": {
     "checked_at": 1797951768.207632,
     "cvars": {
@@ -6525,7 +7092,30 @@
     "prosettings": 1797951768.207632
    }
   },
+  "gxx": {
+   "crosshair": {
+    "at": 1792509354.034406,
+    "code": "CSH78ne8KSVZhdDAbQ487yA9oRvYB5AD49QpXA2Evk8QoN"
+   }
+  },
+  "h4san4tor": {
+   "crosshair": {
+    "at": 1792618630.2157283,
+    "code": "CSW36A9XjMFvpjiC4JAQHyCPOcmcdUjAcvWQMGM5QhC3ze"
+   }
+  },
+  "hades": {
+   "crosshair": {
+    "at": 1793362508.3098803,
+    "code": "CScT6fPDUhLvuaVPzNKjp3DKymELDsC42ZiOnRR2EmDrNO"
+   }
+  },
   "headtr1ck": {
+   "crosshair": {
+    "at": 1793293028.7453425,
+    "code": "CS62C8ZqWuKx7XoOLnEn75cdbdtMMJMBaH5AjAS63CFNqF"
+   },
+   "modified": 1797787648.0,
    "prosettings": {
     "checked_at": 1797942905.6237092,
     "cvars": {
@@ -6618,6 +7208,10 @@
    }
   },
   "heavygod": {
+   "crosshair": {
+    "at": 1797159567.5234745,
+    "code": "CSmvCoRjzt9i8m9x72zRBjhLtjOpHd4uMBRetab6kzJrKZ"
+   },
    "cybershoke": {
     "checked_at": 1798547692.7544057,
     "code": "CSmvCoRjzt9i8m9x72zRBjhLtjOpHd4uMBRetab6kzJrKZ",
@@ -6667,6 +7261,7 @@
     "steamid": "76561198068002993",
     "updated": "2026-11-11"
    },
+   "modified": 1797157618.0,
    "prosettings": {
     "checked_at": 1797887800.6865802,
     "cvars": {
@@ -6756,11 +7351,26 @@
    }
   },
   "hext": {
+   "crosshair": {
+    "at": 1795526125.6019278,
+    "code": "CS4wwehHqj9sAY2y9drMaEdfY3Jn7KP7Nb5uN22oSS6Y8F"
+   },
    "tried": {
     "cybershoke": 1798323786.0831108
    }
   },
+  "history": {
+   "crosshair": {
+    "at": 1795698941.8642735,
+    "code": "CSRmExWdOuJntSznzTTL57pEvhQCbxGYn9cC4nHSi7QQHj"
+   }
+  },
   "hobbit": {
+   "crosshair": {
+    "at": 1796050178.0766013,
+    "code": "CSzHcyfGcCx2WPTNPiOEf2sPBu2wXfxEUvM3r6d4eWmv9A"
+   },
+   "modified": 1796068448.0,
    "prosettings": {
     "checked_at": 1798225101.4976187,
     "cvars": {
@@ -6846,9 +7456,20 @@
     "prosettings": 1798225101.4976187
    }
   },
+  "hoolig4n": {
+   "crosshair": {
+    "at": 1793460927.0879078,
+    "code": "CSnEu8HzfO64rEAiExsHJXLTsWrQuo8ty3V6Yxx9Cmrv6M"
+   }
+  },
   "huasopeek": {
+   "crosshair": {
+    "at": 1795698941.8642735,
+    "code": "CSdp5HFntw4fQHz5fdMHqNeHunFWBoXb5jYq7JkaHHvirA"
+   },
+   "modified": 1798196904.0,
    "prosettings": {
-    "checked_at": 1798196527.8987937,
+    "checked_at": 1798550367.4607203,
     "cvars": {
      "cl_crosshair_drawoutline": "0",
      "cl_crosshair_dynamic_maxdist_splitratio": "0.3",
@@ -6926,10 +7547,15 @@
    },
    "tried": {
     "cybershoke": 1798323786.0831108,
-    "prosettings": 1798196527.8987937
+    "prosettings": 1798550367.4607203
    }
   },
   "hunter": {
+   "crosshair": {
+    "at": 1797159567.5234745,
+    "code": "CS2FiEE2R8adYwabVpOWsYLQUnGORd6o2A7PZbeiLZKGhF"
+   },
+   "modified": 1797362208.0,
    "prosettings": {
     "checked_at": 1798212936.5955887,
     "cvars": {
@@ -7020,6 +7646,11 @@
    }
   },
   "hypex": {
+   "crosshair": {
+    "at": 1793293024.4585044,
+    "code": "CSHZJowmcXaUVz57pSOTSCRPU5x887Wq65OuOGCVi9JDAA"
+   },
+   "modified": 1796802364.0,
    "prosettings": {
     "checked_at": 1798249348.4340062,
     "cvars": {
@@ -7097,6 +7728,11 @@
    }
   },
   "im": {
+   "crosshair": {
+    "at": 1797174946.0953243,
+    "code": "CSMtHicLQD56yYJJcoQVZMkHKJzBEFPOGqk2ZEvtnRhjyE"
+   },
+   "modified": 1797175603.0,
    "prosettings": {
     "checked_at": 1798498612.5025902,
     "cvars": {
@@ -7192,6 +7828,11 @@
    }
   },
   "ins": {
+   "crosshair": {
+    "at": 1796124928.0524342,
+    "code": "CSRr9vkYvxysVvBtim8zbirJr5Rysuj7NT9CUFSHhUt9Gk"
+   },
+   "modified": 1797758866.0,
    "prosettings": {
     "checked_at": 1797968233.701324,
     "cvars": {
@@ -7284,6 +7925,10 @@
    }
   },
   "insani": {
+   "crosshair": {
+    "at": 1796116004.1727166,
+    "code": "CSDnEmzG2nnusXh2PzbNvL8uW6n3xRGDi2dMcBsGpJyLnR"
+   },
    "cybershoke": {
     "checked_at": 1798529949.5906255,
     "code": "CSFymG7rihpZwUbvzM27R3i3ca7bnKNC6HVQCJADTeOSsc",
@@ -7333,6 +7978,7 @@
     "steamid": "76561198061423730",
     "updated": "2026-12-18"
    },
+   "modified": 1796531975.0,
    "prosettings": {
     "checked_at": 1798212936.5955887,
     "cvars": {
@@ -7425,11 +8071,20 @@
    }
   },
   "jabbi": {
+   "crosshair": {
+    "at": 1793318124.8624122,
+    "code": "CSEdromTGM7ij4BWeDiWRhvP5pGSYTZoO3TFLyE2uKT4PF"
+   },
    "tried": {
     "cybershoke": 1798323786.0831108
    }
   },
   "jackasmo": {
+   "crosshair": {
+    "at": 1794937253.6339033,
+    "code": "CSmTo3mWJVu7j4tqpirSxtsSjQLuUNNuoEhLM5sMcwOAYF"
+   },
+   "modified": 1797636446.0,
    "prosettings": {
     "checked_at": 1797936947.4985607,
     "cvars": {
@@ -7518,6 +8173,11 @@
    }
   },
   "jambo": {
+   "crosshair": {
+    "at": 1794937253.6339033,
+    "code": "CSWXho6PEPJfTSM6aaU3b8bLNYiaoLz3etaKbuvsQmEKJA"
+   },
+   "modified": 1797636409.0,
    "prosettings": {
     "checked_at": 1797936947.4985607,
     "cvars": {
@@ -7605,9 +8265,13 @@
    }
   },
   "jame": {
+   "crosshair": {
+    "at": 1798156800.0,
+    "code": "CSDzTj42AXtH2UV8ZoDiePUmQnuy7U5k6NYCtd3tCyotYi"
+   },
    "cybershoke": {
-    "checked_at": 1797951768.207632,
-    "code": "CSCNPp54JErM8NVNM5axdXdoPd95CKy3EsEYz8Zx9mx4hC",
+    "checked_at": 1798550367.4607203,
+    "code": "CSt2bmMefkEHQPNWE8mnsq882sQxwkO7pNwuUz6HGmDrNO",
     "cvars": {
      "cl_crosshair_drawoutline": "1",
      "cl_crosshair_dynamic_maxdist_splitratio": "1",
@@ -7622,9 +8286,9 @@
      "cl_crosshair_thickness": "1",
      "cl_crosshairalpha": "255",
      "cl_crosshaircolor_a": "255",
-     "cl_crosshaircolor_b": "250",
-     "cl_crosshaircolor_g": "250",
-     "cl_crosshaircolor_r": "250",
+     "cl_crosshaircolor_b": "64",
+     "cl_crosshaircolor_g": "249",
+     "cl_crosshaircolor_r": "0",
      "cl_crosshairdot": "1",
      "cl_crosshairoutline_a": "255",
      "cl_crosshairoutline_b": "0",
@@ -7638,7 +8302,7 @@
      "cl_radar_always_centered": "0",
      "cl_radar_icon_scale_min": "0.6",
      "cl_radar_rotate": "1",
-     "cl_radar_scale": "1",
+     "cl_radar_scale": "0.25",
      "cl_radar_square_with_scoreboard": "1",
      "hud_scaling": "1",
      "m_pitch": "0.022",
@@ -7652,8 +8316,9 @@
      "zoom_sensitivity_ratio": "0.92"
     },
     "steamid": "76561198036125584",
-    "updated": "2026-12-20"
+    "updated": "2026-12-25"
    },
+   "modified": 1798514901.0,
    "prosettings": {
     "checked_at": 1798544151.0844917,
     "cvars": {
@@ -7744,11 +8409,16 @@
     }
    },
    "tried": {
-    "cybershoke": 1797951768.207632,
+    "cybershoke": 1798550367.4607203,
     "prosettings": 1798544151.0844917
    }
   },
   "jamyoung": {
+   "crosshair": {
+    "at": 1793765729.8458433,
+    "code": "CSjopb9MTCdAsHoMcQxVFbmiRXXaDmJ2QOvQ5B46p6OVPH"
+   },
+   "modified": 1797748014.0,
    "prosettings": {
     "checked_at": 1798547692.7544057,
     "cvars": {
@@ -7838,6 +8508,11 @@
    }
   },
   "jba": {
+   "crosshair": {
+    "at": 1796651631.6669838,
+    "code": "CSiJOL35nLf4WnSQuSFVVmTRaB8dOp5tMY2dvMJq3EPrFK"
+   },
+   "modified": 1795925472.0,
    "prosettings": {
     "checked_at": 1798547692.7544057,
     "cvars": {
@@ -7924,6 +8599,11 @@
    }
   },
   "jboen": {
+   "crosshair": {
+    "at": 1795683430.86464,
+    "code": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF"
+   },
+   "modified": 1796983553.0,
    "prosettings": {
     "checked_at": 1798202286.504456,
     "cvars": {
@@ -8013,6 +8693,10 @@
    }
   },
   "jcobbb": {
+   "crosshair": {
+    "at": 1798502400.0,
+    "code": "CSjZpCu9YDzMU7WehwOj8dNcuonhMWCXcP6XWsktnRhjyE"
+   },
    "cybershoke": {
     "checked_at": 1798529949.5906255,
     "code": "CShsFw8wJma9AGymHuTTpcfWLTF6GUUWeJPLoOtb9aSJCX",
@@ -8062,6 +8746,7 @@
     "steamid": "76561198178737429",
     "updated": "2026-12-29"
    },
+   "modified": 1797009243.0,
    "prosettings": {
     "checked_at": 1797886535.1958914,
     "cvars": {
@@ -8150,8 +8835,12 @@
    }
   },
   "jdc": {
+   "crosshair": {
+    "at": 1796256000.0,
+    "code": "CSO4idwVuLht4wptpcxGDqSNrHwOynmcvwpGK5sMcwOAYF"
+   },
    "cybershoke": {
-    "checked_at": 1798448124.0253515,
+    "checked_at": 1798550367.4607203,
     "code": "CSMMAPBLdtJfj7G2Pa4ztomGHwOmtk5bxq93ZZ25x79hkX",
     "cvars": {
      "cl_crosshair_drawoutline": "0",
@@ -8199,6 +8888,7 @@
     "steamid": "76561198078771373",
     "updated": "2026-12-03"
    },
+   "modified": 1797161356.0,
    "prosettings": {
     "checked_at": 1797936275.2578201,
     "cvars": {
@@ -8288,11 +8978,16 @@
     }
    },
    "tried": {
-    "cybershoke": 1798448124.0253515,
+    "cybershoke": 1798550367.4607203,
     "prosettings": 1797936275.2578201
    }
   },
   "jee": {
+   "crosshair": {
+    "at": 1793765729.8458433,
+    "code": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF"
+   },
+   "modified": 1797769559.0,
    "prosettings": {
     "checked_at": 1798249348.4340062,
     "cvars": {
@@ -8365,6 +9060,10 @@
    }
   },
   "jimpphat": {
+   "crosshair": {
+    "at": 1797811200.0,
+    "code": "CSuxJiNwqMGY3DwARcHeeZALrrDWehiEbbcWH7hSxvzKQE"
+   },
    "cybershoke": {
     "checked_at": 1798163066.415944,
     "code": "CSsGjSakZurLiNOH2ZNPNYTEHWetZe2DdVwJYbqBK7ksbW",
@@ -8414,6 +9113,7 @@
     "steamid": "76561198855375325",
     "updated": "2026-12-21"
    },
+   "modified": 1796560132.0,
    "prosettings": {
     "checked_at": 1798544151.0844917,
     "cvars": {
@@ -8506,6 +9206,11 @@
    }
   },
   "jks": {
+   "crosshair": {
+    "at": 1796124928.0524342,
+    "code": "CSnnQS9nGDmSTWcOUhhHYtmHapcCniCDV6sQJ72jcAh3Jc"
+   },
+   "modified": 1797758875.0,
    "prosettings": {
     "checked_at": 1798544151.0844917,
     "cvars": {
@@ -8599,7 +9304,17 @@
     "prosettings": 1798544151.0844917
    }
   },
+  "jl": {
+   "crosshair": {
+    "at": 1797491628.1992013,
+    "code": "CS62C8ZqWuKx7XoOLnEn75cdbdtMMJMBaH5AjAS63CFNqF"
+   }
+  },
   "jorko": {
+   "crosshair": {
+    "at": 1797942846.0516312,
+    "code": "CSRduAHGrYukzrEUXKdHj8rVjQD3wFnqzh3tyXaGTMtnQi"
+   },
    "cybershoke": {
     "checked_at": 1798016146.5071373,
     "code": "CS8e4CZtNnFkPm6sBcDNwYVsLWiznV7BkhQcatddW9HkEO",
@@ -8649,6 +9364,7 @@
     "steamid": "76561198178386506",
     "updated": "2026-12-15"
    },
+   "modified": 1796069693.0,
    "prosettings": {
     "checked_at": 1798212936.5955887,
     "cvars": {
@@ -8740,6 +9456,11 @@
    }
   },
   "jottaaa": {
+   "crosshair": {
+    "at": 1797533727.837792,
+    "code": "CS4Dnfx6zdcreCprHhaAGosUrywGAuPfPF7v9wbsBwdPAe"
+   },
+   "modified": 1797445789.0,
    "prosettings": {
     "checked_at": 1798287381.1725488,
     "cvars": {
@@ -8823,6 +9544,11 @@
    }
   },
   "jt": {
+   "crosshair": {
+    "at": 1796026571.192437,
+    "code": "CSZtVDdpYFR4PrmFK8t9uVG7kxhE4LVdaNiOvFse64E2ze"
+   },
+   "modified": 1796069804.0,
    "prosettings": {
     "checked_at": 1798212936.5955887,
     "cvars": {
@@ -8894,7 +9620,17 @@
     "prosettings": 1798212936.5955887
    }
   },
+  "kade0": {
+   "crosshair": {
+    "at": 1797700557.4175246,
+    "code": "CSXqVM7SP4UfH5fLUp6sH6fP9PHAjrsz3BFBcs3M9b9WtY"
+   }
+  },
   "kair0n": {
+   "crosshair": {
+    "at": 1797768829.2654283,
+    "code": "CS8jZZdWiBtTRpTuaFr5r5WHNPfyxjSvYLifWAoKcGtozA"
+   },
    "cybershoke": {
     "checked_at": 1798052786.5150487,
     "code": "CS8jZZdWiBtTRpTuaFr5r5WHNPfyxjSvYLifWAoKcGtozA",
@@ -8944,6 +9680,7 @@
     "steamid": "76561198157151718",
     "updated": "2026-12-08"
    },
+   "modified": 1796531985.0,
    "prosettings": {
     "checked_at": 1798374873.677669,
     "cvars": {
@@ -9038,8 +9775,12 @@
    }
   },
   "karrigan": {
+   "crosshair": {
+    "at": 1796482587.330715,
+    "code": "CSeCp9XMQKXwce9Qh7kx6qMFeihKGPL5Qi6saXsfxtqpzA"
+   },
    "cybershoke": {
-    "checked_at": 1797936947.4985607,
+    "checked_at": 1798550367.4607203,
     "code": "CSuacKjwK7y96iw765hGmzP7q2zLHXSMj2TvcNTJbPWndP",
     "cvars": {
      "cl_crosshair_drawoutline": "2",
@@ -9087,6 +9828,7 @@
     "steamid": "76561197989430253",
     "updated": "2026-11-25"
    },
+   "modified": 1796898290.0,
    "prosettings": {
     "checked_at": 1798529949.5906255,
     "cvars": {
@@ -9176,13 +9918,17 @@
     }
    },
    "tried": {
-    "cybershoke": 1797936947.4985607,
+    "cybershoke": 1798550367.4607203,
     "prosettings": 1798529949.5906255
    }
   },
   "kashl1d": {
+   "crosshair": {
+    "at": 1796774400.0,
+    "code": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF"
+   },
    "cybershoke": {
-    "checked_at": 1797998083.7455976,
+    "checked_at": 1798550367.4607203,
     "code": "CSZPM3kyrfkMMmcjOfzLOC3OjEFHBN7WEPJFdZ25x79hkX",
     "cvars": {
      "cl_crosshair_drawoutline": "0",
@@ -9230,6 +9976,7 @@
     "steamid": "76561199167176654",
     "updated": "2026-12-09"
    },
+   "modified": 1797532099.0,
    "prosettings": {
     "checked_at": 1797910729.4088933,
     "cvars": {
@@ -9314,11 +10061,15 @@
     }
    },
    "tried": {
-    "cybershoke": 1797998083.7455976,
+    "cybershoke": 1798550367.4607203,
     "prosettings": 1797910729.4088933
    }
   },
   "kensizor": {
+   "crosshair": {
+    "at": 1797796497.974712,
+    "code": "CSBmvBPOVdAuArKb5apV3eszKeMrdQTDv8J3i3ftDeOSrB"
+   },
    "cybershoke": {
     "checked_at": 1797424483.5326438,
     "code": "CSYSjPvjSpcnv4CSSwpJecafjKXRisCWudURkG9QK5aODT",
@@ -9368,6 +10119,7 @@
     "steamid": "76561198382173659",
     "updated": "2026-12-03"
    },
+   "modified": 1797715580.0,
    "prosettings": {
     "checked_at": 1798197321.3201349,
     "cvars": {
@@ -9457,6 +10209,10 @@
    }
   },
   "khan": {
+   "crosshair": {
+    "at": 1796458921.0098937,
+    "code": "CSeu5v9iWy3VWz456e2Oy5uGEraxVPeTsqVeWsktnRhjyE"
+   },
    "cybershoke": {
     "checked_at": 1798323786.0831108,
     "code": "CSPVW7uLdSBqmzxwWwXQM88rEUz45PYjjCATQUc3oXW9UR",
@@ -9506,6 +10262,7 @@
     "steamid": "76561198951467648",
     "updated": "2026-12-17"
    },
+   "modified": 1796984441.0,
    "prosettings": {
     "checked_at": 1798529949.5906255,
     "cvars": {
@@ -9586,7 +10343,18 @@
     "prosettings": 1798529949.5906255
    }
   },
+  "koala": {
+   "crosshair": {
+    "at": 1795610174.9763656,
+    "code": "CSdyhiHH4AGGf76qEORAwLaBzpGQObiu5qicGqTNQqXJ8G"
+   }
+  },
   "krabeni": {
+   "crosshair": {
+    "at": 1798281234.5576346,
+    "code": "CSFqhePMHiJq3OjYBiXv7VUdGRMZ4w7kVPqcUORzTtQ24T"
+   },
+   "modified": 1796394527.0,
    "prosettings": {
     "checked_at": 1798109609.922486,
     "cvars": {
@@ -9676,6 +10444,10 @@
    }
   },
   "krimbo": {
+   "crosshair": {
+    "at": 1798070400.0,
+    "code": "CSiU3Q6DscRL5i2d5Ba4uRPODaLnyrVy8993x8q5FK6DHE"
+   },
    "cybershoke": {
     "checked_at": 1798225101.4976187,
     "code": "CSfnSBK3aC47jsSmd9enbQiHcFnAupoxA4SpFdynaTqmTW",
@@ -9725,6 +10497,7 @@
     "steamid": "76561198170631091",
     "updated": "2026-12-24"
    },
+   "modified": 1798517424.0,
    "prosettings": {
     "checked_at": 1798544151.0844917,
     "cvars": {
@@ -9819,6 +10592,11 @@
    }
   },
   "kscerato": {
+   "crosshair": {
+    "at": 1798010031.3143969,
+    "code": "CSLRddo76wD8bV6G4yFHrrW8HK7ziZQOpDC5ddqhxtqpzA"
+   },
+   "modified": 1797363751.0,
    "prosettings": {
     "checked_at": 1797868552.9583032,
     "cvars": {
@@ -9912,6 +10690,11 @@
    }
   },
   "ksloks": {
+   "crosshair": {
+    "at": 1796551023.7512019,
+    "code": "CSTqLGOBsJ9WTp2LUQ2uNHoVucw2rpXYJKajSEXrMf9dDS"
+   },
+   "modified": 1797771200.0,
    "prosettings": {
     "checked_at": 1797942905.6237092,
     "cvars": {
@@ -10001,6 +10784,11 @@
    }
   },
   "kursy": {
+   "crosshair": {
+    "at": 1797521787.6234953,
+    "code": "CSEdromTGM7ij4BWeDiWRhvP5pGSYTZoO3TFLyE2uKT4PF"
+   },
+   "modified": 1797633086.0,
    "prosettings": {
     "checked_at": 1797968233.701324,
     "cvars": {
@@ -10081,6 +10869,11 @@
    }
   },
   "kvem": {
+   "crosshair": {
+    "at": 1797533727.837792,
+    "code": "CSefWRiudms6Q8PnBEu9OYOtVTQYtSXjTGY8qTGiOJL2vP"
+   },
+   "modified": 1797539336.0,
    "prosettings": {
     "checked_at": 1797942905.6237092,
     "cvars": {
@@ -10168,7 +10961,24 @@
     "prosettings": 1797942905.6237092
    }
   },
+  "kwertzz": {
+   "crosshair": {
+    "at": 1796651633.7330093,
+    "code": "CSNdttUOtTuRLZAYaLCJdpQcY3sxVPeTsqVeWsktnRhjyE"
+   }
+  },
+  "kwezz": {
+   "crosshair": {
+    "at": 1797447328.667637,
+    "code": "CSOmNsLuWbSVzB7WH8Epw8qCTsdzZAiZQuhbmzzhxtqpzA"
+   }
+  },
   "kyousuke": {
+   "crosshair": {
+    "at": 1796482587.330715,
+    "code": "CSkQa6Us6vXOiEEdBnUqVqBFYxQ9nphqEsdyiLbroGCySZ"
+   },
+   "modified": 1796897060.0,
    "prosettings": {
     "checked_at": 1798479337.7997231,
     "cvars": {
@@ -10257,6 +11067,11 @@
    }
   },
   "kyxsan": {
+   "crosshair": {
+    "at": 1796559494.0890038,
+    "code": "CSkQa6Us6vXOiEEdBnUqVqBFYxQ9nphqEsdyiLbroGCySZ"
+   },
+   "modified": 1796637192.0,
    "prosettings": {
     "checked_at": 1798197321.3201349,
     "cvars": {
@@ -10349,6 +11164,7 @@
    }
   },
   "l1hang": {
+   "modified": 1797582386.0,
    "prosettings": {
     "checked_at": 1797968233.701324,
     "cvars": {
@@ -10435,6 +11251,11 @@
    }
   },
   "lake": {
+   "crosshair": {
+    "at": 1795683421.7304633,
+    "code": "CSJDisukTppVHdZCUb32xpKBVBeb9fKXqnYWtHfmGBjwAc"
+   },
+   "modified": 1797417127.0,
    "prosettings": {
     "checked_at": 1797968233.701324,
     "cvars": {
@@ -10510,6 +11331,11 @@
    }
   },
   "latto": {
+   "crosshair": {
+    "at": 1797798829.597009,
+    "code": "CS4S4QvbLLrha7FwnjOTKuz8c68TmPzqFZpYyXn5eWmv9A"
+   },
+   "modified": 1796459371.0,
    "prosettings": {
     "checked_at": 1798421932.802652,
     "cvars": {
@@ -10603,6 +11429,10 @@
    }
   },
   "lattykk": {
+   "crosshair": {
+    "at": 1797552000.0,
+    "code": "CSWSNb4tSVYUVeELFbxnDc8xkx2wXfxEUvM3r6d4eWmv9A"
+   },
    "cybershoke": {
     "checked_at": 1797968233.701324,
     "code": "CSUknMHiC5AHCpeRpY4WuaRsBcTLTdGEWpeo9anm2fWUMT",
@@ -10652,8 +11482,9 @@
     "steamid": "76561198214009861",
     "updated": "2026-12-18"
    },
+   "modified": 1798516599.0,
    "prosettings": {
-    "checked_at": 1798529949.5906255,
+    "checked_at": 1798550367.4607203,
     "cvars": {
      "cl_bob_lower_amt": "5",
      "cl_bobamt_lat": "0.33",
@@ -10741,10 +11572,11 @@
    },
    "tried": {
     "cybershoke": 1797968233.701324,
-    "prosettings": 1798529949.5906255
+    "prosettings": 1798550367.4607203
    }
   },
   "leakz": {
+   "modified": 1797604029.0,
    "prosettings": {
     "checked_at": 1797968233.701324,
     "cvars": {
@@ -10820,6 +11652,10 @@
    }
   },
   "lnz": {
+   "crosshair": {
+    "at": 1796116004.1727166,
+    "code": "CS3Y4UuYpxpFvvTTEeZbZ2GtREU4OvzBk3PYFRRWGDtRZf"
+   },
    "cybershoke": {
     "checked_at": 1798163066.415944,
     "code": "CSTuNaJGqC6o39DBNjZrzALKVEku4GXAM63P2ZNSUUayoL",
@@ -10869,6 +11705,7 @@
     "steamid": "76561198104626893",
     "updated": "2026-11-27"
    },
+   "modified": 1796989840.0,
    "prosettings": {
     "checked_at": 1798212936.5955887,
     "cvars": {
@@ -10961,6 +11798,10 @@
    }
   },
   "luchov": {
+   "crosshair": {
+    "at": 1795698941.8642735,
+    "code": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF"
+   },
    "cybershoke": {
     "checked_at": 1798225101.4976187,
     "code": "",
@@ -10976,6 +11817,7 @@
     "steamid": "76561198067722198",
     "updated": "2026-08-21"
    },
+   "modified": 1797820059.0,
    "prosettings": {
     "checked_at": 1798197321.3201349,
     "cvars": {
@@ -11066,6 +11908,11 @@
    }
   },
   "lucky": {
+   "crosshair": {
+    "at": 1797521787.6234953,
+    "code": "CSuVyQt5daE6VOBJFGVNkEiuiD3jRfxLcJZzybCG9YwsUS"
+   },
+   "modified": 1797604112.0,
    "prosettings": {
     "checked_at": 1798547692.7544057,
     "cvars": {
@@ -11158,6 +12005,11 @@
    }
   },
   "lux": {
+   "crosshair": {
+    "at": 1795036521.727566,
+    "code": "CSu88Us6H2ibTMavQE5hovEEL824XoT2fhSP48UhjvcwDR"
+   },
+   "modified": 1797604432.0,
    "prosettings": {
     "checked_at": 1797968233.701324,
     "cvars": {
@@ -11241,8 +12093,12 @@
    }
   },
   "m0nesy": {
+   "crosshair": {
+    "at": 1796482587.330715,
+    "code": "CSAEKdatyxyWi78fN5TjTKEMyJ3P59VHNqrVAW7yuKT4PF"
+   },
    "cybershoke": {
-    "checked_at": 1798460527.209475,
+    "checked_at": 1798550367.4607203,
     "code": "CSj4eu4zqjXTThYhoVNPvmkAAExLJCaWaGf5OwZNYrJVTX",
     "cvars": {
      "cl_crosshair_drawoutline": "0",
@@ -11290,6 +12146,7 @@
     "steamid": "76561198074762801",
     "updated": "2026-12-04"
    },
+   "modified": 1796983071.0,
    "prosettings": {
     "checked_at": 1798479337.7997231,
     "cvars": {
@@ -11380,11 +12237,28 @@
     }
    },
    "tried": {
-    "cybershoke": 1798460527.209475,
+    "cybershoke": 1798550367.4607203,
     "prosettings": 1798479337.7997231
    }
   },
+  "m1key": {
+   "crosshair": {
+    "at": 1794937250.2246466,
+    "code": "CSiDnZBAGGG7h4sbNXouhFjP8RZmKL63RyYpVutHodzbjb"
+   }
+  },
+  "m1n1": {
+   "crosshair": {
+    "at": 1792601251.1067483,
+    "code": "CSekxbkOPvM6YEzuS8OqOEOkeqvFxq7E6fx6UApPNaMQfJ"
+   }
+  },
   "magisk": {
+   "crosshair": {
+    "at": 1796742914.9479597,
+    "code": "CSLzULuoitXauus43638YvBWFdSiwzkQjVZWSryAkMb6tW"
+   },
+   "modified": 1797791823.0,
    "prosettings": {
     "checked_at": 1798547692.7544057,
     "cvars": {
@@ -11474,8 +12348,12 @@
    }
   },
   "magixx": {
+   "crosshair": {
+    "at": 1798281236.985215,
+    "code": "CS7OUHLFkK5XZqANxWHXh4tKymopbbFjjPwO2veyqEOPLX"
+   },
    "cybershoke": {
-    "checked_at": 1798461356.1816435,
+    "checked_at": 1798550367.4607203,
     "code": "CS7OUHLFkK5XZqANxWHXh4tKymopbbFjjPwO2veyqEOPLX",
     "cvars": {
      "cl_crosshair_drawoutline": "0",
@@ -11523,6 +12401,7 @@
     "steamid": "76561199063238565",
     "updated": "2026-12-26"
    },
+   "modified": 1796570817.0,
    "prosettings": {
     "checked_at": 1797868552.9583032,
     "cvars": {
@@ -11612,13 +12491,17 @@
     }
    },
    "tried": {
-    "cybershoke": 1798461356.1816435,
+    "cybershoke": 1798550367.4607203,
     "prosettings": 1797868552.9583032
    }
   },
   "magnojez": {
+   "crosshair": {
+    "at": 1798125282.6695023,
+    "code": "CST2tOWtDMdP3OsX5EnztdeKOSh8jYCvEboxzeZoONzu3X"
+   },
    "cybershoke": {
-    "checked_at": 1797942905.6237092,
+    "checked_at": 1798550367.4607203,
     "code": "CST2tOWtDMdP3OsX5EnztdeKOSh8jYCvEboxzeZoONzu3X",
     "cvars": {
      "cl_crosshair_drawoutline": "0",
@@ -11664,8 +12547,9 @@
      "zoom_sensitivity_ratio": "1"
     },
     "steamid": "76561198372023214",
-    "updated": "2026-12-21"
+    "updated": "2026-12-25"
    },
+   "modified": 1796391272.0,
    "prosettings": {
     "checked_at": 1798115686.9273114,
     "cvars": {
@@ -11749,11 +12633,16 @@
     }
    },
    "tried": {
-    "cybershoke": 1797942905.6237092,
+    "cybershoke": 1798550367.4607203,
     "prosettings": 1798115686.9273114
    }
   },
   "maka": {
+   "crosshair": {
+    "at": 1797521787.6234953,
+    "code": "CSjqf4nQQEXfkzA7AUzqnFRfF3ky4qnfH34tuofRvDHHih"
+   },
+   "modified": 1797633061.0,
    "prosettings": {
     "checked_at": 1797968233.701324,
     "cvars": {
@@ -11845,6 +12734,10 @@
    }
   },
   "makazze": {
+   "crosshair": {
+    "at": 1797811200.0,
+    "code": "CSGNEeqn4GjWExbuYBxJPx5DsYYqONGV7S3jWGvCB6zeGG"
+   },
    "cybershoke": {
     "checked_at": 1798498612.5025902,
     "code": "CSEedP5anpLKu74298336vO8HE2DKLYU9MMWom4uVFmETY",
@@ -11894,6 +12787,7 @@
     "steamid": "76561199076189612",
     "updated": "2026-12-21"
    },
+   "modified": 1797175747.0,
    "prosettings": {
     "checked_at": 1798212936.5955887,
     "cvars": {
@@ -11984,6 +12878,11 @@
    }
   },
   "malbsmd": {
+   "crosshair": {
+    "at": 1796805229.3451898,
+    "code": "CSvfsMCShd5uL4nTGYcUtuSqy4PJRHmCU6UoT9q5FK6DHE"
+   },
+   "modified": 1796531970.0,
    "prosettings": {
     "checked_at": 1798544151.0844917,
     "cvars": {
@@ -12075,7 +12974,17 @@
     "prosettings": 1798544151.0844917
    }
   },
+  "mantuu": {
+   "crosshair": {
+    "at": 1797533727.837792,
+    "code": "CSCktPODxnP6pMEwXYC2nR9oZuN3QDObCZGthj6Q9K889e"
+   }
+  },
   "martinezsa": {
+   "crosshair": {
+    "at": 1797796497.974712,
+    "code": "CSTKDLLmAs5RDh9wPdBrZsyMWxZqpimRcaikESKxXdzbiA"
+   },
    "cybershoke": {
     "checked_at": 1798052786.5150487,
     "code": "CSRbc5XZtQfEtqZ5yaGaHrJGwb3Dkf5QeU3WVxRftokBvS",
@@ -12125,6 +13034,7 @@
     "steamid": "76561198370086461",
     "updated": "2026-12-22"
    },
+   "modified": 1797798392.0,
    "prosettings": {
     "checked_at": 1798529949.5906255,
     "cvars": {
@@ -12205,7 +13115,17 @@
     "prosettings": 1798529949.5906255
    }
   },
+  "masked": {
+   "crosshair": {
+    "at": 1793362508.3098803,
+    "code": "CScT6fPDUhLvuaVPzNKjp3DKymELDsC42ZiOnRR2EmDrNO"
+   }
+  },
   "masval": {
+   "crosshair": {
+    "at": 1797984000.0,
+    "code": "CS2JkMZXoLnyES2ALnsKX64ksHEU8TH9BS3RUBLMCBNp5Q"
+   },
    "cybershoke": {
     "checked_at": 1798163066.415944,
     "code": "CSkFpDmtOLCsYf5zQM94ttrP9CZFbfsT5ANVv3pi4NOkBZ",
@@ -12260,6 +13180,7 @@
    }
   },
   "matheos": {
+   "modified": 1795202951.0,
    "prosettings": {
     "checked_at": 1797968233.701324,
     "cvars": {
@@ -12349,8 +13270,12 @@
    }
   },
   "matys": {
+   "crosshair": {
+    "at": 1797159567.5234745,
+    "code": "CS5wpCGqT3PAj234z8xiHWn5cyJELQSxqxoEkACT6QuXqk"
+   },
    "cybershoke": {
-    "checked_at": 1797936947.4985607,
+    "checked_at": 1798550367.4607203,
     "code": "CSFCviR2YTcGhS5O5PYkKAscnmpC4OepEbTPYr7VDyApqj",
     "cvars": {
      "cl_crosshair_drawoutline": "0",
@@ -12398,6 +13323,7 @@
     "steamid": "76561199046478501",
     "updated": "2026-11-24"
    },
+   "modified": 1797157596.0,
    "prosettings": {
     "checked_at": 1798529949.5906255,
     "cvars": {
@@ -12482,11 +13408,16 @@
     }
    },
    "tried": {
-    "cybershoke": 1797936947.4985607,
+    "cybershoke": 1798550367.4607203,
     "prosettings": 1798529949.5906255
    }
   },
   "max": {
+   "crosshair": {
+    "at": 1795698941.8642735,
+    "code": "CS9z2AZNLAqMyivPrCovpbbONamLtvftja4CywchTa5S4V"
+   },
+   "modified": 1795696162.0,
    "prosettings": {
     "checked_at": 1798197321.3201349,
     "cvars": {
@@ -12567,7 +13498,18 @@
     "prosettings": 1798197321.3201349
    }
   },
+  "maxxkor": {
+   "crosshair": {
+    "at": 1795610174.9763656,
+    "code": "CSA3ScCiu8mZvxefeGXq6RxyKpSrbtN6qpDNnAS63CFNqF"
+   }
+  },
   "mazay": {
+   "crosshair": {
+    "at": 1794937253.6339033,
+    "code": "CSKVzqaj2VwvpDksbHSGOB6vSBPoZHpPjwb7KQKxXdzbiA"
+   },
+   "modified": 1797636431.0,
    "prosettings": {
     "checked_at": 1797942905.6237092,
     "cvars": {
@@ -12640,7 +13582,18 @@
     "prosettings": 1797942905.6237092
    }
   },
+  "meowpop": {
+   "crosshair": {
+    "at": 1792509354.034406,
+    "code": "CSXD5JRTdz7zvden7B4icXMvuGCs34HzP4q7nkaAaJhO9C"
+   }
+  },
   "mercury": {
+   "crosshair": {
+    "at": 1793765729.8458433,
+    "code": "CSimZYJzBPDFor5ZNXtZo9KpMcUGFzqOOpNV7Di4co3sRd"
+   },
+   "modified": 1797747999.0,
    "prosettings": {
     "checked_at": 1798249348.4340062,
     "cvars": {
@@ -12720,6 +13673,11 @@
    }
   },
   "meyern": {
+   "crosshair": {
+    "at": 1793689195.102165,
+    "code": "CSeJNHiKjPFRxJ3Y6XrFquR3c3Hxv44MuvawdwWWGDtRZf"
+   },
+   "modified": 1794316354.0,
    "prosettings": {
     "checked_at": 1797968233.701324,
     "cvars": {
@@ -12812,6 +13770,11 @@
    }
   },
   "mezii": {
+   "crosshair": {
+    "at": 1796988906.321362,
+    "code": "CS3RTbhMkh3ozdNePPpfcsApbWLnyrVy8993x8q5FK6DHE"
+   },
+   "modified": 1797362655.0,
    "prosettings": {
     "checked_at": 1798498612.5025902,
     "cvars": {
@@ -12907,6 +13870,11 @@
    }
   },
   "mistem": {
+   "crosshair": {
+    "at": 1797533727.837792,
+    "code": "CS6OcJkBizTKuf589aHs8p7NfRkVKmkexrkqoqoVUB7KNQ"
+   },
+   "modified": 1797539347.0,
    "prosettings": {
     "checked_at": 1797968233.701324,
     "cvars": {
@@ -12989,6 +13957,11 @@
    }
   },
   "misutaaa": {
+   "crosshair": {
+    "at": 1797521787.6234953,
+    "code": "CSbaOdTdCfWA5FQZKZHYF2F4b2j5fLNfQhcGGwj4dePunP"
+   },
+   "modified": 1797442771.0,
    "prosettings": {
     "checked_at": 1797968233.701324,
     "cvars": {
@@ -13081,6 +14054,11 @@
    }
   },
   "mizu": {
+   "crosshair": {
+    "at": 1797700557.4175246,
+    "code": "CS2kvuNtsWkG9J2zLPhG6ZJKmjcJ3AXG6kCmv4cXDxfY9h"
+   },
+   "modified": 1797697877.0,
    "prosettings": {
     "checked_at": 1797942905.6237092,
     "cvars": {
@@ -13154,6 +14132,7 @@
    }
   },
   "mo0n": {
+   "modified": 1790636658.0,
    "prosettings": {
     "checked_at": 1797990192.5823784,
     "cvars": {
@@ -13235,8 +14214,12 @@
    }
   },
   "molodoy": {
+   "crosshair": {
+    "at": 1798121683.6408327,
+    "code": "CSh6cDwObZ4jahyG8EJtLvFxpLssOsqXkt4KnrpqoGCySZ"
+   },
    "cybershoke": {
-    "checked_at": 1798460527.209475,
+    "checked_at": 1798550367.4607203,
     "code": "CSO8mFF38nOjzaqekXrxXNtKRROrE9AtUtR4ODtEs4ZvGF",
     "cvars": {
      "cl_crosshair_drawoutline": "0",
@@ -13284,6 +14267,7 @@
     "steamid": "76561198200982290",
     "updated": "2026-12-26"
    },
+   "modified": 1797175645.0,
    "prosettings": {
     "checked_at": 1797868552.9583032,
     "cvars": {
@@ -13366,11 +14350,16 @@
     }
    },
    "tried": {
-    "cybershoke": 1798460527.209475,
+    "cybershoke": 1798550367.4607203,
     "prosettings": 1797868552.9583032
    }
   },
   "moseyuh": {
+   "crosshair": {
+    "at": 1793765729.8458433,
+    "code": "CS8JZeN59V7PbLpLXVUs2GV4ZkXTNRfxdGF6dXsfxtqpzA"
+   },
+   "modified": 1793765886.0,
    "prosettings": {
     "checked_at": 1797936947.4985607,
     "cvars": {
@@ -13462,6 +14451,11 @@
    }
   },
   "mzinho": {
+   "crosshair": {
+    "at": 1795526128.7354407,
+    "code": "CSfUwyvLtARFJuQDtqfWmAua8OyHTCeyUrXLDOpcQoOohD"
+   },
+   "modified": 1797769568.0,
    "prosettings": {
     "checked_at": 1798196527.8987937,
     "cvars": {
@@ -13550,6 +14544,11 @@
    }
   },
   "n0rb3r7": {
+   "crosshair": {
+    "at": 1798473276.8284626,
+    "code": "CSVTeQrTomPiGSFMaqZfqHqGhVAmQSusqKLXRrCM2swqQC"
+   },
+   "modified": 1797697953.0,
    "prosettings": {
     "checked_at": 1797990192.5823784,
     "cvars": {
@@ -13642,6 +14641,11 @@
    }
   },
   "n1ssim": {
+   "crosshair": {
+    "at": 1793122584.9366374,
+    "code": "CSUxjvBKxbaTKG5sfdufqzDvzeAiaTuveQmT6XFOvWmvAc"
+   },
+   "modified": 1795109029.0,
    "prosettings": {
     "checked_at": 1797990192.5823784,
     "cvars": {
@@ -13712,6 +14716,11 @@
    }
   },
   "naf": {
+   "crosshair": {
+    "at": 1796026571.192437,
+    "code": "CSThwkEFs63W3UmOzk7raBHcXq8kx9NN25qGS3kH5yY7tW"
+   },
+   "modified": 1796069798.0,
    "prosettings": {
     "checked_at": 1798212936.5955887,
     "cvars": {
@@ -13800,6 +14809,11 @@
    }
   },
   "nafany": {
+   "crosshair": {
+    "at": 1797159567.5234745,
+    "code": "CSjD5zy43TAXHmGcCvZYiAaABqMZZhnknAqfoC9NB2xOym"
+   },
+   "modified": 1797157607.0,
    "prosettings": {
     "checked_at": 1798196527.8987937,
     "cvars": {
@@ -13894,6 +14908,10 @@
    }
   },
   "neityu": {
+   "crosshair": {
+    "at": 1795683430.86464,
+    "code": "CSo5h7uxi9ROKHD2qb3DJRW9Ff6XUDbQsDDs8txismsc9B"
+   },
    "cybershoke": {
     "checked_at": 1798163066.415944,
     "code": "CSbcm4xJL8LK6wJEpRHzZejOUsuWGbRVzsT45x4cwMyS7K",
@@ -13943,6 +14961,7 @@
     "steamid": "76561198971718392",
     "updated": "2026-12-21"
    },
+   "modified": 1795828263.0,
    "prosettings": {
     "checked_at": 1798202286.504456,
     "cvars": {
@@ -14035,25 +15054,41 @@
     "prosettings": 1798202286.504456
    }
   },
+  "nemanha": {
+   "crosshair": {
+    "at": 1795526125.6019278,
+    "code": "CSSHMNpjNHFT3KzDJkrUeALHw9j4awqhcc48v2Q3U7mLXJ"
+   }
+  },
+  "neqy": {
+   "crosshair": {
+    "at": 1792509354.034406,
+    "code": "CSO4idwVuLht4wptpcxGDqSNrHwOynmcvwpGK5sMcwOAYF"
+   }
+  },
   "nertz": {
+   "crosshair": {
+    "at": 1798243200.0,
+    "code": "CS4UPwrcvkcUb29bDHmOyPqTXaUHSYvaXGYx5DCUqJhOAe"
+   },
    "cybershoke": {
-    "checked_at": 1797951768.207632,
-    "code": "CS3L79p2q9kGn7ZFuZJZMvc6QkQyQ8y9Bo3qeYmRhaRqFK",
+    "checked_at": 1798550367.4607203,
+    "code": "CS4UPwrcvkcUb29bDHmOyPqTXaUHSYvaXGYx5DCUqJhOAe",
     "cvars": {
-     "cl_crosshair_drawoutline": "0",
+     "cl_crosshair_drawoutline": "1",
      "cl_crosshair_dynamic_maxdist_splitratio": "0.3",
      "cl_crosshair_dynamic_splitalpha_innermod": "1",
-     "cl_crosshair_dynamic_splitalpha_outermod": "0.45",
-     "cl_crosshair_dynamic_splitdist": "7",
-     "cl_crosshair_dynamic_spread_limit": "228",
-     "cl_crosshair_gap": "1",
-     "cl_crosshair_length": "2",
+     "cl_crosshair_dynamic_splitalpha_outermod": "0.3",
+     "cl_crosshair_dynamic_splitdist": "6",
+     "cl_crosshair_dynamic_spread_limit": "242",
+     "cl_crosshair_gap": "3",
+     "cl_crosshair_length": "4",
      "cl_crosshair_recoil": "0",
      "cl_crosshair_t": "0",
-     "cl_crosshair_thickness": "2",
+     "cl_crosshair_thickness": "1",
      "cl_crosshairalpha": "255",
      "cl_crosshaircolor_a": "255",
-     "cl_crosshaircolor_b": "0",
+     "cl_crosshaircolor_b": "255",
      "cl_crosshaircolor_g": "255",
      "cl_crosshaircolor_r": "0",
      "cl_crosshairdot": "0",
@@ -14074,17 +15109,18 @@
      "hud_scaling": "1",
      "m_pitch": "0.022",
      "m_yaw": "0.022",
-     "sensitivity": "1.2",
+     "sensitivity": "1.9",
      "viewmodel_fov": "68",
      "viewmodel_offset_x": "2.5",
      "viewmodel_offset_y": "0",
      "viewmodel_offset_z": "-1.5",
      "viewmodel_presetpos": "2",
-     "zoom_sensitivity_ratio": "0.9"
+     "zoom_sensitivity_ratio": "1"
     },
     "steamid": "76561198053126645",
-    "updated": "2026-12-22"
+    "updated": "2026-12-26"
    },
+   "modified": 1797362087.0,
    "prosettings": {
     "checked_at": 1798498612.5025902,
     "cvars": {
@@ -14174,11 +15210,16 @@
     }
    },
    "tried": {
-    "cybershoke": 1797951768.207632,
+    "cybershoke": 1798550367.4607203,
     "prosettings": 1798498612.5025902
    }
   },
   "nettik": {
+   "crosshair": {
+    "at": 1796124928.0524342,
+    "code": "CSOrscXLqUUwGpNt8p2NpxC2CoNqWXcRQwB8vhESkpATyF"
+   },
+   "modified": 1797758823.0,
    "prosettings": {
     "checked_at": 1797936947.4985607,
     "cvars": {
@@ -14258,7 +15299,18 @@
     "prosettings": 1797936947.4985607
    }
   },
+  "neuz": {
+   "crosshair": {
+    "at": 1793460927.0879078,
+    "code": "CSWnCypsOwNPWnRevJSuxxRk23sLSSFdRrWF9SYapAiUEP"
+   }
+  },
   "niko": {
+   "crosshair": {
+    "at": 1796482587.330715,
+    "code": "CSwXddhGqBrC2XxYXWX3zbDnCz8e3MnDOyhaN7XKRe3Wab"
+   },
+   "modified": 1797430933.0,
    "prosettings": {
     "checked_at": 1798225101.4976187,
     "cvars": {
@@ -14353,6 +15405,10 @@
    }
   },
   "nilo": {
+   "crosshair": {
+    "at": 1797796497.974712,
+    "code": "CS5rVs2bCMRTQSAGMjbhvZU7GkQUusoB5RnK4ToE7eQNjc"
+   },
    "cybershoke": {
     "checked_at": 1798016146.5071373,
     "code": "CSktduKGiYmSpM2dy3Bn928SsqvSk98VoRB4dprbATpKXJ",
@@ -14402,6 +15458,7 @@
     "steamid": "76561198161056567",
     "updated": "2026-12-07"
    },
+   "modified": 1797798415.0,
    "prosettings": {
     "checked_at": 1798212936.5955887,
     "cvars": {
@@ -14479,6 +15536,10 @@
    }
   },
   "nin9": {
+   "crosshair": {
+    "at": 1796138179.445348,
+    "code": "CSK6OkBVkhmciDB8JsB8ZStm5vjrbtN6qpDNnAS63CFNqF"
+   },
    "cybershoke": {
     "checked_at": 1798462463.9660404,
     "code": "CSHOpUPKUGOQPNbEtpGrHRDfUaCFXre5siW94eZoONzu3X",
@@ -14528,6 +15589,7 @@
     "steamid": "76561198128463598",
     "updated": "2026-10-29"
    },
+   "modified": 1796138900.0,
    "prosettings": {
     "checked_at": 1797868552.9583032,
     "cvars": {
@@ -14599,6 +15661,11 @@
    }
   },
   "noway": {
+   "crosshair": {
+    "at": 1795961307.4475195,
+    "code": "CSAf7KCq9x968nYcMiERmpOnJC668LxnLL8cT3kH5yY7tW"
+   },
+   "modified": 1797553728.0,
    "prosettings": {
     "checked_at": 1798547692.7544057,
     "cvars": {
@@ -14680,6 +15747,11 @@
    }
   },
   "npl": {
+   "crosshair": {
+    "at": 1797796497.974712,
+    "code": "CSdqA3VLOatFbPzE8xz2tth6F2XhokA96FF4KLLFs2y62a"
+   },
+   "modified": 1797798404.0,
    "prosettings": {
     "checked_at": 1797951768.207632,
     "cvars": {
@@ -14771,6 +15843,10 @@
    }
   },
   "nqz": {
+   "crosshair": {
+    "at": 1796116004.1727166,
+    "code": "CSdGxSqoRFGzp4T5ESrXeqYNfUVFQf7hSJY8rTcXqyCjhj"
+   },
    "cybershoke": {
     "checked_at": 1798052786.5150487,
     "code": "CScHO65rtkqHMJDVCk6kzNW22CECm4KhjENRbJ2rLpmcrf",
@@ -14820,6 +15896,7 @@
     "steamid": "76561198350342505",
     "updated": "2026-11-27"
    },
+   "modified": 1796988548.0,
    "prosettings": {
     "checked_at": 1798225101.4976187,
     "cvars": {
@@ -14909,6 +15986,11 @@
    }
   },
   "onic": {
+   "crosshair": {
+    "at": 1793293028.7453425,
+    "code": "CSAEKdatyxyWi78fN5TjTKEMyJ3P59VHNqrVAW7yuKT4PF"
+   },
+   "modified": 1795098760.0,
    "prosettings": {
     "checked_at": 1797990192.5823784,
     "cvars": {
@@ -14998,6 +16080,11 @@
    }
   },
   "phzy": {
+   "crosshair": {
+    "at": 1796390249.2111125,
+    "code": "CSK8V6xZaEYov33UMkkZC2iyUhn8BVDAPupfJXyLmx9MuV"
+   },
+   "modified": 1796391398.0,
    "prosettings": {
     "checked_at": 1798197321.3201349,
     "cvars": {
@@ -15085,6 +16172,10 @@
    }
   },
   "poiii": {
+   "crosshair": {
+    "at": 1796398618.0533895,
+    "code": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF"
+   },
    "cybershoke": {
     "checked_at": 1798547692.7544057,
     "code": "",
@@ -15095,6 +16186,7 @@
     "steamid": "76561197995178481",
     "updated": "2026-06-24"
    },
+   "modified": 1797592438.0,
    "prosettings": {
     "checked_at": 1798196527.8987937,
     "cvars": {
@@ -15182,6 +16274,11 @@
    }
   },
   "pr": {
+   "crosshair": {
+    "at": 1797862481.2631238,
+    "code": "CSEaP4XwaTQ4Lq5ZxqXuh7KAWhfAX3NthRrcn55z2RyfcT"
+   },
+   "modified": 1736184082.0,
    "prosettings": {
     "checked_at": 1798225101.4976187,
     "cvars": {
@@ -15259,7 +16356,17 @@
     "prosettings": 1798225101.4976187
    }
   },
+  "queenix": {
+   "crosshair": {
+    "at": 1797447328.667637,
+    "code": "CSQzr8Fszf5zoevoF8equwbHFLBKBdEtLpYDQonBB6zeGG"
+   }
+  },
   "qw1nk1": {
+   "crosshair": {
+    "at": 1797465600.0,
+    "code": "CSJwqGGYJaaehNZHQ9ox9Yc3d8OPDcYHvEwNZK4T7cGsKZ"
+   },
    "cybershoke": {
     "checked_at": 1797530547.220524,
     "code": "CSyxyJYCpovd7GRf4RO4M2GPGEuN4ssbeEL7Be7rARep8E",
@@ -15314,6 +16421,11 @@
    }
   },
   "r1nkle": {
+   "crosshair": {
+    "at": 1797159567.5234745,
+    "code": "CSjVbYTjhXB7ox4RbL3LFxe8AfU3Nc7ki3H9dWzxLXAmHC"
+   },
+   "modified": 1797074828.0,
    "prosettings": {
     "checked_at": 1798529949.5906255,
     "cvars": {
@@ -15407,7 +16519,17 @@
     "prosettings": 1798529949.5906255
    }
   },
+  "raijin": {
+   "crosshair": {
+    "at": 1794756955.7224236,
+    "code": "CSrbsrXONBtB6pwJKFHRzaxfyvYzDwZzKE6wOJfFoPXFZB"
+   }
+  },
   "rain": {
+   "crosshair": {
+    "at": 1797811200.0,
+    "code": "CSwLtHxqUGmSHJ5nppNPdwuB7ppFVoBjvxXAiAccXnGTHD"
+   },
    "cybershoke": {
     "checked_at": 1798547692.7544057,
     "code": "CSktwE2B7EeO4xA2ndbBwB9QL3dEHD2o4cpLeEiXbNNJFM",
@@ -15457,6 +16579,7 @@
     "steamid": "76561197997351207",
     "updated": "2026-12-21"
    },
+   "modified": 1797166377.0,
    "prosettings": {
     "checked_at": 1797886535.1958914,
     "cvars": {
@@ -15551,6 +16674,11 @@
    }
   },
   "rainwaker": {
+   "crosshair": {
+    "at": 1795036521.727566,
+    "code": "CSeQx2QnzMwNepkP7q4zoN2tFUnyBCPhpa88Rz6KGHvirA"
+   },
+   "modified": 1797604341.0,
    "prosettings": {
     "checked_at": 1797936947.4985607,
     "cvars": {
@@ -15640,7 +16768,35 @@
     "prosettings": 1797936947.4985607
    }
   },
+  "rate": {
+   "crosshair": {
+    "at": 1793460927.0879078,
+    "code": "CS5psSEofs3Ye4pcPbz2rpSBYXb59d2OmZmzScuMb628CU"
+   }
+  },
+  "ray5ive": {
+   "crosshair": {
+    "at": 1792509354.034406,
+    "code": "CScTaqda78ZAd3wDxa9dRuvZHVJNffhanJBUMJUjYiKbXH"
+   }
+  },
+  "rdnzao": {
+   "crosshair": {
+    "at": 1795610174.9763656,
+    "code": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF"
+   }
+  },
+  "reck": {
+   "crosshair": {
+    "at": 1795526125.6019278,
+    "code": "CSH9vNGmptGZRzVVfiUcji9uHD3sa28RtpDy8P2Cjzwv3X"
+   }
+  },
   "regali": {
+   "crosshair": {
+    "at": 1797533727.837792,
+    "code": "CSJwqGGYJaaehNZHQ9ox9Yc3d8OPDcYHvEwNZK4T7cGsKZ"
+   },
    "cybershoke": {
     "checked_at": 1798016146.5071373,
     "code": "CSQWWqjkZ5wJGxjhYnoXcE3OjEFHBN7WEPJFdZ25x79hkX",
@@ -15690,6 +16846,7 @@
     "steamid": "76561198098463229",
     "updated": "2026-12-10"
    },
+   "modified": 1797869282.0,
    "prosettings": {
     "checked_at": 1798544151.0844917,
     "cvars": {
@@ -15783,6 +16940,11 @@
    }
   },
   "rez": {
+   "crosshair": {
+    "at": 1793293024.4585044,
+    "code": "CSDiVCHQVSfYA4WPudw7ExzjqfjXM3jAS4n2xLbUJtjhPn"
+   },
+   "modified": 1797168232.0,
    "prosettings": {
     "checked_at": 1798249348.4340062,
     "cvars": {
@@ -15875,6 +17037,10 @@
    }
   },
   "robo": {
+   "crosshair": {
+    "at": 1796458921.0098937,
+    "code": "CSLki7PSOTDGnUsVE3aqSjwKsh4KcPrJdV5aTpFw625Vab"
+   },
    "cybershoke": {
     "checked_at": 1797968233.701324,
     "code": "CSPqwzZAVDRRXpTGRzCstqSoD8CCwn9crEhvXcnkSmZEZB",
@@ -15924,6 +17090,7 @@
     "steamid": "76561199120712009",
     "updated": "2024-05-28"
    },
+   "modified": 1796531989.0,
    "prosettings": {
     "checked_at": 1798225101.4976187,
     "cvars": {
@@ -15999,6 +17166,11 @@
    }
   },
   "ropz": {
+   "crosshair": {
+    "at": 1796988906.321362,
+    "code": "CSUxjvBKxbaTKG5sfdufqzDvzeAiaTuveQmT6XFOvWmvAc"
+   },
+   "modified": 1797352525.0,
    "prosettings": {
     "checked_at": 1798498612.5025902,
     "cvars": {
@@ -16094,6 +17266,11 @@
    }
   },
   "ryu": {
+   "crosshair": {
+    "at": 1796390249.2111125,
+    "code": "CSnssUnTv2ULTWsKnQkv7uNfnXXTZ9iU7VQid5u46uF85P"
+   },
+   "modified": 1796391335.0,
    "prosettings": {
     "checked_at": 1798197321.3201349,
     "cvars": {
@@ -16161,8 +17338,12 @@
    }
   },
   "s1mple": {
+   "crosshair": {
+    "at": 1797689661.3447208,
+    "code": "CStd7kL4NHNKO3VZkL8XbqadmXZpquWuDZFP62PuXb8pqj"
+   },
    "cybershoke": {
-    "checked_at": 1798461356.1816435,
+    "checked_at": 1798550367.4607203,
     "code": "CSZfFocftUhJnvNyOdfcpHF2Nd6nfBrFxYc8fNTJbPWndP",
     "cvars": {
      "cl_crosshair_drawoutline": "0",
@@ -16210,6 +17391,7 @@
     "steamid": "76561198034202275",
     "updated": "2026-12-27"
    },
+   "modified": 1797792054.0,
    "prosettings": {
     "checked_at": 1798306546.5588574,
     "cvars": {
@@ -16299,11 +17481,16 @@
     }
    },
    "tried": {
-    "cybershoke": 1798461356.1816435,
+    "cybershoke": 1798550367.4607203,
     "prosettings": 1798306546.5588574
    }
   },
   "s1n": {
+   "crosshair": {
+    "at": 1795683421.7304633,
+    "code": "CSa8nB8e9amwW6OhPU5a36QkRU58fiuuaxuqEqHSi7QQHj"
+   },
+   "modified": 1795914801.0,
    "prosettings": {
     "checked_at": 1797990192.5823784,
     "cvars": {
@@ -16397,6 +17584,11 @@
    }
   },
   "s1ren": {
+   "crosshair": {
+    "at": 1796471825.2030556,
+    "code": "CScmm7BbozN2o7tEBbGbd5UonjEep4PAbA9ANa3jHL8NGH"
+   },
+   "modified": 1796470064.0,
    "prosettings": {
     "checked_at": 1798202286.504456,
     "cvars": {
@@ -16490,6 +17682,10 @@
    }
   },
   "s1zzi": {
+   "crosshair": {
+    "at": 1797796497.974712,
+    "code": "CSxmyNBoGO3VMH2himVtaeNKqak9xD8OLwxNojMtqAiUEP"
+   },
    "cybershoke": {
     "checked_at": 1797321766.3836467,
     "code": "CSeoPrKFJJVGzfAakBHXmFUpB99WYao2z2oZNhBpBGA5aZ",
@@ -16539,6 +17735,7 @@
     "steamid": "76561199001538362",
     "updated": "2026-12-14"
    },
+   "modified": 1797787596.0,
    "prosettings": {
     "checked_at": 1798196527.8987937,
     "cvars": {
@@ -16628,6 +17825,11 @@
    }
   },
   "saadzin": {
+   "crosshair": {
+    "at": 1797837405.6103616,
+    "code": "CSdLSubQczY325h7F8jCKU6xn4cVJBaT75qAGWa8hFhGqm"
+   },
+   "modified": 1797553809.0,
    "prosettings": {
     "checked_at": 1797907890.4731915,
     "cvars": {
@@ -16711,6 +17913,7 @@
    }
   },
   "sdaim": {
+   "modified": 1798309591.0,
    "prosettings": {
     "checked_at": 1797990192.5823784,
     "cvars": {
@@ -16795,7 +17998,17 @@
     "prosettings": 1797990192.5823784
    }
   },
+  "sdy": {
+   "crosshair": {
+    "at": 1797533727.837792,
+    "code": "CS5zpkfBuHz6qGMuqhYyzTEjvF6xQH6trp4XZTHeJB6rRd"
+   }
+  },
   "senzu": {
+   "crosshair": {
+    "at": 1798416000.0,
+    "code": "CSBqMF7jsyW2Y9jk2Rt3ypNYQGi3rdrePQrQYtqRfj5otX"
+   },
    "cybershoke": {
     "checked_at": 1798479337.7997231,
     "code": "CSBqMF7jsyW2Y9jk2Rt3ypNYQGi3rdrePQrQYtqRfj5otX",
@@ -16845,6 +18058,7 @@
     "steamid": "76561198920720017",
     "updated": "2026-12-28"
    },
+   "modified": 1797792481.0,
    "prosettings": {
     "checked_at": 1798292148.0073895,
     "cvars": {
@@ -16932,7 +18146,23 @@
     "prosettings": 1798292148.0073895
    }
   },
+  "sfade8": {
+   "crosshair": {
+    "at": 1794937253.6339033,
+    "code": "CS4deZ5nu9MaWeVQEyKafV36oiWpbbFjjPwO2veyqEOPLX"
+   }
+  },
+  "sh1nejezzz": {
+   "crosshair": {
+    "at": 1796651633.7330093,
+    "code": "CSEdromTGM7ij4BWeDiWRhvP5pGSYTZoO3TFLyE2uKT4PF"
+   }
+  },
   "sh1ro": {
+   "crosshair": {
+    "at": 1797008143.9504545,
+    "code": "CSBxKrcaLUVjhUmOKLuKNiNL9ZnKVo475iaKFOGKEDDO3Z"
+   },
    "cybershoke": {
     "checked_at": 1798529949.5906255,
     "code": "CSpZkFBEPNnF9DVwL562iX26GXNnfTwKyDvcCR3naTqmTW",
@@ -16982,6 +18212,7 @@
     "steamid": "76561198081484775",
     "updated": "2026-12-10"
    },
+   "modified": 1797364392.0,
    "prosettings": {
     "checked_at": 1797886535.1958914,
     "cvars": {
@@ -17076,6 +18307,11 @@
    }
   },
   "shalfey": {
+   "crosshair": {
+    "at": 1793293024.4585044,
+    "code": "CSoYiFaZCTEUGi8PDYTC4aOpeTG5AnStbOf5knp8ZGpaGn"
+   },
+   "modified": 1796802824.0,
    "prosettings": {
     "checked_at": 1797990192.5823784,
     "cvars": {
@@ -17162,7 +18398,23 @@
     "prosettings": 1797990192.5823784
    }
   },
+  "shg": {
+   "crosshair": {
+    "at": 1794756955.7224236,
+    "code": "CSUMoipz5Kc4rHsOERTzqZ2nGMip4XkAq7asQ3EiGUEbbX"
+   }
+  },
+  "sinnopsyy": {
+   "crosshair": {
+    "at": 1792601251.1067483,
+    "code": "CS9C4GLzV3RUqyw8De4n5dh9vGzkteBsJM9esDXNO8oFQk"
+   }
+  },
   "sirah": {
+   "crosshair": {
+    "at": 1797811200.0,
+    "code": "CSLCMstenYDjdZehqZz3v2hKpdtjJbDvYqahEFSZEW3BkZ"
+   },
    "cybershoke": {
     "checked_at": 1797942905.6237092,
     "code": "CS2DUuCKKnXi4TW7TtY89SMfQkPi9rWGKqyQqZVxHKR9XF",
@@ -17212,6 +18464,7 @@
     "steamid": "76561198308941038",
     "updated": "2026-12-21"
    },
+   "modified": 1796071459.0,
    "prosettings": {
     "checked_at": 1798196527.8987937,
     "cvars": {
@@ -17288,6 +18541,11 @@
    }
   },
   "siuhy": {
+   "crosshair": {
+    "at": 1797321305.8016794,
+    "code": "CSxNamNvNf6tEfJchwOidtyr3NLKVvYy8tVBUpfvtmafVP"
+   },
+   "modified": 1796391441.0,
    "prosettings": {
     "checked_at": 1798547692.7544057,
     "cvars": {
@@ -17380,6 +18638,11 @@
    }
   },
   "sjuush": {
+   "crosshair": {
+    "at": 1796902479.2919824,
+    "code": "CSC5EzTFDAPWp8x5BQ3NqEGV6Ume7UpG6KXJMHADTeOSsc"
+   },
+   "modified": 1797167437.0,
    "prosettings": {
     "checked_at": 1798225101.4976187,
     "cvars": {
@@ -17461,7 +18724,18 @@
     "prosettings": 1798225101.4976187
    }
   },
+  "sl1m3": {
+   "crosshair": {
+    "at": 1797447328.667637,
+    "code": "CSJwqGGYJaaehNZHQ9ox9Yc3d8OPDcYHvEwNZK4T7cGsKZ"
+   }
+  },
   "slaxz": {
+   "crosshair": {
+    "at": 1795683421.7304633,
+    "code": "CSBRBXz4CzBM6Q8raiHdeqU3scdGS8H54F4mxdVcYoekMS"
+   },
+   "modified": 1797417126.0,
    "prosettings": {
     "checked_at": 1797990192.5823784,
     "cvars": {
@@ -17555,7 +18829,14 @@
     "prosettings": 1797990192.5823784
    }
   },
+  "sn0w": {
+   "crosshair": {
+    "at": 1794937250.2246466,
+    "code": "CShXH66ZYpHHA2JHZpKHJYs3ezvMmr5e7vKNJymYpSjtxH"
+   }
+  },
   "snax": {
+   "modified": 1797625657.0,
    "prosettings": {
     "checked_at": 1797990192.5823784,
     "cvars": {
@@ -17647,7 +18928,17 @@
     "prosettings": 1797990192.5823784
    }
   },
+  "sobol": {
+   "crosshair": {
+    "at": 1793362508.3098803,
+    "code": "CSWksrMnAwVXkj3Qj9cHCHoEheTBr7Qzt8R22hs3EwzKRf"
+   }
+  },
   "soulfly": {
+   "crosshair": {
+    "at": 1797533727.837792,
+    "code": "CSW5wCD8kh6etzoHYNMZ22OoXvKNWFcVAaqs26vJ3ajFpK"
+   },
    "cybershoke": {
     "checked_at": 1798544151.0844917,
     "code": "CSG224OTMhUYEFs8dvaKOqCSoqe8zREr3JBwSxRftokBvS",
@@ -17697,6 +18988,7 @@
     "steamid": "76561198327068178",
     "updated": "2026-12-28"
    },
+   "modified": 1797445833.0,
    "prosettings": {
     "checked_at": 1798287381.1725488,
     "cvars": {
@@ -17783,7 +19075,17 @@
     "prosettings": 1798287381.1725488
    }
   },
+  "sowalio": {
+   "crosshair": {
+    "at": 1792618630.2157283,
+    "code": "CSjRLJKOFkeGOexiebtUNkuJzDCV5Lop7nj4yGRzEYpX5R"
+   }
+  },
   "spinx": {
+   "crosshair": {
+    "at": 1796572561.965491,
+    "code": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF"
+   },
    "cybershoke": {
     "checked_at": 1797990192.5823784,
     "code": "CSSYTVpP24WcyR48NOEZYXRe5RXhJzN5zWTyXueyqEOPLX",
@@ -17833,6 +19135,7 @@
     "steamid": "76561198063336407",
     "updated": "2026-11-10"
    },
+   "modified": 1796203658.0,
    "prosettings": {
     "checked_at": 1798529949.5906255,
     "cvars": {
@@ -17926,9 +19229,20 @@
     "prosettings": 1798529949.5906255
    }
   },
+  "st0m4k": {
+   "crosshair": {
+    "at": 1797533727.837792,
+    "code": "CSa5seVheC9AEXYvQhAAFNhAVryPN6TJozPftBsPZPBsNO"
+   }
+  },
   "staehr": {
+   "crosshair": {
+    "at": 1797755707.765057,
+    "code": "CSw38BrYuLYEsdHFCRNFWnnun5HRSHTrhW8jXxWGtYZVJe"
+   },
+   "modified": 1798199092.0,
    "prosettings": {
-    "checked_at": 1798197321.3201349,
+    "checked_at": 1798550367.4607203,
     "cvars": {
      "cl_bob_lower_amt": "21",
      "cl_bobamt_lat": "0.33",
@@ -18014,12 +19328,17 @@
     }
    },
    "tried": {
-    "prosettings": 1798197321.3201349
+    "prosettings": 1798550367.4607203
    }
   },
   "starry": {
+   "crosshair": {
+    "at": 1795860883.7981122,
+    "code": "CSGEemBOSKvQ32L8qfO8fdGBMo5rTmbhqkARASfsCo2QVQ"
+   },
+   "modified": 1798449983.0,
    "prosettings": {
-    "checked_at": 1797942905.6237092,
+    "checked_at": 1798550367.4607203,
     "cvars": {
      "cl_bob_lower_amt": "5",
      "cl_bobamt_lat": "0.33",
@@ -18103,10 +19422,14 @@
     }
    },
    "tried": {
-    "prosettings": 1797942905.6237092
+    "prosettings": 1798550367.4607203
    }
   },
   "stavn": {
+   "crosshair": {
+    "at": 1797552000.0,
+    "code": "CSDyKOW5aMROrbc4kOFiASrEhTVKrKGVzBqyysMuZLrsXG"
+   },
    "cybershoke": {
     "checked_at": 1797951768.207632,
     "code": "CSBHk8jsLu3AXm5AMMLSrQB978wfmHYU359kGPUcvUbRkY",
@@ -18156,6 +19479,7 @@
     "steamid": "76561198022365638",
     "updated": "2026-12-18"
    },
+   "modified": 1796552865.0,
    "prosettings": {
     "checked_at": 1798529949.5906255,
     "cvars": {
@@ -18249,6 +19573,10 @@
    }
   },
   "sunpayus": {
+   "crosshair": {
+    "at": 1797416067.758502,
+    "code": "CS2FiEE2R8adYwabVpOWsYLQUnGORd6o2A7PZbeiLZKGhF"
+   },
    "cybershoke": {
     "checked_at": 1798016146.5071373,
     "code": "CSyX9xRpBfDRF73i6mTGZXdKuRikMbOo44PCr8nRfj5otX",
@@ -18298,6 +19626,7 @@
     "steamid": "76561198309839541",
     "updated": "2026-12-15"
    },
+   "modified": 1797174103.0,
    "prosettings": {
     "checked_at": 1798023019.1975815,
     "cvars": {
@@ -18386,6 +19715,11 @@
    }
   },
   "susp": {
+   "crosshair": {
+    "at": 1797796497.974712,
+    "code": "CSWP2PBwOoFExCviG8ddQum4RSQG6zjZyUOQ7idmH36xVO"
+   },
+   "modified": 1797701246.0,
    "prosettings": {
     "checked_at": 1798212936.5955887,
     "cvars": {
@@ -18472,6 +19806,11 @@
    }
   },
   "swisher": {
+   "crosshair": {
+    "at": 1795683421.7304633,
+    "code": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF"
+   },
+   "modified": 1796638154.0,
    "prosettings": {
     "checked_at": 1798547692.7544057,
     "cvars": {
@@ -18563,9 +19902,19 @@
     "prosettings": 1798547692.7544057
    }
   },
+  "swiz": {
+   "crosshair": {
+    "at": 1796651633.7330093,
+    "code": "CSXKhVWtBZUQ3pMsFhVDFyjRGf2kaaUttdDnFQNRUHDfVP"
+   }
+  },
   "syph0": {
+   "crosshair": {
+    "at": 1798208029.579954,
+    "code": "CSeQx2QnzMwNepkP7q4zoN2tFUnyBCPhpa88Rz6KGHvirA"
+   },
    "cybershoke": {
-    "checked_at": 1797951768.207632,
+    "checked_at": 1798550367.4607203,
     "code": "CSciOmdajuXAMyCWfo9jVMLoe9EN79ffrURuiVE4aRfH5S",
     "cvars": {
      "cl_crosshair_drawoutline": "0",
@@ -18613,8 +19962,9 @@
     "steamid": "76561198409543515",
     "updated": "2026-11-18"
    },
+   "modified": 1798406698.0,
    "prosettings": {
-    "checked_at": 1797887800.6865802,
+    "checked_at": 1798550367.4607203,
     "cvars": {
      "cl_crosshair_drawoutline": "0",
      "cl_crosshair_dynamic_maxdist_splitratio": "1",
@@ -18689,16 +20039,21 @@
      "eDPI": "840"
     },
     "socials": {
-     "steam": "https://steamcommunity.com/id/baklajan13373646/",
+     "steam": "https://steamcommunity.com/id/baklajan1337227/",
      "twitch": "https://www.twitch.tv/sypho_o"
     }
    },
    "tried": {
-    "cybershoke": 1797951768.207632,
-    "prosettings": 1797887800.6865802
+    "cybershoke": 1798550367.4607203,
+    "prosettings": 1798550367.4607203
    }
   },
   "tabsen": {
+   "crosshair": {
+    "at": 1796824429.423692,
+    "code": "CS3WodUB9t2At7uh7aTmeRqCzZdrTiz9WM5yNi9pSS6Y8F"
+   },
+   "modified": 1797161224.0,
    "prosettings": {
     "checked_at": 1798547692.7544057,
     "cvars": {
@@ -18792,6 +20147,11 @@
    }
   },
   "tauson": {
+   "crosshair": {
+    "at": 1793293024.4585044,
+    "code": "CSQSPHowUnbDzW7mjc3xAJAYcbGcDXCTwawyoZubGQYhVP"
+   },
+   "modified": 1796892845.0,
    "prosettings": {
     "checked_at": 1798249348.4340062,
     "cvars": {
@@ -18880,11 +20240,26 @@
    }
   },
   "techno": {
+   "crosshair": {
+    "at": 1796138179.445348,
+    "code": "CSUdnJtdbNzaKNxibBFYXWpEB5ZMp46NStomWuQraAM82a"
+   },
    "tried": {
     "cybershoke": 1798448124.0253515
    }
   },
+  "tenzy": {
+   "crosshair": {
+    "at": 1794937253.6339033,
+    "code": "CSvA37Mou5tyXnWY3mN5u6UpZsmo8ryb5XW8b4wJdmsO3Z"
+   }
+  },
   "teses": {
+   "crosshair": {
+    "at": 1796482587.330715,
+    "code": "CS7OUHLFkK5XZqANxWHXh4tKymopbbFjjPwO2veyqEOPLX"
+   },
+   "modified": 1796984190.0,
    "prosettings": {
     "checked_at": 1798529949.5906255,
     "cvars": {
@@ -18973,6 +20348,10 @@
    }
   },
   "tn1r": {
+   "crosshair": {
+    "at": 1797008143.9504545,
+    "code": "CSHMaMsuZ4tkuSMkpx6ajXU9XyuWcjcxMG5nKQKj8STPGH"
+   },
    "cybershoke": {
     "checked_at": 1798529949.5906255,
     "code": "CSFd266iKbVXabnrPvBMRWo3xcNuXhvwOAOZavRSTcExSZ",
@@ -19022,6 +20401,7 @@
     "steamid": "76561198872013168",
     "updated": "2026-12-09"
    },
+   "modified": 1797591066.0,
    "prosettings": {
     "checked_at": 1798498612.5025902,
     "cvars": {
@@ -19112,6 +20492,7 @@
    }
   },
   "to0ro": {
+   "modified": 1796899071.0,
    "prosettings": {
     "checked_at": 1797942905.6237092,
     "cvars": {
@@ -19178,6 +20559,11 @@
    }
   },
   "tomaszin": {
+   "crosshair": {
+    "at": 1796116004.1727166,
+    "code": "CSZJB3VUYRtkrTMCxhh5VQjbEuHHmePK7CrVAW7yuKT4PF"
+   },
+   "modified": 1796531980.0,
    "prosettings": {
     "checked_at": 1798225101.4976187,
     "cvars": {
@@ -19255,8 +20641,12 @@
    }
   },
   "torzsi": {
+   "crosshair": {
+    "at": 1796572561.965491,
+    "code": "CSM9yeif5somwBWXz5xPknj5SjSSH6vKEODqo6d4eWmv9A"
+   },
    "cybershoke": {
-    "checked_at": 1797907890.4731915,
+    "checked_at": 1798550367.4607203,
     "code": "CSKRQQwUoRQYcLxdZ349Rm4xsOupC4EKGHWb6anm2fWUMT",
     "cvars": {
      "cl_crosshair_drawoutline": "0",
@@ -19304,6 +20694,7 @@
     "steamid": "76561198355739212",
     "updated": "2026-10-28"
    },
+   "modified": 1796470152.0,
    "prosettings": {
     "checked_at": 1798225101.4976187,
     "cvars": {
@@ -19394,11 +20785,16 @@
     }
    },
    "tried": {
-    "cybershoke": 1797907890.4731915,
+    "cybershoke": 1798550367.4607203,
     "prosettings": 1798225101.4976187
    }
   },
   "try": {
+   "crosshair": {
+    "at": 1796551023.7512019,
+    "code": "CSBu37V3QBPmfsWZvdkZQA5BumyRYTZoO3TFLyE2uKT4PF"
+   },
+   "modified": 1796552922.0,
    "prosettings": {
     "checked_at": 1798547692.7544057,
     "cvars": {
@@ -19493,6 +20889,11 @@
    }
   },
   "twist": {
+   "crosshair": {
+    "at": 1793189730.4134545,
+    "code": "CSGot6S9PMizPbafdzruAwJjYDzXTWCjfY4JJTjH6qv8FJ"
+   },
+   "modified": 1797420403.0,
    "prosettings": {
     "checked_at": 1798547692.7544057,
     "cvars": {
@@ -19573,6 +20974,10 @@
    }
   },
   "twistzz": {
+   "crosshair": {
+    "at": 1795683430.86464,
+    "code": "CSFscmuTV5hDEztsry8cLXjfXSBRvkpYSpTFAnYxUrz4Qh"
+   },
    "cybershoke": {
     "checked_at": 1797907890.4731915,
     "code": "CSyAqUtN69wWNvDFi89hfa9qHCnj5JURoPsvD99oC8V6wL",
@@ -19622,6 +21027,7 @@
     "steamid": "76561198016255205",
     "updated": "2026-11-16"
    },
+   "modified": 1795828427.0,
    "prosettings": {
     "checked_at": 1797887800.6865802,
     "cvars": {
@@ -19717,6 +21123,11 @@
    }
   },
   "upe": {
+   "crosshair": {
+    "at": 1793189730.4134545,
+    "code": "CSO776TttXVd3bpjvjX5B3ifYyVLuV8TOLJSnXarawRcnQ"
+   },
+   "modified": 1797715679.0,
    "prosettings": {
     "checked_at": 1797990192.5823784,
     "cvars": {
@@ -19805,6 +21216,11 @@
    }
   },
   "venomzera": {
+   "crosshair": {
+    "at": 1796116004.1727166,
+    "code": "CSG8q2NUajVN6eR4LTA494HT2OSSMzjU8qCcNXsXDodJQE"
+   },
+   "modified": 1796531982.0,
    "prosettings": {
     "checked_at": 1797910729.4088933,
     "cvars": {
@@ -19882,6 +21298,11 @@
    }
   },
   "vexite": {
+   "crosshair": {
+    "at": 1796124928.0524342,
+    "code": "CSFvyKbciwWV49t3T4AOZAr2uQzi2L68sfj9krnVszwBAA"
+   },
+   "modified": 1797758845.0,
    "prosettings": {
     "checked_at": 1798544151.0844917,
     "cvars": {
@@ -19975,6 +21396,11 @@
    }
   },
   "vini": {
+   "crosshair": {
+    "at": 1795961307.4475195,
+    "code": "CSoks4hhDW6rqd7en38BhZwAYt7Gj453P5oSPQTOyHeTHD"
+   },
+   "modified": 1797553781.0,
    "prosettings": {
     "checked_at": 1797936947.4985607,
     "cvars": {
@@ -20067,8 +21493,12 @@
    }
   },
   "w0nderful": {
+   "crosshair": {
+    "at": 1797174946.0953243,
+    "code": "CSnT6DSQpJDMBmnvrYd9iphetWCeFmhOGR8swTymaGSTBa"
+   },
    "cybershoke": {
-    "checked_at": 1798462463.9660404,
+    "checked_at": 1798550367.4607203,
     "code": "CSbPPRrDyMRDQZaVQFNU8XV2XCbXf6wpTuXBwHyVDyApqj",
     "cvars": {
      "cl_crosshair_drawoutline": "0",
@@ -20116,6 +21546,7 @@
     "steamid": "76561199063068840",
     "updated": "2026-12-06"
    },
+   "modified": 1797175624.0,
    "prosettings": {
     "checked_at": 1798479337.7997231,
     "cvars": {
@@ -20205,13 +21636,18 @@
     }
    },
    "tried": {
-    "cybershoke": 1798462463.9660404,
+    "cybershoke": 1798550367.4607203,
     "prosettings": 1798479337.7997231
    }
   },
   "westmelon": {
+   "crosshair": {
+    "at": 1795860883.7981122,
+    "code": "CSeEorPhbPSLxrcrApwReyVK5N2KZKVzw26C32PuXb8pqj"
+   },
+   "modified": 1798449970.0,
    "prosettings": {
-    "checked_at": 1797936947.4985607,
+    "checked_at": 1798550367.4607203,
     "cvars": {
      "cl_crosshair_drawoutline": "0",
      "cl_crosshair_dynamic_maxdist_splitratio": "1",
@@ -20284,12 +21720,16 @@
     }
    },
    "tried": {
-    "prosettings": 1797936947.4985607
+    "prosettings": 1798550367.4607203
    }
   },
   "wicadia": {
+   "crosshair": {
+    "at": 1798329600.0,
+    "code": "CSpy72PuoCxCpyWFOoJfh8We4EaFKNMyAxHQ7nJHJxmyfG"
+   },
    "cybershoke": {
-    "checked_at": 1798460527.209475,
+    "checked_at": 1798550367.4607203,
     "code": "CSnHXmciXkYyU9xMxkOQP7qYTt3bELdxCraCOKRzc8WXtY",
     "cvars": {
      "cl_crosshair_drawoutline": "0",
@@ -20337,6 +21777,7 @@
     "steamid": "76561198812513923",
     "updated": "2026-12-27"
    },
+   "modified": 1796484493.0,
    "prosettings": {
     "checked_at": 1797951768.207632,
     "cvars": {
@@ -20426,11 +21867,16 @@
     }
    },
    "tried": {
-    "cybershoke": 1798460527.209475,
+    "cybershoke": 1798550367.4607203,
     "prosettings": 1797951768.207632
    }
   },
   "woxic": {
+   "crosshair": {
+    "at": 1796559494.0890038,
+    "code": "CSNKVaehG52BbGmbdDH9a36Xqa82mW7JrVQAGdNWfQZASc"
+   },
+   "modified": 1796560233.0,
    "prosettings": {
     "checked_at": 1798225101.4976187,
     "cvars": {
@@ -20525,7 +21971,17 @@
     "prosettings": 1798225101.4976187
    }
   },
+  "x5g7v": {
+   "crosshair": {
+    "at": 1797768829.2654283,
+    "code": "CS6X7OvtzymyRxuxewXcLmrGQtcrAt3MVi3yYQXGV5bq8E"
+   }
+  },
   "xant3r": {
+   "crosshair": {
+    "at": 1797033600.0,
+    "code": "CSyTTOH2cctU9bGCnJpH6tsRZnsNDBSMY9cweZx4dePunP"
+   },
    "cybershoke": {
     "checked_at": 1797951768.207632,
     "code": "CSwmt8UpNCVHpmhJNGu2msCMzRLk88jLa3wiw66mzpATzh",
@@ -20575,6 +22031,7 @@
     "steamid": "76561198839305865",
     "updated": "2026-12-12"
    },
+   "modified": 1796531987.0,
    "prosettings": {
     "checked_at": 1798225101.4976187,
     "cvars": {
@@ -20646,8 +22103,12 @@
    }
   },
   "xantares": {
+   "crosshair": {
+    "at": 1796559494.0890038,
+    "code": "CSbTEaGDR5GhNAifhXfx8dnavVdRCvsLSCeTDvSS8ndJQE"
+   },
    "cybershoke": {
-    "checked_at": 1798460527.209475,
+    "checked_at": 1798550367.4607203,
     "code": "CSMQJSSY24eZhOmWo7vhUTaFCRzCf8TfLuyWdnxpyzeEWN",
     "cvars": {
      "cl_crosshair_drawoutline": "0",
@@ -20693,8 +22154,9 @@
      "zoom_sensitivity_ratio": "1.1"
     },
     "steamid": "76561198044118796",
-    "updated": "2026-12-28"
+    "updated": "2026-12-29"
    },
+   "modified": 1797161839.0,
    "prosettings": {
     "checked_at": 1798479337.7997231,
     "cvars": {
@@ -20785,11 +22247,15 @@
     }
    },
    "tried": {
-    "cybershoke": 1798460527.209475,
+    "cybershoke": 1798550367.4607203,
     "prosettings": 1798479337.7997231
    }
   },
   "xeedo": {
+   "crosshair": {
+    "at": 1798329600.0,
+    "code": "CSALfObdHrBFKxMPX2ORUsQhtFtqX93bXBRKQyDtxpoXif"
+   },
    "cybershoke": {
     "checked_at": 1798479337.7997231,
     "code": "CSqMpQuHo5VEirDoBLxVhK54UMPpOPNxHBp32KHH3bDVWM",
@@ -20844,6 +22310,10 @@
    }
   },
   "xelex": {
+   "crosshair": {
+    "at": 1797552000.0,
+    "code": "CSoO8rcTtkQtcXi4WC7hfEceNb8nfoiuZk7W9BXpeYvQYE"
+   },
    "cybershoke": {
     "checked_at": 1798547692.7544057,
     "code": "CSmfXbrHcK3eKhAB89BSODwYnGZBbm2tbdQKQheX2ifykW",
@@ -20893,6 +22363,7 @@
     "steamid": "76561198998266210",
     "updated": "2026-12-18"
    },
+   "modified": 1796570942.0,
    "prosettings": {
     "checked_at": 1798498612.5025902,
     "cvars": {
@@ -20983,6 +22454,11 @@
    }
   },
   "xertion": {
+   "crosshair": {
+    "at": 1797404070.3052251,
+    "code": "CSYZ97k5Jqub8LZifa6NCGCMkfxJX47dDc3McN3Jodzbjb"
+   },
+   "modified": 1797161963.0,
    "prosettings": {
     "checked_at": 1798016146.5071373,
     "cvars": {
@@ -21078,6 +22554,10 @@
    }
   },
   "xfl0ud": {
+   "crosshair": {
+    "at": 1796919338.9662533,
+    "code": "CSyBbMwPtGp6CrttxFRZMTABu5qG653UOuWuB66rvF5c3Y"
+   },
    "cybershoke": {
     "checked_at": 1798498612.5025902,
     "code": "CSFF7eFxqosd7NhK7AWzTtvHFG3uaNxVkXBbjAu3oXW9UR",
@@ -21127,6 +22607,7 @@
     "steamid": "76561198178209109",
     "updated": "2026-12-10"
    },
+   "modified": 1796394506.0,
    "prosettings": {
     "checked_at": 1798202286.504456,
     "cvars": {
@@ -21221,6 +22702,10 @@
    }
   },
   "xielo": {
+   "crosshair": {
+    "at": 1798368841.608654,
+    "code": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF"
+   },
    "cybershoke": {
     "checked_at": 1798352915.0861628,
     "code": "CSZPM3kyrfkMMmcjOfzLOC3OjEFHBN7WEPJFdZ25x79hkX",
@@ -21270,6 +22755,7 @@
     "steamid": "76561198141272052",
     "updated": "2026-12-26"
    },
+   "modified": 1796071545.0,
    "prosettings": {
     "checked_at": 1797907890.4731915,
     "cvars": {
@@ -21359,6 +22845,10 @@
    }
   },
   "xkacpersky": {
+   "crosshair": {
+    "at": 1797242049.7694192,
+    "code": "CSEZ3sBZZL8dO2ZxRSid3TRuVApsnGN2yrRMLJLtiMb6tW"
+   },
    "cybershoke": {
     "checked_at": 1798544151.0844917,
     "code": "CSEZ3sBZZL8dO2ZxRSid3TRuVApsnGN2yrRMLJLtiMb6tW",
@@ -21408,6 +22898,7 @@
     "steamid": "76561198362964332",
     "updated": "2026-12-09"
    },
+   "modified": 1797160371.0,
    "prosettings": {
     "checked_at": 1798498612.5025902,
     "cvars": {
@@ -21498,6 +22989,11 @@
    }
   },
   "yekindar": {
+   "crosshair": {
+    "at": 1797174946.0953243,
+    "code": "CS8HQyFqkQbOCTdaOQ9c2Adkh6hK3JN6UoKwiEUnJ4XsbW"
+   },
+   "modified": 1797363541.0,
    "prosettings": {
     "checked_at": 1798498612.5025902,
     "cvars": {
@@ -21592,6 +23088,11 @@
    }
   },
   "yuurih": {
+   "crosshair": {
+    "at": 1797174946.0953243,
+    "code": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF"
+   },
+   "modified": 1797175725.0,
    "prosettings": {
     "checked_at": 1798202286.504456,
     "cvars": {
@@ -21686,6 +23187,10 @@
    }
   },
   "yxngstxr": {
+   "crosshair": {
+    "at": 1797724800.0,
+    "code": "CSd6ESAamKsLWXMn5HzqKdAyNRGczhWyezkrY4BbaCVbRe"
+   },
    "cybershoke": {
     "checked_at": 1798053428.4030502,
     "code": "CSL8NUSEJXDLvRDCiaYvW6nLyWmaqxqKQz9ZBPFzdytYFL",
@@ -21735,6 +23240,7 @@
     "steamid": "76561199137143905",
     "updated": "2026-12-20"
    },
+   "modified": 1797604404.0,
    "prosettings": {
     "checked_at": 1798544151.0844917,
     "cvars": {
@@ -21823,7 +23329,17 @@
     "prosettings": 1798544151.0844917
    }
   },
+  "z1k4": {
+   "crosshair": {
+    "at": 1792618630.2157283,
+    "code": "CStFO3mPvidjzeSbYQXXXtFv8Shx6pd4Oi6saXsfxtqpzA"
+   }
+  },
   "z1nny": {
+   "crosshair": {
+    "at": 1794756955.7224236,
+    "code": "CSonweo5MUciEo54taehhoj24uakR9fxwyUacbRqdvOyPm"
+   },
    "cybershoke": {
     "checked_at": 1797773739.9153595,
     "code": "CSL4vc6ufAEG84Htx8aWT4bQ4FPwmNGPHYrzjsSrmtpN6O",
@@ -21878,8 +23394,13 @@
    }
   },
   "z4kr": {
+   "crosshair": {
+    "at": 1795860883.7981122,
+    "code": "CSRPOr45f3jxb2vdhFTuvSHJCP7LeeFdOu8RsTcXqyCjhj"
+   },
+   "modified": 1798529175.0,
    "prosettings": {
-    "checked_at": 1797936275.2578201,
+    "checked_at": 1798550367.4607203,
     "cvars": {
      "cl_bob_lower_amt": "10",
      "cl_bobamt_lat": "0.33",
@@ -21901,7 +23422,7 @@
      "cl_crosshaircolor_a": "255",
      "cl_crosshaircolor_b": "255",
      "cl_crosshaircolor_g": "255",
-     "cl_crosshaircolor_r": "0",
+     "cl_crosshaircolor_r": "255",
      "cl_crosshairdot": "0",
      "cl_crosshairoutline_a": "255",
      "cl_crosshairoutline_b": "0",
@@ -21964,10 +23485,21 @@
    },
    "tried": {
     "cybershoke": 1797707835.7496104,
-    "prosettings": 1797936275.2578201
+    "prosettings": 1798550367.4607203
+   }
+  },
+  "zanto": {
+   "crosshair": {
+    "at": 1797447328.667637,
+    "code": "CS8JZeN59V7PbLpLXVUs2GV4ZkXTNRfxdGF6dXsfxtqpzA"
    }
   },
   "zero": {
+   "crosshair": {
+    "at": 1793765729.8458433,
+    "code": "CSRabttav5pE5XaLjAadiKUR2en27bnBbRRPmYJ2U7mLXJ"
+   },
+   "modified": 1717047735.0,
    "prosettings": {
     "checked_at": 1798225101.4976187,
     "cvars": {
@@ -22034,6 +23566,11 @@
    }
   },
   "zerrofix": {
+   "crosshair": {
+    "at": 1793293028.7453425,
+    "code": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF"
+   },
+   "modified": 1797787628.0,
    "prosettings": {
     "checked_at": 1797936947.4985607,
     "cvars": {
@@ -22108,7 +23645,17 @@
     "prosettings": 1797936947.4985607
    }
   },
+  "zhoking": {
+   "crosshair": {
+    "at": 1793125051.4458199,
+    "code": "CSK6OkBVkhmciDB8JsB8ZStm5vjrbtN6qpDNnAS63CFNqF"
+   }
+  },
   "zont1x": {
+   "crosshair": {
+    "at": 1797008143.9504545,
+    "code": "CSjUSNNAY5RBt2uVjLwEDEBz9ZBtWnA8Of6HWRuZpSjtxH"
+   },
    "cybershoke": {
     "checked_at": 1798479337.7997231,
     "code": "CScKMQZjQfd7J5rOenOmKzxcPVWd2ykSHPQMxJQxfekp5Q",
@@ -22158,6 +23705,7 @@
     "steamid": "76561198995880877",
     "updated": "2026-12-25"
    },
+   "modified": 1797006418.0,
    "prosettings": {
     "checked_at": 1798498612.5025902,
     "cvars": {
@@ -22249,6 +23797,11 @@
    }
   },
   "zorte": {
+   "crosshair": {
+    "at": 1796471825.2030556,
+    "code": "CSw8tqHyP8nNNd5BrkQncC9JGbsLaAokVbcY6pTwVZHHtZ"
+   },
+   "modified": 1796469998.0,
    "prosettings": {
     "checked_at": 1798547692.7544057,
     "cvars": {
@@ -22341,16 +23894,20 @@
    }
   },
   "zweih": {
+   "crosshair": {
+    "at": 1797580432.1254144,
+    "code": "CSARU9Djz2MhPGrrrrx8SumrHwasZb5KFkNzRwXvA8ABfK"
+   },
    "cybershoke": {
-    "checked_at": 1797910729.4088933,
-    "code": "CSoyrTmNMpcbStap2obm99FwM8dZRVwkG74sEVA32dNzvP",
+    "checked_at": 1798550367.4607203,
+    "code": "CSJVZA5w4jouB3OjQzhtHyPkKOikMbOo44PCr8nRfj5otX",
     "cvars": {
      "cl_crosshair_drawoutline": "0",
      "cl_crosshair_dynamic_maxdist_splitratio": "1",
-     "cl_crosshair_dynamic_splitalpha_innermod": "0.1",
+     "cl_crosshair_dynamic_splitalpha_innermod": "0",
      "cl_crosshair_dynamic_splitalpha_outermod": "1",
      "cl_crosshair_dynamic_splitdist": "3",
-     "cl_crosshair_dynamic_spread_limit": "227",
+     "cl_crosshair_dynamic_spread_limit": "228",
      "cl_crosshair_gap": "1",
      "cl_crosshair_length": "2",
      "cl_crosshair_recoil": "0",
@@ -22358,9 +23915,9 @@
      "cl_crosshair_thickness": "2",
      "cl_crosshairalpha": "200",
      "cl_crosshaircolor_a": "255",
-     "cl_crosshaircolor_b": "208",
-     "cl_crosshaircolor_g": "214",
-     "cl_crosshaircolor_r": "28",
+     "cl_crosshaircolor_b": "255",
+     "cl_crosshaircolor_g": "255",
+     "cl_crosshaircolor_r": "0",
      "cl_crosshairdot": "0",
      "cl_crosshairoutline_a": "255",
      "cl_crosshairoutline_b": "0",
@@ -22388,8 +23945,9 @@
      "zoom_sensitivity_ratio": "1"
     },
     "steamid": "76561198210626739",
-    "updated": "2026-12-21"
+    "updated": "2026-12-28"
    },
+   "modified": 1796896941.0,
    "prosettings": {
     "checked_at": 1798196527.8987937,
     "cvars": {
@@ -22473,13 +24031,17 @@
     }
    },
    "tried": {
-    "cybershoke": 1797910729.4088933,
+    "cybershoke": 1798550367.4607203,
     "prosettings": 1798196527.8987937
    }
   },
   "zywoo": {
+   "crosshair": {
+    "at": 1796988906.321362,
+    "code": "CS2Rt4R9q329wNbsO5xJAcn9kNyNmtMAYwd9f3xsmsM8NN"
+   },
    "cybershoke": {
-    "checked_at": 1798460527.209475,
+    "checked_at": 1798550367.4607203,
     "code": "CSSBxdLwAPsJUYyG2Re9OHYk6EAbNq5C9Bmqai3ZCAfZNP",
     "cvars": {
      "cl_crosshair_drawoutline": "0",
@@ -22527,6 +24089,7 @@
     "steamid": "76561198113666193",
     "updated": "2026-12-03"
    },
+   "modified": 1797363817.0,
    "prosettings": {
     "checked_at": 1798479337.7997231,
     "cvars": {
@@ -22617,10 +24180,11 @@
     }
    },
    "tried": {
-    "cybershoke": 1798460527.209475,
+    "cybershoke": 1798550367.4607203,
     "prosettings": 1798479337.7997231
    }
   }
  },
+ "sitemap": 1798532790.0,
  "views": {}
 }
