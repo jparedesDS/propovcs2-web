@@ -22,6 +22,8 @@ TEXTS: dict[str, tuple[str, str, str, str, str, str]] = {
     "title_crosshair": ("{name}: CS2 crosshair code ({month})", "{name}: код прицела CS2 ({month})", "{name}: código de mira do CS2 ({month})", "{name}: código de mira de CS2 ({month})", "{name} 的 CS2 准星代码（{month}）", "{name} 的 CS2 準星代碼（{month}）"),
     "title_nothing": ("{name}: CS2 pro | Pro POV CS2", "{name}: про-игрок CS2 | Pro POV CS2", "{name}: pro de CS2 | Pro POV CS2", "{name}: pro de CS2 | Pro POV CS2", "{name}：CS2 职业选手 | Pro POV CS2", "{name}：CS2 職業選手 | Pro POV CS2"),
     "no_results": ("No player matches: try another name, team or country.", "Никого не нашлось: попробуйте другое имя, команду или страну.", "Nenhum jogador encontrado: tente outro nome, time ou país.", "Ningún jugador coincide: prueba con otro nombre, equipo o país.", "没有符合条件的选手：换个名字、战队或国家试试。", "沒有符合條件的選手：換個名字、戰隊或國家試試。"),
+    "watch_pov": ("Watch the POV", "Смотреть POV", "Ver o POV", "Ver el POV", "观看 POV", "觀看 POV"),
+    "see_all_povs": ("See all", "Все", "Ver todos", "Ver todos", "查看全部", "查看全部"),
     # the new look (14/12/2026)
     "subscribe_button": ("Subscribe on YouTube", "Подписаться на YouTube", "Inscreva-se no YouTube", "Suscríbete en YouTube", "在 YouTube 订阅", "在 YouTube 訂閱"),
     "home": ("Home", "Главная", "Início", "Inicio", "首页", "首頁"),
