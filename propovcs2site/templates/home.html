@@ -24,8 +24,9 @@
 
 {% if latest %}
 <section class="latest" data-latest>
-  <div class="hd"><h2>{{ t('latest_povs') }}</h2><a href="{{ prefix }}/videos/">{{ t('see_all_povs') }} →</a></div>
-  <div class="strip">{% for p, v in latest %}<div>{{ mm.povpic(v) }}<a class="nm" href="{{ prefix }}/players/{{ p.slug }}/">{{ mm.tile(p.crosshair_view, 's') }}<span><b>{{ p.name }}</b><small>{{ v.published | human(lang) }}</small></span></a></div>{% endfor %}</div>
+  <h2>{{ t('latest_povs') }}</h2>
+  <div class="strip">{% for p, v in latest %}<div>{{ mm.povpic(v, small=True) }}<a class="nm" href="{{ prefix }}/players/{{ p.slug }}/"><b>{{ p.name }}</b><small>{{ v.published | human(lang) }}</small></a></div>{% endfor %}</div>
+  <a class="all" href="{{ prefix }}/videos/">{{ t('see_all_povs') }} →</a>
 </section>
 {% endif %}
 

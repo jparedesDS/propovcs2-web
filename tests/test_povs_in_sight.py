@@ -28,6 +28,7 @@ def test_home_opens_with_the_days_pov_and_the_latest_ones(tmp_path):
     # Then the newest of four other players, one each, before the list.
     strip = top[top.index("data-latest"):]
     assert re.findall(r"watch\?v=(\w+)", strip) == ["p0new", "p1new", "p2new", "p3new"]
+    assert "maxresdefault" not in strip  # one thin line of small pictures: the list is what people come for
     assert 'href="/es/videos/"' in strip and "{n}" not in strip
     assert top.count("data-focus-search") == 1  # the list is further down: a way to its search
 
