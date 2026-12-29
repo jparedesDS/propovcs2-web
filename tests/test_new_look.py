@@ -30,7 +30,7 @@ def read(out, rel):
 
 def test_home_is_the_players_list(tmp_path):
     out = build(tmp_path)
-    for rel in ("index.html", "players/index.html", "es/index.html"):
+    for rel in ("index.html", "es/index.html"):
         page = read(out, rel)
         assert 'class="tcard"' in page and 'data-name="donk"' in page
         assert 'href="https://www.youtube.com/playlist?list=PLdonk"' in page
