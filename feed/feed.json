@@ -2102,9 +2102,9 @@
   }
  ],
  "daily": {
-  "at": 1798461359.263816,
-  "code": "CS9NzvU33CWskJpexizO9naD5SAVzEDV2ZJhjVsSXiKbXH",
-  "name": "donk"
+  "at": 1798546486.5315368,
+  "code": "CSLRddo76wD8bV6G4yFHrrW8HK7ziZQOpDC5ddqhxtqpzA",
+  "name": "KSCERATO"
  },
  "players": [
   {
@@ -21288,6 +21288,26 @@
    "demand": 0.0,
    "hltv_team": "",
    "name": "mwlky",
+   "playlist_id": "",
+   "prosettings": {
+    "checked_at": 0.0,
+    "cvars": {},
+    "gear": {},
+    "settings": {}
+   },
+   "prosettings_url": "",
+   "steamid": "",
+   "steamids": [],
+   "team": "PURE"
+  },
+  {
+   "benched": false,
+   "country": "Latvia",
+   "crosshair": "",
+   "crosshair_at": 0.0,
+   "demand": 0.0,
+   "hltv_team": "",
+   "name": "shadiy",
    "playlist_id": "",
    "prosettings": {
     "checked_at": 0.0,
