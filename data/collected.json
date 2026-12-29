@@ -2,13 +2,6 @@
  "changes": [
   {
    "at": 1798550367.4607203,
-   "key": "viewmodel",
-   "name": "donk",
-   "new": "offset_y 1",
-   "old": "offset_y 0"
-  },
-  {
-   "at": 1798550367.4607203,
    "key": "Mouse",
    "name": "C4LLM3SU3",
    "new": "Logitech G Pro X3 SUPERSTRIKE Midnight Black",
@@ -83,13 +76,6 @@
    "name": "donk",
    "new": "offset_y 0",
    "old": "offset_y 1"
-  },
-  {
-   "at": 1798550367.4607203,
-   "key": "hud",
-   "name": "Jame",
-   "new": "radar_scale 0.25",
-   "old": "radar_scale 1"
   },
   {
    "at": 1798544151.0844917,

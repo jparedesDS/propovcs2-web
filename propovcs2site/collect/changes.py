@@ -16,10 +16,25 @@ def _commands(cvars: dict, keys: tuple) -> dict[str, str]:
             for k, v in clean_cvars(cvars, keys)}
 
 
+def shown(name: str, old: dict, new: dict, at: float) -> list[dict]:
+    """The viewmodel's and the HUD's change, one each, between the commands the site
+    showed and the ones it shows now: two sources read them, and one may publish
+    today what the player has already left."""
+    found = []
+    for key, commands in (("viewmodel", VIEWMODEL), ("hud", HUD)):
+        was, now = _commands(old, commands), _commands(new, commands)
+        moved = [k for k in now if k in was and was[k] != now[k]]
+        if moved:
+            found.append({"at": at, "name": name, "key": key,
+                          "old": "; ".join(f"{k} {was[k]}" for k in moved),
+                          "new": "; ".join(f"{k} {now[k]}" for k in moved)})
+    return found
+
+
 def diff(name: str, old: dict, new: dict, at: float) -> list[dict]:
     """The changes from `old` to `new` ({"settings", "gear", "cvars", "code"}): a
     value that was empty before is a first read, not a change. The video settings
-    go by the page's label; the viewmodel and the HUD, one change each."""
+    go by the page's label; the viewmodel and the HUD: shown()."""
     found = []
 
     def add(key: str, was, now) -> None:
@@ -36,10 +51,5 @@ def diff(name: str, old: dict, new: dict, at: float) -> list[dict]:
     for key in now:
         if key not in ("resolution", "aspect"):  # in CHANGED
             add(key, was.get(key), now[key])
-    for key, commands in (("viewmodel", VIEWMODEL), ("hud", HUD)):
-        was, now = _commands(old_cvars, commands), _commands(new_cvars, commands)
-        moved = [k for k in now if k in was and was[k] != now[k]]
-        add(key, "; ".join(f"{k} {was[k]}" for k in moved),
-            "; ".join(f"{k} {now[k]}" for k in moved))
     add("Crosshair", old.get("code"), new.get("code"))
     return found

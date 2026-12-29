@@ -44,6 +44,11 @@ def _values(entry: dict, mine: dict) -> tuple[dict, dict, dict, str, tuple[str, 
     return settings, cvars, gear, shoke.get("code", ""), source
 
 
+def commands(entry: dict, mine: dict) -> dict:
+    """The player's commands as their page shows them, from its newest source."""
+    return _values(entry, mine)[1]
+
+
 NOT_IN_CODE = ("cl_crosshair_recoil", "cl_crosshair_sniper_width")
 
 

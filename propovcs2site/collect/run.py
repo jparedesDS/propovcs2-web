@@ -11,7 +11,7 @@ from collections.abc import Callable
 from propovcs2site.collect import changes as changing
 from propovcs2site.compat import norm
 from propovcs2site.crosshair import look, newest
-from propovcs2site.feed_data import day_time
+from propovcs2site.feed_data import commands, day_time
 
 log = logging.getLogger(__name__)
 
@@ -86,6 +86,7 @@ def collect(feed: dict, data: dict, now: float, *,
     players = sorted(feed.get("players") or [], key=lambda p: (-float(p.get("demand") or 0),
                                                                p["name"].casefold()))
     found: list[dict] = []
+    before = {p["name"]: commands(p, _entry(data, p["name"])) for p in players}
     for player in players:  # not followed yet: from what the site has shown until now
         entry = _entry(data, player["name"])
         if "crosshair" not in entry:
@@ -114,12 +115,12 @@ def collect(feed: dict, data: dict, now: float, *,
         page = _safe(prosettings_page, url, player["name"])
         if page is None:
             continue
-        before = mine if mine and mine.get("checked_at", 0) >= laptop.get("checked_at", 0) else laptop
+        last = mine if mine and mine.get("checked_at", 0) >= laptop.get("checked_at", 0) else laptop
         if (not page.get("settings") and not page.get("cvars")
-                and (before.get("settings") or before.get("cvars"))):
+                and (last.get("settings") or last.get("cvars"))):
             log.info("prosettings.net: %s's page lost its settings, kept the old ones", player["name"])
             continue  # a thinner read (the page's markup changed?) never replaces a good one
-        found += changing.diff(player["name"], before, page, now)
+        found += changing.diff(player["name"], last, page, now)
         entry["prosettings"] = {**page, "checked_at": now, "parser": PARSER}
     read = 0
 
@@ -145,11 +146,11 @@ def collect(feed: dict, data: dict, now: float, *,
         config = _safe(cybershoke_config, player["name"], steamids)
         if config is None:
             continue
-        found += changing.diff(player["name"], {"cvars": mine.get("cvars")},
-                               {"cvars": config.get("cvars")}, now)
         entry["cybershoke"] = {**config, "checked_at": now}
     for player in players:
-        found += _crosshair_change(player, _entry(data, player["name"]), data.get("changes") or [])
+        entry = _entry(data, player["name"])
+        found += _crosshair_change(player, entry, data.get("changes") or [])
+        found += changing.shown(player["name"], before[player["name"]], commands(player, entry), now)
     for entry in data["players"].values():
         if not entry.get("crosshair", {}).get("code"):
             entry.pop("crosshair", None)  # none known yet
