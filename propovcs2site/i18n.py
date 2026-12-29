@@ -15,6 +15,13 @@ LANG_NAMES = {"en": "English", "ru": "Русский", "pt-br": "Português", "e
 
 # key: (en, ru, pt-br, es, zh-hans, zh-hant)
 TEXTS: dict[str, tuple[str, str, str, str, str, str]] = {
+    "lead_settings": ("{name}'s crosshair, sensitivity, video and viewmodel.", "Прицел, сенса, графика и viewmodel {name}.", "Mira, sensibilidade, vídeo e viewmodel de {name}.", "Mira, sensibilidad, vídeo y viewmodel de {name}.", "{name} 的准星、灵敏度、画面与 viewmodel。", "{name} 的準星、靈敏度、畫面與 viewmodel。"),
+    "lead_crosshair": ("{name}'s crosshair, ready to copy. The rest of their settings are not public yet.", "Прицел {name}, готовый к копированию. Остальные настройки пока не опубликованы.", "Mira de {name}, pronta para copiar. O resto das configurações ainda não é público.", "Mira de {name}, lista para copiar. El resto de sus ajustes todavía no es público.", "{name} 的准星，可直接复制。其余设置尚未公开。", "{name} 的準星，可直接複製。其餘設定尚未公開。"),
+    "lead_nothing": ("No settings for {name} yet: they will be here as soon as they are known.", "Настроек {name} пока нет: они появятся здесь, как только станут известны.", "Ainda não há configurações de {name}: estarão aqui assim que forem conhecidas.", "Todavía no hay ajustes de {name}: estarán aquí en cuanto se conozcan.", "暂无 {name} 的设置，一经公开就会在此显示。", "暫無 {name} 的設定，一經公開就會在此顯示。"),
+    "lead_povs": ("Full matches in first person, below.", "Ниже: полные матчи от первого лица.", "Abaixo, partidas completas em primeira pessoa.", "Abajo, partidas completas en primera persona.", "下方有第一人称完整比赛。", "下方有第一人稱完整比賽。"),
+    "title_crosshair": ("{name}: CS2 crosshair code ({month})", "{name}: код прицела CS2 ({month})", "{name}: código de mira do CS2 ({month})", "{name}: código de mira de CS2 ({month})", "{name} 的 CS2 准星代码（{month}）", "{name} 的 CS2 準星代碼（{month}）"),
+    "title_nothing": ("{name}: CS2 pro | Pro POV CS2", "{name}: про-игрок CS2 | Pro POV CS2", "{name}: pro de CS2 | Pro POV CS2", "{name}: pro de CS2 | Pro POV CS2", "{name}：CS2 职业选手 | Pro POV CS2", "{name}：CS2 職業選手 | Pro POV CS2"),
+    "no_results": ("No player matches: try another name, team or country.", "Никого не нашлось: попробуйте другое имя, команду или страну.", "Nenhum jogador encontrado: tente outro nome, time ou país.", "Ningún jugador coincide: prueba con otro nombre, equipo o país.", "没有符合条件的选手：换个名字、战队或国家试试。", "沒有符合條件的選手：換個名字、戰隊或國家試試。"),
     # the new look (14/12/2026)
     "subscribe_button": ("Subscribe on YouTube", "Подписаться на YouTube", "Inscreva-se no YouTube", "Suscríbete en YouTube", "在 YouTube 订阅", "在 YouTube 訂閱"),
     "home": ("Home", "Главная", "Início", "Inicio", "首页", "首頁"),
@@ -423,8 +430,8 @@ TEXTS: dict[str, tuple[str, str, str, str, str, str]] = {
                  "职业外设", "職業外設"),
     "title_gear": ("The gear CS2 pros use most: mice, mousepads, monitors",
                    "Девайсы про CS2: самые популярные мыши, коврики, мониторы",
-                   "Os periféricos mais usados pelos pros de CS2: mouses, mousepads, monitores",
-                   "Los periféricos más usados por los pros de CS2: ratones, alfombrillas, monitores",
+                   "Periféricos dos pros de CS2: mouses, mousepads, monitores",
+                   "Periféricos de los pros de CS2: ratones, alfombrillas, monitores",
                    "CS2 职业选手最常用的外设：鼠标、鼠标垫、显示器",
                    "CS2 職業選手最常用的外設：滑鼠、滑鼠墊、顯示器"),
     "desc_gear": (
@@ -441,6 +448,42 @@ TEXTS: dict[str, tuple[str, str, str, str, str, str]] = {
                 "{n} pros · {pct}%", "{n} 位选手 · {pct}%", "{n} 位選手 · {pct}%"),
     "and_more": ("+{n} more", "и ещё {n}", "+{n}", "+{n} más", "等 {n} 人", "等 {n} 人"),
 }
+
+# A setting's value as its source writes it: (ru, pt-br, es, zh-hans, zh-hant).
+VALUES: dict[str, tuple[str, str, str, str, str]] = {
+    "Enabled": ("Включено", "Ativado", "Activado", "已启用", "已啟用"),
+    "Disabled": ("Выключено", "Desativado", "Desactivado", "已禁用", "已停用"),
+    "Enabled + Boost": ("Включено + Boost", "Ativado + Boost", "Activado + Boost", "已启用 + 增强", "已啟用 + 增強"),
+    "Low": ("Низко", "Baixo", "Bajo", "低", "低"),
+    "Medium": ("Средне", "Médio", "Medio", "中", "中"),
+    "High": ("Высоко", "Alto", "Alto", "高", "高"),
+    "Very high": ("Очень высоко", "Muito alto", "Muy alto", "非常高", "非常高"),
+    "None": ("Нет", "Nenhum", "Ninguno", "无", "無"),
+    "All": ("Все", "Todas", "Todas", "全部", "全部"),
+    "Sun only": ("Только солнце", "Só do sol", "Solo del sol", "仅阳光", "僅陽光"),
+    "Quality": ("Качество", "Qualidade", "Calidad", "质量", "品質"),
+    "Performance": ("Производительность", "Desempenho", "Rendimiento", "性能", "效能"),
+    "Balanced": ("Баланс", "Equilibrado", "Equilibrado", "平衡", "平衡"),
+    "Ultra quality": ("Ультракачество", "Ultraqualidade", "Ultracalidad", "超级质量", "超高品質"),
+    "Fullscreen": ("Полный экран", "Tela cheia", "Pantalla completa", "全屏", "全螢幕"),
+    "Fullscreen Windowed": ("Полный экран в окне", "Janela em tela cheia", "Ventana a pantalla completa", "全屏窗口化", "全螢幕視窗化"),
+    "Windowed": ("В окне", "Janela", "Ventana", "窗口化", "視窗化"),
+    "Stretched": ("Растянуто", "Esticado", "Estirado", "拉伸", "拉伸"),
+    "Black Bars": ("Чёрные полосы", "Barras pretas", "Barras negras", "黑边", "黑邊"),
+    "Native": ("Родное", "Nativo", "Nativo", "原生", "原生"),
+    "Bilinear": ("Билинейная", "Bilinear", "Bilineal", "双线性", "雙線性"),
+    "Trilinear": ("Трилинейная", "Trilinear", "Trilineal", "三线性", "三線性"),
+    "Anisotropic 2x": ("Анизотропная 2x", "Anisotrópico 2x", "Anisotrópico 2x", "各向异性 2x", "各向異性 2x"),
+    "Anisotropic 4x": ("Анизотропная 4x", "Anisotrópico 4x", "Anisotrópico 4x", "各向异性 4x", "各向異性 4x"),
+    "Anisotropic 8x": ("Анизотропная 8x", "Anisotrópico 8x", "Anisotrópico 8x", "各向异性 8x", "各向異性 8x"),
+    "Anisotropic 16x": ("Анизотропная 16x", "Anisotrópico 16x", "Anisotrópico 16x", "各向异性 16x", "各向異性 16x"),
+}
+
+
+def value(lang: str, text: str) -> str:
+    """A setting's value in `lang`; a number, a product or an unknown one as it is."""
+    texts = VALUES.get(text)
+    return texts[LANGS.index(lang) - 1] if texts and lang in LANGS[1:] else text
 
 
 def t(lang: str, key: str, **values) -> str:

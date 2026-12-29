@@ -19,6 +19,7 @@ WEEK = 7 * 86400
 MONTH = 30 * 86400  # a page not edited since its last read is read again anyway
 RETRY = 86400  # a failed or empty try is not repeated sooner
 CONFIG_EVERY = 20 * 3600  # cybershoke.net, a player with a config there; the rest, weekly
+NEWEST_VIDEOS = 12  # asked for at every run: today's may not be public yet
 SETTLE = 6 * 3600  # an edited page may still be served as it was: read again after this
 # The prosettings reader's version: a read by an older one is read again
 # (2: the advanced video settings, 14/12/2026).
@@ -75,11 +76,32 @@ def _crosshair_change(player: dict, entry: dict, changes: list[dict]) -> list[di
              "new": code}]
 
 
+def gone_videos(povs: list[dict], data: dict, now: float,
+                missing: Callable[[list[str]], dict[str, bool]]) -> None:
+    """data["gone"]: the POVs a visitor cannot watch (deleted or private), which the
+    site leaves out. All of them are asked for once a day, the newest ones and those
+    already gone at every run. Many lost at once is YouTube refusing to answer."""
+    ids = [p["youtube_id"] for p in sorted(povs, key=lambda p: -float(p.get("published_at") or 0))
+           if p.get("youtube_id")]
+    gone = set(data.get("gone") or []) & set(ids)
+    whole = now - float(data.get("videos_at") or 0) >= CONFIG_EVERY
+    asked = [video for n, video in enumerate(ids) if whole or n < NEWEST_VIDEOS or video in gone]
+    said = _safe(missing, asked) or {}
+    lost = {video for video, is_gone in said.items() if is_gone}
+    if len(lost - gone) > max(3, len(asked) // 4):
+        log.warning("YouTube: %d of %d videos not found at once, not believed", len(lost), len(asked))
+        return
+    data["gone"] = sorted((gone - set(said)) | lost)
+    if whole and said:
+        data["videos_at"] = now
+
+
 def collect(feed: dict, data: dict, now: float, *,
             prosettings_page: Callable[[str, str], dict | None],
             cybershoke_config: Callable[[str, list[str]], dict | None],
             views: Callable[[list[str]], dict[str, int]],
             modified: Callable[[float], tuple[dict[str, float], float]] | None = None,
+            missing: Callable[[list[str]], dict[str, bool]] | None = None,
             max_prosettings: int = 12, max_cybershoke: int = 20) -> dict:
     """The store after one run (also changed in place). `modified`: the pages
     edited since a time, and the time to ask from next (prosettings.Client)."""
@@ -158,6 +180,8 @@ def collect(feed: dict, data: dict, now: float, *,
     got = views([p["youtube_id"] for p in feed.get("povs") or [] if p.get("youtube_id")])
     if got:
         data["views"] = got
+    if missing:
+        gone_videos(feed.get("povs") or [], data, now, missing)
     data["changes"] = sorted(found + list(data.get("changes") or []),
                              key=lambda c: -float(c["at"]))[:changing.MAX_CHANGES]
     return data

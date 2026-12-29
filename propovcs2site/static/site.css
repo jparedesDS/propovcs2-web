@@ -88,6 +88,7 @@ code, pre, .mono { font-family: Mono, ui-monospace, monospace; }
 .sortbar button { background: none; border: 0; color: inherit; font: inherit; cursor: pointer; padding: 2px 0; }
 .sortbar button.on { color: var(--bone); font-weight: 700; }
 .teams { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; padding: 14px; background: var(--soft); align-items: stretch; }
+.nobody { margin: 0; padding: 14px 16px 42px; text-align: center; background: var(--soft); color: var(--dim); }
 .teams.flat .tcard { grid-column: 1 / -1; } .teams.flat .thead, .teams.flat .tcard > .bands { display: none; }
 .tcard { background: var(--card); border-radius: 14px; overflow: hidden; border: 1px solid #ECEAE5; }
 /* the players without a team: the whole width, in two columns */
@@ -128,6 +129,7 @@ code, pre, .mono { font-family: Mono, ui-monospace, monospace; }
 .info > div:last-child { border: 0; }
 .info span { color: var(--dim); } .info b { text-align: right; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .soc { display: flex; gap: 6px; flex-wrap: wrap; }
+.info > .soc { justify-content: flex-start; gap: 8px; }
 .soc a svg { width: 16px; height: 16px; }
 .soc a { width: 34px; height: 34px; border-radius: 8px; border: 1px solid var(--line); background: var(--card); display: grid; place-items: center; text-decoration: none; font: 800 11px system-ui, sans-serif; color: var(--ink); }
 .tabs { display: flex; gap: 22px; margin: 26px 0 18px; padding: 12px 0; border-top: 1px solid #DEDBD4; border-bottom: 1px solid #DEDBD4; font-weight: 700; font-size: 14px; overflow-x: auto; white-space: nowrap; }

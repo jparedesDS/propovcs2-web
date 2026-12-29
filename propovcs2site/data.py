@@ -262,6 +262,12 @@ def preview_cvars(cvars: dict[str, str]) -> dict[str, str]:
     return view
 
 
+def known(values: dict | None) -> dict:
+    """The values that say something: prosettings.net writes "Unknown" for the rest."""
+    return {k: v for k, v in (values or {}).items()
+            if str(v).strip().casefold() not in ("", "unknown", "n/a", "-")}
+
+
 def tidy(value: str) -> str:
     """"800.00" -> "800", "1.250" -> "1.25"; anything not a plain decimal as it is."""
     if not DECIMAL.fullmatch(value):
@@ -277,16 +283,29 @@ def _word(value: str) -> str:
     return WORDS.get(value, value.capitalize())
 
 
+def _aspect(resolution: str, said: str) -> str:
+    """The resolution's aspect ratio, when it is one of the usual ones; else what
+    the source said (29/12/2026: 1280x960 and "5:4" on the same page)."""
+    size = re.fullmatch(r"(\d+)\s*[x×]\s*(\d+)", resolution.strip())
+    if size and int(size[2]):
+        ratio = int(size[1]) / int(size[2])
+        for width, height in ((4, 3), (5, 4), (16, 9), (16, 10)):
+            if abs(ratio - width / height) < 0.01:
+                return f"{width}:{height}"
+    return said
+
+
 def video_rows(settings: dict[str, str], cvars: dict[str, str]) -> list[tuple[str, str]]:
     """(label key, value) of the player's video settings, the most copied first."""
-    rows = []
+    rows, settings = [], known(settings)
     if settings.get("Resolution"):
         rows.append(("resolution", settings["Resolution"].replace("x", "×")))
-    aspect = " ".join(v for v in (settings.get("Aspect Ratio"), settings.get("Scaling Mode")) if v)
+    ratio = _aspect(settings.get("Resolution", ""), settings.get("Aspect Ratio", ""))
+    aspect = " ".join(v for v in (ratio, settings.get("Scaling Mode")) if v)
     if aspect:
         rows.append(("aspect", aspect))
     for key, label in ADVANCED_VIDEO.items():
-        if settings.get(key) and settings[key].strip().casefold() not in ("unknown", "n/a", "-"):
+        if settings.get(key):
             rows.append((label, settings[key]))
         if key == "Display Mode" and cvars.get("r_player_visibility_mode") in ("0", "1"):
             rows.append(("boost_contrast",
@@ -300,7 +319,7 @@ def video_rows(settings: dict[str, str], cvars: dict[str, str]) -> list[tuple[st
         if value is None:
             continue
         word = words.get(cvar, {}).get(str(value))
-        rows.append((label, _word(word) if word and not word.endswith("x") else word or value))
+        rows.append((label, _word(word) if word else value))
     return rows
 
 

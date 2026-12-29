@@ -98,7 +98,7 @@
     rows.forEach(function (row) { row._card = row.parentNode; });  // its team, to go back to
     var search = list.querySelector('[data-q]'), team = list.querySelector('[data-team-pick]');
     var country = list.querySelector('[data-country-pick]'), withPov = list.querySelector('[data-with-pov]');
-    var count = list.querySelector('[data-count]');
+    var count = list.querySelector('[data-count]'), none = list.querySelector('[data-none]');
     var sort = 'team';
     var params = new URLSearchParams(location.search);
     if (params.get('team') && team) team.value = params.get('team');
@@ -121,11 +121,13 @@
         cards.forEach(function (card) { card.hidden = !card.querySelector('.row:not([hidden])'); });
       } else {
         grid.classList.add('flat');
-        var key = {player: 'data-name', country: 'data-country', povs: 'data-povs', last: 'data-last'}[sort];
+        var key = {player: 'data-name', country: 'data-country-name', povs: 'data-povs', last: 'data-last'}[sort];
         var numeric = sort === 'povs' || sort === 'last';
         var sorted = rows.slice().sort(function (a, b) {
           var x = a.getAttribute(key) || '', y = b.getAttribute(key) || '';
-          return numeric ? parseFloat(y) - parseFloat(x) : x.localeCompare(y);
+          if (numeric) return parseFloat(y) - parseFloat(x);
+          if (!x || !y) return x ? -1 : y ? 1 : 0;  // not known: last
+          return x.localeCompare(y, document.documentElement.lang);
         });
         cards.forEach(function (card, i) { card.hidden = i > 0; });
         var first = cards[0];
@@ -133,6 +135,7 @@
         first.hidden = false;
       }
       if (count) count.textContent = shown;
+      if (none) none.hidden = shown > 0;
     }
     [search, team, country, withPov].forEach(function (input) {
       if (input) input.addEventListener(input.tagName === 'INPUT' && input.type === 'text' ? 'input' : 'change', apply);
