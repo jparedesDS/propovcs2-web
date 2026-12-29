@@ -1,6 +1,69 @@
 {
  "changes": [
   {
+   "at": 1798556176.9921832,
+   "key": "Keyboard",
+   "name": "EmiliaQAQ",
+   "new": "Wooting 60HE+",
+   "old": "ASUS ROG Falchion Ace HFX Black"
+  },
+  {
+   "at": 1798556176.348959,
+   "key": "Mouse",
+   "name": "C4LLM3SU3",
+   "new": "Logitech G Pro X3 SUPERSTRIKE Midnight Black",
+   "old": "Logitech G Pro X2 SUPERSTRIKE Lunar Eclipse"
+  },
+  {
+   "at": 1798556176.348959,
+   "key": "Mousepad",
+   "name": "C4LLM3SU3",
+   "new": "SteelSeries QcK Heavy White",
+   "old": "ZOWIE G-SR-SE Orange"
+  },
+  {
+   "at": 1798556176.348959,
+   "key": "Keyboard",
+   "name": "C4LLM3SU3",
+   "new": "Wooting 80HE+ Dark",
+   "old": "Wooting 80HE+ Zinc White"
+  },
+  {
+   "at": 1798556052.4940934,
+   "key": "Sensitivity",
+   "name": "chelo",
+   "new": "3.3",
+   "old": "4"
+  },
+  {
+   "at": 1798556052.4940934,
+   "key": "eDPI",
+   "name": "chelo",
+   "new": "1320.00",
+   "old": "1600.00"
+  },
+  {
+   "at": 1798556052.4940934,
+   "key": "Mouse",
+   "name": "chelo",
+   "new": "Pulsar X2 CrazyLight",
+   "old": "Pulsar Xlite V3 Es Black"
+  },
+  {
+   "at": 1798556052.4940934,
+   "key": "Mousepad",
+   "name": "chelo",
+   "new": "Razer Gigantus V2",
+   "old": "ZOWIE G-SR-SE Bi"
+  },
+  {
+   "at": 1798556052.4940934,
+   "key": "Headset",
+   "name": "chelo",
+   "new": "AceZone A-Spire Wireless",
+   "old": "Fallen Gear Morcego Pro Wireless White"
+  },
+  {
    "at": 1798551281.2110784,
    "key": "Keyboard",
    "name": "Vexite",
@@ -2036,69 +2099,6 @@
    "name": "mzinho",
    "new": "Logitech G Pro X TKL Keyboard Black",
    "old": "Logitech G Pro X TKL Keyboard White"
-  },
-  {
-   "at": 1794998063.5272915,
-   "key": "Mouse",
-   "name": "Magisk",
-   "new": "Logitech G Pro X2 SUPERSTRIKE Lunar Eclipse",
-   "old": "Logitech G Pro X Superlight 2 Magenta"
-  },
-  {
-   "at": 1794998063.5272915,
-   "key": "Mousepad",
-   "name": "Magisk",
-   "new": "SteelSeries QcK Heavy Black",
-   "old": "Artisan Type-99 XSoft Black"
-  },
-  {
-   "at": 1794998063.5272915,
-   "key": "Keyboard",
-   "name": "Magisk",
-   "new": "WALLHACK K-001 Natural",
-   "old": "Logitech G Pro X TKL RAPID White"
-  },
-  {
-   "at": 1794998053.4140882,
-   "key": "Sensitivity",
-   "name": "asap",
-   "new": "1.2",
-   "old": "1.1"
-  },
-  {
-   "at": 1794998053.4140882,
-   "key": "eDPI",
-   "name": "asap",
-   "new": "960",
-   "old": "880"
-  },
-  {
-   "at": 1794998053.4140882,
-   "key": "Mousepad",
-   "name": "asap",
-   "new": "ZOWIE G-SR III",
-   "old": "ZOWIE G-SR-SE Bi II"
-  },
-  {
-   "at": 1794996866.0205646,
-   "key": "Mouse",
-   "name": "alex666",
-   "new": "Logitech G Pro X3 SUPERSTRIKE Magenta Eclipse",
-   "old": "Logitech G Pro X2 SUPERSTRIKE Lunar Eclipse"
-  },
-  {
-   "at": 1794996855.6599722,
-   "key": "Mousepad",
-   "name": "kyxsan",
-   "new": "VAXEE PD155",
-   "old": "Artisan Key-83 XSoft"
-  },
-  {
-   "at": 1794996844.344471,
-   "key": "Headset",
-   "name": "Jimpphat",
-   "new": "Logitech G Pro X3 LIGHTSPEED Headset Magenta",
-   "old": "Razer BlackShark V2 Pro White"
   }
  ],
  "daily": {
@@ -3985,7 +3985,7 @@
    "crosshair": "CSKGKvaGQ9ibGTF6rbF4xS7NR7L8GYzz3jH7DF9NB2xOym",
    "crosshair_at": 1797700557.4175246,
    "demand": 0.0,
-   "hltv_team": "",
+   "hltv_team": "HOTU",
    "name": "frontales",
    "playlist_id": "",
    "prosettings": {
@@ -4009,7 +4009,7 @@
    "steamids": [
     "76561198802031225"
    ],
-   "team": "HOTU (loan) Loaned by Insilio"
+   "team": "HOTU"
   },
   {
    "benched": false,
@@ -4339,7 +4339,7 @@
    "crosshair": "CS2kvuNtsWkG9J2zLPhG6ZJKmjcJ3AXG6kCmv4cXDxfY9h",
    "crosshair_at": 1797700557.4175246,
    "demand": 0.1,
-   "hltv_team": "",
+   "hltv_team": "HOTU",
    "name": "mizu",
    "playlist_id": "",
    "prosettings": {
@@ -4405,7 +4405,7 @@
    "steamids": [
     "76561198153097618"
    ],
-   "team": "HOTU (loan) Loaned by Insilio"
+   "team": "HOTU"
   },
   {
    "benched": false,
@@ -6570,7 +6570,7 @@
    "crosshair": "CSVTeQrTomPiGSFMaqZfqHqGhVAmQSusqKLXRrCM2swqQC",
    "crosshair_at": 1798473276.8284626,
    "demand": 0.0,
-   "hltv_team": "",
+   "hltv_team": "HOTU",
    "name": "n0rb3r7",
    "playlist_id": "PLZYnyW5UV4aE",
    "prosettings": {
@@ -6652,7 +6652,7 @@
    "steamids": [
     "76561198222442504"
    ],
-   "team": "HOTU (loan) Loaned by Insilio"
+   "team": "HOTU"
   },
   {
    "benched": true,
@@ -8224,7 +8224,7 @@
    "crosshair": "CSAVzmnC2EnL4V3B8OXZ5hfwFCY4ifuTrSYOFOepDcVeyk",
    "crosshair_at": 1797700557.4175246,
    "demand": 0.0,
-   "hltv_team": "",
+   "hltv_team": "HOTU",
    "name": "dwushka",
    "playlist_id": "",
    "prosettings": {
@@ -8238,7 +8238,7 @@
    "steamids": [
     "76561198803479269"
    ],
-   "team": "HOTU (loan) Loaned by Insilio"
+   "team": "HOTU"
   },
   {
    "benched": false,
@@ -17664,7 +17664,7 @@
    "crosshair": "CSXqVM7SP4UfH5fLUp6sH6fP9PHAjrsz3BFBcs3M9b9WtY",
    "crosshair_at": 1797700557.4175246,
    "demand": 0.0,
-   "hltv_team": "",
+   "hltv_team": "HOTU",
    "name": "kade0",
    "playlist_id": "",
    "prosettings": {
@@ -17678,7 +17678,7 @@
    "steamids": [
     "76561198303381179"
    ],
-   "team": "HOTU (loan) Loaned by Insilio"
+   "team": "HOTU"
   },
   {
    "benched": true,
@@ -18283,14 +18283,83 @@
    "demand": 0.0,
    "hltv_team": "",
    "name": "jL",
-   "playlist_id": "",
+   "playlist_id": "PLYzxQPO0nGps",
    "prosettings": {
-    "checked_at": 0.0,
-    "cvars": {},
-    "gear": {},
-    "settings": {}
+    "checked_at": 1798551377.1840732,
+    "cvars": {
+     "cl_bob_lower_amt": "5",
+     "cl_bobamt_lat": "0.1",
+     "cl_bobamt_vert": "0.25",
+     "cl_bobcycle": "0.98",
+     "cl_crosshair_drawoutline": "0",
+     "cl_crosshair_dynamic_maxdist_splitratio": "0.3",
+     "cl_crosshair_dynamic_splitalpha_innermod": "1",
+     "cl_crosshair_dynamic_splitalpha_outermod": "0.5",
+     "cl_crosshair_dynamic_splitdist": "6",
+     "cl_crosshair_dynamic_spread_limit": "227",
+     "cl_crosshair_gap": "2",
+     "cl_crosshair_length": "3",
+     "cl_crosshair_recoil": "0",
+     "cl_crosshair_screen_height": "960",
+     "cl_crosshair_sniper_width": "0",
+     "cl_crosshair_t": "0",
+     "cl_crosshair_thickness": "1",
+     "cl_crosshaircolor_a": "255",
+     "cl_crosshaircolor_b": "135",
+     "cl_crosshaircolor_g": "255",
+     "cl_crosshaircolor_r": "0",
+     "cl_crosshairdot": "0",
+     "cl_crosshairoutline_a": "255",
+     "cl_crosshairoutline_b": "0",
+     "cl_crosshairoutline_g": "0",
+     "cl_crosshairoutline_r": "0",
+     "cl_hud_color": "9",
+     "cl_hud_radar_scale": "1",
+     "cl_ironsight_dot_scale": "1",
+     "cl_ironsight_usecrosshaircolor": "0",
+     "cl_radar_always_centered": "1",
+     "cl_radar_rotate": "1",
+     "cl_radar_scale": "0.4",
+     "cl_radar_square_with_scoreboard": "1",
+     "hud_scaling": "1",
+     "r_player_visibility_mode": "0",
+     "setting.msaa_samples": "2",
+     "setting.r_csgo_cmaa_enable": "0",
+     "setting.r_texturefilteringquality": "3",
+     "setting.shaderquality": "0",
+     "setting.videocfg_ao_detail": "1",
+     "setting.videocfg_dynamic_shadows": "1",
+     "setting.videocfg_fsr_detail": "0",
+     "setting.videocfg_hdr_detail": "-1",
+     "setting.videocfg_particle_detail": "0",
+     "setting.videocfg_shadow_quality": "2",
+     "setting.videocfg_texture_detail": "1",
+     "viewmodel_fov": "68",
+     "viewmodel_offset_x": "2.5",
+     "viewmodel_offset_y": "2",
+     "viewmodel_offset_z": "-2"
+    },
+    "gear": {
+     "Earphones": "Sennheiser IE 900",
+     "Headset": "Logitech G PRO X 2 Headset Magenta",
+     "Keyboard": "Sony INZONE KBD-H75",
+     "Monitor": "ASUS ROG Swift PG259QWS Ace",
+     "Mouse": "Pulsar eS Xlite",
+     "Mousepad": "ESPTIGER PIONEER Talismans Yasheng V2 Black"
+    },
+    "settings": {
+     "Aspect Ratio": "4:3",
+     "DPI": "800",
+     "Hz": "4000",
+     "Resolution": "1280x960",
+     "Scaling Mode": "Stretched",
+     "Sensitivity": "1",
+     "Windows Sensitivity": "6",
+     "Zoom Sensitivity": "1",
+     "eDPI": "800"
+    }
    },
-   "prosettings_url": "",
+   "prosettings_url": "https://prosettings.net/players/jl/",
    "steamid": "76561198176878303",
    "steamids": [
     "76561198176878303"
@@ -19334,7 +19403,7 @@
    "name": "C4LLM3SU3",
    "playlist_id": "",
    "prosettings": {
-    "checked_at": 1795958453.6989915,
+    "checked_at": 1798556176.3177285,
     "cvars": {
      "cl_crosshair_drawoutline": "0",
      "cl_crosshair_dynamic_maxdist_splitratio": "1",
@@ -19350,9 +19419,9 @@
      "cl_crosshair_t": "0",
      "cl_crosshair_thickness": "2",
      "cl_crosshaircolor_a": "255",
-     "cl_crosshaircolor_b": "161",
+     "cl_crosshaircolor_b": "95",
      "cl_crosshaircolor_g": "255",
-     "cl_crosshaircolor_r": "78",
+     "cl_crosshaircolor_r": "0",
      "cl_crosshairdot": "0",
      "cl_crosshairoutline_a": "255",
      "cl_crosshairoutline_b": "0",
@@ -19386,10 +19455,10 @@
     },
     "gear": {
      "Earphones": "Apple EarPods",
-     "Keyboard": "Wooting 80HE+ Zinc White",
+     "Keyboard": "Wooting 80HE+ Dark",
      "Monitor": "ZOWIE XL2566X+",
-     "Mouse": "Logitech G Pro X2 SUPERSTRIKE Lunar Eclipse",
-     "Mousepad": "ZOWIE G-SR-SE Orange"
+     "Mouse": "Logitech G Pro X3 SUPERSTRIKE Midnight Black",
+     "Mousepad": "SteelSeries QcK Heavy White"
     },
     "settings": {
      "Aspect Ratio": "5:4",
@@ -19499,7 +19568,7 @@
    "name": "EmiliaQAQ",
    "playlist_id": "",
    "prosettings": {
-    "checked_at": 1795958463.407627,
+    "checked_at": 1798556176.972163,
     "cvars": {
      "cl_crosshair_drawoutline": "0",
      "cl_crosshair_dynamic_maxdist_splitratio": "1",
@@ -19507,13 +19576,13 @@
      "cl_crosshair_dynamic_splitalpha_outermod": "1",
      "cl_crosshair_dynamic_splitdist": "3",
      "cl_crosshair_dynamic_spread_limit": "181",
-     "cl_crosshair_gap": "1",
-     "cl_crosshair_length": "2",
+     "cl_crosshair_gap": "2",
+     "cl_crosshair_length": "3",
      "cl_crosshair_recoil": "0",
      "cl_crosshair_screen_height": "768",
      "cl_crosshair_sniper_width": "1",
      "cl_crosshair_t": "0",
-     "cl_crosshair_thickness": "2",
+     "cl_crosshair_thickness": "1",
      "cl_crosshaircolor_a": "255",
      "cl_crosshaircolor_b": "0",
      "cl_crosshaircolor_g": "255",
@@ -19551,7 +19620,7 @@
     },
     "gear": {
      "Headset": "Razer BlackShark V2 Pro White",
-     "Keyboard": "ASUS ROG Falchion Ace HFX Black",
+     "Keyboard": "Wooting 60HE+",
      "Monitor": "ZOWIE XL2566X+",
      "Mouse": "Logitech G Pro X Superlight 2 Magenta",
      "Mousepad": "ZOWIE H-TR"
@@ -19843,7 +19912,7 @@
    "name": "VINI",
    "playlist_id": "",
    "prosettings": {
-    "checked_at": 1795958443.8047683,
+    "checked_at": 1798556153.4998167,
     "cvars": {
      "cl_bob_lower_amt": "21",
      "cl_bobamt_lat": "0.4",
@@ -19853,27 +19922,27 @@
      "cl_crosshair_dynamic_maxdist_splitratio": "1",
      "cl_crosshair_dynamic_splitalpha_innermod": "0",
      "cl_crosshair_dynamic_splitalpha_outermod": "1",
-     "cl_crosshair_dynamic_splitdist": "3",
-     "cl_crosshair_dynamic_spread_limit": "255",
+     "cl_crosshair_dynamic_splitdist": "4",
+     "cl_crosshair_dynamic_spread_limit": "0",
      "cl_crosshair_gap": "2",
-     "cl_crosshair_length": "8",
+     "cl_crosshair_length": "3",
      "cl_crosshair_recoil": "0",
-     "cl_crosshair_screen_height": "1080",
+     "cl_crosshair_screen_height": "1440",
      "cl_crosshair_sniper_width": "0",
      "cl_crosshair_t": "0",
      "cl_crosshair_thickness": "1",
      "cl_crosshaircolor_a": "255",
-     "cl_crosshaircolor_b": "201",
+     "cl_crosshaircolor_b": "193",
      "cl_crosshaircolor_g": "255",
      "cl_crosshaircolor_r": "0",
      "cl_crosshairdot": "1",
      "cl_crosshairoutline_a": "255",
-     "cl_crosshairoutline_b": "113",
-     "cl_crosshairoutline_g": "246",
-     "cl_crosshairoutline_r": "23",
+     "cl_crosshairoutline_b": "0",
+     "cl_crosshairoutline_g": "0",
+     "cl_crosshairoutline_r": "0",
      "cl_hud_color": "0",
      "cl_hud_radar_scale": "1",
-     "cl_ironsight_dot_scale": "0.5",
+     "cl_ironsight_dot_scale": "0.2",
      "cl_ironsight_usecrosshaircolor": "0",
      "cl_radar_always_centered": "1",
      "cl_radar_rotate": "1",
@@ -20456,17 +20525,17 @@
    "name": "chelo",
    "playlist_id": "",
    "prosettings": {
-    "checked_at": 1795958413.8706815,
+    "checked_at": 1798556052.4900906,
     "cvars": {
      "cl_bob_lower_amt": "5",
      "cl_bobamt_lat": "0.4",
      "cl_bobamt_vert": "0.25",
      "cl_bobcycle": "0.98",
      "cl_crosshair_drawoutline": "0",
-     "cl_crosshair_dynamic_maxdist_splitratio": "1",
-     "cl_crosshair_dynamic_splitalpha_innermod": "0",
-     "cl_crosshair_dynamic_splitalpha_outermod": "1",
-     "cl_crosshair_dynamic_splitdist": "3",
+     "cl_crosshair_dynamic_maxdist_splitratio": "0.3",
+     "cl_crosshair_dynamic_splitalpha_innermod": "1",
+     "cl_crosshair_dynamic_splitalpha_outermod": "0.5",
+     "cl_crosshair_dynamic_splitdist": "7",
      "cl_crosshair_dynamic_spread_limit": "227",
      "cl_crosshair_gap": "3",
      "cl_crosshair_length": "6",
@@ -20499,17 +20568,17 @@
      "setting.r_texturefilteringquality": "0",
      "setting.videocfg_texture_detail": "0",
      "viewmodel_fov": "63",
-     "viewmodel_offset_x": "1",
+     "viewmodel_offset_x": "2",
      "viewmodel_offset_y": "1",
-     "viewmodel_offset_z": "-1"
+     "viewmodel_offset_z": "-1.5"
     },
     "gear": {
-     "Earphones": "Sennheiser IE40 Pro",
-     "Headset": "Fallen Gear Morcego Pro Wireless White",
+     "Earphones": "KZ ZS10 Pro X",
+     "Headset": "AceZone A-Spire Wireless",
      "Keyboard": "Wooting 80HE Ghost",
      "Monitor": "ZOWIE XL2586X+",
-     "Mouse": "Pulsar Xlite V3 Es Black",
-     "Mousepad": "ZOWIE G-SR-SE Bi"
+     "Mouse": "Pulsar X2 CrazyLight",
+     "Mousepad": "Razer Gigantus V2"
     },
     "settings": {
      "Aspect Ratio": "5:4",
@@ -20517,10 +20586,10 @@
      "Hz": "1000",
      "Resolution": "1280x960",
      "Scaling Mode": "Black Bars",
-     "Sensitivity": "4",
+     "Sensitivity": "3.3",
      "Windows Sensitivity": "6",
      "Zoom Sensitivity": "1.00",
-     "eDPI": "1600.00"
+     "eDPI": "1320.00"
     }
    },
    "prosettings_url": "https://prosettings.net/players/chelo/",
@@ -20540,12 +20609,12 @@
    "name": "noway",
    "playlist_id": "",
    "prosettings": {
-    "checked_at": 1795958434.162773,
+    "checked_at": 1798556150.043637,
     "cvars": {
      "cl_crosshair_drawoutline": "0",
      "cl_crosshair_dynamic_maxdist_splitratio": "0.3",
      "cl_crosshair_dynamic_splitalpha_innermod": "1",
-     "cl_crosshair_dynamic_splitalpha_outermod": "0.5",
+     "cl_crosshair_dynamic_splitalpha_outermod": "0.4",
      "cl_crosshair_dynamic_splitdist": "7",
      "cl_crosshair_dynamic_spread_limit": "227",
      "cl_crosshair_gap": "1",
@@ -20555,8 +20624,8 @@
      "cl_crosshair_sniper_width": "1",
      "cl_crosshair_t": "0",
      "cl_crosshair_thickness": "2",
-     "cl_crosshaircolor_a": "130",
-     "cl_crosshaircolor_b": "255",
+     "cl_crosshaircolor_a": "255",
+     "cl_crosshaircolor_b": "145",
      "cl_crosshaircolor_g": "255",
      "cl_crosshaircolor_r": "0",
      "cl_crosshairdot": "0",
@@ -21562,17 +21631,6 @@
   }
  ],
  "povs": [
-  {
-   "crosshair_code": "CSDbpCkznP6KJyXpHCx5yqu5F8SxeAGYzWuSr6D5rmFmEO",
-   "event": "",
-   "map": "de_mirage",
-   "published_at": 1798542516.0319064,
-   "source": "faceit",
-   "steamid": "76561199430871803",
-   "title": "💨 cobrazera CS2 POV 4K THROUGH SMOKE (23-18, 1.37 Rating) | Mirage | FACEIT 3,479 ELO | 28 Dec. 2026",
-   "views": 0,
-   "youtube_id": "0xmaVWk3Lao"
-  },
   {
    "crosshair_code": "CSVTeQrTomPiGSFMaqZfqHqGhVAmQSusqKLXRrCM2swqQC",
    "event": "",
@@ -24605,8 +24663,8 @@
    "name": "HEROIC"
   },
   {
-   "logo": "hotu-loan-loaned-by-insilio.png",
-   "name": "HOTU (loan) Loaned by Insilio"
+   "logo": "hotu.png",
+   "name": "HOTU"
   },
   {
    "logo": "imperial-esports.png",
