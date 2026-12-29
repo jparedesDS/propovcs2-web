@@ -85,7 +85,7 @@
   {% if p.team %}<div><h2 id="mates">{{ t('teammates') }}{% if p.team %} <small>{{ p.team }}</small>{% endif %}</h2>
     <div class="list">{% for m in players if m.team and m.team == p.team and m.slug != p.slug %}<div class="mate"><a href="{{ prefix }}/players/{{ m.slug }}/" aria-label="{{ m.name }}">{{ mm.tile(m.crosshair_view, 's') }}</a><a href="{{ prefix }}/players/{{ m.slug }}/">{{ m.name }}{{ mm.bench(m) }}</a>{% if m.pov_count %}{{ mm.pov_button(m) }}{% else %}<span class="nopov">{{ t('no_pov_yet') }}</span>{% endif %}</div>{% else %}<p class="dim">–</p>{% endfor %}</div></div>{% endif %}
   <div><h2>{{ t('recent_changes') }}</h2>
-    <div class="list"><ul class="changes">{% for c in p.changes[:6] %}<li><span class="d">{{ c.at | human(lang) }}</span><b>{{ t(change_labels.get(c.key, c.key)) }}</b> <s>{{ c.old }}</s> → {{ c.new }}</li>{% else %}<li class="dim">{{ t('no_changes') }}</li>{% endfor %}</ul></div></div>
+    <div class="list"><ul class="changes">{% for c in p.changes[:6] %}<li><span class="d">{{ c.at | human(lang) }}</span><b>{{ t(change_labels.get(c.key, c.key)) }}</b> {{ mm.moved(c) }}</li>{% else %}<li class="dim">{{ t('no_changes') }}</li>{% endfor %}</ul></div></div>
 </div>
 
 {% if comments_url %}

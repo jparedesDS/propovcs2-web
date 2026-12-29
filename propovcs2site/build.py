@@ -17,6 +17,7 @@ from urllib.parse import quote_plus
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
+from propovcs2site.compat import norm
 from propovcs2site import i18n
 from propovcs2site.compat import SiteConfig
 from propovcs2site.check import problems
@@ -28,7 +29,7 @@ GEAR_ICONS = {"Mouse": "🖱️", "Keyboard": "⌨️", "Monitor": "🖥️", "H
               "Mousepad": "🧽", "Earphones": "🎵", "Chair": "🪑"}
 TROPHY_ICONS = {"event": "🏆", "top20": "⭐", "mvp": "🥇"}
 # A settings change's key (cs2pov.roster.CHANGED_SETTINGS/CHANGED_GEAR) -> its label key.
-CHANGE_LABELS = {"Zoom Sensitivity": "Zoom Sensitivity", "Resolution": "resolution",
+CHANGE_LABELS = {"Crosshair": "crosshair", "Zoom Sensitivity": "Zoom Sensitivity", "Resolution": "resolution",
                  "Aspect Ratio": "aspect", "Scaling Mode": "scaling"}
 HOME_TOP = 8  # players in "Most searched"
 GEAR_KINDS = ["Mouse", "Mousepad", "Monitor", "Keyboard", "Headset"]  # the gear page's order
@@ -465,8 +466,11 @@ def build(data: SiteData, cfg: SiteConfig, out: Path, fonts_dir: Path,
     figures = summaries(players)
     daily = next((p for p in players if p.slug == data.daily), None) if data.daily else None
     gear = gear_summary(players)
+    # Home's changes: each player's newest one, not one player's four times.
+    news = list({norm(c.name): c for c in reversed(data.changes)}.values())
+    news.sort(key=lambda c: -c.at)
     for lang in site.langs:
-        common = {"players": players, "changes": data.changes}
+        common = {"players": players, "changes": data.changes, "news": news}
         for path in ("", "players/"):
             site.page("home.html", lang, path, nav="players", teams=data.teams, daily=daily,
                       daily_pov=data.daily_pov, show_live=True,

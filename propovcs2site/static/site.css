@@ -194,6 +194,7 @@ details.fold[open] > summary::after { content: "▴"; }
 .changes li { padding: 9px 0; border-bottom: 1px solid var(--line2); } .changes li:last-child { border: 0; }
 .changes .d { font: 900 16px Shoulders, sans-serif; color: var(--orange); margin-right: 8px; text-transform: uppercase; }
 .changes s { color: var(--stone); }
+.moved { display: inline-flex; align-items: center; gap: 8px; vertical-align: middle; }
 .comments { background: var(--card); border: 1px solid #E8E6E0; border-radius: 16px; padding: 18px; }
 
 /* crosshairs, gear and videos pages */
