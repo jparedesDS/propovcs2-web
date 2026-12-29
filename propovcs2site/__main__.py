@@ -38,6 +38,7 @@ def collect(args) -> int:
             cybershoke_config=lambda name, ids: cybershoke.fetch_config(
                 name, ids, prosettings.render_with_chrome),
             views=lambda ids: youtube.fetch_views(ids, key), modified=client.modified,
+            missing=youtube.missing,
             max_prosettings=args.max_prosettings, max_cybershoke=args.max_cybershoke)
     except Exception:  # never stop the build: what was read so far is kept
         logging.getLogger(__name__).exception("Collector run stopped early")
@@ -51,7 +52,7 @@ def collect(args) -> int:
              for s in ("prosettings", "cybershoke")}
     saved = save_store(Path(args.data), data)
     print(f"prosettings {tried['prosettings']}, cybershoke {tried['cybershoke']}, "
-          f"views {len(data['views'])}, changes {len(data['changes']) - min(changes, len(data['changes']))}, "
+          f"views {len(data['views'])}, gone videos {len(data.get('gone') or [])}, changes {len(data['changes']) - min(changes, len(data['changes']))}, "
           f"saved {'yes' if saved else 'no'}")
     return 0
 

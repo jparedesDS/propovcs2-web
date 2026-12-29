@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from propovcs2site.data import HUD, VIEWMODEL, clean_cvars, tidy, video_rows
+from propovcs2site.data import HUD, VIEWMODEL, clean_cvars, known, tidy, video_rows
 
 # cs2pov.roster CHANGED_SETTINGS + CHANGED_GEAR (14/12/2026), and the rest of the
 # mouse's and the gear (29/12/2026).
@@ -38,12 +38,12 @@ def diff(name: str, old: dict, new: dict, at: float) -> list[dict]:
     found = []
 
     def add(key: str, was, now) -> None:
-        was, now = str(was or ""), str(now or "")
+        was, now = tidy(str(was or "")), tidy(str(now or ""))  # "640.00" is "640"
         if was and now and was != now:
             found.append({"at": at, "name": name, "key": key, "old": was, "new": now})
 
-    before = {**(old.get("settings") or {}), **(old.get("gear") or {})}
-    after = {**(new.get("settings") or {}), **(new.get("gear") or {})}
+    before = known({**(old.get("settings") or {}), **(old.get("gear") or {})})
+    after = known({**(new.get("settings") or {}), **(new.get("gear") or {})})
     for key in CHANGED:
         add(key, before.get(key), after.get(key))
     old_cvars, new_cvars = old.get("cvars") or {}, new.get("cvars") or {}

@@ -9,8 +9,8 @@ from datetime import UTC, datetime
 
 from propovcs2site.compat import Player, norm
 from propovcs2site.crosshair import decode, newest as newest_crosshair
-from propovcs2site.data import (ADVANCED_VIDEO, Change, SiteData, TeamGroup, Video, _page, safe_socials, slug,
-                                slug_list)
+from propovcs2site.data import (ADVANCED_VIDEO, Change, SiteData, TeamGroup, Video, _page, known, safe_socials, slug,
+                                slug_list, tidy)
 
 
 def day_time(day: str) -> float:
@@ -29,9 +29,9 @@ def _values(entry: dict, mine: dict) -> tuple[dict, dict, dict, str, tuple[str, 
     read = mine.get("prosettings") or {}
     best = read if float(read.get("checked_at") or 0) > float(laptop.get("checked_at") or 0) \
         else laptop
-    settings, cvars, gear = (dict(best.get(k) or {}) for k in ("settings", "cvars", "gear"))
+    settings, cvars, gear = (known(best.get(k)) for k in ("settings", "cvars", "gear"))
     if best is laptop:  # its reader does not know the advanced video settings
-        settings |= {k: v for k, v in (read.get("settings") or {}).items()
+        settings |= {k: v for k, v in known(read.get("settings")).items()
                      if k in ADVANCED_VIDEO and k not in settings}
     shoke = mine.get("cybershoke") or {}
     read_day = day_time(datetime.fromtimestamp(float(best.get("checked_at") or 0), UTC)
@@ -57,7 +57,10 @@ def load(feed: dict, collected: dict | None = None) -> SiteData:
     collected = collected or {}
     seen_views = collected.get("views") or {}
     videos, by_steamid = [], {}
+    gone = set(collected.get("gone") or [])  # deleted or private (collect.run.gone_videos)
     for pov in feed.get("povs") or []:
+        if pov["youtube_id"] in gone:
+            continue
         views = seen_views.get(pov["youtube_id"], pov.get("views") or 0)
         video = Video(pov["youtube_id"], pov.get("title", ""), int(views or 0),
                       float(pov.get("published_at") or 0), pov.get("map", ""),
@@ -118,18 +121,21 @@ def load(feed: dict, collected: dict | None = None) -> SiteData:
     daily = feed.get("daily") or {}
     by_key = {norm(p.name): p for p in players}
     shown = by_key.get(norm(daily.get("name", "")))
-    changes, known = [], set()
+    changes, told = [], set()
     merged = sorted([*(collected.get("changes") or []), *(feed.get("changes") or [])],
                     key=lambda c: -float(c.get("at") or 0))
     for item in merged:
-        key = (norm(item.get("name", "")), item.get("key", ""), str(item.get("new", "")))
-        if key in known:
+        both = known({k: tidy(str(item.get(k, ""))) for k in ("old", "new")})
+        if len(both) < 2 or both["old"] == both["new"]:
+            continue  # "640.00" -> "640", or a value nobody knew before
+        key = (norm(item.get("name", "")), item.get("key", ""), both["new"])
+        if key in told:
             continue
-        known.add(key)
+        told.add(key)
         page = by_key.get(norm(item.get("name", "")))
         change = Change(float(item.get("at") or 0), item.get("name", ""),
                         page.slug if page else "", item.get("key", ""),
-                        str(item.get("old", "")), str(item.get("new", "")))
+                        both["old"], both["new"])
         changes.append(change)
         if page is not None:
             page.changes.append(change)

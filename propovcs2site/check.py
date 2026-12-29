@@ -30,6 +30,7 @@ def problems(data: SiteData) -> list[str]:
         spellings.setdefault(_club(team.name), []).append(team.name)
     found += [f"El mismo equipo dos veces: {' y '.join(names)}"
               for names in spellings.values() if len(names) > 1]
+    found += [f"Nombre de equipo raro: {t.name}" for t in teams if "(" in t.name]
     found += [f"Equipo sin logo: {t.name}" for t in teams if not t.logo]
     found += [f"Equipo con solo {len(t.players)} jugador{'es' * (len(t.players) > 1)}: {t.name}"
               for t in teams if len(t.players) < FEW]
