@@ -52,8 +52,8 @@
 {% if changes %}
 <h2>{{ t('recent_changes') }}</h2>
 <div class="chs">
-{% for c in changes[:4] %}
-  <div class="ch"><div class="d">{{ c.at | human(lang) }}</div>{% if c.slug %}<a href="{{ prefix }}/players/{{ c.slug }}/"><b>{{ c.name }}</b></a>{% else %}<b>{{ c.name }}</b>{% endif %}<span class="k">{{ t(change_labels.get(c.key, c.key)) }}</span><p><s>{{ c.old }}</s> → {{ c.new }}</p></div>
+{% for c in news[:4] %}
+  <div class="ch"><div class="d">{{ c.at | human(lang) }}</div>{% if c.slug %}<a href="{{ prefix }}/players/{{ c.slug }}/"><b>{{ c.name }}</b></a>{% else %}<b>{{ c.name }}</b>{% endif %}<span class="k">{{ t(change_labels.get(c.key, c.key)) }}</span><p>{{ mm.moved(c) }}</p></div>
 {% endfor %}
 </div>
 {% endif %}

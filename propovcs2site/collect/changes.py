@@ -2,23 +2,44 @@
 
 from __future__ import annotations
 
-# cs2pov.roster CHANGED_SETTINGS + CHANGED_GEAR (14/12/2026)
-CHANGED = ("Sensitivity", "DPI", "eDPI", "Zoom Sensitivity", "Resolution", "Aspect Ratio",
-           "Scaling Mode", "Mouse", "Monitor", "Mousepad", "Keyboard", "Headset")
+from propovcs2site.data import HUD, VIEWMODEL, clean_cvars, tidy, video_rows
+
+# cs2pov.roster CHANGED_SETTINGS + CHANGED_GEAR (14/12/2026), and the rest of the
+# mouse's and the gear (29/12/2026).
+CHANGED = ("Sensitivity", "DPI", "eDPI", "Zoom Sensitivity", "Hz", "Resolution", "Aspect Ratio",
+           "Scaling Mode", "Mouse", "Monitor", "Mousepad", "Keyboard", "Headset", "Earphones")
 MAX_CHANGES = 300  # the store keeps the newest
 
 
+def _commands(cvars: dict, keys: tuple) -> dict[str, str]:
+    return {k.removeprefix("viewmodel_").removeprefix("cl_"): tidy(v)
+            for k, v in clean_cvars(cvars, keys)}
+
+
 def diff(name: str, old: dict, new: dict, at: float) -> list[dict]:
-    """The changes from `old` to `new` ({"settings", "gear", "code"}): a value
-    that was empty before is a first read, not a change."""
+    """The changes from `old` to `new` ({"settings", "gear", "cvars", "code"}): a
+    value that was empty before is a first read, not a change. The video settings
+    go by the page's label; the viewmodel and the HUD, one change each."""
     found = []
+
+    def add(key: str, was, now) -> None:
+        was, now = str(was or ""), str(now or "")
+        if was and now and was != now:
+            found.append({"at": at, "name": name, "key": key, "old": was, "new": now})
+
     before = {**(old.get("settings") or {}), **(old.get("gear") or {})}
     after = {**(new.get("settings") or {}), **(new.get("gear") or {})}
     for key in CHANGED:
-        was, now = str(before.get(key) or ""), str(after.get(key) or "")
-        if was and now and was != now:
-            found.append({"at": at, "name": name, "key": key, "old": was, "new": now})
-    if old.get("code") and new.get("code") and old["code"] != new["code"]:
-        found.append({"at": at, "name": name, "key": "Crosshair", "old": old["code"],
-                      "new": new["code"]})
+        add(key, before.get(key), after.get(key))
+    old_cvars, new_cvars = old.get("cvars") or {}, new.get("cvars") or {}
+    was, now = dict(video_rows(before, old_cvars)), dict(video_rows(after, new_cvars))
+    for key in now:
+        if key not in ("resolution", "aspect"):  # in CHANGED
+            add(key, was.get(key), now[key])
+    for key, commands in (("viewmodel", VIEWMODEL), ("hud", HUD)):
+        was, now = _commands(old_cvars, commands), _commands(new_cvars, commands)
+        moved = [k for k in now if k in was and was[k] != now[k]]
+        add(key, "; ".join(f"{k} {was[k]}" for k in moved),
+            "; ".join(f"{k} {now[k]}" for k in moved))
+    add("Crosshair", old.get("code"), new.get("code"))
     return found

@@ -18,4 +18,6 @@
 
 {% macro net(s) %}<a class="net" data-net="{{ s.key }}" href="{{ s.url }}" rel="noopener" target="_blank" style="--brand: {{ s.colour or '#F3F1EC' }}"><span class="net-ico">{{ s.icon | safe }}</span><span>{{ s.label }}</span>{% if s.always %}<em>{{ t('always_on') }}</em>{% endif %}</a>{% endmacro %}
 
+{% macro moved(c) %}{% if c.key == 'Crosshair' %}<span class="moved">{{ tile(code_view(c.old), 's') }} → {{ tile(code_view(c.new), 's') }}</span>{% else %}<s>{{ c.old }}</s> → {{ c.new }}{% endif %}{% endmacro %}
+
 {% macro source(kind, when) %}{% if kind %}{{ t('source_' ~ kind) }}{% if when %}, {{ when | human(lang) }}{% endif %}{% endif %}{% endmacro %}

@@ -8,12 +8,12 @@ from collections import Counter
 from datetime import UTC, datetime
 
 from propovcs2site.compat import Player, norm
-from propovcs2site.crosshair import decode
-from propovcs2site.data import (Change, SiteData, TeamGroup, Video, _page, safe_socials, slug,
+from propovcs2site.crosshair import decode, newest as newest_crosshair
+from propovcs2site.data import (ADVANCED_VIDEO, Change, SiteData, TeamGroup, Video, _page, safe_socials, slug,
                                 slug_list)
 
 
-def _date(day: str) -> float:
+def day_time(day: str) -> float:
     """"2026-12-03" -> its Unix time (UTC midnight); 0 when unreadable."""
     try:
         return datetime.strptime(day, "%Y-%m-%d").replace(tzinfo=UTC).timestamp()
@@ -30,14 +30,17 @@ def _values(entry: dict, mine: dict) -> tuple[dict, dict, dict, str, tuple[str, 
     best = read if float(read.get("checked_at") or 0) > float(laptop.get("checked_at") or 0) \
         else laptop
     settings, cvars, gear = (dict(best.get(k) or {}) for k in ("settings", "cvars", "gear"))
+    if best is laptop:  # its reader does not know the advanced video settings
+        settings |= {k: v for k, v in (read.get("settings") or {}).items()
+                     if k in ADVANCED_VIDEO and k not in settings}
     shoke = mine.get("cybershoke") or {}
-    read_day = _date(datetime.fromtimestamp(float(best.get("checked_at") or 0), UTC)
+    read_day = day_time(datetime.fromtimestamp(float(best.get("checked_at") or 0), UTC)
                      .strftime("%Y-%m-%d"))
     source = ("prosettings", float(best.get("checked_at") or 0)) if cvars else ("", 0.0)
-    if shoke and _date(shoke.get("updated", "")) >= read_day:  # the same day or later
+    if shoke and day_time(shoke.get("updated", "")) >= read_day:  # the same day or later
         cvars.update(shoke.get("cvars") or {})
         if shoke.get("cvars"):
-            source = ("cybershoke", _date(shoke.get("updated", "")))
+            source = ("cybershoke", day_time(shoke.get("updated", "")))
     return settings, cvars, gear, shoke.get("code", ""), source
 
 
@@ -67,17 +70,16 @@ def load(feed: dict, collected: dict | None = None) -> SiteData:
         ids = entry.get("steamids") or [entry.get("steamid", "")]
         povs = newest([v for sid in ids if sid for v in by_steamid.get(sid, [])])
         coded = next((v for v in povs if v.crosshair_code), None)
+        demo = ("", 0.0)
         if entry.get("crosshair"):  # the last demo's, their POV or not
-            code = entry["crosshair"]
-            code_source = ("demo", max(float(entry.get("crosshair_at") or 0), coded.published
-                                       if coded and coded.crosshair_code == code else 0.0))
+            demo = (entry["crosshair"], max(
+                float(entry.get("crosshair_at") or 0), coded.published
+                if coded and coded.crosshair_code == entry["crosshair"] else 0.0))
         elif coded is not None:
-            code, code_source = coded.crosshair_code, ("demo", coded.published)
-        elif shoke_code:
-            code = shoke_code
-            code_source = ("cybershoke", _date((mine.get("cybershoke") or {}).get("updated", "")))
-        else:
-            code, code_source = "", ("", 0.0)
+            demo = (coded.crosshair_code, coded.published)
+        code, *code_source = newest_crosshair(demo, (
+            shoke_code, day_time((mine.get("cybershoke") or {}).get("updated", ""))))
+        code_source = tuple(code_source)
         # The crosshair shown and drawn is the code's; the commands read elsewhere
         # may be of another day (17/12/2026: 72 drawings were not their code's).
         read = decode(code)
