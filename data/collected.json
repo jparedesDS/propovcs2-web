@@ -1,6 +1,48 @@
 {
  "changes": [
   {
+   "at": 1798552515.7258554,
+   "key": "viewmodel",
+   "name": "Chr1zN",
+   "new": "fov 60; offset_x 0; offset_z -2",
+   "old": "fov 68; offset_x 2.5; offset_z -1.5"
+  },
+  {
+   "at": 1798552515.7258554,
+   "key": "hud",
+   "name": "Chr1zN",
+   "new": "hud_color 0; hud_scaling 1",
+   "old": "hud_color 2; hud_scaling 0.85"
+  },
+  {
+   "at": 1798552515.7258554,
+   "key": "viewmodel",
+   "name": "S1ren",
+   "new": "offset_y 2",
+   "old": "offset_y 1.5"
+  },
+  {
+   "at": 1798552515.7258554,
+   "key": "hud",
+   "name": "S1ren",
+   "new": "hud_color 0; hud_radar_scale 1; radar_scale 0.25; hud_scaling 1",
+   "old": "hud_color 3; hud_radar_scale 1.1; radar_scale 0.445; hud_scaling 0.910629"
+  },
+  {
+   "at": 1798552515.7258554,
+   "key": "hud",
+   "name": "phzy",
+   "new": "hud_color 5; hud_scaling 1",
+   "old": "hud_color 9; hud_scaling 0.95"
+  },
+  {
+   "at": 1798552515.7258554,
+   "key": "hud",
+   "name": "JBOEN",
+   "new": "hud_color 0; hud_radar_scale 0.91",
+   "old": "hud_color 4; hud_radar_scale 1"
+  },
+  {
    "at": 1798551394.2824173,
    "key": "viewmodel",
    "name": "qw1nk1",
@@ -206,6 +248,34 @@
   {
    "at": 1798416000.0,
    "key": "Crosshair",
+   "name": "twist",
+   "new": "CSDGskqNC8oRAmVEYa9YzmJBVwseDp7hMambcJizhDcCyG",
+   "old": "CSGot6S9PMizPbafdzruAwJjYDzXTWCjfY4JJTjH6qv8FJ"
+  },
+  {
+   "at": 1798416000.0,
+   "key": "Crosshair",
+   "name": "S1ren",
+   "new": "CSNkAjeBWVwZxebRrYzfWZTijjPav2LOVnfFE3fh8kUozA",
+   "old": "CScmm7BbozN2o7tEBbGbd5UonjEep4PAbA9ANa3jHL8NGH"
+  },
+  {
+   "at": 1798416000.0,
+   "key": "Crosshair",
+   "name": "JBOEN",
+   "new": "CSh6cDwObZ4jahyG8EJtLvFxpLssOsqXkt4KnrpqoGCySZ",
+   "old": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF"
+  },
+  {
+   "at": 1798416000.0,
+   "key": "Crosshair",
+   "name": "JBa",
+   "new": "CSpBayu2dyfWVUEEr9XSmwDXpkfmAEKphTCpsdKLhWmv9A",
+   "old": "CSiJOL35nLf4WnSQuSFVVmTRaB8dOp5tMY2dvMJq3EPrFK"
+  },
+  {
+   "at": 1798416000.0,
+   "key": "Crosshair",
    "name": "xiELO",
    "new": "CSPddEQ7Umc3DvdrjEXTO84WtbKGsAEuMy3jGN6LGHvirA",
    "old": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF"
@@ -311,6 +381,13 @@
   {
    "at": 1798156800.0,
    "key": "Crosshair",
+   "name": "phzy",
+   "new": "CSsjtCO8sy8ZPPBiBixOPSiUZPaqRBRWm88oqrhGEsfLbY",
+   "old": "CSK8V6xZaEYov33UMkkZC2iyUhn8BVDAPupfJXyLmx9MuV"
+  },
+  {
+   "at": 1798156800.0,
+   "key": "Crosshair",
    "name": "Jame",
    "new": "CSDzTj42AXtH2UV8ZoDiePUmQnuy7U5k6NYCtd3tCyotYi",
    "old": "CSVLGnmQnzVNiTdxhk3sR7zRoXc7M4dhUsqpOnWZ6yY7tW"
@@ -342,6 +419,20 @@
    "name": "slaxz-",
    "new": "ASUS ROG Swift PG259QWS Ace",
    "old": "ZOWIE XL2586X+"
+  },
+  {
+   "at": 1797984000.0,
+   "key": "Crosshair",
+   "name": "adamb",
+   "new": "CSndRUiApo5qvKEoHEqWMwpO4MrjB6cnOer27KNr2N3ptX",
+   "old": "CSQ7sT3tOeARif5HTSFPp3BfpbMoW2PvkffiOdaJsj6GpK"
+  },
+  {
+   "at": 1797984000.0,
+   "key": "Crosshair",
+   "name": "susp",
+   "new": "CSiVuRkdjotLb74sxAQeVLZFjHUziLWMVwMOYzmbO6dkzf",
+   "old": "CSWP2PBwOoFExCviG8ddQum4RSQG6zjZyUOQ7idmH36xVO"
   },
   {
    "at": 1797984000.0,
@@ -650,6 +741,13 @@
    "name": "rain",
    "new": "CSwLtHxqUGmSHJ5nppNPdwuB7ppFVoBjvxXAiAccXnGTHD",
    "old": "CSnBAzYp5uNERqbePBrROJnWAHTV5Lop7nj4yGRzEYpX5R"
+  },
+  {
+   "at": 1797724800.0,
+   "key": "Crosshair",
+   "name": "AW",
+   "new": "CSWiFtEe3nVZQDskhy8eRYdQ4chHVrUeO5wjUfSkhFnfOL",
+   "old": "CSHMaMsuZ4tkuSMkpx6ajXU9XyuWcjcxMG5nKQKj8STPGH"
   },
   {
    "at": 1797465600.0,
@@ -1618,6 +1716,14 @@
    "old": "CSqvLJtn4UrvzStpGJP9PjwVCYhsA44tkbwDWbeiLZKGhF"
   }
  ],
+ "gone": [
+  "0xmaVWk3Lao",
+  "FwKRzK4BHSs",
+  "HTx3vJHo-hE",
+  "Pvql9UPCSR4",
+  "jtolumAhRGY",
+  "kVBwV50glbE"
+ ],
  "players": {
   "0samas": {
    "crosshair": {
@@ -1733,8 +1839,57 @@
   },
   "adamb": {
    "crosshair": {
-    "at": 1796902479.2919824,
-    "code": "CSQ7sT3tOeARif5HTSFPp3BfpbMoW2PvkffiOdaJsj6GpK"
+    "at": 1797984000.0,
+    "code": "CSndRUiApo5qvKEoHEqWMwpO4MrjB6cnOer27KNr2N3ptX"
+   },
+   "cybershoke": {
+    "checked_at": 1798552515.7258554,
+    "code": "CSTfZW2nL3PqLE6CvWPbYOTkdSNi2Lx88dFkieQF6ARnhD",
+    "cvars": {
+     "cl_crosshair_drawoutline": "0",
+     "cl_crosshair_dynamic_maxdist_splitratio": "1",
+     "cl_crosshair_dynamic_splitalpha_innermod": "1",
+     "cl_crosshair_dynamic_splitalpha_outermod": "0.5",
+     "cl_crosshair_dynamic_splitdist": "5",
+     "cl_crosshair_dynamic_spread_limit": "182",
+     "cl_crosshair_gap": "1",
+     "cl_crosshair_length": "2",
+     "cl_crosshair_recoil": "0",
+     "cl_crosshair_t": "0",
+     "cl_crosshair_thickness": "2",
+     "cl_crosshairalpha": "255",
+     "cl_crosshaircolor_a": "255",
+     "cl_crosshaircolor_b": "255",
+     "cl_crosshaircolor_g": "255",
+     "cl_crosshaircolor_r": "255",
+     "cl_crosshairdot": "0",
+     "cl_crosshairoutline_a": "255",
+     "cl_crosshairoutline_b": "0",
+     "cl_crosshairoutline_g": "0",
+     "cl_crosshairoutline_r": "0",
+     "cl_crosshairsize": "1",
+     "cl_crosshairstyle": "4",
+     "cl_crosshairthickness": "1",
+     "cl_hud_color": "0",
+     "cl_hud_radar_scale": "1.11",
+     "cl_radar_always_centered": "1",
+     "cl_radar_icon_scale_min": "0.6",
+     "cl_radar_rotate": "1",
+     "cl_radar_scale": "0.95",
+     "cl_radar_square_with_scoreboard": "1",
+     "hud_scaling": "1",
+     "m_pitch": "0.022",
+     "m_yaw": "0.022",
+     "sensitivity": "0.485",
+     "viewmodel_fov": "68",
+     "viewmodel_offset_x": "2.5",
+     "viewmodel_offset_y": "0",
+     "viewmodel_offset_z": "-1.5",
+     "viewmodel_presetpos": "1",
+     "zoom_sensitivity_ratio": "1.4"
+    },
+    "steamid": "76561198851067539",
+    "updated": "2026-12-23"
    },
    "modified": 1797701202.0,
    "prosettings": {
@@ -1812,6 +1967,7 @@
     }
    },
    "tried": {
+    "cybershoke": 1798552515.7258554,
     "prosettings": 1798544151.0844917
    }
   },
@@ -2778,8 +2934,57 @@
   },
   "aw": {
    "crosshair": {
-    "at": 1794937253.6339033,
-    "code": "CSHMaMsuZ4tkuSMkpx6ajXU9XyuWcjcxMG5nKQKj8STPGH"
+    "at": 1797724800.0,
+    "code": "CSWiFtEe3nVZQDskhy8eRYdQ4chHVrUeO5wjUfSkhFnfOL"
+   },
+   "cybershoke": {
+    "checked_at": 1798552515.7258554,
+    "code": "CSU2ecSTmM8M7MKsHwDQ9WxKTJAeQpndQxGWmCaT4PXFac",
+    "cvars": {
+     "cl_crosshair_drawoutline": "0",
+     "cl_crosshair_dynamic_maxdist_splitratio": "0",
+     "cl_crosshair_dynamic_splitalpha_innermod": "1",
+     "cl_crosshair_dynamic_splitalpha_outermod": "0.3",
+     "cl_crosshair_dynamic_splitdist": "2",
+     "cl_crosshair_dynamic_spread_limit": "242",
+     "cl_crosshair_gap": "2",
+     "cl_crosshair_length": "1",
+     "cl_crosshair_recoil": "0",
+     "cl_crosshair_t": "0",
+     "cl_crosshair_thickness": "1",
+     "cl_crosshairalpha": "255",
+     "cl_crosshaircolor_a": "255",
+     "cl_crosshaircolor_b": "255",
+     "cl_crosshaircolor_g": "255",
+     "cl_crosshaircolor_r": "0",
+     "cl_crosshairdot": "0",
+     "cl_crosshairoutline_a": "255",
+     "cl_crosshairoutline_b": "0",
+     "cl_crosshairoutline_g": "0",
+     "cl_crosshairoutline_r": "0",
+     "cl_crosshairsize": "1",
+     "cl_crosshairstyle": "4",
+     "cl_crosshairthickness": "1",
+     "cl_hud_color": "11",
+     "cl_hud_radar_scale": "1",
+     "cl_radar_always_centered": "1",
+     "cl_radar_icon_scale_min": "0.6",
+     "cl_radar_rotate": "1",
+     "cl_radar_scale": "0.7",
+     "cl_radar_square_with_scoreboard": "1",
+     "hud_scaling": "1",
+     "m_pitch": "0.022",
+     "m_yaw": "0.022",
+     "sensitivity": "0.75",
+     "viewmodel_fov": "60",
+     "viewmodel_offset_x": "2.5",
+     "viewmodel_offset_y": "-2",
+     "viewmodel_offset_z": "-2",
+     "viewmodel_presetpos": "2",
+     "zoom_sensitivity_ratio": "1"
+    },
+    "steamid": "76561198269361539",
+    "updated": "2026-12-20"
    },
    "modified": 1797636492.0,
    "prosettings": {
@@ -2853,6 +3058,7 @@
     }
    },
    "tried": {
+    "cybershoke": 1798552515.7258554,
     "prosettings": 1798547692.7544057
    }
   },
@@ -4229,6 +4435,55 @@
     "at": 1797796497.974712,
     "code": "CS7CdGv4eTranhhMGjLdKCdxKJFHBN7WEPJFdZ25x79hkX"
    },
+   "cybershoke": {
+    "checked_at": 1798552515.7258554,
+    "code": "CS7CdGv4eTranhhMGjLdKCdxKJFHBN7WEPJFdZ25x79hkX",
+    "cvars": {
+     "cl_crosshair_drawoutline": "0",
+     "cl_crosshair_dynamic_maxdist_splitratio": "0.3",
+     "cl_crosshair_dynamic_splitalpha_innermod": "1",
+     "cl_crosshair_dynamic_splitalpha_outermod": "0.5",
+     "cl_crosshair_dynamic_splitdist": "7",
+     "cl_crosshair_dynamic_spread_limit": "255",
+     "cl_crosshair_gap": "2",
+     "cl_crosshair_length": "4",
+     "cl_crosshair_recoil": "0",
+     "cl_crosshair_t": "0",
+     "cl_crosshair_thickness": "2",
+     "cl_crosshairalpha": "255",
+     "cl_crosshaircolor_a": "255",
+     "cl_crosshaircolor_b": "255",
+     "cl_crosshaircolor_g": "255",
+     "cl_crosshaircolor_r": "0",
+     "cl_crosshairdot": "0",
+     "cl_crosshairoutline_a": "255",
+     "cl_crosshairoutline_b": "0",
+     "cl_crosshairoutline_g": "0",
+     "cl_crosshairoutline_r": "0",
+     "cl_crosshairsize": "1",
+     "cl_crosshairstyle": "4",
+     "cl_crosshairthickness": "1",
+     "cl_hud_color": "0",
+     "cl_hud_radar_scale": "1",
+     "cl_radar_always_centered": "1",
+     "cl_radar_icon_scale_min": "0.6",
+     "cl_radar_rotate": "1",
+     "cl_radar_scale": "0.7",
+     "cl_radar_square_with_scoreboard": "1",
+     "hud_scaling": "1",
+     "m_pitch": "0.022",
+     "m_yaw": "0.022",
+     "sensitivity": "0.75",
+     "viewmodel_fov": "60",
+     "viewmodel_offset_x": "0",
+     "viewmodel_offset_y": "0",
+     "viewmodel_offset_z": "-2",
+     "viewmodel_presetpos": "2",
+     "zoom_sensitivity_ratio": "1"
+    },
+    "steamid": "76561198292598811",
+    "updated": "2026-12-25"
+   },
    "modified": 1797798442.0,
    "prosettings": {
     "checked_at": 1798212936.5955887,
@@ -4313,6 +4568,7 @@
     }
    },
    "tried": {
+    "cybershoke": 1798552515.7258554,
     "prosettings": 1798212936.5955887
    }
   },
@@ -6462,6 +6718,7 @@
     }
    },
    "tried": {
+    "cybershoke": 1798552515.7258554,
     "prosettings": 1797968233.701324
    }
   },
@@ -7433,6 +7690,55 @@
     "at": 1796050178.0766013,
     "code": "CSzHcyfGcCx2WPTNPiOEf2sPBu2wXfxEUvM3r6d4eWmv9A"
    },
+   "cybershoke": {
+    "checked_at": 1798552515.7258554,
+    "code": "CSDRPhrEG49ifvT2XUD94rcMOTY39xAGxMqC7uQMZieWpJ",
+    "cvars": {
+     "cl_crosshair_drawoutline": "0",
+     "cl_crosshair_dynamic_maxdist_splitratio": "0.3",
+     "cl_crosshair_dynamic_splitalpha_innermod": "1",
+     "cl_crosshair_dynamic_splitalpha_outermod": "0.45",
+     "cl_crosshair_dynamic_splitdist": "6",
+     "cl_crosshair_dynamic_spread_limit": "227",
+     "cl_crosshair_gap": "1",
+     "cl_crosshair_length": "2",
+     "cl_crosshair_recoil": "0",
+     "cl_crosshair_t": "0",
+     "cl_crosshair_thickness": "2",
+     "cl_crosshairalpha": "255",
+     "cl_crosshaircolor_a": "255",
+     "cl_crosshaircolor_b": "255",
+     "cl_crosshaircolor_g": "255",
+     "cl_crosshaircolor_r": "0",
+     "cl_crosshairdot": "0",
+     "cl_crosshairoutline_a": "255",
+     "cl_crosshairoutline_b": "0",
+     "cl_crosshairoutline_g": "0",
+     "cl_crosshairoutline_r": "0",
+     "cl_crosshairsize": "1",
+     "cl_crosshairstyle": "4",
+     "cl_crosshairthickness": "0",
+     "cl_hud_color": "8",
+     "cl_hud_radar_scale": "1",
+     "cl_radar_always_centered": "1",
+     "cl_radar_icon_scale_min": "0.6",
+     "cl_radar_rotate": "1",
+     "cl_radar_scale": "0.35",
+     "cl_radar_square_with_scoreboard": "1",
+     "hud_scaling": "1",
+     "m_pitch": "0.022",
+     "m_yaw": "0.022",
+     "sensitivity": "1.1",
+     "viewmodel_fov": "60",
+     "viewmodel_offset_x": "1",
+     "viewmodel_offset_y": "1",
+     "viewmodel_offset_z": "-1",
+     "viewmodel_presetpos": "1",
+     "zoom_sensitivity_ratio": "0.88"
+    },
+    "steamid": "76561198028292758",
+    "updated": "2026-11-19"
+   },
    "modified": 1796068448.0,
    "prosettings": {
     "checked_at": 1798225101.4976187,
@@ -7516,6 +7822,7 @@
     }
    },
    "tried": {
+    "cybershoke": 1798552515.7258554,
     "prosettings": 1798225101.4976187
    }
   },
@@ -8567,13 +8874,63 @@
     }
    },
    "tried": {
+    "cybershoke": 1798552515.7258554,
     "prosettings": 1798547692.7544057
    }
   },
   "jba": {
    "crosshair": {
-    "at": 1796651631.6669838,
-    "code": "CSiJOL35nLf4WnSQuSFVVmTRaB8dOp5tMY2dvMJq3EPrFK"
+    "at": 1798416000.0,
+    "code": "CSpBayu2dyfWVUEEr9XSmwDXpkfmAEKphTCpsdKLhWmv9A"
+   },
+   "cybershoke": {
+    "checked_at": 1798552515.7258554,
+    "code": "CSnT2i9pOXJKCdeLR7cCTvWRFQ995BbojNVaABS43fWUMT",
+    "cvars": {
+     "cl_crosshair_drawoutline": "0",
+     "cl_crosshair_dynamic_maxdist_splitratio": "0.3",
+     "cl_crosshair_dynamic_splitalpha_innermod": "1",
+     "cl_crosshair_dynamic_splitalpha_outermod": "0.3",
+     "cl_crosshair_dynamic_splitdist": "6",
+     "cl_crosshair_dynamic_spread_limit": "170",
+     "cl_crosshair_gap": "1",
+     "cl_crosshair_length": "1",
+     "cl_crosshair_recoil": "0",
+     "cl_crosshair_t": "0",
+     "cl_crosshair_thickness": "1",
+     "cl_crosshairalpha": "255",
+     "cl_crosshaircolor_a": "255",
+     "cl_crosshaircolor_b": "0",
+     "cl_crosshaircolor_g": "255",
+     "cl_crosshaircolor_r": "0",
+     "cl_crosshairdot": "1",
+     "cl_crosshairoutline_a": "255",
+     "cl_crosshairoutline_b": "0",
+     "cl_crosshairoutline_g": "0",
+     "cl_crosshairoutline_r": "0",
+     "cl_crosshairsize": "1",
+     "cl_crosshairstyle": "4",
+     "cl_crosshairthickness": "1",
+     "cl_hud_color": "0",
+     "cl_hud_radar_scale": "1",
+     "cl_radar_always_centered": "1",
+     "cl_radar_icon_scale_min": "0.6",
+     "cl_radar_rotate": "1",
+     "cl_radar_scale": "0.398788",
+     "cl_radar_square_with_scoreboard": "1",
+     "hud_scaling": "0.996858",
+     "m_pitch": "0.022",
+     "m_yaw": "0.022",
+     "sensitivity": "1.7",
+     "viewmodel_fov": "68",
+     "viewmodel_offset_x": "2.5",
+     "viewmodel_offset_y": "0",
+     "viewmodel_offset_z": "-1.5",
+     "viewmodel_presetpos": "2",
+     "zoom_sensitivity_ratio": "1"
+    },
+    "steamid": "76561198184153575",
+    "updated": "2026-12-28"
    },
    "modified": 1795925472.0,
    "prosettings": {
@@ -8658,13 +9015,63 @@
     }
    },
    "tried": {
+    "cybershoke": 1798552515.7258554,
     "prosettings": 1798547692.7544057
    }
   },
   "jboen": {
    "crosshair": {
-    "at": 1795683430.86464,
-    "code": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF"
+    "at": 1798416000.0,
+    "code": "CSh6cDwObZ4jahyG8EJtLvFxpLssOsqXkt4KnrpqoGCySZ"
+   },
+   "cybershoke": {
+    "checked_at": 1798552515.7258554,
+    "code": "CSO8mFF38nOjzaqekXrxXNtKRROrE9AtUtR4ODtEs4ZvGF",
+    "cvars": {
+     "cl_crosshair_drawoutline": "0",
+     "cl_crosshair_dynamic_maxdist_splitratio": "0.3",
+     "cl_crosshair_dynamic_splitalpha_innermod": "1",
+     "cl_crosshair_dynamic_splitalpha_outermod": "0.45",
+     "cl_crosshair_dynamic_splitdist": "6",
+     "cl_crosshair_dynamic_spread_limit": "227",
+     "cl_crosshair_gap": "2",
+     "cl_crosshair_length": "2",
+     "cl_crosshair_recoil": "0",
+     "cl_crosshair_t": "0",
+     "cl_crosshair_thickness": "2",
+     "cl_crosshairalpha": "255",
+     "cl_crosshaircolor_a": "255",
+     "cl_crosshaircolor_b": "255",
+     "cl_crosshaircolor_g": "229",
+     "cl_crosshaircolor_r": "0",
+     "cl_crosshairdot": "0",
+     "cl_crosshairoutline_a": "255",
+     "cl_crosshairoutline_b": "0",
+     "cl_crosshairoutline_g": "0",
+     "cl_crosshairoutline_r": "0",
+     "cl_crosshairsize": "1",
+     "cl_crosshairstyle": "4",
+     "cl_crosshairthickness": "1",
+     "cl_hud_color": "0",
+     "cl_hud_radar_scale": "0.91",
+     "cl_radar_always_centered": "1",
+     "cl_radar_icon_scale_min": "0.5",
+     "cl_radar_rotate": "1",
+     "cl_radar_scale": "0.4",
+     "cl_radar_square_with_scoreboard": "1",
+     "hud_scaling": "1",
+     "m_pitch": "0.022",
+     "m_yaw": "0.022",
+     "sensitivity": "2",
+     "viewmodel_fov": "68",
+     "viewmodel_offset_x": "2.5",
+     "viewmodel_offset_y": "0",
+     "viewmodel_offset_z": "-1.5",
+     "viewmodel_presetpos": "3",
+     "zoom_sensitivity_ratio": "1"
+    },
+    "steamid": "76561198016138527",
+    "updated": "2026-12-28"
    },
    "modified": 1796983553.0,
    "prosettings": {
@@ -8752,6 +9159,7 @@
     }
    },
    "tried": {
+    "cybershoke": 1798552515.7258554,
     "prosettings": 1798202286.504456
    }
   },
@@ -12408,6 +12816,7 @@
     }
    },
    "tried": {
+    "cybershoke": 1798552515.7258554,
     "prosettings": 1798547692.7544057
    }
   },
@@ -13035,6 +13444,7 @@
     }
    },
    "tried": {
+    "cybershoke": 1798552515.7258554,
     "prosettings": 1798544151.0844917
    }
   },
@@ -15807,6 +16217,7 @@
     }
    },
    "tried": {
+    "cybershoke": 1798552515.7258554,
     "prosettings": 1798547692.7544057
    }
   },
@@ -16145,8 +16556,57 @@
   },
   "phzy": {
    "crosshair": {
-    "at": 1796390249.2111125,
-    "code": "CSK8V6xZaEYov33UMkkZC2iyUhn8BVDAPupfJXyLmx9MuV"
+    "at": 1798156800.0,
+    "code": "CSsjtCO8sy8ZPPBiBixOPSiUZPaqRBRWm88oqrhGEsfLbY"
+   },
+   "cybershoke": {
+    "checked_at": 1798552515.7258554,
+    "code": "CSsjtCO8sy8ZPPBiBixOPSiUZPaqRBRWm88oqrhGEsfLbY",
+    "cvars": {
+     "cl_crosshair_drawoutline": "0",
+     "cl_crosshair_dynamic_maxdist_splitratio": "1",
+     "cl_crosshair_dynamic_splitalpha_innermod": "0",
+     "cl_crosshair_dynamic_splitalpha_outermod": "1",
+     "cl_crosshair_dynamic_splitdist": "3",
+     "cl_crosshair_dynamic_spread_limit": "226",
+     "cl_crosshair_gap": "1",
+     "cl_crosshair_length": "2",
+     "cl_crosshair_recoil": "0",
+     "cl_crosshair_t": "0",
+     "cl_crosshair_thickness": "2",
+     "cl_crosshairalpha": "200",
+     "cl_crosshaircolor_a": "255",
+     "cl_crosshaircolor_b": "6",
+     "cl_crosshaircolor_g": "255",
+     "cl_crosshaircolor_r": "0",
+     "cl_crosshairdot": "0",
+     "cl_crosshairoutline_a": "255",
+     "cl_crosshairoutline_b": "0",
+     "cl_crosshairoutline_g": "0",
+     "cl_crosshairoutline_r": "0",
+     "cl_crosshairsize": "3.9",
+     "cl_crosshairstyle": "4",
+     "cl_crosshairthickness": "0.6",
+     "cl_hud_color": "5",
+     "cl_hud_radar_scale": "1",
+     "cl_radar_always_centered": "1",
+     "cl_radar_icon_scale_min": "0.6",
+     "cl_radar_rotate": "1",
+     "cl_radar_scale": "0.7",
+     "cl_radar_square_with_scoreboard": "1",
+     "hud_scaling": "1",
+     "m_pitch": "0.022",
+     "m_yaw": "0.022",
+     "sensitivity": "1.08",
+     "viewmodel_fov": "68",
+     "viewmodel_offset_x": "2.5",
+     "viewmodel_offset_y": "2",
+     "viewmodel_offset_z": "-2",
+     "viewmodel_presetpos": "1",
+     "zoom_sensitivity_ratio": "0.818933"
+    },
+    "steamid": "76561198408199043",
+    "updated": "2026-12-25"
    },
    "modified": 1796391398.0,
    "prosettings": {
@@ -16232,6 +16692,7 @@
     }
    },
    "tried": {
+    "cybershoke": 1798552515.7258554,
     "prosettings": 1798197321.3201349
    }
   },
@@ -16342,6 +16803,55 @@
     "at": 1797862481.2631238,
     "code": "CSEaP4XwaTQ4Lq5ZxqXuh7KAWhfAX3NthRrcn55z2RyfcT"
    },
+   "cybershoke": {
+    "checked_at": 1798552515.7258554,
+    "code": "CS39SzaHDSKy7VBovenfzLXPktV9JRDyp78oj9Av625Vab",
+    "cvars": {
+     "cl_crosshair_drawoutline": "0",
+     "cl_crosshair_dynamic_maxdist_splitratio": "1",
+     "cl_crosshair_dynamic_splitalpha_innermod": "0",
+     "cl_crosshair_dynamic_splitalpha_outermod": "1",
+     "cl_crosshair_dynamic_splitdist": "3",
+     "cl_crosshair_dynamic_spread_limit": "242",
+     "cl_crosshair_gap": "1",
+     "cl_crosshair_length": "2",
+     "cl_crosshair_recoil": "0",
+     "cl_crosshair_t": "0",
+     "cl_crosshair_thickness": "2",
+     "cl_crosshairalpha": "255",
+     "cl_crosshaircolor_a": "255",
+     "cl_crosshaircolor_b": "0",
+     "cl_crosshaircolor_g": "255",
+     "cl_crosshaircolor_r": "11",
+     "cl_crosshairdot": "0",
+     "cl_crosshairoutline_a": "255",
+     "cl_crosshairoutline_b": "0",
+     "cl_crosshairoutline_g": "0",
+     "cl_crosshairoutline_r": "0",
+     "cl_crosshairsize": "1",
+     "cl_crosshairstyle": "4",
+     "cl_crosshairthickness": "1",
+     "cl_hud_color": "0",
+     "cl_hud_radar_scale": "1",
+     "cl_radar_always_centered": "1",
+     "cl_radar_icon_scale_min": "0.6",
+     "cl_radar_rotate": "1",
+     "cl_radar_scale": "1",
+     "cl_radar_square_with_scoreboard": "1",
+     "hud_scaling": "1",
+     "m_pitch": "0.022",
+     "m_yaw": "0.022",
+     "sensitivity": "1.45",
+     "viewmodel_fov": "68",
+     "viewmodel_offset_x": "2.5",
+     "viewmodel_offset_y": "2",
+     "viewmodel_offset_z": "-2",
+     "viewmodel_presetpos": "1",
+     "zoom_sensitivity_ratio": "0.9"
+    },
+    "steamid": "76561198310561479",
+    "updated": "2026-12-06"
+   },
    "modified": 1736184082.0,
    "prosettings": {
     "checked_at": 1798225101.4976187,
@@ -16417,6 +16927,7 @@
     }
    },
    "tried": {
+    "cybershoke": 1798552515.7258554,
     "prosettings": 1798225101.4976187
    }
   },
@@ -17649,8 +18160,57 @@
   },
   "s1ren": {
    "crosshair": {
-    "at": 1796471825.2030556,
-    "code": "CScmm7BbozN2o7tEBbGbd5UonjEep4PAbA9ANa3jHL8NGH"
+    "at": 1798416000.0,
+    "code": "CSNkAjeBWVwZxebRrYzfWZTijjPav2LOVnfFE3fh8kUozA"
+   },
+   "cybershoke": {
+    "checked_at": 1798552515.7258554,
+    "code": "CS7fEarW7UMTJueHx8FRtOHNzdkMQEwiOV2JetC6yxVj7J",
+    "cvars": {
+     "cl_crosshair_drawoutline": "0",
+     "cl_crosshair_dynamic_maxdist_splitratio": "0.3",
+     "cl_crosshair_dynamic_splitalpha_innermod": "1",
+     "cl_crosshair_dynamic_splitalpha_outermod": "0.45",
+     "cl_crosshair_dynamic_splitdist": "5",
+     "cl_crosshair_dynamic_spread_limit": "182",
+     "cl_crosshair_gap": "2",
+     "cl_crosshair_length": "2",
+     "cl_crosshair_recoil": "0",
+     "cl_crosshair_t": "0",
+     "cl_crosshair_thickness": "1",
+     "cl_crosshairalpha": "255",
+     "cl_crosshaircolor_a": "255",
+     "cl_crosshaircolor_b": "0",
+     "cl_crosshaircolor_g": "255",
+     "cl_crosshaircolor_r": "47",
+     "cl_crosshairdot": "0",
+     "cl_crosshairoutline_a": "255",
+     "cl_crosshairoutline_b": "0",
+     "cl_crosshairoutline_g": "0",
+     "cl_crosshairoutline_r": "0",
+     "cl_crosshairsize": "0.9",
+     "cl_crosshairstyle": "4",
+     "cl_crosshairthickness": "1",
+     "cl_hud_color": "0",
+     "cl_hud_radar_scale": "1",
+     "cl_radar_always_centered": "1",
+     "cl_radar_icon_scale_min": "0.6",
+     "cl_radar_rotate": "1",
+     "cl_radar_scale": "0.25",
+     "cl_radar_square_with_scoreboard": "1",
+     "hud_scaling": "1",
+     "m_pitch": "0.022",
+     "m_yaw": "0.022",
+     "sensitivity": "1.5",
+     "viewmodel_fov": "68",
+     "viewmodel_offset_x": "2.5",
+     "viewmodel_offset_y": "2",
+     "viewmodel_offset_z": "-2",
+     "viewmodel_presetpos": "1",
+     "zoom_sensitivity_ratio": "1"
+    },
+    "steamid": "76561198167785069",
+    "updated": "2026-12-28"
    },
    "modified": 1796470064.0,
    "prosettings": {
@@ -17742,6 +18302,7 @@
     }
    },
    "tried": {
+    "cybershoke": 1798552515.7258554,
     "prosettings": 1798202286.504456
    }
   },
@@ -18609,6 +19170,55 @@
     "at": 1797321305.8016794,
     "code": "CSxNamNvNf6tEfJchwOidtyr3NLKVvYy8tVBUpfvtmafVP"
    },
+   "cybershoke": {
+    "checked_at": 1798552515.7258554,
+    "code": "CSxNamNvNf6tEfJchwOidtyr3NLKVvYy8tVBUpfvtmafVP",
+    "cvars": {
+     "cl_crosshair_drawoutline": "0",
+     "cl_crosshair_dynamic_maxdist_splitratio": "1",
+     "cl_crosshair_dynamic_splitalpha_innermod": "1",
+     "cl_crosshair_dynamic_splitalpha_outermod": "0.5",
+     "cl_crosshair_dynamic_splitdist": "7",
+     "cl_crosshair_dynamic_spread_limit": "255",
+     "cl_crosshair_gap": "1",
+     "cl_crosshair_length": "3",
+     "cl_crosshair_recoil": "0",
+     "cl_crosshair_t": "0",
+     "cl_crosshair_thickness": "1",
+     "cl_crosshairalpha": "255",
+     "cl_crosshaircolor_a": "255",
+     "cl_crosshaircolor_b": "255",
+     "cl_crosshaircolor_g": "255",
+     "cl_crosshaircolor_r": "0",
+     "cl_crosshairdot": "0",
+     "cl_crosshairoutline_a": "255",
+     "cl_crosshairoutline_b": "0",
+     "cl_crosshairoutline_g": "0",
+     "cl_crosshairoutline_r": "0",
+     "cl_crosshairsize": "2",
+     "cl_crosshairstyle": "4",
+     "cl_crosshairthickness": "0",
+     "cl_hud_color": "1",
+     "cl_hud_radar_scale": "0.91",
+     "cl_radar_always_centered": "1",
+     "cl_radar_icon_scale_min": "0.5",
+     "cl_radar_rotate": "1",
+     "cl_radar_scale": "0.6",
+     "cl_radar_square_with_scoreboard": "1",
+     "hud_scaling": "1",
+     "m_pitch": "0.022",
+     "m_yaw": "0.022",
+     "sensitivity": "1.77",
+     "viewmodel_fov": "68",
+     "viewmodel_offset_x": "2.5",
+     "viewmodel_offset_y": "0",
+     "viewmodel_offset_z": "-1.5",
+     "viewmodel_presetpos": "2",
+     "zoom_sensitivity_ratio": "1"
+    },
+    "steamid": "76561198150673360",
+    "updated": "2026-12-10"
+   },
    "modified": 1796391441.0,
    "prosettings": {
     "checked_at": 1798547692.7544057,
@@ -18698,6 +19308,7 @@
     }
    },
    "tried": {
+    "cybershoke": 1798552515.7258554,
     "prosettings": 1798547692.7544057
    }
   },
@@ -19830,8 +20441,57 @@
   },
   "susp": {
    "crosshair": {
-    "at": 1797796497.974712,
-    "code": "CSWP2PBwOoFExCviG8ddQum4RSQG6zjZyUOQ7idmH36xVO"
+    "at": 1797984000.0,
+    "code": "CSiVuRkdjotLb74sxAQeVLZFjHUziLWMVwMOYzmbO6dkzf"
+   },
+   "cybershoke": {
+    "checked_at": 1798552515.7258554,
+    "code": "CSPX4T4HG3EL2zuHbTyjimDbLOzxYaqfFwj7AMqzRs4hoM",
+    "cvars": {
+     "cl_crosshair_drawoutline": "0",
+     "cl_crosshair_dynamic_maxdist_splitratio": "1",
+     "cl_crosshair_dynamic_splitalpha_innermod": "0",
+     "cl_crosshair_dynamic_splitalpha_outermod": "1",
+     "cl_crosshair_dynamic_splitdist": "3",
+     "cl_crosshair_dynamic_spread_limit": "227",
+     "cl_crosshair_gap": "1",
+     "cl_crosshair_length": "2",
+     "cl_crosshair_recoil": "0",
+     "cl_crosshair_t": "0",
+     "cl_crosshair_thickness": "2",
+     "cl_crosshairalpha": "255",
+     "cl_crosshaircolor_a": "255",
+     "cl_crosshaircolor_b": "255",
+     "cl_crosshaircolor_g": "178",
+     "cl_crosshaircolor_r": "0",
+     "cl_crosshairdot": "0",
+     "cl_crosshairoutline_a": "255",
+     "cl_crosshairoutline_b": "0",
+     "cl_crosshairoutline_g": "0",
+     "cl_crosshairoutline_r": "0",
+     "cl_crosshairsize": "1.4",
+     "cl_crosshairstyle": "4",
+     "cl_crosshairthickness": "0",
+     "cl_hud_color": "0",
+     "cl_hud_radar_scale": "1.15",
+     "cl_radar_always_centered": "0",
+     "cl_radar_icon_scale_min": "0.65",
+     "cl_radar_rotate": "1",
+     "cl_radar_scale": "0.45",
+     "cl_radar_square_with_scoreboard": "0",
+     "hud_scaling": "0.95",
+     "m_pitch": "0.022",
+     "m_yaw": "0.022",
+     "sensitivity": "0.725",
+     "viewmodel_fov": "68",
+     "viewmodel_offset_x": "2.5",
+     "viewmodel_offset_y": "0",
+     "viewmodel_offset_z": "-1.5",
+     "viewmodel_presetpos": "1",
+     "zoom_sensitivity_ratio": "1"
+    },
+    "steamid": "76561198342718168",
+    "updated": "2026-12-23"
    },
    "modified": 1797701246.0,
    "prosettings": {
@@ -19916,6 +20576,7 @@
     }
    },
    "tried": {
+    "cybershoke": 1798552515.7258554,
     "prosettings": 1798212936.5955887
    }
   },
@@ -19923,6 +20584,55 @@
    "crosshair": {
     "at": 1795683421.7304633,
     "code": "CSb7uHXB989YebCcoiuafDiUKZntFPoXCVySN5sMcwOAYF"
+   },
+   "cybershoke": {
+    "checked_at": 1798552515.7258554,
+    "code": "CSNunvGXkWYnre2euQbfwzkkVUOVv6NYeM4TnnjXaVzGtZ",
+    "cvars": {
+     "cl_crosshair_drawoutline": "0",
+     "cl_crosshair_dynamic_maxdist_splitratio": "1",
+     "cl_crosshair_dynamic_splitalpha_innermod": "0",
+     "cl_crosshair_dynamic_splitalpha_outermod": "1",
+     "cl_crosshair_dynamic_splitdist": "3",
+     "cl_crosshair_dynamic_spread_limit": "242",
+     "cl_crosshair_gap": "1",
+     "cl_crosshair_length": "2",
+     "cl_crosshair_recoil": "0",
+     "cl_crosshair_t": "0",
+     "cl_crosshair_thickness": "2",
+     "cl_crosshairalpha": "255",
+     "cl_crosshaircolor_a": "255",
+     "cl_crosshaircolor_b": "255",
+     "cl_crosshaircolor_g": "255",
+     "cl_crosshaircolor_r": "0",
+     "cl_crosshairdot": "0",
+     "cl_crosshairoutline_a": "255",
+     "cl_crosshairoutline_b": "0",
+     "cl_crosshairoutline_g": "0",
+     "cl_crosshairoutline_r": "0",
+     "cl_crosshairsize": "1",
+     "cl_crosshairstyle": "4",
+     "cl_crosshairthickness": "1",
+     "cl_hud_color": "9",
+     "cl_hud_radar_scale": "1.1",
+     "cl_radar_always_centered": "0",
+     "cl_radar_icon_scale_min": "1",
+     "cl_radar_rotate": "1",
+     "cl_radar_scale": "0.4",
+     "cl_radar_square_with_scoreboard": "1",
+     "hud_scaling": "1",
+     "m_pitch": "0.022",
+     "m_yaw": "0.022",
+     "sensitivity": "2.2",
+     "viewmodel_fov": "68",
+     "viewmodel_offset_x": "1.7",
+     "viewmodel_offset_y": "1",
+     "viewmodel_offset_z": "-1.5",
+     "viewmodel_presetpos": "2",
+     "zoom_sensitivity_ratio": "1"
+    },
+    "steamid": "76561198183003671",
+    "updated": "2026-12-24"
    },
    "modified": 1796638154.0,
    "prosettings": {
@@ -20013,6 +20723,7 @@
     }
    },
    "tried": {
+    "cybershoke": 1798552515.7258554,
     "prosettings": 1798547692.7544057
    }
   },
@@ -20167,6 +20878,55 @@
     "at": 1796824429.423692,
     "code": "CS3WodUB9t2At7uh7aTmeRqCzZdrTiz9WM5yNi9pSS6Y8F"
    },
+   "cybershoke": {
+    "checked_at": 1798552515.7258554,
+    "code": "CSzpEPiyrScwYGNpfYYVNQA7PF7EPfJ9YFOmdEHYobq8KY",
+    "cvars": {
+     "cl_crosshair_drawoutline": "0",
+     "cl_crosshair_dynamic_maxdist_splitratio": "1",
+     "cl_crosshair_dynamic_splitalpha_innermod": "0.1",
+     "cl_crosshair_dynamic_splitalpha_outermod": "1",
+     "cl_crosshair_dynamic_splitdist": "3",
+     "cl_crosshair_dynamic_spread_limit": "227",
+     "cl_crosshair_gap": "1",
+     "cl_crosshair_length": "2",
+     "cl_crosshair_recoil": "0",
+     "cl_crosshair_t": "0",
+     "cl_crosshair_thickness": "2",
+     "cl_crosshairalpha": "255",
+     "cl_crosshaircolor_a": "255",
+     "cl_crosshaircolor_b": "255",
+     "cl_crosshaircolor_g": "255",
+     "cl_crosshaircolor_r": "255",
+     "cl_crosshairdot": "0",
+     "cl_crosshairoutline_a": "255",
+     "cl_crosshairoutline_b": "0",
+     "cl_crosshairoutline_g": "0",
+     "cl_crosshairoutline_r": "0",
+     "cl_crosshairsize": "0.5",
+     "cl_crosshairstyle": "4",
+     "cl_crosshairthickness": "0",
+     "cl_hud_color": "3",
+     "cl_hud_radar_scale": "1",
+     "cl_radar_always_centered": "1",
+     "cl_radar_icon_scale_min": "0.6",
+     "cl_radar_rotate": "1",
+     "cl_radar_scale": "0.3",
+     "cl_radar_square_with_scoreboard": "0",
+     "hud_scaling": "1",
+     "m_pitch": "0.022",
+     "m_yaw": "0.022",
+     "sensitivity": "0.8",
+     "viewmodel_fov": "68",
+     "viewmodel_offset_x": "2.5",
+     "viewmodel_offset_y": "0",
+     "viewmodel_offset_z": "-1.5",
+     "viewmodel_presetpos": "3",
+     "zoom_sensitivity_ratio": "0.9"
+    },
+    "steamid": "76561197961491680",
+    "updated": "2026-12-09"
+   },
    "modified": 1797161224.0,
    "prosettings": {
     "checked_at": 1798547692.7544057,
@@ -20257,6 +21017,7 @@
     }
    },
    "tried": {
+    "cybershoke": 1798552515.7258554,
     "prosettings": 1798547692.7544057
    }
   },
@@ -21004,8 +21765,57 @@
   },
   "twist": {
    "crosshair": {
-    "at": 1793189730.4134545,
-    "code": "CSGot6S9PMizPbafdzruAwJjYDzXTWCjfY4JJTjH6qv8FJ"
+    "at": 1798416000.0,
+    "code": "CSDGskqNC8oRAmVEYa9YzmJBVwseDp7hMambcJizhDcCyG"
+   },
+   "cybershoke": {
+    "checked_at": 1798552515.7258554,
+    "code": "CSBYJV5BveQEquwL9XEKhkb5uaL48mPhOU6Ouoqi4NOkBZ",
+    "cvars": {
+     "cl_crosshair_drawoutline": "0",
+     "cl_crosshair_dynamic_maxdist_splitratio": "1",
+     "cl_crosshair_dynamic_splitalpha_innermod": "0.1",
+     "cl_crosshair_dynamic_splitalpha_outermod": "1",
+     "cl_crosshair_dynamic_splitdist": "3",
+     "cl_crosshair_dynamic_spread_limit": "227",
+     "cl_crosshair_gap": "3",
+     "cl_crosshair_length": "2",
+     "cl_crosshair_recoil": "0",
+     "cl_crosshair_t": "0",
+     "cl_crosshair_thickness": "1",
+     "cl_crosshairalpha": "200",
+     "cl_crosshaircolor_a": "255",
+     "cl_crosshaircolor_b": "0",
+     "cl_crosshaircolor_g": "255",
+     "cl_crosshaircolor_r": "3",
+     "cl_crosshairdot": "0",
+     "cl_crosshairoutline_a": "255",
+     "cl_crosshairoutline_b": "0",
+     "cl_crosshairoutline_g": "0",
+     "cl_crosshairoutline_r": "0",
+     "cl_crosshairsize": "3.9",
+     "cl_crosshairstyle": "4",
+     "cl_crosshairthickness": "0.6",
+     "cl_hud_color": "0",
+     "cl_hud_radar_scale": "0.8",
+     "cl_radar_always_centered": "1",
+     "cl_radar_icon_scale_min": "0.6",
+     "cl_radar_rotate": "1",
+     "cl_radar_scale": "0.348137",
+     "cl_radar_square_with_scoreboard": "0",
+     "hud_scaling": "1",
+     "m_pitch": "0.022",
+     "m_yaw": "0.022",
+     "sensitivity": "2",
+     "viewmodel_fov": "68",
+     "viewmodel_offset_x": "2.5",
+     "viewmodel_offset_y": "0",
+     "viewmodel_offset_z": "-1.5",
+     "viewmodel_presetpos": "2",
+     "zoom_sensitivity_ratio": "1"
+    },
+    "steamid": "76561197980244859",
+    "updated": "2026-12-28"
    },
    "modified": 1797420403.0,
    "prosettings": {
@@ -21084,6 +21894,7 @@
     }
    },
    "tried": {
+    "cybershoke": 1798552515.7258554,
     "prosettings": 1798547692.7544057
    }
   },
@@ -24004,6 +24815,7 @@
     }
    },
    "tried": {
+    "cybershoke": 1798552515.7258554,
     "prosettings": 1798547692.7544057
    }
   },
@@ -24300,5 +25112,6 @@
   }
  },
  "sitemap": 1798532790.0,
+ "videos_at": 1798552515.7258554,
  "views": {}
 }
