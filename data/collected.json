@@ -1,6 +1,20 @@
 {
  "changes": [
   {
+   "at": 1798544151.0844917,
+   "key": "Monitor",
+   "name": "Jame",
+   "new": "ASUS ROG Swift PG259QWS Ace",
+   "old": "ZOWIE XL2566K"
+  },
+  {
+   "at": 1798544151.0844917,
+   "key": "Monitor",
+   "name": "Krimbo",
+   "new": "ASUS ROG Swift PG259QWS Ace",
+   "old": "ZOWIE XL2566K"
+  },
+  {
    "at": 1798529949.5906255,
    "key": "Mouse",
    "name": "lattykk",
@@ -1479,7 +1493,7 @@
   },
   "adamb": {
    "prosettings": {
-    "checked_at": 1797910729.4088933,
+    "checked_at": 1798544151.0844917,
     "cvars": {
      "cl_crosshair_drawoutline": "0",
      "cl_crosshair_dynamic_maxdist_splitratio": "1",
@@ -1553,7 +1567,7 @@
     }
    },
    "tried": {
-    "prosettings": 1797910729.4088933
+    "prosettings": 1798544151.0844917
    }
   },
   "afro": {
@@ -1909,7 +1923,7 @@
   },
   "anlelele": {
    "prosettings": {
-    "checked_at": 1797907890.4731915,
+    "checked_at": 1798544151.0844917,
     "cvars": {
      "cl_crosshair_drawoutline": "0",
      "cl_crosshair_dynamic_maxdist_splitratio": "1",
@@ -1978,7 +1992,7 @@
    },
    "tried": {
     "cybershoke": 1798373736.8636081,
-    "prosettings": 1797907890.4731915
+    "prosettings": 1798544151.0844917
    }
   },
   "apex": {
@@ -2620,7 +2634,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1798401538.7297463,
+    "cybershoke": 1798544151.0844917,
     "prosettings": 1798196527.8987937
    }
   },
@@ -3291,7 +3305,7 @@
     "updated": "2026-12-17"
    },
    "prosettings": {
-    "checked_at": 1797910729.4088933,
+    "checked_at": 1798544151.0844917,
     "cvars": {
      "cl_bob_lower_amt": "21",
      "cl_bobamt_lat": "0.33",
@@ -3374,7 +3388,7 @@
    },
    "tried": {
     "cybershoke": 1798145716.2090518,
-    "prosettings": 1797910729.4088933
+    "prosettings": 1798544151.0844917
    }
   },
   "brollan": {
@@ -5104,7 +5118,7 @@
     "updated": "2026-12-18"
    },
    "prosettings": {
-    "checked_at": 1797887800.6865802,
+    "checked_at": 1798544151.0844917,
     "cvars": {
      "cl_bob_lower_amt": "5",
      "cl_bobamt_lat": "0.33",
@@ -5194,7 +5208,7 @@
    },
    "tried": {
     "cybershoke": 1797936947.4985607,
-    "prosettings": 1797887800.6865802
+    "prosettings": 1798544151.0844917
    }
   },
   "emiliaqaq": {
@@ -7641,7 +7655,7 @@
     "updated": "2026-12-20"
    },
    "prosettings": {
-    "checked_at": 1797887800.6865802,
+    "checked_at": 1798544151.0844917,
     "cvars": {
      "cl_bob_lower_amt": "21",
      "cl_bobamt_lat": "0.33",
@@ -7699,7 +7713,7 @@
      "Earphones": "Bose QuietComfort 20",
      "Headset": "HyperX Cloud III",
      "Keyboard": "Logitech G Pro X Keyboard",
-     "Monitor": "ZOWIE XL2566K",
+     "Monitor": "ASUS ROG Swift PG259QWS Ace",
      "Mouse": "Logitech G Pro X2 SUPERSTRIKE Lunar Eclipse",
      "Mousepad": "SteelSeries QcK Large Black"
     },
@@ -7731,7 +7745,7 @@
    },
    "tried": {
     "cybershoke": 1797951768.207632,
-    "prosettings": 1797887800.6865802
+    "prosettings": 1798544151.0844917
    }
   },
   "jamyoung": {
@@ -8401,7 +8415,7 @@
     "updated": "2026-12-21"
    },
    "prosettings": {
-    "checked_at": 1797910729.4088933,
+    "checked_at": 1798544151.0844917,
     "cvars": {
      "cl_bob_lower_amt": "5",
      "cl_bobamt_lat": "0.1",
@@ -8488,12 +8502,12 @@
    },
    "tried": {
     "cybershoke": 1798163066.415944,
-    "prosettings": 1797910729.4088933
+    "prosettings": 1798544151.0844917
    }
   },
   "jks": {
    "prosettings": {
-    "checked_at": 1797907890.4731915,
+    "checked_at": 1798544151.0844917,
     "cvars": {
      "cl_bob_lower_amt": "5",
      "cl_bobamt_lat": "0.10",
@@ -8582,7 +8596,7 @@
    },
    "tried": {
     "cybershoke": 1798448124.0253515,
-    "prosettings": 1797907890.4731915
+    "prosettings": 1798544151.0844917
    }
   },
   "jorko": {
@@ -9712,7 +9726,7 @@
     "updated": "2026-12-24"
    },
    "prosettings": {
-    "checked_at": 1797910729.4088933,
+    "checked_at": 1798544151.0844917,
     "cvars": {
      "cl_bob_lower_amt": "21",
      "cl_bobamt_lat": "0.4",
@@ -9770,7 +9784,7 @@
      "Earphones": "AceZone STAGE-01",
      "Headset": "Logitech G PRO X 2 Headset Black",
      "Keyboard": "Wooting 60HE v2 Black",
-     "Monitor": "ZOWIE XL2566K",
+     "Monitor": "ASUS ROG Swift PG259QWS Ace",
      "Mouse": "Logitech G Pro X3 SUPERSTRIKE Midnight Black",
      "Mousepad": "SteelSeries QcK Heavy Black"
     },
@@ -9801,7 +9815,7 @@
    },
    "tried": {
     "cybershoke": 1798225101.4976187,
-    "prosettings": 1797910729.4088933
+    "prosettings": 1798544151.0844917
    }
   },
   "kscerato": {
@@ -11971,7 +11985,7 @@
   },
   "malbsmd": {
    "prosettings": {
-    "checked_at": 1797910729.4088933,
+    "checked_at": 1798544151.0844917,
     "cvars": {
      "cl_bob_lower_amt": "5",
      "cl_bobamt_lat": "0.10",
@@ -12058,7 +12072,7 @@
     }
    },
    "tried": {
-    "prosettings": 1797910729.4088933
+    "prosettings": 1798544151.0844917
    }
   },
   "martinezsa": {
@@ -12888,7 +12902,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1798401538.7297463,
+    "cybershoke": 1798544151.0844917,
     "prosettings": 1798498612.5025902
    }
   },
@@ -13531,7 +13545,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1798448124.0253515,
+    "cybershoke": 1798544151.0844917,
     "prosettings": 1798196527.8987937
    }
   },
@@ -14334,7 +14348,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1798379731.6658895,
+    "cybershoke": 1798544151.0844917,
     "prosettings": 1798225101.4976187
    }
   },
@@ -15677,7 +15691,7 @@
     "updated": "2026-12-10"
    },
    "prosettings": {
-    "checked_at": 1797907890.4731915,
+    "checked_at": 1798544151.0844917,
     "cvars": {
      "cl_bob_lower_amt": "21",
      "cl_bobamt_lat": "0.33",
@@ -15765,7 +15779,7 @@
    },
    "tried": {
     "cybershoke": 1798016146.5071373,
-    "prosettings": 1797907890.4731915
+    "prosettings": 1798544151.0844917
    }
   },
   "rez": {
@@ -17635,7 +17649,7 @@
   },
   "soulfly": {
    "cybershoke": {
-    "checked_at": 1797887800.6865802,
+    "checked_at": 1798544151.0844917,
     "code": "CSG224OTMhUYEFs8dvaKOqCSoqe8zREr3JBwSxRftokBvS",
     "cvars": {
      "cl_crosshair_drawoutline": "0",
@@ -17667,7 +17681,7 @@
      "cl_radar_always_centered": "1",
      "cl_radar_icon_scale_min": "0.6",
      "cl_radar_rotate": "1",
-     "cl_radar_scale": "1",
+     "cl_radar_scale": "0.35",
      "cl_radar_square_with_scoreboard": "1",
      "hud_scaling": "1",
      "m_pitch": "0.022",
@@ -17681,7 +17695,7 @@
      "zoom_sensitivity_ratio": "1"
     },
     "steamid": "76561198327068178",
-    "updated": "2026-12-17"
+    "updated": "2026-12-28"
    },
    "prosettings": {
     "checked_at": 1798287381.1725488,
@@ -17765,7 +17779,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1797887800.6865802,
+    "cybershoke": 1798544151.0844917,
     "prosettings": 1798287381.1725488
    }
   },
@@ -19869,7 +19883,7 @@
   },
   "vexite": {
    "prosettings": {
-    "checked_at": 1797910729.4088933,
+    "checked_at": 1798544151.0844917,
     "cvars": {
      "cl_bob_lower_amt": "5",
      "cl_bobamt_lat": "0.14",
@@ -19957,7 +19971,7 @@
    },
    "tried": {
     "cybershoke": 1798163066.415944,
-    "prosettings": 1797910729.4088933
+    "prosettings": 1798544151.0844917
    }
   },
   "vini": {
@@ -21346,7 +21360,7 @@
   },
   "xkacpersky": {
    "cybershoke": {
-    "checked_at": 1797910729.4088933,
+    "checked_at": 1798544151.0844917,
     "code": "CSEZ3sBZZL8dO2ZxRSid3TRuVApsnGN2yrRMLJLtiMb6tW",
     "cvars": {
      "cl_crosshair_drawoutline": "0",
@@ -21479,7 +21493,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1797910729.4088933,
+    "cybershoke": 1798544151.0844917,
     "prosettings": 1798498612.5025902
    }
   },
@@ -21722,7 +21736,7 @@
     "updated": "2026-12-20"
    },
    "prosettings": {
-    "checked_at": 1797907890.4731915,
+    "checked_at": 1798544151.0844917,
     "cvars": {
      "cl_crosshair_drawoutline": "0",
      "cl_crosshair_dynamic_maxdist_splitratio": "1",
@@ -21806,7 +21820,7 @@
    },
    "tried": {
     "cybershoke": 1798053428.4030502,
-    "prosettings": 1797907890.4731915
+    "prosettings": 1798544151.0844917
    }
   },
   "z1nny": {
