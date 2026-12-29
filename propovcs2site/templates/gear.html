@@ -1,10 +1,10 @@
 {% extends "base.html" %}
 {% block title %}{{ t('title_gear') }}{% endblock %}
-{% block description %}{{ t('desc_gear', n=players | length) }}{% endblock %}
+{% block description %}{{ t('desc_gear', n=with_gear) }}{% endblock %}
 {% block main %}
 <p class="crumb"><a href="{{ prefix }}/">{{ t('home') }}</a> / {{ t('nav_gear') }}</p>
 <h1>{{ t('nav_gear') }}</h1>
-<p class="lead">{{ t('desc_gear', n=players | length) }}</p>
+<p class="lead">{{ t('desc_gear', n=with_gear) }}</p>
 <div class="gsum">
 {% for kind, products in gear %}
   <div class="list"><h3>{{ gear_icons.get(kind, '🎮') }} {{ t(kind) }}</h3>

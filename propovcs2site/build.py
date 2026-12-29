@@ -102,7 +102,27 @@ def _socials(links: list[str], domain: str = "") -> list[dict]:
 CHANNEL = "https://www.youtube.com/@Pro.POV.CS2"
 # Removed pages (14/12/2026) -> the kept page they lead to (same language).
 REDIRECTS = {"compare/": "", "teams/": "", "mouse-settings/": "", "video-settings/": "",
-             "changes/": ""}
+             "changes/": "",
+             "players/": ""}  # 29/12/2026: it was home again, at a second address
+
+
+def empty_page(page: PlayerPage) -> bool:
+    """Nothing to show yet but the team: a page for later, not for a search engine."""
+    return not (page.mouse or page.video or page.crosshair or page.crosshair_code
+                or page.viewmodel or page.gear or page.povs)
+
+
+def page_texts(page: PlayerPage, t, month: str) -> dict[str, str]:
+    """The player page's title, first line and description: only what it has (a third
+    of the pages promised settings nobody has published, 29/12/2026)."""
+    if page.mouse or page.video:
+        return {"title": t("player_title", name=page.name, month=month),
+                "lead": t("player_lead" if page.povs else "lead_settings", name=page.name),
+                "description": t("desc_player", name=page.name)}
+    kind = "crosshair" if page.crosshair or page.crosshair_code else "nothing"
+    lead = t(f"lead_{kind}", name=page.name) + (" " + t("lead_povs") if page.povs else "")
+    return {"title": t(f"title_{kind}", name=page.name, month=month), "lead": lead,
+            "description": lead}
 
 
 def cm360(page: PlayerPage) -> str:
@@ -288,7 +308,7 @@ class _Site:
         alternates = [(i18n.HTML_LANG[other], self.url(other, path))
                       for other in (only or self.langs)]  # only the versions there are
         html = self.env.get_template(template).render(
-            lang=lang, t=t, prefix=i18n.prefix(lang), path=path, canonical=self.url(lang, path),
+            lang=lang, t=t, val=lambda text: i18n.value(lang, text), prefix=i18n.prefix(lang), path=path, canonical=self.url(lang, path),
             alternates=alternates, default_url=self.url("en", path), langs=only or self.langs,
             socials=self.socials, totals=self.data.totals, twitch_embed=self.twitch_embed, kick_embed=self.kick_embed,
             **context)
@@ -471,21 +491,23 @@ def build(data: SiteData, cfg: SiteConfig, out: Path, fonts_dir: Path,
     news.sort(key=lambda c: -c.at)
     for lang in site.langs:
         common = {"players": players, "changes": data.changes, "news": news}
-        for path in ("", "players/"):
-            site.page("home.html", lang, path, nav="players", teams=data.teams, daily=daily,
-                      daily_pov=data.daily_pov, show_live=True,
-                      countries=sorted({p.country for p in players if p.country},
-                                       key=lambda c: countries_name(c, lang)), **common)
+        site.page("home.html", lang, "", nav="players", teams=data.teams, daily=daily,
+                  daily_pov=data.daily_pov, show_live=True,
+                  countries=sorted({p.country for p in players if p.country},
+                                   key=lambda c: countries_name(c, lang)), **common)
         site.page("crosshairs.html", lang, "crosshairs/", nav="crosshairs", figures=figures,
                   shown=[p for p in players if p.crosshair_code or p.crosshair], **common)
-        site.page("gear.html", lang, "gear/", nav="gear", gear=gear, **common)
+        site.page("gear.html", lang, "gear/", nav="gear", gear=gear,
+                  with_gear=sum(bool(p.gear) for p in players), **common)
         site.page("videos.html", lang, "videos/", nav="videos",
                   povs=sorted((v for p in players for v in p.povs), key=lambda v: -v.published)[:24],
                   by_steam=_owners(players), **common)
         for player in players:
             updated = max(player.code_source[1], player.commands_source[1], player.last_pov)
             site.page("player.html", lang, f"players/{player.slug}/", nav="players", p=player,
-                      updated=updated, **common)
+                      updated=updated, empty=empty_page(player),
+                      texts=page_texts(player, lambda key, **values: i18n.t(lang, key, **values),
+                                       human_date(updated, lang)), **common)
         for path, target in REDIRECTS.items():
             site.page("redirect.html", lang, path, target=f"{i18n.prefix(lang)}/{target}")
         for team in data.teams:
@@ -494,8 +516,8 @@ def build(data: SiteData, cfg: SiteConfig, out: Path, fonts_dir: Path,
                           target=f"{i18n.prefix(lang)}/?team={quote_plus(team.name)}")
     for player in players:
         site.write_cfg(player)
-    paths = ["", "players/", "crosshairs/", "gear/", "videos/"]
-    paths += [f"players/{p.slug}/" for p in players]
+    paths = ["", "crosshairs/", "gear/", "videos/"]
+    paths += [f"players/{p.slug}/" for p in players if not empty_page(p)]
     site.page("404.html", "en", "", rel="404.html", players=players)
     privacy = ["privacy/"] + (["es/privacy/"] if "es" in site.langs else [])
     for path in privacy:  # English, and Spanish (the owner's): other languages link to English

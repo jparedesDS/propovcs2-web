@@ -1,8 +1,9 @@
 {% extends "base.html" %}
 {% import "_macros.html" as mm with context %}
-{% block title %}{{ t('player_title', name=p.name, month=updated | human(lang) if updated else '') }}{% endblock %}
-{% block description %}{{ t('desc_player', name=p.name, team=p.team or '') }}{% endblock %}
-{% block head %}<script type="application/ld+json">{{ json_ld(player_ld(p, canonical)) | safe }}</script>{% endblock %}
+{% block title %}{{ texts.title }}{% endblock %}
+{% block description %}{{ texts.description }}{% endblock %}
+{% block head %}{% if empty %}<meta name="robots" content="noindex">
+{% endif %}<script type="application/ld+json">{{ json_ld(player_ld(p, canonical)) | safe }}</script>{% endblock %}
 {% block main %}
 <p class="crumb"><a href="{{ prefix }}/">{{ t('nav_players') }}</a>{% if p.team %} / <a href="{{ prefix }}/?team={{ p.team | urlencode }}">{{ p.team }}</a>{% endif %} / {{ p.name }}</p>
 <section class="phead">
@@ -10,7 +11,7 @@
   <div>
     <h1>{{ p.name }}</h1>
     <div class="ids">{% if p.country %}<span>{{ mm.flag(p.country) }} {{ country_name(p.country, lang) }}</span>{% endif %}{% if p.team %}<span>{{ mm.team_logo(p.team_logo, p.team) }} {{ mm.team_band(p.team) }}{{ mm.bench(p) }}</span>{% endif %}</div>
-    <p class="lead">{{ t('player_lead', name=p.name) }}</p>
+    <p class="lead">{{ texts.lead }}</p>
     <div class="btns">{{ mm.pov_button(p, True) }}{{ mm.copy_button(p.crosshair_code, t('copy_code'), True) }}{% if p.crosshair or p.crosshair_code or p.viewmodel %}<a class="cp big" href="/players/{{ p.slug }}/{{ p.slug }}.cfg" download>⬇ {{ t('download_cfg') }}</a>{% endif %}</div>
     {% set bits = [] %}{% if p.crosshair_code %}{% set _ = bits.append(t('code_label') ~ ': ' ~ mm.source(*p.code_source)) %}{% endif %}{% if p.viewmodel or p.crosshair and not p.crosshair_from_code %}{% set _ = bits.append(t('commands_label') ~ ': ' ~ mm.source(*p.commands_source)) %}{% endif %}{% if updated %}{% set _ = bits.append(t('updated', date=updated | human(lang))) %}{% endif %}{% if bits %}<p class="src">{{ bits | join(' · ') }}</p>{% endif %}
   </div>
@@ -39,15 +40,15 @@
   <div class="box"><h3>VIEWMODEL</h3><div class="big">{{ vm.get('viewmodel_fov', '–') }}</div><div class="cap">{{ t('fov') }}</div>
     <div class="kv">{% for k, label in [('viewmodel_offset_x', 'X'), ('viewmodel_offset_y', 'Y'), ('viewmodel_offset_z', 'Z')] if vm.get(k) %}<div>{{ label }}<b>{{ vm[k] }}</b></div>{% endfor %}</div></div>
   {% endif %}
-  {% if p.video %}
   {% set vd = dict(p.video) %}
+  {% if vd.get('resolution') or vd.get('aspect') or vd.get('vsync') or vd.get('reflex') %}
   <div class="box"><h3>{{ t('video') | upper }}</h3><div class="mon">{{ (vd.get('aspect', '') .split(' ')[0]) or '–' }}</div>
     {% set scaling = (vd.get('aspect', '').split(' ', 1)[1] if ' ' in vd.get('aspect', '') else '') %}
-    <div class="kv two">{% if vd.get('resolution') %}<div>{{ t('resolution') }}<b>{{ vd['resolution'] }}</b></div>{% endif %}{% if scaling %}<div>{{ t('scaling') }}<b>{{ scaling }}</b></div>{% endif %}{% for k in ['vsync', 'reflex'] if vd.get(k) %}<div>{{ t(k) }}<b>{{ vd[k] }}</b></div>{% endfor %}</div></div>
+    <div class="kv two">{% if vd.get('resolution') %}<div>{{ t('resolution') }}<b>{{ vd['resolution'] }}</b></div>{% endif %}{% if scaling %}<div>{{ t('scaling') }}<b>{{ val(scaling) }}</b></div>{% endif %}{% for k in ['vsync', 'reflex'] if vd.get(k) %}<div>{{ t(k) }}<b>{{ val(vd[k]) }}</b></div>{% endfor %}</div></div>
   {% endif %}
 </section>{% endif %}
 {% set rest = p.video | rejectattr(0, 'in', ['aspect', 'resolution', 'vsync', 'reflex']) | list %}
-{% if rest %}<section class="allvideo" aria-label="{{ t('video') }}"><h3>{{ t('video') | upper }}</h3>{% for k, v in rest %}<div>{{ t(k) }}<b>{{ v }}</b></div>{% endfor %}</section>{% endif %}
+{% if rest %}<section class="allvideo" aria-label="{{ t('video') }}"><h3>{{ t('video') | upper }}</h3>{% for k, v in rest %}<div>{{ t(k) }}<b>{{ val(v) }}</b></div>{% endfor %}</section>{% endif %}
 
 
 
@@ -57,7 +58,7 @@
   {% if p.crosshair_code %}<div class="cmd"><b>{{ t('crosshair_code') }}</b><code>{{ p.crosshair_code }}</code>{{ mm.copy_button(p.crosshair_code, t('copy')) }}</div>{% endif %}
   {% if p.crosshair %}<div class="cmd"><b>{{ t('crosshair') }}</b><code>{{ console_line(p.crosshair) }}</code>{{ mm.copy_button(console_line(p.crosshair), t('copy')) }}</div>{% endif %}
   {% if p.viewmodel %}<div class="cmd"><b>Viewmodel</b><code>{{ console_line(p.viewmodel) }}</code>{{ mm.copy_button(console_line(p.viewmodel), t('copy')) }}</div>{% endif %}
-  {% if p.mouse.get('Sensitivity') %}{% set sens = 'sensitivity ' ~ p.mouse['Sensitivity'] ~ ('; zoom_sensitivity_ratio ' ~ p.mouse['Zoom Sensitivity'] if p.mouse.get('Zoom Sensitivity') else '') %}<div class="cmd"><b>{{ t('sensitivity') }}</b><code>{{ sens }}</code>{{ mm.copy_button(sens, t('copy')) }}</div>{% endif %}
+  {% if p.mouse.get('Sensitivity') %}{% set sens = 'sensitivity ' ~ p.mouse['Sensitivity'] ~ ('; zoom_sensitivity_ratio ' ~ p.mouse['Zoom Sensitivity'] if p.mouse.get('Zoom Sensitivity') else '') %}<div class="cmd"><b>{{ t('Sensitivity') }}</b><code>{{ sens }}</code>{{ mm.copy_button(sens, t('copy')) }}</div>{% endif %}
   <p class="from">{% if p.crosshair_code %}{{ t('code_label') }}: {{ mm.source(*p.code_source) }}. {% endif %}{% if p.viewmodel or p.crosshair and not p.crosshair_from_code %}{{ t('commands_label') }}: {{ mm.source(*p.commands_source) }}. {% endif %}</p>
 </div>
 {% endif %}
