@@ -19,7 +19,9 @@ def test_unknown_is_no_value(tmp_path):
     page = read(out, "players/donk/index.html")
     assert "nknown" not in page and "nknown" not in read(out, "players/donk/donk.cfg")
     assert "V-Sync<b>Disabled</b>" in page  # known from the other read
+    # Only the brightness known: no empty screen drawn (mazay's page).
     del store["players"]["donk"]
+    data["players"][0]["prosettings"]["settings"]["Brightness"] = "111%"
     assert 'class="mon"' not in read(build(tmp_path, data, store), "players/donk/index.html")
 
 
