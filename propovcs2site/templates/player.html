@@ -15,12 +15,15 @@
     <div class="btns">{{ mm.pov_button(p, True) }}{{ mm.copy_button(p.crosshair_code, t('copy_code'), True) }}{% if p.crosshair or p.crosshair_code or p.viewmodel %}<a class="cp big" href="/players/{{ p.slug }}/{{ p.slug }}.cfg" download>⬇ {{ t('download_cfg') }}</a>{% endif %}</div>
     {% set bits = [] %}{% if p.crosshair_code %}{% set _ = bits.append(t('code_label') ~ ': ' ~ mm.source(*p.code_source)) %}{% endif %}{% if p.viewmodel or p.crosshair and not p.crosshair_from_code %}{% set _ = bits.append(t('commands_label') ~ ': ' ~ mm.source(*p.commands_source)) %}{% endif %}{% if updated %}{% set _ = bits.append(t('updated', date=updated | human(lang))) %}{% endif %}{% if bits %}<p class="src">{{ bits | join(' · ') }}</p>{% endif %}
   </div>
+  <div class="side">
+  {% if p.povs %}{{ mm.povpic(p.povs[0], t('last_pov')) }}{% endif %}
   <div class="info">
     {% if p.team %}<div><span>{{ t('team') }}</span><b>{{ p.team }}</b></div>{% endif %}
     {% if p.country %}<div><span>{{ t('country') }}</span><b>{{ mm.flag(p.country) }} {{ country_name(p.country, lang) }}</b></div>{% endif %}
     {% if p.gear.get('Mouse') %}<div><span>{{ t('Mouse') }}</span><b>{{ p.gear['Mouse'] }}</b></div>{% endif %}
     <div><span>{{ t('povs_on_channel') }}</span><b>{{ p.pov_count }}</b></div>
     {% if p.socials or p.steam %}<div class="soc">{% for key, url in p.socials.items() if key != 'steam' %}<a href="{{ url }}" rel="noopener nofollow" target="_blank" title="{{ key | capitalize }}" aria-label="{{ key | capitalize }}">{{ icon(key) | safe or key[:2] | upper }}</a>{% endfor %}{% if p.steam %}<a href="{{ p.steam }}" rel="noopener nofollow" target="_blank" title="Steam" aria-label="Steam">{{ icon('steam') | safe }}</a>{% endif %}</div>{% endif %}
+  </div>
   </div>
 </section>
 {% set has_boxes = p.mouse or p.crosshair or p.crosshair_code or p.viewmodel or p.video %}<nav class="tabs">{% if has_boxes %}<a href="#settings">{{ t('tab_settings') }}</a>{% endif %}{% if p.crosshair or p.crosshair_code or p.viewmodel %}<a href="#commands">{{ t('commands') }}</a>{% endif %}{% if p.povs %}<a href="#povs">{{ t('their_povs') }}</a>{% endif %}{% if p.gear %}<a href="#gear">{{ t('gear') }}</a>{% endif %}{% if p.team %}<a href="#mates">{{ t('teammates') }}</a>{% endif %}{% if comments_url %}<a href="#comments">{{ t('comments') }}</a>{% endif %}</nav>
