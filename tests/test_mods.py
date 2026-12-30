@@ -73,6 +73,13 @@ def test_the_menu_calls_the_section_workshop(tmp_path):
         assert f'<a href="/{lang}mods/">{name}</a>' in read(out, lang + "index.html")
 
 
+def test_the_logo_is_the_name_in_yellow_and_com_outside(tmp_path):
+    out = build(tmp_path)
+    for lang in ("", "es/", "zh-hant/"):
+        assert ('<span class="slab"><span>PRO POV CS2</span></span><span class="com">.com</span></a>'
+                in read(out, lang + "index.html"))
+
+
 def box_of(page, key):
     box = page[re.search(rf'<article class="mod[^"]*" id="{key}"', page).start():]
     return box[:box.index("</article>")]
