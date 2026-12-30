@@ -28,10 +28,10 @@ code, pre, .mono { font-family: Mono, ui-monospace, monospace; }
 /* top bar */
 .top { background: var(--graphite); color: var(--stone); }
 .top-in { max-width: 1120px; margin: 0 auto; padding: 12px 20px; display: flex; align-items: center; gap: 22px; }
-.wm { display: inline-flex; align-items: center; gap: 7px; text-decoration: none; margin-right: auto; white-space: nowrap; }
+.wm { display: inline-flex; align-items: center; gap: 6px; text-decoration: none; margin-right: auto; white-space: nowrap; }
 .slab { display: inline-block; transform: skewX(-18deg); background: var(--yellow); color: var(--graphite); padding: 1px 9px; }
 .slab > span { display: inline-block; transform: skewX(18deg); font: 900 24px/1.1 Shoulders, sans-serif; }
-.wm .com { font: 900 24px/1.1 Shoulders, sans-serif; color: #fff; }
+.wm .com { font: 700 12px Mono, monospace; color: var(--bone); }
 .top nav { display: flex; gap: 20px; }
 .top nav a { text-decoration: none; font: 700 15px Shoulders, sans-serif; text-transform: uppercase; letter-spacing: .05em; }
 .top nav a:hover, .top nav a.on { color: var(--yellow); }
@@ -319,8 +319,6 @@ article.mod p { margin-bottom: 8px; font-size: 15px; line-height: 1.45; } articl
 /* between a phone and a computer: the menu needs the networks' room (they are in the footer too) */
 @media (max-width: 1100px) { .topnets { display: none; } .top-in, .top nav { gap: 14px; } }
 @media (max-width: 880px) { .grid4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } .teams, .teams:not(.flat) .tcard.free:not([hidden]) { grid-template-columns: minmax(0, 1fr); } .top-in, .top nav { gap: 10px; } .top nav a { font-size: 13.5px; letter-spacing: .02em; } }
-
-@media (max-width: 380px) { .wm { gap: 5px; } .slab > span, .wm .com { font-size: 20px; } }
 
 /* mobile (the approved 390 px mockup) */
 @media (max-width: 760px) {
