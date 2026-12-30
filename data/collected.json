@@ -4993,7 +4993,7 @@
    },
    "modified": 1798608405.0,
    "prosettings": {
-    "checked_at": 1798608453.6112263,
+    "checked_at": 1798609360.792621,
     "cvars": {
      "cl_crosshair_drawoutline": "0",
      "cl_crosshair_dynamic_maxdist_splitratio": "1",
@@ -5075,7 +5075,7 @@
    },
    "tried": {
     "cybershoke": 1798557721.7243767,
-    "prosettings": 1798608453.6112263
+    "prosettings": 1798609360.792621
    }
   },
   "cacanito": {
@@ -7397,7 +7397,7 @@
    },
    "modified": 1798608416.0,
    "prosettings": {
-    "checked_at": 1798608453.6112263,
+    "checked_at": 1798609360.792621,
     "cvars": {
      "cl_crosshair_drawoutline": "0",
      "cl_crosshair_dynamic_maxdist_splitratio": "1",
@@ -7478,7 +7478,7 @@
    },
    "tried": {
     "cybershoke": 1798556345.5540447,
-    "prosettings": 1798608453.6112263
+    "prosettings": 1798609360.792621
    }
   },
   "enkay": {
@@ -24681,7 +24681,7 @@
    },
    "modified": 1798608424.0,
    "prosettings": {
-    "checked_at": 1798608453.6112263,
+    "checked_at": 1798609360.792621,
     "cvars": {
      "cl_bob_lower_amt": "5",
      "cl_bobamt_lat": "0.33",
@@ -24766,7 +24766,7 @@
    },
    "tried": {
     "cybershoke": 1798556345.5540447,
-    "prosettings": 1798608453.6112263
+    "prosettings": 1798609360.792621
    }
   },
   "stavn": {
@@ -29490,7 +29490,7 @@
    },
    "tried": {
     "cybershoke": 1798594948.8138807,
-    "prosettings": 1798608453.6112263
+    "prosettings": 1798609360.792621
    }
   },
   "zanto": {
