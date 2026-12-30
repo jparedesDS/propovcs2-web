@@ -25,6 +25,14 @@ def test_the_mods_page_in_every_language(tmp_path):
     assert "https://propovcs2.com/es/mods/" in read(out, "sitemap.xml")
 
 
+def test_all_about_a_map_is_in_its_own_box(tmp_path):
+    page = read(build(tmp_path), "mods/index.html")
+    box = page[page.index('<article class="mod">'):]
+    box = box[:box.index("</article>")]
+    assert "How to play" in box and box.count("<li>") == 3
+    assert "<b>GRID</b>" in box and "<b>STRAFE</b>" in box and "lab-modes.webp" in box
+
+
 def test_the_two_tennis_maps_share_a_box_and_have_no_link_yet(tmp_path):
     page = read(build(tmp_path), "mods/index.html")
     box = page[page.index('class="twins"'):]

@@ -22,16 +22,20 @@
     {% if m.figures %}<div class="stats">{% for n, what in m.figures %}<div><b>{{ n }}</b><span>{{ t(what) }}</span></div>{% endfor %}</div>{% endif %}
     {% if m.url %}<a class="pv big" href="{{ m.url }}" rel="noopener" target="_blank">{{ icon('steam') | safe }} {{ t('mod_play') }}</a>{% endif %}
   </div>
+  {% if m.url %}
+  <section>
+    <h3>{{ t('mod_how') }}</h3>
+    <ol class="steps">{% for n in (1, 2, 3) %}<li>{{ t('mod_step_' ~ n, name=m.name) }}</li>{% endfor %}</ol>
+  </section>
+  {% endif %}
+  {% if m.modes %}
+  <section>
+    <h3>{{ t('mod_modes_title') }}</h3>
+    <div class="modes">{% for mode in m.modes %}<div><b>{{ mode }}</b><p>{{ t('mod_' ~ m.key ~ '_' ~ mode) }}</p></div>{% endfor %}</div>
+  </section>
+  {% endif %}
+  {% if m.shots %}<div class="shots">{% for shot in m.shots %}<img src="/assets/mods/{{ shot }}" width="960" height="540" alt="{{ m.name }}" loading="lazy">{% endfor %}</div>{% endif %}
 </article>
-{% if m.url %}
-<h2>{{ t('mod_how') }}</h2>
-<ol class="steps">{% for n in (1, 2, 3) %}<li>{{ t('mod_step_' ~ n, name=m.name) }}</li>{% endfor %}</ol>
-{% endif %}
-{% if m.modes %}
-<h2>{{ t('mod_modes_title') }}</h2>
-<div class="modes">{% for mode in m.modes %}<div><b>{{ mode }}</b><p>{{ t('mod_' ~ m.key ~ '_' ~ mode) }}</p></div>{% endfor %}</div>
-{% endif %}
-{% if m.shots %}<div class="shots">{% for shot in m.shots %}<img src="/assets/mods/{{ shot }}" width="960" height="540" alt="{{ m.name }}" loading="lazy">{% endfor %}</div>{% endif %}
 {% endfor %}
 <section class="twins">
   <div class="intro">
