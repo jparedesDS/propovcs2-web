@@ -4,9 +4,17 @@
 {% block og_image %}{{ site_base }}/assets/mods/{{ mods[0].picture }}{% endblock %}
 {% block main %}
 <p class="crumb"><a href="{{ prefix }}/">{{ t('home') }}</a> / {{ t('nav_mods') }}</p>
-<h1>{{ t('mods_title') }}</h1>
+<div class="maphead" id="maps">
+  <h1>{{ t('mods_title') }}</h1>
+  <nav class="maps" aria-label="{{ t('mods_title') }}">
+  {% for m in mods + twins | list %}
+    <a href="#{{ m.key }}"{% if m in twins %} data-side="{{ 82 if m == twins[0] else 18 }}"{% endif %}><img src="/assets/mods/{{ m.picture }}" width="800" height="450" alt=""><b>{{ m.name }}</b><small{% if m.url %} class="out"{% endif %}>{{ t('mod_free') if m.url else t('mod_soon') }}</small></a>
+  {% endfor %}
+    <div class="next"><i aria-hidden="true">?</i><small>{{ t('mod_soon') }}</small></div>
+  </nav>
+</div>
 {% for m in mods %}
-<article class="mod">
+<article class="mod" id="{{ m.key }}">
   <div class="pic">
   {% if m.clip %}
     <video data-clip muted loop playsinline controls preload="none" width="1280" height="720" poster="/assets/mods/{{ m.picture }}" src="/assets/mods/{{ m.clip }}" aria-label="{{ m.name }}"></video>
@@ -37,8 +45,8 @@
   {% if m.shots %}<div class="shots">{% for shot in m.shots %}<img src="/assets/mods/{{ shot }}" width="960" height="540" alt="{{ m.name }}" loading="lazy">{% endfor %}</div>{% endif %}
 </article>
 {% endfor %}
-<section class="twins">
-  <div class="intro">
+<section class="twins" id="{{ twins[0].key }}">
+  <div class="intro" id="{{ twins[1].key }}">
     <div>
       <h2>{{ t('twins_title') }}</h2>
       <p>{{ t('twins_text') }}</p>
@@ -67,4 +75,5 @@
   </div>
 </section>
 <p class="dim more">{{ t('mods_more') }}</p>
+<a href="#maps" class="tomaps" hidden>↑ {{ t('mods_back') }}</a>
 {% endblock %}

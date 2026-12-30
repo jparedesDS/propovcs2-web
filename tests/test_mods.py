@@ -16,7 +16,7 @@ def test_the_mods_page_in_every_language(tmp_path):
     out = build(tmp_path)
     for lang in ("", "ru/", "pt-br/", "es/", "zh-hans/", "zh-hant/"):
         page = read(out, lang + "mods/index.html")
-        assert page.count(f'href="{WORKSHOP}"') == 1 and "PROPOVCS2 LAB" in page
+        assert page.count(f'href="{WORKSHOP}"') == 1 and "PROPOVCS2 AIMLAB" in page and "PROPOVCS2 LAB" not in page
         for mode in ("GRID", "SIX", "MICRO", "REFLEX", "MOTION", "TRACKING", "SPRAY", "STRAFE"):
             assert f"<b>{mode}</b>" in page
         assert not re.search(r">(mod|lab|tennis)s?_\w+<", page)  # a text with no translation
@@ -25,9 +25,24 @@ def test_the_mods_page_in_every_language(tmp_path):
     assert "https://propovcs2.com/es/mods/" in read(out, "sitemap.xml")
 
 
+def test_a_menu_of_pictures_goes_to_each_map_and_back(tmp_path):
+    page = read(build(tmp_path), "es/mods/index.html")
+    menu = page[page.index('class="maps"'):]
+    menu = menu[:menu.index("</nav>")]
+    goes = re.findall(r'href="#([\w-]+)"', menu)
+    assert goes == ["lab", "tennis", "tennis_cs2"] and menu.count("<img") == 3
+    slot = menu[menu.index('class="next"'):]  # the map after these: not a link, no picture, no name
+    assert "Próximamente" in slot and "href" not in slot and "<img" not in slot
+    assert menu.count("Próximamente") == 3 and page.index('class="maps"') < page.index('class="mod"')
+    for key in goes + ["maps"]:
+        assert page.count(f'id="{key}"') == 1
+    back = page[page.index('class="tomaps"') - 20:]
+    assert 'href="#maps"' in back[:120] and "hidden" in back[:120]  # shown once the menu is out of sight
+
+
 def test_all_about_a_map_is_in_its_own_box(tmp_path):
     page = read(build(tmp_path), "mods/index.html")
-    box = page[page.index('<article class="mod">'):]
+    box = page[page.index('<article class="mod"'):]
     box = box[:box.index("</article>")]
     assert "How to play" in box and box.count("<li>") == 3
     assert "<b>GRID</b>" in box and "<b>STRAFE</b>" in box and "lab-modes.webp" in box
@@ -51,7 +66,7 @@ def test_a_tennis_map_gets_its_button_with_its_workshop_id(tmp_path, monkeypatch
     one, two = builder.TWINS
     monkeypatch.setattr(builder, "TWINS", (one, replace(two, workshop="42")))
     page = read(build(tmp_path), "mods/index.html")
-    assert page.count("filedetails/?id=42") == 1 and page.count("Coming soon") == 1
+    assert page.count("filedetails/?id=42") == 1 and page.count("Coming soon") == 3  # the menu twice, the box
 
 
 def test_every_file_the_mods_use_is_published(tmp_path):
