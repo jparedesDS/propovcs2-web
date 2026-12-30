@@ -13846,9 +13846,9 @@
    "demand": 233.9,
    "hltv_team": "Eternal Fire",
    "name": "soulfly",
-   "playlist_id": "",
+   "playlist_id": "PLSbvABtKroO0",
    "prosettings": {
-    "checked_at": 1797677644.8256457,
+    "checked_at": 1798660612.9506035,
     "cvars": {
      "cl_crosshair_drawoutline": "0",
      "cl_crosshair_dynamic_maxdist_splitratio": "1",
@@ -22063,6 +22063,28 @@
   }
  ],
  "povs": [
+  {
+   "crosshair_code": "CSW5wCD8kh6etzoHYNMZ22OoXvKNWFcVAaqs26vJ3ajFpK",
+   "event": "",
+   "map": "de_mirage",
+   "published_at": 1798664096.7466302,
+   "source": "faceit",
+   "steamid": "76561198327068178",
+   "title": "⚡ soulfly CS2 POV 4K (24-17, 1.57 Rating) | Mirage | FACEIT 3,607 ELO | 29 Dec. 2026",
+   "views": 0,
+   "youtube_id": "j0Qn72gNEaM"
+  },
+  {
+   "crosshair_code": "CSh6cDwObZ4jahyG8EJtLvFxpLssOsqXkt4KnrpqoGCySZ",
+   "event": "",
+   "map": "de_mirage",
+   "published_at": 1798660800.0,
+   "source": "faceit",
+   "steamid": "76561198200982290",
+   "title": "molodoy CS2 POV ⚡ 2x 4K vs xeedo | Mirage (29-17, 1.82 Rating) | FACEIT 3,978 ELO | 30 Dec. 2026",
+   "views": 0,
+   "youtube_id": "cYrh138cOAs"
+  },
   {
    "crosshair_code": "CS62C8ZqWuKx7XoOLnEn75cdbdtMMJMBaH5AjAS63CFNqF",
    "event": "",
