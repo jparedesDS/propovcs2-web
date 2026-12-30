@@ -35,5 +35,5 @@
   <figure><img src="/assets/ladder/levels.webp" width="1600" height="920" alt="{{ t('ladder_levels') }}" loading="lazy"><figcaption>{{ t('ladder_levels') }}</figcaption></figure>
 </section>
 <script type="application/json" id="ladder-texts">{{ ladder_texts | tojson }}</script>
-<script src="/assets/ladder.js" defer></script>
+<script src="{{ asset('ladder.js') }}" defer></script>
 {% endblock %}

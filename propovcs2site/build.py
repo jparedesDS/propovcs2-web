@@ -6,6 +6,7 @@ end, so a failed build never leaves half a site behind."""
 
 from __future__ import annotations
 
+import hashlib
 import json
 import re
 import shutil
@@ -21,7 +22,7 @@ from propovcs2site.compat import norm
 from propovcs2site import i18n
 from propovcs2site.compat import SiteConfig
 from propovcs2site.check import problems
-from propovcs2site.crosshair import crosshair_style, crosshair_svg, decode
+from propovcs2site.crosshair import crosshair_dark, crosshair_style, crosshair_svg, decode
 from propovcs2site.mods import MODS
 from propovcs2site.data import PlayerPage, SiteData, console_line, preview_cvars, teams
 
@@ -66,6 +67,13 @@ NETWORKS = [("youtube.com", "youtube", "YouTube", "#FF0000"),
             ("instagram.com", "instagram", "Instagram", "#E4405F"),
             ("x.com", "x", "X", "#FFFFFF"), ("twitter.com", "x", "X", "#FFFFFF"),
             ("twitch.tv", "twitch", "Twitch", "#9146FF"), ("kick.com", "kick", "Kick", "#53FC18")]
+
+
+def _asset(name: str) -> str:
+    """The address of a style or script, new each time it changes: a browser
+    never puts an old style on a new page."""
+    text = (HERE / "static" / name).read_text(encoding="utf-8")
+    return f"/assets/{name}?v={hashlib.sha256(text.encode()).hexdigest()[:8]}"
 
 
 def _icon(key: str) -> str:
@@ -277,7 +285,7 @@ class _Site:
         self.env.policies["json.dumps_kwargs"] = {"ensure_ascii": False, "sort_keys": True}
         self.env.globals.update(
             amazon_link=lambda product: amazon_link(product, cfg.amazon_tag),
-            console_line=console_line, crosshair_svg=crosshair_svg,
+            console_line=console_line, crosshair_svg=crosshair_svg, crosshair_dark=crosshair_dark,
             code_view=lambda code: preview_cvars(decode(code)),
             crosshair_style=crosshair_style, gear_icons=GEAR_ICONS,
             trophy_icons=TROPHY_ICONS, json_ld=_json_ld, lang_names=i18n.LANG_NAMES,
@@ -293,6 +301,7 @@ class _Site:
                                              CHANNEL))
         self.env.filters["human"] = human_date
         self.env.globals["icon"] = _icon
+        self.env.globals["asset"] = _asset
         self.env.globals["maps_hidden"] = MODS[0].waiting
         self.env.globals["newest_mod"] = next((m for m in MODS if m.url and not m.waiting), None)
         self.env.globals.update(player_ld=player_ld, cm360=cm360, site_base=self.base,
