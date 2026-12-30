@@ -29,7 +29,7 @@ def test_the_mods_page_in_every_language(tmp_path):
         assert page.count(f'href="{WORKSHOP}"') == 1 and "PROPOVCS2 LAB" in page and "AIMLAB" not in page
         for mode in ("GRID", "SIX", "MICRO", "REFLEX", "MOTION", "TRACKING", "SPRAY", "STRAFE"):
             assert f"<b>{mode}</b>" in page
-        assert not re.search(r">(mod|lab|tennis)s?_\w+<", page)  # a text with no translation
+        assert not re.search(r">(mod|lab|tennis|twins|scoutz)s?_\w+<", page)  # a text with no translation
         assert f'href="/{lang}mods/"' in read(out, lang + "index.html")
     assert "Próximamente" in read(out, "es/mods/index.html")
     assert "https://propovcs2.com/es/mods/" in read(out, "sitemap.xml")
@@ -40,11 +40,10 @@ def test_a_menu_of_pictures_goes_to_each_map_and_back(tmp_path):
     menu = page[page.index('class="maps"'):]
     menu = menu[:menu.index("</nav>")]
     goes = re.findall(r'href="#([\w-]+)"', menu)
-    assert goes == ["lab", "tennis", "tennis_cs2"] and menu.count("<img") == 3
-    slot = menu[menu.index('class="next"'):]  # the map after these: not a link, no picture, no name
-    assert "Próximamente" in slot and "href" not in slot and "<img" not in slot
+    assert goes == ["lab", "tennis", "scoutz"] and menu.count("<img") == 3
+    assert "Gratis · 2 mapas" in menu and "Próximamente · 2 mapas" in menu
     assert menu.count("Próximamente") == 1 and page.index('class="maps"') < page.index('class="mod"')
-    for key in goes + ["maps"]:
+    for key in goes + ["maps", "tennis_cs2", "scoutz_cs2"]:
         assert page.count(f'id="{key}"') == 1
     back = page[page.index('class="tomaps"') - 20:]
     assert 'href="#maps"' in back[:120] and "hidden" in back[:120]  # shown once the menu is out of sight
@@ -63,17 +62,26 @@ def test_the_two_tennis_maps_share_a_box_with_a_button_each(tmp_path):
     page = read(build(tmp_path), "mods/index.html")
     box = page[page.index('class="twins"'):]
     box = box[:box.index("</section>")]
-    assert "<h3>he_tennis</h3>" in box and "<h3>he_tennis_cs2</h3>" in box
+    assert "<h3>he_<wbr>tennis</h3>" in box and "<h3>he_<wbr>tennis_<wbr>cs2</h3>" in box
     assert box.count("?id=3866267780") == box.count("?id=3866268084") == 1 and "Coming soon" not in box
     assert 'type="range"' in box and "tennis.webp" in box and "tennis_cs2.webp" in box  # drag to compare
     assert "github.com" not in page  # their repos are private: a link would be a 404
 
 
 def test_a_map_with_no_workshop_id_is_coming_soon(tmp_path, monkeypatch):
-    one, two = builder.TWINS
-    monkeypatch.setattr(builder, "TWINS", (one, replace(two, workshop="")))
+    tennis = builder.TWINS[0]
+    one, two = tennis.maps
+    monkeypatch.setattr(builder, "TWINS", [replace(tennis, maps=(one, replace(two, workshop="")))])
     page = read(build(tmp_path), "mods/index.html")
-    assert "3866268084" not in page and page.count("Coming soon") == 3  # the menu twice, the box
+    assert "3866268084" not in page and page.count("Coming soon") == 1  # its box; the other is out
+
+
+def test_the_next_pair_waits_for_steam_and_names_its_author(tmp_path):
+    page = read(build(tmp_path), "mods/index.html")
+    box = page[page.index('<section class="twins" id="scoutz"'):]
+    box = box[:box.index("</section>")]
+    assert "Original map by Joey." in box and box.count("Coming soon") == 2 and "steamcommunity" not in box
+    assert "scoutz.webp" in box and "scoutz_cs2.webp" in box and "<b>x10</b>" in box
 
 
 def test_every_file_the_mods_use_is_published(tmp_path):
