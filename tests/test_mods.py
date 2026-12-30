@@ -16,7 +16,7 @@ def test_the_mods_page_in_every_language(tmp_path):
     out = build(tmp_path)
     for lang in ("", "ru/", "pt-br/", "es/", "zh-hans/", "zh-hant/"):
         page = read(out, lang + "mods/index.html")
-        assert page.count(f'href="{WORKSHOP}"') == 1 and "PROPOVCS2 AIMLAB" in page and "PROPOVCS2 LAB" not in page
+        assert page.count(f'href="{WORKSHOP}"') == 1 and "PROPOVCS2 LAB" in page and "AIMLAB" not in page
         for mode in ("GRID", "SIX", "MICRO", "REFLEX", "MOTION", "TRACKING", "SPRAY", "STRAFE"):
             assert f"<b>{mode}</b>" in page
         assert not re.search(r">(mod|lab|tennis)s?_\w+<", page)  # a text with no translation
