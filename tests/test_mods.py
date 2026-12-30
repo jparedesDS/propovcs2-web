@@ -25,12 +25,25 @@ def test_the_mods_page_in_every_language(tmp_path):
     assert "https://propovcs2.com/es/mods/" in read(out, "sitemap.xml")
 
 
-def test_a_map_not_out_yet_has_no_link(tmp_path):
+def test_the_two_tennis_maps_share_a_box_and_have_no_link_yet(tmp_path):
     page = read(build(tmp_path), "mods/index.html")
-    soon = page[page.index("he_tennis</h2>") - 600:]
-    soon = soon[:soon.index("</article>")]
-    assert "Coming soon" in soon and "href=" not in soon
+    box = page[page.index('class="twins"'):]
+    box = box[:box.index("</section>")]
+    assert "<h3>he_tennis</h3>" in box and "<h3>he_tennis_cs2</h3>" in box
+    assert box.count("Coming soon") == 2 and "href=" not in box
+    assert 'type="range"' in box and "tennis.webp" in box and "tennis_cs2.webp" in box  # drag to compare
     assert "github.com" not in page  # their repos are private: a link would be a 404
+
+
+def test_a_tennis_map_gets_its_button_with_its_workshop_id(tmp_path, monkeypatch):
+    from dataclasses import replace
+
+    from propovcs2site import build as builder
+
+    one, two = builder.TWINS
+    monkeypatch.setattr(builder, "TWINS", (one, replace(two, workshop="42")))
+    page = read(build(tmp_path), "mods/index.html")
+    assert page.count("filedetails/?id=42") == 1 and page.count("Coming soon") == 1
 
 
 def test_every_file_the_mods_use_is_published(tmp_path):

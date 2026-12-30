@@ -22,7 +22,7 @@ from propovcs2site import i18n
 from propovcs2site.compat import SiteConfig
 from propovcs2site.check import problems
 from propovcs2site.crosshair import crosshair_style, crosshair_svg, decode
-from propovcs2site.mods import MODS
+from propovcs2site.mods import MODS, TWINS
 from propovcs2site.data import PlayerPage, SiteData, console_line, preview_cvars, teams
 
 HERE = Path(__file__).resolve().parent
@@ -515,7 +515,7 @@ def build(data: SiteData, cfg: SiteConfig, out: Path, fonts_dir: Path,
         site.page("videos.html", lang, "videos/", nav="videos",
                   povs=sorted((v for p in players for v in p.povs), key=lambda v: -v.published)[:24],
                   by_steam=_owners(players), **common)
-        site.page("mods.html", lang, "mods/", nav="mods", mods=MODS, **common)
+        site.page("mods.html", lang, "mods/", nav="mods", mods=MODS, twins=TWINS, **common)
         for player in players:
             updated = max(player.code_source[1], player.commands_source[1], player.last_pov)
             site.page("player.html", lang, f"players/{player.slug}/", nav="players", p=player,

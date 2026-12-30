@@ -29,5 +29,9 @@ MODS = [
         figures=(("8", "mod_modes"), ("5", "mod_levels"), ("12", "mod_guns")),
         modes=("GRID", "SIX", "MICRO", "REFLEX", "MOTION", "TRACKING", "SPRAY", "STRAFE"),
         shots=("lab-modes.webp", "lab-guns.webp", "lab-exit.webp")),
-    Mod("tennis", "he_tennis", "tennis.webp"),
 ]
+
+# One court with two looks, in one box: `<key>.webp` are pictures from the same camera,
+# compared by dragging. Each map gets its button with its own Workshop id.
+TWINS = (Mod("tennis", "he_tennis", "tennis.jpg", clip="tennis.mp4"),
+         Mod("tennis_cs2", "he_tennis_cs2", "tennis_cs2.jpg", clip="tennis_cs2.mp4"))
