@@ -1,0 +1,22 @@
+name = "propovcs2-ladder"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+workers_dev = false
+preview_urls = false
+
+[[routes]]
+pattern = "ladder.propovcs2.com"
+custom_domain = true
+
+[triggers]
+crons = ["17 4 * * *"]
+
+[vars]
+ORIGIN = "https://propovcs2.com"
+PLAYERS_URL = "https://propovcs2.com/players.json"
+
+# Secrets, never here: ADMIN_KEY (the owner's page, /admin) and IP_SALT.
+[[d1_databases]]
+binding = "DB"
+database_name = "propovcs2-ladder"
+database_id = "00000000-0000-0000-0000-000000000000"

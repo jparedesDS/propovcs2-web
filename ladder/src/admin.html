@@ -1,0 +1,33 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>LADDER: revisar</title>
+<style>body{margin:0 auto;max-width:900px;padding:16px;background:#121316;color:#F3F1EC;font:15px/1.4 system-ui,"Segoe UI",sans-serif}h1{font-size:22px}input,button{font:inherit;border-radius:8px;border:1px solid #444;padding:9px 12px;background:#1d1f23;color:inherit}button{cursor:pointer}button.y{background:#FFC400;color:#121316;border-color:#FFC400;font-weight:700}.row{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;border-top:1px solid #333;padding:10px 0}.row b{font-size:17px;overflow-wrap:anywhere}.row small{color:#A19E96}.row .do{margin-left:auto;display:flex;gap:6px}.review{color:#FFC400}.hidden b{opacity:.45;text-decoration:line-through}</style>
+<h1>LADDER: revisar puntuaciones</h1>
+<form id="login"><input id="key" type="password" placeholder="Clave" autocomplete="current-password"> <button class="y">Entrar</button></form><p id="say" role="status"></p><div id="rows"></div>
+<script>
+const $ = id => document.getElementById(id), names = { public: 'en la tabla', review: 'POR REVISAR', hidden: 'oculta' };
+let key = sessionStorage.getItem('key') || '';
+async function call(path, body) {
+  const r = await fetch('/admin/' + path, { method: 'POST', headers: { authorization: 'Bearer ' + key, 'content-type': 'application/json' }, body: JSON.stringify(body || {}) });
+  if (r.status === 401) { sessionStorage.removeItem('key'); $('login').hidden = false; throw Error('La clave no es esa.'); }
+  if (!r.ok) throw Error('El servicio no responde. Prueba en un rato.');
+  return r.json();
+}
+async function show() {
+  try {
+    const { rows } = await call('list'); sessionStorage.setItem('key', key); $('login').hidden = true;
+    const wait = rows.filter(r => r.status === 'review').length;
+    $('say').textContent = wait ? wait + ' por revisar' : rows.length ? 'Nada por revisar.' : 'Aún no hay puntuaciones.';
+    $('rows').replaceChildren(...rows.map(r => {
+      const row = document.createElement('div'), name = document.createElement('b'), what = document.createElement('small'), act = document.createElement('div');
+      row.className = 'row ' + r.status; act.className = 'do'; name.textContent = r.name + (r.verified ? ' ✔' : '');
+      what.textContent = `nivel ${r.level} · ${r.points} puntos · ${new Date(r.created_at).toLocaleString('es')} · ${r.ip_short || 'sin IP'} · ${names[r.status]}`;
+      for (const [action, text, on] of [['approve', 'Publicar', r.status !== 'public' || r.verified], ['verify', 'Es el pro: publicar con ✔', !r.verified || r.status !== 'public'], ['hide', 'Ocultar', r.status !== 'hidden']]) if (on) {
+        const b = document.createElement('button'); b.textContent = text; if (action !== 'hide' && r.status === 'review') b.className = 'y';
+        b.onclick = async () => { b.disabled = true; try { await call('change', { id: r.id, action }); await show(); } catch (e) { $('say').textContent = e.message; b.disabled = false; } }; act.append(b);
+      }
+      row.append(name, what, act); return row;
+    }));
+  } catch (e) { $('say').textContent = e.message; }
+}
+$('login').onsubmit = e => { e.preventDefault(); key = $('key').value.trim(); show(); };
+if (key) show();
+</script></html>
