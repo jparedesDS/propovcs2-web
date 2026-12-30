@@ -34,6 +34,7 @@
       <a href="{{ prefix }}/crosshairs/"{% if nav == 'crosshairs' %} class="on"{% endif %}>{{ t('nav_crosshairs') }}</a>
       <a href="{{ prefix }}/gear/"{% if nav == 'gear' %} class="on"{% endif %}>{{ t('nav_gear') }}</a>
       <a href="{{ prefix }}/videos/"{% if nav == 'videos' %} class="on"{% endif %}>{{ t('nav_videos') }}</a>
+      <a href="{{ prefix }}/mods/"{% if nav == 'mods' %} class="on"{% endif %}>{{ t('nav_mods') }}</a>
     </nav>
     <details class="langs">
       <summary aria-label="{{ t('language') }}">{{ lang.upper()[:2] }} ▾</summary>
@@ -74,6 +75,18 @@
   <p class="small">{{ t('source_settings') }} · <a href="{{ '/es/privacy/' if lang == 'es' else '/privacy/' }}">{{ t('privacy') }}</a>{% if ga_id %} · <a href="#" data-consent-reset>Cookies</a>{% endif %}</p>
   </div>
 </footer>
+{% if newest_mod and nav and nav != 'mods' %}
+<aside id="promo" hidden data-promo="{{ newest_mod.workshop }}" aria-label="{{ newest_mod.name }}">
+  <button type="button" class="x" data-promo-close aria-label="{{ t('mod_close') }}">×</button>
+  <img src="/assets/mods/{{ newest_mod.key }}-play.webp" width="720" height="360" alt="" loading="lazy">
+  <div class="in">
+    <div class="label">{{ t('mod_new') }} · {{ t('mod_free') }}</div>
+    <b>{{ newest_mod.name }}</b>
+    <p>{{ t('mod_' ~ newest_mod.key ~ '_notice') }}</p>
+  </div>
+  <div class="btns"><a class="pv" href="{{ newest_mod.url }}" rel="noopener" target="_blank">{{ icon('steam') | safe }} {{ t('mod_play') }}</a><a class="cp" href="{{ prefix }}/mods/">{{ t('mod_see') }}</a></div>
+</aside>
+{% endif %}
 {% if ga_id %}
 <div id="consent" hidden data-ga="{{ ga_id }}" role="dialog" aria-label="Cookies">
   <p>{{ t('consent_text') }} <a href="{{ '/es/privacy/' if lang == 'es' else '/privacy/' }}">{{ t('privacy') }}</a></p>

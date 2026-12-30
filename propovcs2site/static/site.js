@@ -71,6 +71,39 @@
     });
   }
 
+  // The newest map's notice: once a visit, never again once closed or followed. On a small
+  // screen it waits for the cookies answer, so the two never cover the page together.
+  var promo = document.getElementById('promo');
+  if (promo) {
+    var which = promo.getAttribute('data-promo'), gone = false;
+    var seen = function (box) { try { return window[box].getItem('promo') === which; } catch (e) { return false; } };
+    var mark = function (box) { try { window[box].setItem('promo', which); } catch (e) {} };
+    var offer = function () {
+      if (gone || (consent && !consent.hidden && window.innerWidth < 920)) return;
+      promo.hidden = false;
+      mark('sessionStorage');
+    };
+    var dismiss = function () { gone = true; promo.hidden = true; mark('localStorage'); };
+    if (!seen('localStorage') && !seen('sessionStorage')) {
+      setTimeout(offer, 1200);
+      if (consent) consent.addEventListener('click', function () { setTimeout(offer, 500); });
+    }
+    promo.addEventListener('click', function (event) { if (event.target.closest('[data-promo-close], a')) dismiss(); });
+    document.addEventListener('keydown', function (event) { if (event.key === 'Escape' && !promo.hidden) dismiss(); });
+  }
+
+  // A map's clip plays while it is on the screen (not for who asked for less motion).
+  var clips = document.querySelectorAll('[data-clip]');
+  if (clips.length && window.IntersectionObserver && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    var watcher = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) { var playing = entry.target.play(); if (playing) playing.catch(function () {}); }
+        else entry.target.pause();
+      });
+    }, {threshold: .4});
+    clips.forEach(function (clip) { watcher.observe(clip); });
+  }
+
   // The mobile menu.
   document.querySelectorAll('[data-menu]').forEach(function (button) {
     button.addEventListener('click', function () { button.closest('.top').classList.toggle('open'); });

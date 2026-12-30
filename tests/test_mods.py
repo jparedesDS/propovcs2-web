@@ -1,0 +1,53 @@
+"""The maps the channel makes for CS2: their page and the notice of the newest (30/12/2026)."""
+import re
+
+from test_new_look import build, read
+
+WORKSHOP = "https://steamcommunity.com/sharedfiles/filedetails/?id=3866184653"
+
+
+def test_the_cookies_question_is_one_short_line():
+    from propovcs2site import i18n
+
+    assert max(len(text) for text in i18n.TEXTS["consent_text"]) <= 52
+
+
+def test_the_mods_page_in_every_language(tmp_path):
+    out = build(tmp_path)
+    for lang in ("", "ru/", "pt-br/", "es/", "zh-hans/", "zh-hant/"):
+        page = read(out, lang + "mods/index.html")
+        assert page.count(f'href="{WORKSHOP}"') == 1 and "PROPOVCS2 LAB" in page
+        for mode in ("GRID", "SIX", "MICRO", "REFLEX", "MOTION", "TRACKING", "SPRAY", "STRAFE"):
+            assert f"<b>{mode}</b>" in page
+        assert not re.search(r">(mod|lab|tennis)s?_\w+<", page)  # a text with no translation
+        assert f'href="/{lang}mods/"' in read(out, lang + "index.html")
+    assert "Próximamente" in read(out, "es/mods/index.html")
+    assert "https://propovcs2.com/es/mods/" in read(out, "sitemap.xml")
+
+
+def test_a_map_not_out_yet_has_no_link(tmp_path):
+    page = read(build(tmp_path), "mods/index.html")
+    soon = page[page.index("he_tennis</h2>") - 600:]
+    soon = soon[:soon.index("</article>")]
+    assert "Coming soon" in soon and "href=" not in soon
+    assert "github.com" not in page  # their repos are private: a link would be a 404
+
+
+def test_every_file_the_mods_use_is_published(tmp_path):
+    out = build(tmp_path)
+    used = set(re.findall(r'/assets/mods/[\w.-]+', read(out, "mods/index.html") + read(out, "index.html")))
+    assert len(used) >= 6
+    for path in used:
+        assert (out / path.lstrip("/")).is_file(), path
+
+
+def test_the_notice_is_on_the_pages_people_enter_by(tmp_path):
+    out = build(tmp_path)
+    for rel in ("index.html", "es/index.html", "players/donk/index.html", "crosshairs/index.html"):
+        page = read(out, rel)
+        notice = page[page.index('id="promo"'):]
+        notice = notice[:notice.index("</aside>")]
+        assert "hidden" in notice and WORKSHOP in notice and "mods/" in notice and "data-promo-close" in notice
+    # Not where the map already is, nor over the privacy page.
+    for rel in ("mods/index.html", "privacy/index.html", "404.html"):
+        assert 'id="promo"' not in read(out, rel)
