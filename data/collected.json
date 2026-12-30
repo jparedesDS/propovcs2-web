@@ -1,6 +1,13 @@
 {
  "changes": [
   {
+   "at": 1798588800.0,
+   "key": "Crosshair",
+   "name": "jcobbb",
+   "new": "CSCXSjwpYSrvE2sTk5qkD7FL85Vd5XwF4f47UXThknzxYC",
+   "old": "CSjZpCu9YDzMU7WehwOj8dNcuonhMWCXcP6XWsktnRhjyE"
+  },
+  {
    "at": 1798588506.0589514,
    "key": "hud",
    "name": "slaxz-",
@@ -2092,13 +2099,6 @@
    "name": "XANTARES",
    "new": "Logitech G640 Original",
    "old": "Fantech Strikepad"
-  },
-  {
-   "at": 1797244907.4367986,
-   "key": "Keyboard",
-   "name": "m0NESY",
-   "new": "Logitech G Pro X TKL Keyboard White",
-   "old": "Logitech G Pro X2 RAPID Black"
   }
  ],
  "gone": [
@@ -10377,7 +10377,7 @@
     "code": "CSDnEmzG2nnusXh2PzbNvL8uW6n3xRGDi2dMcBsGpJyLnR"
    },
    "cybershoke": {
-    "checked_at": 1798529949.5906255,
+    "checked_at": 1798604271.5293128,
     "code": "CSFymG7rihpZwUbvzM27R3i3ca7bnKNC6HVQCJADTeOSsc",
     "cvars": {
      "cl_crosshair_drawoutline": "0",
@@ -10513,7 +10513,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1798529949.5906255,
+    "cybershoke": 1798604271.5293128,
     "prosettings": 1798212936.5955887
    }
   },
@@ -11342,12 +11342,12 @@
   },
   "jcobbb": {
    "crosshair": {
-    "at": 1798502400.0,
-    "code": "CSjZpCu9YDzMU7WehwOj8dNcuonhMWCXcP6XWsktnRhjyE"
+    "at": 1798588800.0,
+    "code": "CSCXSjwpYSrvE2sTk5qkD7FL85Vd5XwF4f47UXThknzxYC"
    },
    "cybershoke": {
-    "checked_at": 1798529949.5906255,
-    "code": "CShsFw8wJma9AGymHuTTpcfWLTF6GUUWeJPLoOtb9aSJCX",
+    "checked_at": 1798604271.5293128,
+    "code": "CSAqsTBdJ2SiuALaL3vUu5YEXjx2yVFF6ZNtm4aQ7wkWmU",
     "cvars": {
      "cl_crosshair_drawoutline": "0",
      "cl_crosshair_dynamic_maxdist_splitratio": "1",
@@ -11362,8 +11362,8 @@
      "cl_crosshair_thickness": "2",
      "cl_crosshairalpha": "255",
      "cl_crosshaircolor_a": "255",
-     "cl_crosshaircolor_b": "246",
-     "cl_crosshaircolor_g": "255",
+     "cl_crosshaircolor_b": "255",
+     "cl_crosshaircolor_g": "229",
      "cl_crosshaircolor_r": "0",
      "cl_crosshairdot": "0",
      "cl_crosshairoutline_a": "255",
@@ -11383,7 +11383,7 @@
      "hud_scaling": "1",
      "m_pitch": "0.022",
      "m_yaw": "0.022",
-     "sensitivity": "1.25",
+     "sensitivity": "1.19",
      "viewmodel_fov": "68",
      "viewmodel_offset_x": "2.5",
      "viewmodel_offset_y": "0",
@@ -11392,7 +11392,7 @@
      "zoom_sensitivity_ratio": "1"
     },
     "steamid": "76561198178737429",
-    "updated": "2026-12-29"
+    "updated": "2026-12-30"
    },
    "modified": 1797009243.0,
    "prosettings": {
@@ -11478,7 +11478,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1798529949.5906255,
+    "cybershoke": 1798604271.5293128,
     "prosettings": 1797886535.1958914
    }
   },
@@ -22947,7 +22947,7 @@
     "code": "CSBxKrcaLUVjhUmOKLuKNiNL9ZnKVo475iaKFOGKEDDO3Z"
    },
    "cybershoke": {
-    "checked_at": 1798529949.5906255,
+    "checked_at": 1798604271.5293128,
     "code": "CSpZkFBEPNnF9DVwL562iX26GXNnfTwKyDvcCR3naTqmTW",
     "cvars": {
      "cl_crosshair_drawoutline": "0",
@@ -23085,7 +23085,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1798529949.5906255,
+    "cybershoke": 1798604271.5293128,
     "prosettings": 1797886535.1958914
    }
   },
@@ -26098,7 +26098,7 @@
     "code": "CSHMaMsuZ4tkuSMkpx6ajXU9XyuWcjcxMG5nKQKj8STPGH"
    },
    "cybershoke": {
-    "checked_at": 1798529949.5906255,
+    "checked_at": 1798604271.5293128,
     "code": "CSFd266iKbVXabnrPvBMRWo3xcNuXhvwOAOZavRSTcExSZ",
     "cvars": {
      "cl_crosshair_drawoutline": "0",
@@ -26232,7 +26232,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1798529949.5906255,
+    "cybershoke": 1798604271.5293128,
     "prosettings": 1798498612.5025902
    }
   },
