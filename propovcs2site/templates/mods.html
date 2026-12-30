@@ -9,15 +9,17 @@
 <div class="maphead" id="maps">
   <h1>{{ t('mods_title') }}</h1>
   <nav class="maps" aria-label="{{ t('mods_title') }}">
-  {% for m in mods %}
-    <a href="#{{ m.key }}"><img src="/assets/mods/{{ m.picture }}" width="800" height="450" alt=""><b>{{ m.name }}</b><small{% if m.url %} class="out"{% endif %}>{{ t('mod_free') if m.url else t('mod_soon') }}</small></a>
-  {% endfor %}
+  {% macro card(m) %}
+    <a href="#{{ m.key }}"><img src="/assets/mods/{{ m.picture }}" width="800" height="450" alt=""><b>{{ broken(m.name) }}</b><small{% if m.url %} class="out"{% endif %}>{{ t('mod_free') if m.url else t('mod_soon') }}</small></a>
+  {% endmacro %}
+  {% for m in mods %}{{ card(m) }}{% endfor %}
   {% for pair in twins %}{% set out = pair.maps[0].url or pair.maps[1].url %}
+  {% if pair.maps[1].hidden %}{{ card(pair.maps[0]) }}{% else %}
     <a href="#{{ pair.key }}"><img src="/assets/mods/{{ pair.key }}-both.webp" width="480" height="270" alt=""><b>{{ broken(pair.maps[0].name) }}</b><small{% if out %} class="out"{% endif %}>{{ t('mod_free') if out else t('mod_soon') }} · {{ t('mod_two') }}</small></a>
-  {% endfor %}
+  {% endif %}{% endfor %}
   </nav>
 </div>
-{% for m in mods %}
+{% macro box(m, figures, line, text) %}
 <article class="mod" id="{{ m.key }}">
   <div class="pic">
   {% if m.clip %}
@@ -29,10 +31,10 @@
   </div>
   <div class="about">
     <div class="label">{% if m.url %}{{ t('mod_new') }} · {{ t('mod_free') }}{% else %}{{ t('mod_soon') }}{% endif %}</div>
-    <h2>{{ m.name }}</h2>
-    <p class="line">{{ t('mod_' ~ m.key ~ '_line') }}</p>
-    <p>{{ t('mod_' ~ m.key ~ '_text') }}</p>
-    {% if m.figures %}<div class="stats">{% for n, what in m.figures %}<div><b>{{ n }}</b><span>{{ t(what) }}</span></div>{% endfor %}</div>{% endif %}
+    <h2>{{ broken(m.name) }}</h2>
+    <p class="line">{{ t(line) }}</p>
+    <p>{{ t(text) }}</p>
+    {% if figures %}<div class="stats">{% for n, what in figures %}<div><b>{{ n }}</b><span>{{ t(what) }}</span></div>{% endfor %}</div>{% endif %}
     {% if m.url %}<a class="pv big" href="{{ m.url }}" rel="noopener" target="_blank">{{ icon('steam') | safe }} {{ t('mod_play') }}</a>
     <h3>{{ t('mod_how') }}</h3>
     <ol class="steps">{% for n in (1, 2, 3) %}<li>{{ t('mod_step_' ~ n, name=m.name) }}</li>{% endfor %}</ol>{% endif %}
@@ -50,8 +52,10 @@
   </section>
   {% endif %}
 </article>
-{% endfor %}
+{% endmacro %}
+{% for m in mods %}{{ box(m, m.figures, 'mod_' ~ m.key ~ '_line', 'mod_' ~ m.key ~ '_text') }}{% endfor %}
 {% for pair in twins %}{% set one, two = pair.maps %}
+{% if two.hidden %}{{ box(one, pair.figures, 'twins_' ~ pair.key ~ '_title', 'twins_' ~ pair.key ~ '_alone') }}{% else %}
 <section class="twins" id="{{ pair.key }}">
   <div class="intro" id="{{ two.key }}">
     <div>
@@ -79,7 +83,7 @@
     </article>
   {% endfor %}
 </section>
-{% endfor %}
+{% endif %}{% endfor %}
 <p class="dim more">{{ t('mods_more') }}</p>
 <a href="#maps" class="tomaps" hidden>↑ {{ t('mods_back') }}</a>
 {% endblock %}

@@ -41,9 +41,9 @@ def test_a_menu_of_pictures_goes_to_each_map_and_back(tmp_path):
     menu = menu[:menu.index("</nav>")]
     goes = re.findall(r'href="#([\w-]+)"', menu)
     assert goes == ["lab", "tennis", "scoutz"] and menu.count("<img") == 3
-    assert "Gratis · 2 mapas" in menu and "Próximamente · 2 mapas" in menu
+    assert "Gratis · 2 mapas" in menu and menu.count("2 mapas") == 1
     assert menu.count("Próximamente") == 1 and page.index('class="maps"') < page.index('class="mod"')
-    for key in goes + ["maps", "tennis_cs2", "scoutz_cs2"]:
+    for key in goes + ["maps", "tennis_cs2"]:
         assert page.count(f'id="{key}"') == 1
     back = page[page.index('class="tomaps"') - 20:]
     assert 'href="#maps"' in back[:120] and "hidden" in back[:120]  # shown once the menu is out of sight
@@ -67,7 +67,7 @@ def test_a_box_is_short(tmp_path):
         "/assets/mods/lab-ladder.webp", "/assets/mods/lab-lives.webp", "/assets/mods/lab-guns.webp"]
     about = page[page.index('<div class="about">'):page.index("<section")]
     assert "How to play" in about and about.count("<li>") == 3
-    assert page.count('data-compare') == 2 and 'class="pair"' not in page
+    assert page.count('data-compare') == 1 and 'class="pair"' not in page
 
 
 def test_the_two_tennis_maps_share_a_box_with_a_button_each(tmp_path):
@@ -88,7 +88,20 @@ def test_a_map_with_no_workshop_id_is_coming_soon(tmp_path, monkeypatch):
     assert "3866268084" not in page and page.count("Coming soon") == 1  # its box; the other is out
 
 
-def test_the_next_pair_waits_for_steam_and_names_its_author(tmp_path):
+def test_a_pair_whose_second_map_is_not_ready_shows_the_first_alone(tmp_path):
+    page = read(build(tmp_path), "mods/index.html")
+    assert "scoutz_cs2" not in page and "gravity_<wbr>v2_<wbr>cs2" not in page and "scoutz-both" not in page
+    box = page[page.index('<article class="mod" id="scoutz"'):]
+    box = box[:box.index("</article>")]
+    assert "<h2>scoutzknivez_<wbr>gravity_<wbr>v2</h2>" in box and "scoutz.mp4" in box and "<b>x10</b>" in box
+    assert "Original map by Joey." in box and box.count("Coming soon") == 1
+    assert "steamcommunity" not in box and "How to play" not in box and "both maps" not in box
+
+
+def test_the_pair_comes_back_when_its_second_map_is_ready(tmp_path, monkeypatch):
+    tennis, scoutz = builder.TWINS
+    one, two = scoutz.maps
+    monkeypatch.setattr(builder, "TWINS", [tennis, replace(scoutz, maps=(one, replace(two, hidden=False)))])
     page = read(build(tmp_path), "mods/index.html")
     box = page[page.index('<section class="twins" id="scoutz"'):]
     box = box[:box.index("</section>")]
