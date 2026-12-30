@@ -10,6 +10,7 @@
   {% for m in mods + twins | list %}
     <a href="#{{ m.key }}"{% if m in twins %} data-side="{{ 82 if m == twins[0] else 18 }}"{% endif %}><img src="/assets/mods/{{ m.picture }}" width="800" height="450" alt=""><b>{{ m.name }}</b><small{% if m.url %} class="out"{% endif %}>{{ t('mod_free') if m.url else t('mod_soon') }}</small></a>
   {% endfor %}
+    <div class="next"><i aria-hidden="true">?</i><small>{{ t('mod_soon') }}</small></div>
   </nav>
 </div>
 {% for m in mods %}

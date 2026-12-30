@@ -16,7 +16,7 @@ def test_the_mods_page_in_every_language(tmp_path):
     out = build(tmp_path)
     for lang in ("", "ru/", "pt-br/", "es/", "zh-hans/", "zh-hant/"):
         page = read(out, lang + "mods/index.html")
-        assert page.count(f'href="{WORKSHOP}"') == 1 and "PROPOVCS2 LAB" in page
+        assert page.count(f'href="{WORKSHOP}"') == 1 and "PROPOVCS2 AIMLAB" in page and "PROPOVCS2 LAB" not in page
         for mode in ("GRID", "SIX", "MICRO", "REFLEX", "MOTION", "TRACKING", "SPRAY", "STRAFE"):
             assert f"<b>{mode}</b>" in page
         assert not re.search(r">(mod|lab|tennis)s?_\w+<", page)  # a text with no translation
@@ -31,7 +31,9 @@ def test_a_menu_of_pictures_goes_to_each_map_and_back(tmp_path):
     menu = menu[:menu.index("</nav>")]
     goes = re.findall(r'href="#([\w-]+)"', menu)
     assert goes == ["lab", "tennis", "tennis_cs2"] and menu.count("<img") == 3
-    assert menu.count("Próximamente") == 2 and page.index('class="maps"') < page.index('class="mod"')
+    slot = menu[menu.index('class="next"'):]  # the map after these: not a link, no picture, no name
+    assert "Próximamente" in slot and "href" not in slot and "<img" not in slot
+    assert menu.count("Próximamente") == 3 and page.index('class="maps"') < page.index('class="mod"')
     for key in goes + ["maps"]:
         assert page.count(f'id="{key}"') == 1
     back = page[page.index('class="tomaps"') - 20:]
@@ -64,7 +66,7 @@ def test_a_tennis_map_gets_its_button_with_its_workshop_id(tmp_path, monkeypatch
     one, two = builder.TWINS
     monkeypatch.setattr(builder, "TWINS", (one, replace(two, workshop="42")))
     page = read(build(tmp_path), "mods/index.html")
-    assert page.count("filedetails/?id=42") == 1 and page.count("Coming soon") == 2  # the menu and the box
+    assert page.count("filedetails/?id=42") == 1 and page.count("Coming soon") == 3  # the menu twice, the box
 
 
 def test_every_file_the_mods_use_is_published(tmp_path):
