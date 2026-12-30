@@ -104,34 +104,6 @@
     clips.forEach(function (clip) { watcher.observe(clip); });
   }
 
-  // Two maps from the same camera: drag to compare. The first time it is seen the line
-  // moves by itself, so it is plain that it can be dragged.
-  document.querySelectorAll('[data-compare]').forEach(function (box) {
-    var range = box.querySelector('input'), turn = 0, once;
-    var calm = !window.IntersectionObserver || matchMedia('(prefers-reduced-motion: reduce)').matches;
-    var put = function (value) { range.value = value; box.style.setProperty('--p', value); };
-    var stop = function () { turn++; if (once) once.disconnect(); };
-    var glide = function (wait, ms, at) {
-      var mine = ++turn, start = performance.now() + wait;
-      requestAnimationFrame(function step(now) {
-        if (mine !== turn) return;
-        var part = Math.max(0, Math.min((now - start) / ms, 1));
-        put(at(part));
-        if (part < 1) requestAnimationFrame(step);
-      });
-    };
-    range.addEventListener('pointerdown', stop);
-    range.addEventListener('input', function () { stop(); put(range.value); });
-    if (!calm) {
-      once = new IntersectionObserver(function (entries) {
-        if (!entries[0].isIntersecting) return;
-        stop();
-        glide(0, 2600, function (part) { return 50 + 32 * Math.sin(part * 2 * Math.PI) * (1 - part * .3); });
-      }, {threshold: .6});
-      once.observe(box);
-    }
-  });
-
   // The way back to the menu of maps, while the menu is out of sight.
   var maps = document.querySelector('.maps'), tomaps = document.querySelector('.tomaps');
   if (maps && tomaps && window.IntersectionObserver) {
