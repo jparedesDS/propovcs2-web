@@ -37,7 +37,7 @@
     {% if figures %}<div class="stats">{% for n, what in figures %}<div><b>{{ n }}</b><span>{{ t(what) }}</span></div>{% endfor %}</div>{% endif %}
     {% if m.url %}<a class="pv big" href="{{ m.url }}" rel="noopener" target="_blank">{{ icon('steam') | safe }} {{ t('mod_play') }}</a>
     <h3>{{ t('mod_how') }}</h3>
-    <ol class="steps">{% for n in (1, 2, 3) %}<li>{{ t('mod_step_' ~ n, name=m.name) }}</li>{% endfor %}</ol>{% endif %}
+    <ol class="steps">{# the third is about the LAB's buttons #}{% for n in ((1, 2, 3) if m.modes else (1, 2)) %}<li>{{ t('mod_step_' ~ n, name=m.name) }}</li>{% endfor %}</ol>{% endif %}
   </div>
   {% if m.ladder %}
   <section class="toladder">

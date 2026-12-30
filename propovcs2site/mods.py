@@ -54,7 +54,8 @@ TWINS = [
                     Mod("tennis_cs2", "he_tennis_cs2", "tennis_cs2.jpg", workshop="3866268084",
                         clip="tennis_cs2.mp4")),
          figures=(("68", "twins_grenades"), ("5v5", ""), ("2", "twins_awps"))),
-    Pair("scoutz", (Mod("scoutz", "scoutzknivez_gravity_v2", "scoutz.jpg", clip="scoutz.mp4"),
+    Pair("scoutz", (Mod("scoutz", "scoutzknivez_gravity_v2", "scoutz.jpg", workshop="3866585646",
+                        clip="scoutz.mp4"),
                     # Later: its graphics are being improved (owner, 30/12/2026). To bring it back:
                     # new pictures and clip in static/mods/ (scoutz-both.webp too), and no `hidden`.
                     Mod("scoutz_cs2", "scoutzknivez_gravity_v2_cs2", "scoutz_cs2.jpg",
