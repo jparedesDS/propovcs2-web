@@ -58,6 +58,18 @@ def test_all_about_a_map_is_in_its_own_box(tmp_path):
     assert "<h3>LADDER MODE" in box and 'href="/ladder/"' in box
 
 
+def test_a_box_is_short(tmp_path):
+    """Each box fits on a screen (owner, 30/12/2026): the pictures are small, under the clip, and
+    open in full; the steps are beside it; a pair's clips are beside the comparison."""
+    page = read(build(tmp_path), "mods/index.html")
+    beside = page[page.index('<div class="pic">'):page.index('<div class="about">')]
+    assert re.findall(r'<a href="(/assets/mods/[\w.-]+)" target="_blank"><img src="\1"', beside) == [
+        "/assets/mods/lab-ladder.webp", "/assets/mods/lab-lives.webp", "/assets/mods/lab-guns.webp"]
+    about = page[page.index('<div class="about">'):page.index("<section")]
+    assert "How to play" in about and about.count("<li>") == 3
+    assert page.count('data-compare') == 2 and 'class="pair"' not in page
+
+
 def test_the_two_tennis_maps_share_a_box_with_a_button_each(tmp_path):
     page = read(build(tmp_path), "mods/index.html")
     box = page[page.index('class="twins"'):]

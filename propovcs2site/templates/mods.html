@@ -25,6 +25,7 @@
   {% else %}
     <img src="/assets/mods/{{ m.picture }}" width="800" height="400" alt="" loading="lazy">
   {% endif %}
+  {% if m.shots %}<div class="shots">{% for shot in m.shots %}<a href="/assets/mods/{{ shot }}" target="_blank"><img src="/assets/mods/{{ shot }}" width="960" height="540" alt="{{ m.name }}" loading="lazy"></a>{% endfor %}</div>{% endif %}
   </div>
   <div class="about">
     <div class="label">{% if m.url %}{{ t('mod_new') }} · {{ t('mod_free') }}{% else %}{{ t('mod_soon') }}{% endif %}</div>
@@ -32,14 +33,10 @@
     <p class="line">{{ t('mod_' ~ m.key ~ '_line') }}</p>
     <p>{{ t('mod_' ~ m.key ~ '_text') }}</p>
     {% if m.figures %}<div class="stats">{% for n, what in m.figures %}<div><b>{{ n }}</b><span>{{ t(what) }}</span></div>{% endfor %}</div>{% endif %}
-    {% if m.url %}<a class="pv big" href="{{ m.url }}" rel="noopener" target="_blank">{{ icon('steam') | safe }} {{ t('mod_play') }}</a>{% endif %}
-  </div>
-  {% if m.url %}
-  <section>
+    {% if m.url %}<a class="pv big" href="{{ m.url }}" rel="noopener" target="_blank">{{ icon('steam') | safe }} {{ t('mod_play') }}</a>
     <h3>{{ t('mod_how') }}</h3>
-    <ol class="steps">{% for n in (1, 2, 3) %}<li>{{ t('mod_step_' ~ n, name=m.name) }}</li>{% endfor %}</ol>
-  </section>
-  {% endif %}
+    <ol class="steps">{% for n in (1, 2, 3) %}<li>{{ t('mod_step_' ~ n, name=m.name) }}</li>{% endfor %}</ol>{% endif %}
+  </div>
   {% if m.ladder %}
   <section class="toladder">
     <div><h3>LADDER MODE <span class="label">{{ t('mod_new') }}</span></h3><p>{{ t('mod_ladder_text') }}</p></div>
@@ -52,7 +49,6 @@
     <div class="modes">{% for mode in m.modes %}<div><b>{{ mode }}</b><p>{{ t('mod_' ~ m.key ~ '_' ~ mode) }}</p></div>{% endfor %}</div>
   </section>
   {% endif %}
-  {% if m.shots %}<div class="shots">{% for shot in m.shots %}<img src="/assets/mods/{{ shot }}" width="960" height="540" alt="{{ m.name }}" loading="lazy">{% endfor %}</div>{% endif %}
 </article>
 {% endfor %}
 {% for pair in twins %}{% set one, two = pair.maps %}
@@ -72,7 +68,6 @@
     <input type="range" min="0" max="100" step="0.5" value="50" aria-label="{{ t('twins_drag') }}: {{ one.name }} / {{ two.name }}">
     <span class="knob" aria-hidden="true">‹ ›</span>
   </div>
-  <div class="pair">
   {% for m in pair.maps %}
     <article>
       <video data-clip muted loop playsinline controls preload="none" width="800" height="450" poster="/assets/mods/{{ m.picture }}" src="/assets/mods/{{ m.clip }}" aria-label="{{ m.name }}"></video>
@@ -83,7 +78,6 @@
       {% if m.url %}<a class="pv big" href="{{ m.url }}" rel="noopener" target="_blank">{{ icon('steam') | safe }} {{ t('mod_play') }}</a>{% endif %}
     </article>
   {% endfor %}
-  </div>
 </section>
 {% endfor %}
 <p class="dim more">{{ t('mods_more') }}</p>
