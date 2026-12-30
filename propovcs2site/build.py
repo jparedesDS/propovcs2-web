@@ -22,6 +22,7 @@ from propovcs2site import i18n
 from propovcs2site.compat import SiteConfig
 from propovcs2site.check import problems
 from propovcs2site.crosshair import crosshair_style, crosshair_svg, decode
+from propovcs2site.mods import MODS
 from propovcs2site.data import PlayerPage, SiteData, console_line, preview_cvars, teams
 
 HERE = Path(__file__).resolve().parent
@@ -291,6 +292,7 @@ class _Site:
                                              CHANNEL))
         self.env.filters["human"] = human_date
         self.env.globals["icon"] = _icon
+        self.env.globals["newest_mod"] = next((m for m in MODS if m.url), None)
         self.env.globals.update(player_ld=player_ld, cm360=cm360, site_base=self.base,
                                 change_labels=CHANGE_LABELS)
         self.env.globals["change_labels"] = CHANGE_LABELS
@@ -335,6 +337,8 @@ class _Site:
         for font in sorted(fonts.glob("*.woff2")) + sorted(fonts.glob("OFL*.txt")):
             shutil.copyfile(font, assets / "fonts" / font.name)
             self.written.append(f"assets/fonts/{font.name}")
+        shutil.copytree(HERE / "static" / "mods", assets / "mods")
+        self.written += [f"assets/mods/{f.name}" for f in sorted((assets / "mods").iterdir())]
         from propovcs2site.countries import iso
 
         flags = HERE / "static" / "flags"  # flag-icons (MIT): the players' countries only
@@ -511,6 +515,7 @@ def build(data: SiteData, cfg: SiteConfig, out: Path, fonts_dir: Path,
         site.page("videos.html", lang, "videos/", nav="videos",
                   povs=sorted((v for p in players for v in p.povs), key=lambda v: -v.published)[:24],
                   by_steam=_owners(players), **common)
+        site.page("mods.html", lang, "mods/", nav="mods", mods=MODS, **common)
         for player in players:
             updated = max(player.code_source[1], player.commands_source[1], player.last_pov)
             site.page("player.html", lang, f"players/{player.slug}/", nav="players", p=player,
@@ -525,7 +530,7 @@ def build(data: SiteData, cfg: SiteConfig, out: Path, fonts_dir: Path,
                           target=f"{i18n.prefix(lang)}/?team={quote_plus(team.name)}")
     for player in players:
         site.write_cfg(player)
-    paths = ["", "crosshairs/", "gear/", "videos/"]
+    paths = ["", "crosshairs/", "gear/", "videos/", "mods/"]
     paths += [f"players/{p.slug}/" for p in players if not empty_page(p)]
     site.page("404.html", "en", "", rel="404.html", players=players)
     privacy = ["privacy/"] + (["es/privacy/"] if "es" in site.langs else [])
