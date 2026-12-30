@@ -50,26 +50,31 @@ def test_a_menu_of_pictures_goes_to_each_map_and_back(tmp_path):
 
 def test_all_about_a_map_is_in_its_own_box(tmp_path):
     page = read(build(tmp_path), "mods/index.html")
-    box = page[page.index('<article class="mod"'):]
-    box = box[:box.index("</article>")]
+    box = box_of(page, "lab")
     assert "How to play" in box and box.count("<li>") == 3
     assert "<b>GRID</b>" in box and "<b>STRAFE</b>" in box and "lab-ladder.webp" in box and "lab-lives.webp" in box
     assert "<h3>LADDER MODE" in box and 'href="/ladder/"' in box
 
 
-def test_a_box_is_short(tmp_path):
-    """Each box fits on a screen (owner, 30/12/2026): the pictures are small, under the clip, and
-    open in full; the steps are beside it."""
-    page = read(build(tmp_path), "mods/index.html")
-    beside = page[page.index('<div class="pic">'):page.index('<div class="about">')]
-    assert re.findall(r'<a href="(/assets/mods/[\w.-]+)" target="_blank"><img src="\1"', beside) == [
+def test_the_labs_box_is_as_short_as_the_others(tmp_path):
+    """LADDER MODE is beside the Steam button; the modes and the pictures, under a bar that opens
+    them: a <details> right before their section, with no script (owner, 30/12/2026)."""
+    box = box_of(read(build(tmp_path), "mods/index.html"), "lab")
+    order = [box.index(x) for x in ("steamcommunity", 'class="beside"', "How to play", "<h3>LADDER MODE",
+                                    'href="/ladder/"', "The eight modes", "</details>\n  <section>", "<b>GRID</b>")]
+    assert order == sorted(order)
+    assert re.findall(r'<a href="(/assets/mods/[\w.-]+)" target="_blank"><img src="\1"', box[order[-1]:]) == [
         "/assets/mods/lab-ladder.webp", "/assets/mods/lab-lives.webp", "/assets/mods/lab-guns.webp"]
-    about = page[page.index('<div class="about">'):page.index("<section")]
-    assert "How to play" in about and about.count("<li>") == 3
+
+
+def test_the_menu_calls_the_section_workshop(tmp_path):
+    out = build(tmp_path)
+    for lang, name in (("", "Workshop"), ("es/", "Workshop"), ("ru/", "Workshop"), ("zh-hans/", "创意工坊")):
+        assert f'<a href="/{lang}mods/">{name}</a>' in read(out, lang + "index.html")
 
 
 def box_of(page, key):
-    box = page[page.index(f'<article class="mod" id="{key}"'):]
+    box = page[re.search(rf'<article class="mod[^"]*" id="{key}"', page).start():]
     return box[:box.index("</article>")]
 
 

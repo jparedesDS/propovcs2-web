@@ -50,7 +50,8 @@ def test_the_signature_is_not_in_the_browser(tmp_path):
 
 def test_capitals_lead_to_the_page(tmp_path):
     page = read(build(tmp_path), "404.html")
-    assert "toLowerCase()" in page and "[A-Z]" in page
+    assert "location.pathname.toLowerCase()" in page and "to !== location.pathname" in page  # no loop
+    assert "workshop" in page  # the menu's name for /mods/
 
 
 def test_privacy_says_what_is_kept(tmp_path):

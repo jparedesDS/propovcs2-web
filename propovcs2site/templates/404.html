@@ -2,8 +2,10 @@
 {% block title %}Page not found | Pro POV CS2{% endblock %}
 {% block description %}Pro POV CS2{% endblock %}
 {% block head %}<meta name="robots" content="noindex">
-<script>/* The map shows PROPOVCS2.COM/LADDER, and GitHub Pages tells capitals apart. */
-if (/[A-Z]/.test(location.pathname)) location.replace(location.pathname.toLowerCase() + location.search + location.hash);</script>{% endblock %}
+<script>/* The map shows PROPOVCS2.COM/LADDER, and GitHub Pages tells capitals apart.
+   /workshop/ is what the menu calls /mods/. */
+var to = location.pathname.toLowerCase().replace(/^(\/[a-z-]+)?\/workshop\/?$/, '$1/mods/');
+if (to !== location.pathname) location.replace(to + location.search + location.hash);</script>{% endblock %}
 {% block main %}
 <h1 style="margin-top:30px">404</h1>
 <p class="lead">This page does not exist (any more). The pros' settings are one click away.</p>

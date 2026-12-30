@@ -15,14 +15,17 @@
   </nav>
 </div>
 {% for m in mods %}
-<article class="mod" id="{{ m.key }}">
+{% macro how() %}
+    <h3>{{ t('mod_how') }}</h3>
+    <ol class="steps">{# the third is about the LAB's buttons #}{% for n in ((1, 2, 3) if m.modes else (1, 2)) %}<li>{{ t('mod_step_' ~ n, name=m.name) }}</li>{% endfor %}</ol>
+{% endmacro %}
+<article class="mod{% if m.ladder %} three{% endif %}" id="{{ m.key }}">
   <div class="pic">
   {% if m.clip %}
     <video data-clip muted loop playsinline controls preload="none" width="1280" height="720" poster="/assets/mods/{{ m.picture }}" src="/assets/mods/{{ m.clip }}" aria-label="{{ m.name }}"></video>
   {% else %}
     <img src="/assets/mods/{{ m.picture }}" width="800" height="400" alt="" loading="lazy">
   {% endif %}
-  {% if m.shots %}<div class="shots">{% for shot in m.shots %}<a href="/assets/mods/{{ shot }}" target="_blank"><img src="/assets/mods/{{ shot }}" width="960" height="540" alt="{{ m.name }}" loading="lazy"></a>{% endfor %}</div>{% endif %}
   </div>
   <div class="about">
     <div class="label">{% if m.url %}{{ t('mod_new') }} · {{ t('mod_free') }}{% else %}{{ t('mod_soon') }}{% endif %}</div>
@@ -30,20 +33,20 @@
     <p class="line">{{ t('mod_' ~ m.key ~ '_line') }}</p>
     <p>{{ t('mod_' ~ m.key ~ '_text') }}</p>
     {% if m.figures %}<div class="stats">{% for n, what in m.figures %}<div><b>{{ n }}</b>{% if what %}<span>{{ t(what) }}</span>{% endif %}</div>{% endfor %}</div>{% endif %}
-    {% if m.url %}<a class="pv big" href="{{ m.url }}" rel="noopener" target="_blank">{{ icon('steam') | safe }} {{ t('mod_play') }}</a>
-    <h3>{{ t('mod_how') }}</h3>
-    <ol class="steps">{# the third is about the LAB's buttons #}{% for n in ((1, 2, 3) if m.modes else (1, 2)) %}<li>{{ t('mod_step_' ~ n, name=m.name) }}</li>{% endfor %}</ol>{% endif %}
+    {% if m.url %}<a class="pv big" href="{{ m.url }}" rel="noopener" target="_blank">{{ icon('steam') | safe }} {{ t('mod_play') }}</a>{% if not m.ladder %}{{ how() }}{% endif %}{% endif %}
   </div>
   {% if m.ladder %}
-  <section class="toladder">
-    <div><h3>LADDER MODE <span class="label">{{ t('mod_new') }}</span></h3><p>{{ t('mod_ladder_text') }}</p></div>
-    <a class="pv big" href="{{ prefix }}/ladder/">{{ t('mod_ladder_go') }}</a>
-  </section>
+  <div class="beside">
+    <div>{{ how() }}</div>
+    <div><h3>LADDER MODE <span class="label">{{ t('mod_new') }}</span></h3>
+    <p>{{ t('mod_ladder_text') }} <a href="{{ prefix }}/ladder/">{{ t('mod_ladder_go') }} →</a></p></div>
+  </div>
   {% endif %}
   {% if m.modes %}
+  <details class="unfold"><summary><b>{{ t('mod_modes_title') }}</b> <small>{{ m.modes | join(' · ') }}</small></summary></details>
   <section>
-    <h3>{{ t('mod_modes_title') }}</h3>
     <div class="modes">{% for mode in m.modes %}<div><b>{{ mode }}</b><p>{{ t('mod_' ~ m.key ~ '_' ~ mode) }}</p></div>{% endfor %}</div>
+  {% if m.shots %}<div class="shots">{% for shot in m.shots %}<a href="/assets/mods/{{ shot }}" target="_blank"><img src="/assets/mods/{{ shot }}" width="960" height="540" alt="{{ m.name }}" loading="lazy"></a>{% endfor %}</div>{% endif %}
   </section>
   {% endif %}
 </article>
