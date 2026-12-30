@@ -25,9 +25,22 @@ def test_the_mods_page_in_every_language(tmp_path):
     assert "https://propovcs2.com/es/mods/" in read(out, "sitemap.xml")
 
 
+def test_a_menu_of_pictures_goes_to_each_map_and_back(tmp_path):
+    page = read(build(tmp_path), "es/mods/index.html")
+    menu = page[page.index('class="maps"'):]
+    menu = menu[:menu.index("</nav>")]
+    goes = re.findall(r'href="#([\w-]+)"', menu)
+    assert goes == ["lab", "tennis", "tennis_cs2"] and menu.count("<img") == 3
+    assert menu.count("Próximamente") == 2 and page.index('class="maps"') < page.index('class="mod"')
+    for key in goes + ["maps"]:
+        assert page.count(f'id="{key}"') == 1
+    back = page[page.index('class="tomaps"') - 20:]
+    assert 'href="#maps"' in back[:120] and "hidden" in back[:120]  # shown once the menu is out of sight
+
+
 def test_all_about_a_map_is_in_its_own_box(tmp_path):
     page = read(build(tmp_path), "mods/index.html")
-    box = page[page.index('<article class="mod">'):]
+    box = page[page.index('<article class="mod"'):]
     box = box[:box.index("</article>")]
     assert "How to play" in box and box.count("<li>") == 3
     assert "<b>GRID</b>" in box and "<b>STRAFE</b>" in box and "lab-modes.webp" in box
@@ -51,7 +64,7 @@ def test_a_tennis_map_gets_its_button_with_its_workshop_id(tmp_path, monkeypatch
     one, two = builder.TWINS
     monkeypatch.setattr(builder, "TWINS", (one, replace(two, workshop="42")))
     page = read(build(tmp_path), "mods/index.html")
-    assert page.count("filedetails/?id=42") == 1 and page.count("Coming soon") == 1
+    assert page.count("filedetails/?id=42") == 1 and page.count("Coming soon") == 2  # the menu and the box
 
 
 def test_every_file_the_mods_use_is_published(tmp_path):

@@ -107,25 +107,49 @@
   // Two maps from the same camera: drag to compare. The first time it is seen the line
   // moves by itself, so it is plain that it can be dragged.
   document.querySelectorAll('[data-compare]').forEach(function (box) {
-    var range = box.querySelector('input'), touched = false;
-    var cut = function (value) { box.style.setProperty('--p', value); };
-    range.addEventListener('input', function () { touched = true; cut(range.value); });
-    range.addEventListener('pointerdown', function () { touched = true; });
-    if (!window.IntersectionObserver || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    var once = new IntersectionObserver(function (entries) {
-      if (!entries[0].isIntersecting) return;
-      once.disconnect();
-      var start = performance.now();
+    var range = box.querySelector('input'), turn = 0, once;
+    var calm = !window.IntersectionObserver || matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var put = function (value) { range.value = value; box.style.setProperty('--p', value); };
+    var stop = function () { turn++; if (once) once.disconnect(); };
+    var glide = function (wait, ms, at) {
+      var mine = ++turn, start = performance.now() + wait;
       requestAnimationFrame(function step(now) {
-        var part = Math.max(0, Math.min((now - start) / 2600, 1));
-        if (touched) return;
-        range.value = 50 + 32 * Math.sin(part * 2 * Math.PI) * (1 - part * .3);
-        cut(range.value);
+        if (mine !== turn) return;
+        var part = Math.max(0, Math.min((now - start) / ms, 1));
+        put(at(part));
         if (part < 1) requestAnimationFrame(step);
       });
-    }, {threshold: .6});
-    once.observe(box);
+    };
+    range.addEventListener('pointerdown', stop);
+    range.addEventListener('input', function () { stop(); put(range.value); });
+    if (!calm) {
+      once = new IntersectionObserver(function (entries) {
+        if (!entries[0].isIntersecting) return;
+        stop();
+        glide(0, 2600, function (part) { return 50 + 32 * Math.sin(part * 2 * Math.PI) * (1 - part * .3); });
+      }, {threshold: .6});
+      once.observe(box);
+    }
+    // Chosen in the menu of maps: the line moves over to show that one.
+    document.querySelectorAll('.maps [data-side]').forEach(function (link) {
+      var show = function () {
+        var from = +range.value, side = +link.getAttribute('data-side');
+        stop();
+        if (calm) put(side);
+        else glide(500, 900, function (part) { return from + (side - from) * part * part * (3 - 2 * part); });
+      };
+      link.addEventListener('click', show);
+      if (location.hash === link.hash) show();
+    });
   });
+
+  // The way back to the menu of maps, while the menu is out of sight.
+  var maps = document.querySelector('.maps'), tomaps = document.querySelector('.tomaps');
+  if (maps && tomaps && window.IntersectionObserver) {
+    new IntersectionObserver(function (entries) {
+      tomaps.hidden = entries[entries.length - 1].isIntersecting;
+    }).observe(maps);
+  }
 
   // The mobile menu.
   document.querySelectorAll('[data-menu]').forEach(function (button) {
