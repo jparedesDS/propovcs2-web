@@ -13,7 +13,8 @@ class Mod:
     name: str
     picture: str  # static/mods/
     workshop: str = ""  # the Steam Workshop id
-    waiting: bool = False  # Steam is reviewing it and nobody can open it: no notice
+    waiting: bool = False  # Steam is reviewing it and nobody can open it: no notice,
+    # and, when it is the first map, /mods/ and /ladder/ are out of the menu, the sitemap and Google
     clip: str = ""  # a short video without sound, static/mods/
     figures: tuple[tuple[str, str], ...] = ()  # (number, i18n key)
     modes: tuple[str, ...] = ()  # each one's text: i18n mod_<key>_<mode>
