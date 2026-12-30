@@ -150,6 +150,13 @@
   {
    "at": 1798588800.0,
    "key": "Crosshair",
+   "name": "X5G7V",
+   "new": "CSwXddhGqBrC2XxYXWX3zbDnCz8e3MnDOyhaN7XKRe3Wab",
+   "old": "CS6X7OvtzymyRxuxewXcLmrGQtcrAt3MVi3yYQXGV5bq8E"
+  },
+  {
+   "at": 1798588800.0,
+   "key": "Crosshair",
    "name": "shg",
    "new": "CSSVnmQEeGw8yzM97qwQCXDKUUipTRsnQvn2aUNjGUEbbX",
    "old": "CSTw4CEOmPAQAkTRQ37wMvqLnQcjGGdAcBOwzeZoONzu3X"
@@ -2092,13 +2099,6 @@
    "name": "luchov",
    "new": "ZOWIE EC2-EW",
    "old": "Logitech G Pro X Superlight 2 White"
-  },
-  {
-   "at": 1797249985.0293686,
-   "key": "Mousepad",
-   "name": "luchov",
-   "new": "Zowie Mousepad (Unreleased)",
-   "old": "ZOWIE G-SR"
   }
  ],
  "gone": [
@@ -18570,9 +18570,9 @@
     "at": 1793122584.9366374,
     "code": "CSUxjvBKxbaTKG5sfdufqzDvzeAiaTuveQmT6XFOvWmvAc"
    },
-   "modified": 1795109029.0,
+   "modified": 1798666531.0,
    "prosettings": {
-    "checked_at": 1797990192.5823784,
+    "checked_at": 1798675143.2386663,
     "cvars": {
      "cl_crosshair_drawoutline": "0",
      "cl_crosshair_dynamic_maxdist_splitratio": "1",
@@ -18638,7 +18638,7 @@
    },
    "tried": {
     "cybershoke": 1798565729.513318,
-    "prosettings": 1797990192.5823784
+    "prosettings": 1798675143.2386663
    }
   },
   "naf": {
@@ -27874,12 +27874,12 @@
   },
   "x5g7v": {
    "crosshair": {
-    "at": 1797768829.2654283,
-    "code": "CS6X7OvtzymyRxuxewXcLmrGQtcrAt3MVi3yYQXGV5bq8E"
+    "at": 1798588800.0,
+    "code": "CSwXddhGqBrC2XxYXWX3zbDnCz8e3MnDOyhaN7XKRe3Wab"
    },
    "cybershoke": {
-    "checked_at": 1798594948.8138807,
-    "code": "CS4qW99hjXOm87M6FucN3jBBqX6E6qLMXbMmqveyqEOPLX",
+    "checked_at": 1798675143.2386663,
+    "code": "CScZnfztMPCCQSpxBq77D5q9n6cdsb7X8x6KyRbhUSRUPH",
     "cvars": {
      "cl_crosshair_drawoutline": "0",
      "cl_crosshair_dynamic_maxdist_splitratio": "1",
@@ -27887,15 +27887,15 @@
      "cl_crosshair_dynamic_splitalpha_outermod": "1",
      "cl_crosshair_dynamic_splitdist": "3",
      "cl_crosshair_dynamic_spread_limit": "227",
-     "cl_crosshair_gap": "1",
+     "cl_crosshair_gap": "2",
      "cl_crosshair_length": "2",
      "cl_crosshair_recoil": "0",
      "cl_crosshair_t": "0",
-     "cl_crosshair_thickness": "2",
+     "cl_crosshair_thickness": "3",
      "cl_crosshairalpha": "255",
      "cl_crosshaircolor_a": "255",
-     "cl_crosshaircolor_b": "255",
-     "cl_crosshaircolor_g": "252",
+     "cl_crosshaircolor_b": "145",
+     "cl_crosshaircolor_g": "255",
      "cl_crosshaircolor_r": "0",
      "cl_crosshairdot": "0",
      "cl_crosshairoutline_a": "255",
@@ -27924,10 +27924,10 @@
      "zoom_sensitivity_ratio": "1"
     },
     "steamid": "76561198197951546",
-    "updated": "2026-12-08"
+    "updated": "2026-12-30"
    },
    "tried": {
-    "cybershoke": 1798594948.8138807
+    "cybershoke": 1798675143.2386663
    }
   },
   "xant3r": {
@@ -29288,7 +29288,7 @@
     "code": "CSAEKdatyxyWi78fN5TjTKEMyJ3P59VHNqrVAW7yuKT4PF"
    },
    "cybershoke": {
-    "checked_at": 1798594948.8138807,
+    "checked_at": 1798675143.2386663,
     "code": "CS8VjOphiWaKPGZow2YTBJXFPxTny7oGPjBJR3EiGUEbbX",
     "cvars": {
      "cl_crosshair_drawoutline": "0",
@@ -29337,7 +29337,7 @@
     "updated": "2026-12-13"
    },
    "tried": {
-    "cybershoke": 1798594948.8138807
+    "cybershoke": 1798675143.2386663
    }
   },
   "z1nny": {
@@ -30103,7 +30103,7 @@
     "code": "CSDDxaz49McWqkVaHKeQ6KWhRuCJiVnM9B36N3EiGUEbbX"
    },
    "cybershoke": {
-    "checked_at": 1798594948.8138807,
+    "checked_at": 1798675143.2386663,
     "code": "CSDDxaz49McWqkVaHKeQ6KWhRuCJiVnM9B36N3EiGUEbbX",
     "cvars": {
      "cl_crosshair_drawoutline": "0",
@@ -30152,7 +30152,7 @@
     "updated": "2026-12-18"
    },
    "tried": {
-    "cybershoke": 1798594948.8138807
+    "cybershoke": 1798675143.2386663
    }
   },
   "zywoo": {
@@ -30305,7 +30305,7 @@
    }
   }
  },
- "sitemap": 1798648825.0,
+ "sitemap": 1798666602.0,
  "videos_at": 1798634085.8669386,
  "views": {}
 }
