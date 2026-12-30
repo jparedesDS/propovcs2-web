@@ -19,4 +19,4 @@ PLAYERS_URL = "https://propovcs2.com/players.json"
 [[d1_databases]]
 binding = "DB"
 database_name = "propovcs2-ladder"
-database_id = "00000000-0000-0000-0000-000000000000"
+database_id = "efe42e59-3954-41b9-b0e2-8d5bc6e23f79"

@@ -1,9 +1,19 @@
 """The maps the channel makes for CS2: their page and the notice of the newest (30/12/2026)."""
 import re
+from dataclasses import replace
 
+import pytest
 from test_new_look import build, read
 
+from propovcs2site import build as builder
+
 WORKSHOP = "https://steamcommunity.com/sharedfiles/filedetails/?id=3866184653"
+
+
+@pytest.fixture(autouse=True)
+def maps_out(monkeypatch):
+    """The pages as they are once Steam has approved the map."""
+    monkeypatch.setattr(builder, "MODS", [replace(builder.MODS[0], waiting=False), *builder.MODS[1:]])
 
 
 def test_the_cookies_question_is_one_short_line():
@@ -33,7 +43,7 @@ def test_a_menu_of_pictures_goes_to_each_map_and_back(tmp_path):
     assert goes == ["lab", "tennis", "tennis_cs2"] and menu.count("<img") == 3
     slot = menu[menu.index('class="next"'):]  # the map after these: not a link, no picture, no name
     assert "Próximamente" in slot and "href" not in slot and "<img" not in slot
-    assert menu.count("Próximamente") == 3 and page.index('class="maps"') < page.index('class="mod"')
+    assert menu.count("Próximamente") == 1 and page.index('class="maps"') < page.index('class="mod"')
     for key in goes + ["maps"]:
         assert page.count(f'id="{key}"') == 1
     back = page[page.index('class="tomaps"') - 20:]
@@ -49,25 +59,21 @@ def test_all_about_a_map_is_in_its_own_box(tmp_path):
     assert "<h3>LADDER MODE" in box and 'href="/ladder/"' in box
 
 
-def test_the_two_tennis_maps_share_a_box_and_have_no_link_yet(tmp_path):
+def test_the_two_tennis_maps_share_a_box_with_a_button_each(tmp_path):
     page = read(build(tmp_path), "mods/index.html")
     box = page[page.index('class="twins"'):]
     box = box[:box.index("</section>")]
     assert "<h3>he_tennis</h3>" in box and "<h3>he_tennis_cs2</h3>" in box
-    assert box.count("Coming soon") == 2 and "href=" not in box
+    assert box.count("?id=3866267780") == box.count("?id=3866268084") == 1 and "Coming soon" not in box
     assert 'type="range"' in box and "tennis.webp" in box and "tennis_cs2.webp" in box  # drag to compare
     assert "github.com" not in page  # their repos are private: a link would be a 404
 
 
-def test_a_tennis_map_gets_its_button_with_its_workshop_id(tmp_path, monkeypatch):
-    from dataclasses import replace
-
-    from propovcs2site import build as builder
-
+def test_a_map_with_no_workshop_id_is_coming_soon(tmp_path, monkeypatch):
     one, two = builder.TWINS
-    monkeypatch.setattr(builder, "TWINS", (one, replace(two, workshop="42")))
+    monkeypatch.setattr(builder, "TWINS", (one, replace(two, workshop="")))
     page = read(build(tmp_path), "mods/index.html")
-    assert page.count("filedetails/?id=42") == 1 and page.count("Coming soon") == 3  # the menu twice, the box
+    assert "3866268084" not in page and page.count("Coming soon") == 3  # the menu twice, the box
 
 
 def test_every_file_the_mods_use_is_published(tmp_path):
@@ -76,6 +82,18 @@ def test_every_file_the_mods_use_is_published(tmp_path):
     assert len(used) >= 6
     for path in used:
         assert (out / path.lstrip("/")).is_file(), path
+
+
+def test_the_maps_pages_are_hidden_while_steam_reviews_the_map(tmp_path, monkeypatch):
+    monkeypatch.setattr(builder, "MODS", [replace(builder.MODS[0], waiting=True)])
+    out = build(tmp_path)
+    home = read(out, "es/index.html")
+    assert 'id="promo"' not in home and "/mods/" not in home and "/ladder/" not in home
+    assert "/mods/" not in read(out, "sitemap.xml") and "/ladder/" not in read(out, "sitemap.xml")
+    # Their addresses still work: the map and its Steam page lead to them.
+    for rel in ("es/mods/index.html", "es/ladder/index.html"):
+        assert '<meta name="robots" content="noindex">' in read(out, rel)
+    assert "noindex" not in home
 
 
 def test_the_notice_is_on_the_pages_people_enter_by(tmp_path):

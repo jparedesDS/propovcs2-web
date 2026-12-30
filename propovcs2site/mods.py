@@ -13,6 +13,8 @@ class Mod:
     name: str
     picture: str  # static/mods/
     workshop: str = ""  # the Steam Workshop id
+    waiting: bool = False  # Steam is reviewing it and nobody can open it: no notice,
+    # and, when it is the first map, /mods/ and /ladder/ are out of the menu, the sitemap and Google
     clip: str = ""  # a short video without sound, static/mods/
     figures: tuple[tuple[str, str], ...] = ()  # (number, i18n key)
     modes: tuple[str, ...] = ()  # each one's text: i18n mod_<key>_<mode>
@@ -26,7 +28,7 @@ class Mod:
 
 
 MODS = [
-    Mod("lab", "PROPOVCS2 LAB", "lab.jpg", workshop="3866184653", clip="lab.mp4",
+    Mod("lab", "PROPOVCS2 LAB", "lab.jpg", workshop="3866184653", waiting=True, clip="lab.mp4",
         figures=(("8", "mod_modes"), ("5", "mod_levels"), ("12", "mod_guns")),
         modes=("GRID", "SIX", "MICRO", "REFLEX", "MOTION", "TRACKING", "SPRAY", "STRAFE"),
         shots=("lab-ladder.webp", "lab-lives.webp", "lab-guns.webp"), ladder=True),
@@ -34,5 +36,6 @@ MODS = [
 
 # One court with two looks, in one box: `<key>.webp` are pictures from the same camera,
 # compared by dragging. Each map gets its button with its own Workshop id.
-TWINS = (Mod("tennis", "he_tennis", "tennis.jpg", clip="tennis.mp4"),
-         Mod("tennis_cs2", "he_tennis_cs2", "tennis_cs2.jpg", clip="tennis_cs2.mp4"))
+TWINS = (Mod("tennis", "he_tennis", "tennis.jpg", workshop="3866267780", clip="tennis.mp4"),
+         Mod("tennis_cs2", "he_tennis_cs2", "tennis_cs2.jpg", workshop="3866268084",
+             clip="tennis_cs2.mp4"))
