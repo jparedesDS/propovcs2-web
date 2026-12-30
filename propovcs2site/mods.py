@@ -19,6 +19,7 @@ class Mod:
     figures: tuple[tuple[str, str], ...] = ()  # (number, i18n key)
     modes: tuple[str, ...] = ()  # each one's text: i18n mod_<key>_<mode>
     shots: tuple[str, ...] = ()  # static/mods/
+    hidden: bool = False  # the second map of a pair, not ready: the first one shows alone
     ladder: bool = False  # it has LADDER MODE, whose table is /ladder/
 
     @property
@@ -39,7 +40,9 @@ MODS = [
 class Pair:
     """One map with two looks, in one box: `<map's key>.webp` are pictures from the same camera,
     compared by dragging, and `<key>-both.webp` is the two of them for the menu. Each map gets
-    its button with its own Workshop id. Texts: i18n twins_<key>_title and twins_<key>_text."""
+    its button with its own Workshop id. Texts: i18n twins_<key>_title and twins_<key>_text.
+    While the second map is `hidden` the first has a box like any other map's, whose text is
+    twins_<key>_alone: nothing on the page says there are two."""
     key: str
     maps: tuple[Mod, Mod]
     figures: tuple[tuple[str, str], ...]  # (number, i18n key or "")
@@ -52,8 +55,10 @@ TWINS = [
                         clip="tennis_cs2.mp4")),
          figures=(("68", "twins_grenades"), ("5v5", ""), ("2", "twins_awps"))),
     Pair("scoutz", (Mod("scoutz", "scoutzknivez_gravity_v2", "scoutz.jpg", clip="scoutz.mp4"),
+                    # Later: its graphics are being improved (owner, 30/12/2026). To bring it back:
+                    # new pictures and clip in static/mods/ (scoutz-both.webp too), and no `hidden`.
                     Mod("scoutz_cs2", "scoutzknivez_gravity_v2_cs2", "scoutz_cs2.jpg",
-                        clip="scoutz_cs2.mp4")),
+                        clip="scoutz_cs2.mp4", hidden=True)),
          figures=(("x10", "twins_jump"), ("10", "twins_bullets"), ("1:1", "twins_scale")),
          labels=("1.6", "CS2")),
 ]
