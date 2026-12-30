@@ -45,7 +45,8 @@ def test_all_about_a_map_is_in_its_own_box(tmp_path):
     box = page[page.index('<article class="mod"'):]
     box = box[:box.index("</article>")]
     assert "How to play" in box and box.count("<li>") == 3
-    assert "<b>GRID</b>" in box and "<b>STRAFE</b>" in box and "lab-modes.webp" in box
+    assert "<b>GRID</b>" in box and "<b>STRAFE</b>" in box and "lab-ladder.webp" in box and "lab-lives.webp" in box
+    assert "<h3>LADDER MODE" in box and 'href="/ladder/"' in box
 
 
 def test_the_two_tennis_maps_share_a_box_and_have_no_link_yet(tmp_path):

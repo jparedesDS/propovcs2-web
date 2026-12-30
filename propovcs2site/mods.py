@@ -17,6 +17,7 @@ class Mod:
     figures: tuple[tuple[str, str], ...] = ()  # (number, i18n key)
     modes: tuple[str, ...] = ()  # each one's text: i18n mod_<key>_<mode>
     shots: tuple[str, ...] = ()  # static/mods/
+    ladder: bool = False  # it has LADDER MODE, whose table is /ladder/
 
     @property
     def url(self) -> str:
@@ -28,7 +29,7 @@ MODS = [
     Mod("lab", "PROPOVCS2 LAB", "lab.jpg", workshop="3866184653", clip="lab.mp4",
         figures=(("8", "mod_modes"), ("5", "mod_levels"), ("12", "mod_guns")),
         modes=("GRID", "SIX", "MICRO", "REFLEX", "MOTION", "TRACKING", "SPRAY", "STRAFE"),
-        shots=("lab-modes.webp", "lab-guns.webp", "lab-exit.webp")),
+        shots=("lab-ladder.webp", "lab-lives.webp", "lab-guns.webp"), ladder=True),
 ]
 
 # One court with two looks, in one box: `<key>.webp` are pictures from the same camera,

@@ -287,6 +287,7 @@ details.fold[open] > summary::after { content: "▴"; }
 .mod h2 { margin: 6px 0 8px; font-size: clamp(32px, 4.4vw, 46px); overflow-wrap: anywhere; } .mod .line { font-size: 18px; font-weight: 600; margin: 0 0 8px; } .mod p { color: #CFCBC2; margin: 0 0 16px; } .mod .line { color: var(--bone); }
 .mod .stats span { color: var(--stone); } .mod .pv svg, #promo .pv svg { width: 16px; height: 16px; }
 .mod > section, .mod > .shots { grid-column: 1 / -1; min-width: 0; } .mod > section { border-top: 1px solid rgba(255,255,255,.12); padding: 20px 6px 0; } .mod h3 { margin: 0 0 14px; font-size: 28px; }
+.mod > .toladder { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px 26px; align-items: center; } .toladder h3 { margin: 0 0 6px; } .toladder .label { margin-left: 8px; vertical-align: middle; } .mod .toladder p { margin: 0; }
 .steps { list-style: none; counter-reset: step; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px 28px; }
 .steps li { counter-increment: step; display: flex; gap: 14px; align-items: center; color: #CFCBC2; }
 .steps li::before { content: counter(step); min-width: 24px; font: 900 46px/1 Shoulders, sans-serif; color: var(--yellow); }
@@ -353,6 +354,7 @@ details.fold[open] > summary::after { content: "▴"; }
   .mod { grid-template-columns: minmax(0, 1fr); gap: 14px; padding: 12px; } .mod .about { padding: 0 6px 8px; } .steps { grid-template-columns: minmax(0, 1fr); gap: 10px; } .modes { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; } .shots { grid-template-columns: minmax(0, 1fr); }
   .climb { padding: 16px 16px 18px; background-size: auto 140px; background-position: right top; } .climb h1 { margin: 104px 0 14px; } #ladder { max-width: none; } #ladder #code { font-size: 22px; }
   .rungs th { padding: 10px 6px 6px; font-size: 9.5px; letter-spacing: 0; } .rungs td { padding: 9px 6px; } .rungs th:first-child, .rungs td:first-child { padding-left: 12px; } .rungs .n { width: 26px; font-size: 19px; } .rungs .who { font-size: 14.5px; } .rungs .pt { font-size: 12.5px; } .rungs .dt { font-size: 10.5px; } .rungs .lv { font-size: 19px; }
+  .mod > .toladder { grid-template-columns: minmax(0, 1fr); } .toladder .pv { justify-self: start; }
   .maphead { margin-top: 12px; } .maps { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; } .maps b { font-size: clamp(10px, 3.2vw, 17.5px); margin: 7px 3px 3px; } .maps .next { grid-column: 1 / -1; flex-direction: row; justify-content: center; align-items: center; gap: 8px; padding: 5px; } .maps .next i { flex: none; font-size: 22px; } .maps small { font-size: 9.5px; margin: 0 3px; }
   .tomaps { right: 12px; bottom: 12px; } body:has(#consent:not([hidden])) .tomaps { bottom: 66px; }
   .twins { padding: 18px 12px 18px; } .twins .intro, .pair { grid-template-columns: minmax(0, 1fr); } .compare { aspect-ratio: 5 / 4; } .compare .name { left: 8px; top: 8px; font-size: 11px; padding: 5px 9px; } .compare .name.right { right: 8px; } .pair { gap: 24px; }

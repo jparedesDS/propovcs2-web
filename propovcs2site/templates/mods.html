@@ -36,6 +36,12 @@
     <ol class="steps">{% for n in (1, 2, 3) %}<li>{{ t('mod_step_' ~ n, name=m.name) }}</li>{% endfor %}</ol>
   </section>
   {% endif %}
+  {% if m.ladder %}
+  <section class="toladder">
+    <div><h3>LADDER MODE <span class="label">{{ t('mod_new') }}</span></h3><p>{{ t('mod_ladder_text') }}</p></div>
+    <a class="pv big" href="{{ prefix }}/ladder/">{{ t('mod_ladder_go') }}</a>
+  </section>
+  {% endif %}
   {% if m.modes %}
   <section>
     <h3>{{ t('mod_modes_title') }}</h3>
