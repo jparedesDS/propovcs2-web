@@ -2,10 +2,20 @@
 them is in ladder/, with its own tests (node --test)."""
 import json
 import re
+from dataclasses import replace
 
+import pytest
 from test_new_look import build, read
 
+from propovcs2site import build as builder
+
 LANGS = ("", "ru/", "pt-br/", "es/", "zh-hans/", "zh-hant/")
+
+
+@pytest.fixture(autouse=True)
+def maps_out(monkeypatch):
+    """The pages as they are once Steam has approved the map."""
+    monkeypatch.setattr(builder, "MODS", [replace(builder.MODS[0], waiting=False), *builder.MODS[1:]])
 
 
 def test_the_page_in_every_language(tmp_path):

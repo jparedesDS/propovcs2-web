@@ -1,9 +1,19 @@
 """The maps the channel makes for CS2: their page and the notice of the newest (30/12/2026)."""
 import re
+from dataclasses import replace
 
+import pytest
 from test_new_look import build, read
 
+from propovcs2site import build as builder
+
 WORKSHOP = "https://steamcommunity.com/sharedfiles/filedetails/?id=3866184653"
+
+
+@pytest.fixture(autouse=True)
+def maps_out(monkeypatch):
+    """The pages as they are once Steam has approved the map."""
+    monkeypatch.setattr(builder, "MODS", [replace(builder.MODS[0], waiting=False), *builder.MODS[1:]])
 
 
 def test_the_cookies_question_is_one_short_line():
@@ -59,10 +69,6 @@ def test_the_two_tennis_maps_share_a_box_and_have_no_link_yet(tmp_path):
 
 
 def test_a_tennis_map_gets_its_button_with_its_workshop_id(tmp_path, monkeypatch):
-    from dataclasses import replace
-
-    from propovcs2site import build as builder
-
     one, two = builder.TWINS
     monkeypatch.setattr(builder, "TWINS", (one, replace(two, workshop="42")))
     page = read(build(tmp_path), "mods/index.html")
@@ -77,22 +83,19 @@ def test_every_file_the_mods_use_is_published(tmp_path):
         assert (out / path.lstrip("/")).is_file(), path
 
 
-def test_no_notice_while_steam_reviews_the_map(tmp_path, monkeypatch):
-    from dataclasses import replace
-
-    from propovcs2site import build as builder
-
+def test_the_maps_pages_are_hidden_while_steam_reviews_the_map(tmp_path, monkeypatch):
     monkeypatch.setattr(builder, "MODS", [replace(builder.MODS[0], waiting=True)])
     out = build(tmp_path)
-    assert 'id="promo"' not in read(out, "index.html") and WORKSHOP in read(out, "mods/index.html")
+    home = read(out, "es/index.html")
+    assert 'id="promo"' not in home and "/mods/" not in home and "/ladder/" not in home
+    assert "/mods/" not in read(out, "sitemap.xml") and "/ladder/" not in read(out, "sitemap.xml")
+    # Their addresses still work: the map and its Steam page lead to them.
+    for rel in ("es/mods/index.html", "es/ladder/index.html"):
+        assert '<meta name="robots" content="noindex">' in read(out, rel)
+    assert "noindex" not in home
 
 
-def test_the_notice_is_on_the_pages_people_enter_by(tmp_path, monkeypatch):
-    from dataclasses import replace
-
-    from propovcs2site import build as builder
-
-    monkeypatch.setattr(builder, "MODS", [replace(builder.MODS[0], waiting=False)])
+def test_the_notice_is_on_the_pages_people_enter_by(tmp_path):
     out = build(tmp_path)
     for rel in ("index.html", "es/index.html", "players/donk/index.html", "crosshairs/index.html"):
         page = read(out, rel)

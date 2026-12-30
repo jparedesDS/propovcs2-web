@@ -293,6 +293,7 @@ class _Site:
                                              CHANNEL))
         self.env.filters["human"] = human_date
         self.env.globals["icon"] = _icon
+        self.env.globals["maps_hidden"] = MODS[0].waiting
         self.env.globals["newest_mod"] = next((m for m in MODS if m.url and not m.waiting), None)
         self.env.globals.update(player_ld=player_ld, cm360=cm360, site_base=self.base,
                                 change_labels=CHANGE_LABELS)
@@ -540,7 +541,7 @@ def build(data: SiteData, cfg: SiteConfig, out: Path, fonts_dir: Path,
                           target=f"{i18n.prefix(lang)}/?team={quote_plus(team.name)}")
     for player in players:
         site.write_cfg(player)
-    paths = ["", "crosshairs/", "gear/", "videos/", "mods/", "ladder/"]
+    paths = ["", "crosshairs/", "gear/", "videos/"] + ([] if MODS[0].waiting else ["mods/", "ladder/"])
     paths += [f"players/{p.slug}/" for p in players if not empty_page(p)]
     site.page("404.html", "en", "", rel="404.html", players=players)
     privacy = ["privacy/"] + (["es/privacy/"] if "es" in site.langs else [])
