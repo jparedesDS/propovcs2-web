@@ -293,7 +293,7 @@ class _Site:
                                              CHANNEL))
         self.env.filters["human"] = human_date
         self.env.globals["icon"] = _icon
-        self.env.globals["newest_mod"] = next((m for m in MODS if m.url), None)
+        self.env.globals["newest_mod"] = next((m for m in MODS if m.url and not m.waiting), None)
         self.env.globals.update(player_ld=player_ld, cm360=cm360, site_base=self.base,
                                 change_labels=CHANGE_LABELS)
         self.env.globals["change_labels"] = CHANGE_LABELS

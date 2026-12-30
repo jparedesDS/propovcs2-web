@@ -77,7 +77,22 @@ def test_every_file_the_mods_use_is_published(tmp_path):
         assert (out / path.lstrip("/")).is_file(), path
 
 
-def test_the_notice_is_on_the_pages_people_enter_by(tmp_path):
+def test_no_notice_while_steam_reviews_the_map(tmp_path, monkeypatch):
+    from dataclasses import replace
+
+    from propovcs2site import build as builder
+
+    monkeypatch.setattr(builder, "MODS", [replace(builder.MODS[0], waiting=True)])
+    out = build(tmp_path)
+    assert 'id="promo"' not in read(out, "index.html") and WORKSHOP in read(out, "mods/index.html")
+
+
+def test_the_notice_is_on_the_pages_people_enter_by(tmp_path, monkeypatch):
+    from dataclasses import replace
+
+    from propovcs2site import build as builder
+
+    monkeypatch.setattr(builder, "MODS", [replace(builder.MODS[0], waiting=False)])
     out = build(tmp_path)
     for rel in ("index.html", "es/index.html", "players/donk/index.html", "crosshairs/index.html"):
         page = read(out, rel)
