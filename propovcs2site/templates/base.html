@@ -22,7 +22,7 @@
 <link rel="icon" href="/assets/icon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/BigShouldersDisplay-Black.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="{{ asset('site.css') }}">
 {% block head %}{% endblock %}
 {% if maps_hidden and nav in ('mods', 'ladder') %}<meta name="robots" content="noindex">
 {% endif %}</head>
@@ -98,7 +98,7 @@
 </div>
 {% endif %}
 <div id="toast" role="status" aria-live="polite" data-copied="{{ t('copied') }}"></div>
-<script src="/assets/site.js" defer></script>
+<script src="{{ asset('site.js') }}" defer></script>
 {% if analytics_token %}<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ analytics_token }}"}'></script>{% endif %}
 </body>
 </html>

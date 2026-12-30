@@ -6,6 +6,7 @@ end, so a failed build never leaves half a site behind."""
 
 from __future__ import annotations
 
+import hashlib
 import json
 import re
 import shutil
@@ -66,6 +67,13 @@ NETWORKS = [("youtube.com", "youtube", "YouTube", "#FF0000"),
             ("instagram.com", "instagram", "Instagram", "#E4405F"),
             ("x.com", "x", "X", "#FFFFFF"), ("twitter.com", "x", "X", "#FFFFFF"),
             ("twitch.tv", "twitch", "Twitch", "#9146FF"), ("kick.com", "kick", "Kick", "#53FC18")]
+
+
+def _asset(name: str) -> str:
+    """The address of a style or script, new each time it changes: a browser
+    never puts an old style on a new page."""
+    text = (HERE / "static" / name).read_text(encoding="utf-8")
+    return f"/assets/{name}?v={hashlib.sha256(text.encode()).hexdigest()[:8]}"
 
 
 def _icon(key: str) -> str:
@@ -293,6 +301,7 @@ class _Site:
                                              CHANNEL))
         self.env.filters["human"] = human_date
         self.env.globals["icon"] = _icon
+        self.env.globals["asset"] = _asset
         self.env.globals["maps_hidden"] = MODS[0].waiting
         self.env.globals["newest_mod"] = next((m for m in MODS if m.url and not m.waiting), None)
         self.env.globals.update(player_ld=player_ld, cm360=cm360, site_base=self.base,

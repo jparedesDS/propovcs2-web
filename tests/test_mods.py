@@ -1,4 +1,5 @@
 """The maps the channel makes for CS2: their page and the notice of the newest (30/12/2026)."""
+import hashlib
 import re
 from dataclasses import replace
 
@@ -78,6 +79,13 @@ def test_the_logo_is_the_name_in_yellow_and_com_outside(tmp_path):
     for lang in ("", "es/", "zh-hant/"):
         assert ('<span class="slab"><span>PRO POV CS2</span></span><span class="com">.com</span></a>'
                 in read(out, lang + "index.html"))
+
+
+def test_a_changed_style_has_a_new_address(tmp_path):
+    out = build(tmp_path)
+    for name, page in (("site.css", "index.html"), ("site.js", "es/mods/index.html"), ("ladder.js", "ladder/index.html")):
+        version = hashlib.sha256(read(out, f"assets/{name}").encode()).hexdigest()[:8]
+        assert f'"/assets/{name}?v={version}"' in read(out, page)
 
 
 def box_of(page, key):
