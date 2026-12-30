@@ -13,6 +13,7 @@ class Mod:
     name: str
     picture: str  # static/mods/
     workshop: str = ""  # the Steam Workshop id
+    waiting: bool = False  # Steam is reviewing it and nobody can open it: no notice
     clip: str = ""  # a short video without sound, static/mods/
     figures: tuple[tuple[str, str], ...] = ()  # (number, i18n key)
     modes: tuple[str, ...] = ()  # each one's text: i18n mod_<key>_<mode>
@@ -25,7 +26,7 @@ class Mod:
 
 
 MODS = [
-    Mod("lab", "PROPOVCS2 LAB", "lab.jpg", workshop="3866184653", clip="lab.mp4",
+    Mod("lab", "PROPOVCS2 LAB", "lab.jpg", workshop="3866184653", waiting=True, clip="lab.mp4",
         figures=(("8", "mod_modes"), ("5", "mod_levels"), ("12", "mod_guns")),
         modes=("GRID", "SIX", "MICRO", "REFLEX", "MOTION", "TRACKING", "SPRAY", "STRAFE"),
         shots=("lab-modes.webp", "lab-guns.webp", "lab-exit.webp")),
