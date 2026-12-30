@@ -136,6 +136,20 @@
   {
    "at": 1798588800.0,
    "key": "Crosshair",
+   "name": "mASKED",
+   "new": "CSFbvaxVZjqhM45WyRyRZC7ctSArRPBMCvHEXM4x5CaH8G",
+   "old": "CSL8NUSEJXDLvRDCiaYvW6nLyWmaqxqKQz9ZBPFzdytYFL"
+  },
+  {
+   "at": 1798588800.0,
+   "key": "Crosshair",
+   "name": "Matheos",
+   "new": "CSQKu2j5uEXzFM3hpJ5WF6n7s3FHDh5hN6yZpSPjr8tu6M",
+   "old": "CSLcK97FrmhNYApKQ67rfGDfNsmkbRUY3nqSMGEw7sRXwN"
+  },
+  {
+   "at": 1798588800.0,
+   "key": "Crosshair",
    "name": "byali",
    "new": "CSdVscOxaAuVcL7QWsqeUAQBdV4LRNxSujpRoOtb9aSJCX",
    "old": "CS6aQprrTA83MhXA57hGHoPknHknQCnmvjS2Qw7ciOmZKa"
@@ -524,6 +538,13 @@
    "name": "jcobbb",
    "new": "CShsFw8wJma9AGymHuTTpcfWLTF6GUUWeJPLoOtb9aSJCX",
    "old": "CSzpEPiyrScwYGNpfYYVNQA7PF7EPfJ9YFOmdEHYobq8KY"
+  },
+  {
+   "at": 1798502400.0,
+   "key": "Crosshair",
+   "name": "hades",
+   "new": "CS55ZxMmz9E9YxTL28E8sE3eEUZBEpnJSZP4z8hpONzu3X",
+   "old": "CSBqDaEdpP4PxJT6UcyLRoLknXFqmCwwaqdOp9YLQLqQcU"
   },
   {
    "at": 1798502400.0,
@@ -2078,27 +2099,6 @@
    "name": "nqz",
    "new": "Artisan Ninja FX Zero Soft Orange",
    "old": "ZOWIE G-SR III"
-  },
-  {
-   "at": 1797249985.0293686,
-   "key": "Mousepad",
-   "name": "HUASOPEEK",
-   "new": "VAXEE PE SUMI",
-   "old": "VAXEE PE Eggie’s Battle"
-  },
-  {
-   "at": 1797249985.0293686,
-   "key": "Keyboard",
-   "name": "z4KR",
-   "new": "Wooting 80HE+ Dark",
-   "old": "Razer Huntsman V3 Pro TKL White"
-  },
-  {
-   "at": 1797249315.528814,
-   "key": "Mouse",
-   "name": "MartinezSa",
-   "new": "Logitech G Pro X3 SUPERSTRIKE Magenta Eclipse",
-   "old": "Logitech G Pro X Superlight 2 White"
   }
  ],
  "gone": [
@@ -9192,7 +9192,7 @@
     "code": "CSPycJDyPyuR4TAPezSQpVP62ZtMMJMBaH5AjAS63CFNqF"
    },
    "cybershoke": {
-    "checked_at": 1798558642.0879645,
+    "checked_at": 1798654589.5391498,
     "code": "CSNH53Qn9WWEjcaVFxXAWUiyRFMjGGdAcBOwzeZoONzu3X",
     "cvars": {
      "cl_crosshair_drawoutline": "0",
@@ -9241,35 +9241,35 @@
     "updated": "2026-12-08"
    },
    "tried": {
-    "cybershoke": 1798558642.0879645
+    "cybershoke": 1798654589.5391498
    }
   },
   "hades": {
    "crosshair": {
-    "at": 1797552000.0,
-    "code": "CSBqDaEdpP4PxJT6UcyLRoLknXFqmCwwaqdOp9YLQLqQcU"
+    "at": 1798502400.0,
+    "code": "CS55ZxMmz9E9YxTL28E8sE3eEUZBEpnJSZP4z8hpONzu3X"
    },
    "cybershoke": {
-    "checked_at": 1798558642.0879645,
-    "code": "CSBqDaEdpP4PxJT6UcyLRoLknXFqmCwwaqdOp9YLQLqQcU",
+    "checked_at": 1798654589.5391498,
+    "code": "CS55ZxMmz9E9YxTL28E8sE3eEUZBEpnJSZP4z8hpONzu3X",
     "cvars": {
      "cl_crosshair_drawoutline": "0",
-     "cl_crosshair_dynamic_maxdist_splitratio": "0.3",
+     "cl_crosshair_dynamic_maxdist_splitratio": "1",
      "cl_crosshair_dynamic_splitalpha_innermod": "0",
      "cl_crosshair_dynamic_splitalpha_outermod": "1",
-     "cl_crosshair_dynamic_splitdist": "3",
+     "cl_crosshair_dynamic_splitdist": "6",
      "cl_crosshair_dynamic_spread_limit": "227",
-     "cl_crosshair_gap": "3",
-     "cl_crosshair_length": "2",
+     "cl_crosshair_gap": "2",
+     "cl_crosshair_length": "4",
      "cl_crosshair_recoil": "0",
      "cl_crosshair_t": "0",
      "cl_crosshair_thickness": "1",
      "cl_crosshairalpha": "255",
      "cl_crosshaircolor_a": "255",
      "cl_crosshaircolor_b": "0",
-     "cl_crosshaircolor_g": "248",
-     "cl_crosshaircolor_r": "20",
-     "cl_crosshairdot": "1",
+     "cl_crosshaircolor_g": "252",
+     "cl_crosshaircolor_r": "255",
+     "cl_crosshairdot": "0",
      "cl_crosshairoutline_a": "255",
      "cl_crosshairoutline_b": "0",
      "cl_crosshairoutline_g": "0",
@@ -9296,10 +9296,10 @@
      "zoom_sensitivity_ratio": "1"
     },
     "steamid": "76561198050922008",
-    "updated": "2026-12-18"
+    "updated": "2026-12-29"
    },
    "tried": {
-    "cybershoke": 1798558642.0879645
+    "cybershoke": 1798654589.5391498
    }
   },
   "headtr1ck": {
@@ -9607,7 +9607,7 @@
     "code": "CS62C8ZqWuKx7XoOLnEn75cdbdtMMJMBaH5AjAS63CFNqF"
    },
    "cybershoke": {
-    "checked_at": 1798558642.0879645,
+    "checked_at": 1798654589.5391498,
     "code": "CS4KcrodGTvjnhFVujKWo4wX3JMjGGdAcBOwzeZoONzu3X",
     "cvars": {
      "cl_crosshair_drawoutline": "0",
@@ -9656,7 +9656,7 @@
     "updated": "2026-12-19"
    },
    "tried": {
-    "cybershoke": 1798558642.0879645
+    "cybershoke": 1798654589.5391498
    }
   },
   "hobbit": {
@@ -9998,7 +9998,7 @@
     "code": "CS6dVNxmtG9UVHEwfOhQuUQG4twTZ9OWGtnYR8AvCyotYi"
    },
    "cybershoke": {
-    "checked_at": 1798558642.0879645,
+    "checked_at": 1798654589.5391498,
     "code": "CSmfdPGQQUTUuB6LLhGV8v4bdzSSQPirzsBJ4SEKGmDrNO",
     "cvars": {
      "cl_crosshair_drawoutline": "2",
@@ -10120,7 +10120,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1798558642.0879645,
+    "cybershoke": 1798654589.5391498,
     "prosettings": 1798249348.4340062
    }
   },
@@ -10230,7 +10230,7 @@
     "code": "CSy8VYv4KUdNvOVLx5NWxzz7ZwPyyHsxLpYGiFdn5uF85P"
    },
    "cybershoke": {
-    "checked_at": 1798558642.0879645,
+    "checked_at": 1798654589.5391498,
     "code": "CSwQwJAs43FAbXwRX3SGeyK2zarMuFBxNis3ykmVQ6zeHi",
     "cvars": {
      "cl_crosshair_drawoutline": "0",
@@ -10367,7 +10367,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1798558642.0879645,
+    "cybershoke": 1798654589.5391498,
     "prosettings": 1797968233.701324
    }
   },
@@ -11959,7 +11959,7 @@
     "code": "CS62C8ZqWuKx7XoOLnEn75cdbdtMMJMBaH5AjAS63CFNqF"
    },
    "cybershoke": {
-    "checked_at": 1798565455.4029632,
+    "checked_at": 1798654589.5391498,
     "code": "CS4KcrodGTvjnhFVujKWo4wX3JMjGGdAcBOwzeZoONzu3X",
     "cvars": {
      "cl_crosshair_drawoutline": "0",
@@ -12095,7 +12095,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1798565455.4029632,
+    "cybershoke": 1798654589.5391498,
     "prosettings": 1798556345.5540447
    }
   },
@@ -12416,7 +12416,7 @@
     "code": "CSXqVM7SP4UfH5fLUp6sH6fP9PHAjrsz3BFBcs3M9b9WtY"
    },
    "cybershoke": {
-    "checked_at": 1798565455.4029632,
+    "checked_at": 1798654589.5391498,
     "code": "CSOjjkvjPHWBJEWrLyQTZzRTZPExxZ2oJOibVe6sonMtqD",
     "cvars": {
      "cl_crosshair_drawoutline": "1",
@@ -12436,7 +12436,7 @@
     "updated": "2026-05-02"
    },
    "tried": {
-    "cybershoke": 1798565455.4029632
+    "cybershoke": 1798654589.5391498
    }
   },
   "kair0n": {
@@ -13606,7 +13606,7 @@
     "code": "CSEdromTGM7ij4BWeDiWRhvP5pGSYTZoO3TFLyE2uKT4PF"
    },
    "cybershoke": {
-    "checked_at": 1798565455.4029632,
+    "checked_at": 1798654589.5391498,
     "code": "CSCwHYzHzthVQDccFBoG9eFKUUipTRsnQvn2aUNjGUEbbX",
     "cvars": {
      "cl_crosshair_drawoutline": "0",
@@ -13652,7 +13652,7 @@
      "zoom_sensitivity_ratio": "1"
     },
     "steamid": "76561198350606449",
-    "updated": "2026-12-28"
+    "updated": "2026-12-30"
    },
    "modified": 1797633086.0,
    "prosettings": {
@@ -13731,7 +13731,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1798565455.4029632,
+    "cybershoke": 1798654589.5391498,
     "prosettings": 1797968233.701324
    }
   },
@@ -13893,7 +13893,7 @@
     "code": "CSOmNsLuWbSVzB7WH8Epw8qCTsdzZAiZQuhbmzzhxtqpzA"
    },
    "cybershoke": {
-    "checked_at": 1798565455.4029632,
+    "checked_at": 1798654589.5391498,
     "code": "CSM5nbYiGB5HfLXdr5KYd7A7sW7NV8zYSo2O4V9QK5aODT",
     "cvars": {
      "cl_crosshair_drawoutline": "0",
@@ -13942,7 +13942,7 @@
     "updated": "2026-12-28"
    },
    "tried": {
-    "cybershoke": 1798565455.4029632
+    "cybershoke": 1798654589.5391498
    }
   },
   "kyousuke": {
@@ -14230,7 +14230,7 @@
     "code": "CSJDisukTppVHdZCUb32xpKBVBeb9fKXqnYWtHfmGBjwAc"
    },
    "cybershoke": {
-    "checked_at": 1798565455.4029632,
+    "checked_at": 1798654589.5391498,
     "code": "CSDyEBOLxXs3JT49ABK4CyPHNbHuJSVsbVK45Xw8wHeTHD",
     "cvars": {
      "cl_crosshair_drawoutline": "2",
@@ -14350,7 +14350,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1798565455.4029632,
+    "cybershoke": 1798654589.5391498,
     "prosettings": 1797968233.701324
    }
   },
@@ -15036,7 +15036,7 @@
     "code": "CSaixP9e5uNwuRjm4OmRbqLZrCTunXUN7HiK7V7yuKT4PF"
    },
    "cybershoke": {
-    "checked_at": 1798565455.4029632,
+    "checked_at": 1798654589.5391498,
     "code": "CSY2OANUoTyiaaBtcMrBKpdTHruHiVnM9B36N3EiGUEbbX",
     "cvars": {
      "cl_crosshair_drawoutline": "0",
@@ -15164,7 +15164,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1798565455.4029632,
+    "cybershoke": 1798654589.5391498,
     "prosettings": 1797968233.701324
    }
   },
@@ -15323,7 +15323,7 @@
     "code": "CSiDnZBAGGG7h4sbNXouhFjP8RZmKL63RyYpVutHodzbjb"
    },
    "cybershoke": {
-    "checked_at": 1798565455.4029632,
+    "checked_at": 1798654589.5391498,
     "code": "CSjKsvVuFXGsrcD4HFTRR3TbzZWbpaewfNMnWV4MMkSd3Y",
     "cvars": {
      "cl_crosshair_drawoutline": "0",
@@ -15372,7 +15372,7 @@
     "updated": "2026-12-28"
    },
    "tried": {
-    "cybershoke": 1798565455.4029632
+    "cybershoke": 1798654589.5391498
    }
   },
   "m1n1": {
@@ -15381,7 +15381,7 @@
     "code": "CSJWXtMcm4PifTMezGJ9PqKCDbbQCcWfuxFNnz7G5HaVdQ"
    },
    "cybershoke": {
-    "checked_at": 1798565455.4029632,
+    "checked_at": 1798654589.5391498,
     "code": "CS3SbkXyM4oa2hPV7pXsmd8pSWxBfp82nfZQEsbdvUbRkY",
     "cvars": {
      "cl_crosshair_drawoutline": "0",
@@ -15430,7 +15430,7 @@
     "updated": "2026-12-08"
    },
    "tried": {
-    "cybershoke": 1798565455.4029632
+    "cybershoke": 1798654589.5391498
    }
   },
   "magisk": {
@@ -15824,7 +15824,7 @@
     "code": "CSoajSjmwe9K2BFSLNX6anxACDbhWMV4HYZLZffPc8BcbX"
    },
    "cybershoke": {
-    "checked_at": 1798565455.4029632,
+    "checked_at": 1798654589.5391498,
     "code": "CSUcsU3PTtTKQ66qxe7ApEbWnJ8eNbpO3Xx4B3jnfuZZQD",
     "cvars": {
      "cl_crosshair_drawoutline": "0",
@@ -15960,7 +15960,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1798565455.4029632,
+    "cybershoke": 1798654589.5391498,
     "prosettings": 1797968233.701324
    }
   },
@@ -16212,7 +16212,7 @@
     "code": "CSCktPODxnP6pMEwXYC2nR9oZuN3QDObCZGthj6Q9K889e"
    },
    "cybershoke": {
-    "checked_at": 1798565455.4029632,
+    "checked_at": 1798654589.5391498,
     "code": "CSsm3RfqT2j5EG6LCsk6zsmBC2szGThwvYdbK69oC8V6wL",
     "cvars": {
      "cl_crosshair_drawoutline": "0",
@@ -16261,7 +16261,7 @@
     "updated": "2026-12-18"
    },
    "tried": {
-    "cybershoke": 1798565455.4029632
+    "cybershoke": 1798654589.5391498
    }
   },
   "martinezsa": {
@@ -16401,27 +16401,27 @@
   },
   "masked": {
    "crosshair": {
-    "at": 1798502400.0,
-    "code": "CSL8NUSEJXDLvRDCiaYvW6nLyWmaqxqKQz9ZBPFzdytYFL"
+    "at": 1798588800.0,
+    "code": "CSFbvaxVZjqhM45WyRyRZC7ctSArRPBMCvHEXM4x5CaH8G"
    },
    "cybershoke": {
-    "checked_at": 1798565455.4029632,
-    "code": "CSL8NUSEJXDLvRDCiaYvW6nLyWmaqxqKQz9ZBPFzdytYFL",
+    "checked_at": 1798654589.5391498,
+    "code": "CSFbvaxVZjqhM45WyRyRZC7ctSArRPBMCvHEXM4x5CaH8G",
     "cvars": {
      "cl_crosshair_drawoutline": "0",
-     "cl_crosshair_dynamic_maxdist_splitratio": "1",
-     "cl_crosshair_dynamic_splitalpha_innermod": "0",
-     "cl_crosshair_dynamic_splitalpha_outermod": "1",
-     "cl_crosshair_dynamic_splitdist": "3",
-     "cl_crosshair_dynamic_spread_limit": "227",
+     "cl_crosshair_dynamic_maxdist_splitratio": "0.3",
+     "cl_crosshair_dynamic_splitalpha_innermod": "1",
+     "cl_crosshair_dynamic_splitalpha_outermod": "0.4",
+     "cl_crosshair_dynamic_splitdist": "8",
+     "cl_crosshair_dynamic_spread_limit": "228",
      "cl_crosshair_gap": "1",
-     "cl_crosshair_length": "2",
+     "cl_crosshair_length": "3",
      "cl_crosshair_recoil": "0",
      "cl_crosshair_t": "0",
-     "cl_crosshair_thickness": "2",
+     "cl_crosshair_thickness": "1",
      "cl_crosshairalpha": "255",
      "cl_crosshaircolor_a": "255",
-     "cl_crosshaircolor_b": "167",
+     "cl_crosshaircolor_b": "49",
      "cl_crosshaircolor_g": "255",
      "cl_crosshaircolor_r": "0",
      "cl_crosshairdot": "0",
@@ -16451,10 +16451,10 @@
      "zoom_sensitivity_ratio": "1"
     },
     "steamid": "76561198245773992",
-    "updated": "2026-12-29"
+    "updated": "2026-12-30"
    },
    "tried": {
-    "cybershoke": 1798565455.4029632
+    "cybershoke": 1798654589.5391498
    }
   },
   "masval": {
@@ -16598,19 +16598,19 @@
   },
   "matheos": {
    "crosshair": {
-    "at": 1798502400.0,
-    "code": "CSLcK97FrmhNYApKQ67rfGDfNsmkbRUY3nqSMGEw7sRXwN"
+    "at": 1798588800.0,
+    "code": "CSQKu2j5uEXzFM3hpJ5WF6n7s3FHDh5hN6yZpSPjr8tu6M"
    },
    "cybershoke": {
-    "checked_at": 1798565455.4029632,
-    "code": "CSLcK97FrmhNYApKQ67rfGDfNsmkbRUY3nqSMGEw7sRXwN",
+    "checked_at": 1798654589.5391498,
+    "code": "CSQKu2j5uEXzFM3hpJ5WF6n7s3FHDh5hN6yZpSPjr8tu6M",
     "cvars": {
-     "cl_crosshair_drawoutline": "2",
+     "cl_crosshair_drawoutline": "0",
      "cl_crosshair_dynamic_maxdist_splitratio": "1",
-     "cl_crosshair_dynamic_splitalpha_innermod": "0",
+     "cl_crosshair_dynamic_splitalpha_innermod": "0.1",
      "cl_crosshair_dynamic_splitalpha_outermod": "1",
      "cl_crosshair_dynamic_splitdist": "3",
-     "cl_crosshair_dynamic_spread_limit": "227",
+     "cl_crosshair_dynamic_spread_limit": "202",
      "cl_crosshair_gap": "1",
      "cl_crosshair_length": "2",
      "cl_crosshair_recoil": "0",
@@ -16619,10 +16619,10 @@
      "cl_crosshairalpha": "255",
      "cl_crosshaircolor_a": "255",
      "cl_crosshaircolor_b": "255",
-     "cl_crosshaircolor_g": "255",
-     "cl_crosshaircolor_r": "255",
+     "cl_crosshaircolor_g": "200",
+     "cl_crosshaircolor_r": "0",
      "cl_crosshairdot": "0",
-     "cl_crosshairoutline_a": "59",
+     "cl_crosshairoutline_a": "255",
      "cl_crosshairoutline_b": "0",
      "cl_crosshairoutline_g": "0",
      "cl_crosshairoutline_r": "0",
@@ -16648,7 +16648,7 @@
      "zoom_sensitivity_ratio": "1"
     },
     "steamid": "76561198274726597",
-    "updated": "2026-12-29"
+    "updated": "2026-12-30"
    },
    "modified": 1795202951.0,
    "prosettings": {
@@ -16736,7 +16736,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1798565455.4029632,
+    "cybershoke": 1798654589.5391498,
     "prosettings": 1797968233.701324
    }
   },
@@ -17405,7 +17405,7 @@
     "code": "CStF8VUPnSM2qeCAbiJRJH262SEm58FEheMURz6vA8ABfK"
    },
    "cybershoke": {
-    "checked_at": 1798565729.513318,
+    "checked_at": 1798654589.5391498,
     "code": "CSrXXGiDW2wnWpcGCfOBzFLzR8e9y6XDjYeGiVEeVHvisb",
     "cvars": {
      "cl_crosshair_drawoutline": "0",
@@ -17532,7 +17532,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1798565729.513318,
+    "cybershoke": 1798654589.5391498,
     "prosettings": 1797968233.701324
    }
   },
@@ -17768,7 +17768,7 @@
     "code": "CSPtriKdAJj6x7MX4VMpTqF9DYBDXq5rffSTtCfT4PXFac"
    },
    "cybershoke": {
-    "checked_at": 1798565729.513318,
+    "checked_at": 1798654589.5391498,
     "code": "CSPtriKdAJj6x7MX4VMpTqF9DYBDXq5rffSTtCfT4PXFac",
     "cvars": {
      "cl_crosshair_drawoutline": "0",
@@ -17894,7 +17894,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1798565729.513318,
+    "cybershoke": 1798654589.5391498,
     "prosettings": 1797990192.5823784
    }
   },
@@ -18424,7 +18424,7 @@
     "code": "CSVTeQrTomPiGSFMaqZfqHqGhVAmQSusqKLXRrCM2swqQC"
    },
    "cybershoke": {
-    "checked_at": 1798565729.513318,
+    "checked_at": 1798654589.5391498,
     "code": "CS56PKjD4cJnRJ7mHNYyBXwCfS3OTzStN6UDuxn4PCDSyF",
     "cvars": {
      "cl_crosshair_drawoutline": "0",
@@ -18561,7 +18561,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1798565729.513318,
+    "cybershoke": 1798654589.5391498,
     "prosettings": 1797990192.5823784
    }
   },
