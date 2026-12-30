@@ -31,7 +31,6 @@ def test_the_mods_page_in_every_language(tmp_path):
             assert f"<b>{mode}</b>" in page
         assert not re.search(r">(mod|lab|tennis|twins|scoutz)s?_\w+<", page)  # a text with no translation
         assert f'href="/{lang}mods/"' in read(out, lang + "index.html")
-    assert "Próximamente" in read(out, "es/mods/index.html")
     assert "https://propovcs2.com/es/mods/" in read(out, "sitemap.xml")
 
 
@@ -41,8 +40,8 @@ def test_a_menu_of_pictures_goes_to_each_map_and_back(tmp_path):
     menu = menu[:menu.index("</nav>")]
     goes = re.findall(r'href="#([\w-]+)"', menu)
     assert goes == ["lab", "tennis", "scoutz"] and menu.count("<img") == 3
-    assert "Gratis · 2 mapas" in menu and menu.count("2 mapas") == 1
-    assert menu.count("Próximamente") == 1 and page.index('class="maps"') < page.index('class="mod"')
+    assert menu.count("Gratis") == 3 and menu.count("Gratis · 2 mapas") == menu.count("2 mapas") == 1
+    assert "Próximamente" not in menu and page.index('class="maps"') < page.index('class="mod"')
     for key in goes + ["maps", "tennis_cs2"]:
         assert page.count(f'id="{key}"') == 1
     back = page[page.index('class="tomaps"') - 20:]
@@ -94,8 +93,8 @@ def test_a_pair_whose_second_map_is_not_ready_shows_the_first_alone(tmp_path):
     box = page[page.index('<article class="mod" id="scoutz"'):]
     box = box[:box.index("</article>")]
     assert "<h2>scoutzknivez_<wbr>gravity_<wbr>v2</h2>" in box and "scoutz.mp4" in box and "<b>x10</b>" in box
-    assert "Original map by Joey." in box and box.count("Coming soon") == 1
-    assert "steamcommunity" not in box and "How to play" not in box and "both maps" not in box
+    assert "Original map by Joey." in box and "Coming soon" not in box and box.count("?id=3866585646") == 1
+    assert box.count("<li>") == 2 and "WARM UP" not in box and "both maps" not in box  # WARM UP is the LAB's
 
 
 def test_the_pair_comes_back_when_its_second_map_is_ready(tmp_path, monkeypatch):
@@ -105,7 +104,7 @@ def test_the_pair_comes_back_when_its_second_map_is_ready(tmp_path, monkeypatch)
     page = read(build(tmp_path), "mods/index.html")
     box = page[page.index('<section class="twins" id="scoutz"'):]
     box = box[:box.index("</section>")]
-    assert "Original map by Joey." in box and box.count("Coming soon") == 2 and "steamcommunity" not in box
+    assert "Original map by Joey." in box and box.count("Coming soon") == 1 and box.count("steamcommunity") == 1
     assert "scoutz.webp" in box and "scoutz_cs2.webp" in box and "<b>x10</b>" in box
 
 
