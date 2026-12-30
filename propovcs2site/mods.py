@@ -35,5 +35,6 @@ MODS = [
 
 # One court with two looks, in one box: `<key>.webp` are pictures from the same camera,
 # compared by dragging. Each map gets its button with its own Workshop id.
-TWINS = (Mod("tennis", "he_tennis", "tennis.jpg", clip="tennis.mp4"),
-         Mod("tennis_cs2", "he_tennis_cs2", "tennis_cs2.jpg", clip="tennis_cs2.mp4"))
+TWINS = (Mod("tennis", "he_tennis", "tennis.jpg", workshop="3866267780", clip="tennis.mp4"),
+         Mod("tennis_cs2", "he_tennis_cs2", "tennis_cs2.jpg", workshop="3866268084",
+             clip="tennis_cs2.mp4"))
