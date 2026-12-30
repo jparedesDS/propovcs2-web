@@ -1,6 +1,34 @@
 {
  "changes": [
   {
+   "at": 1798642437.1603498,
+   "key": "Resolution",
+   "name": "EliGE",
+   "new": "1920x1080",
+   "old": "1680x1050"
+  },
+  {
+   "at": 1798642437.1603498,
+   "key": "Aspect Ratio",
+   "name": "EliGE",
+   "new": "16:9",
+   "old": "16:10"
+  },
+  {
+   "at": 1798642437.1603498,
+   "key": "Scaling Mode",
+   "name": "EliGE",
+   "new": "Native",
+   "old": "Stretched"
+  },
+  {
+   "at": 1798636447.722555,
+   "key": "Monitor",
+   "name": "mezii",
+   "new": "ASUS ROG Swift PG259QWS Ace",
+   "old": "ZOWIE XL2566K"
+  },
+  {
    "at": 1798624437.0387278,
    "key": "Mouse",
    "name": "fame",
@@ -2071,34 +2099,6 @@
    "name": "karrigan",
    "new": "VAXEE PA O22",
    "old": "VAXEE PA ZYGEN"
-  },
-  {
-   "at": 1795003014.6694057,
-   "key": "Sensitivity",
-   "name": "xfl0ud",
-   "new": "0.88",
-   "old": "0.99"
-  },
-  {
-   "at": 1795003014.6694057,
-   "key": "eDPI",
-   "name": "xfl0ud",
-   "new": "704",
-   "old": "792.00"
-  },
-  {
-   "at": 1795003014.6694057,
-   "key": "Zoom Sensitivity",
-   "name": "xfl0ud",
-   "new": "1.02",
-   "old": "1.00"
-  },
-  {
-   "at": 1795003014.6694057,
-   "key": "Mouse",
-   "name": "xfl0ud",
-   "new": "Pulsar eS Xlite",
-   "old": "Pulsar Xlite V4 Es Mini"
   }
  ],
  "daily": {
@@ -2390,7 +2390,7 @@
    "name": "EliGE",
    "playlist_id": "PLJLwAAe_qTl8",
    "prosettings": {
-    "checked_at": 1796050198.7283893,
+    "checked_at": 1798642437.1583347,
     "cvars": {
      "cl_bob_lower_amt": "5",
      "cl_bobamt_lat": "0.33",
@@ -2453,11 +2453,11 @@
      "Mousepad": "Lock-On Odyssey"
     },
     "settings": {
-     "Aspect Ratio": "16:10",
+     "Aspect Ratio": "16:9",
      "DPI": "1600",
      "Hz": "2000",
-     "Resolution": "1680x1050",
-     "Scaling Mode": "Stretched",
+     "Resolution": "1920x1080",
+     "Scaling Mode": "Native",
      "Sensitivity": "0.59",
      "Windows Sensitivity": "6",
      "Zoom Sensitivity": "0.8",
@@ -4673,7 +4673,7 @@
    "benched": false,
    "country": "Kazakhstan",
    "crosshair": "CSh6cDwObZ4jahyG8EJtLvFxpLssOsqXkt4KnrpqoGCySZ",
-   "crosshair_at": 1798121683.6408327,
+   "crosshair_at": 1798655683.0016694,
    "demand": 26162.0,
    "hltv_team": "FURIA",
    "name": "molodoy",
@@ -8515,8 +8515,8 @@
   {
    "benched": false,
    "country": "Belarus",
-   "crosshair": "CSzwxvx643sGyMdPVdbceSeCL6WRLz7azn5xO7XKRe3Wab",
-   "crosshair_at": 1795358073.986537,
+   "crosshair": "CS7uthm7DydvEwkhH8xPfoMdHQP2vsO4HxpedOFVfQZASc",
+   "crosshair_at": 1798655683.0016694,
    "demand": 817.5,
    "hltv_team": "",
    "name": "xeedo",
@@ -9502,7 +9502,7 @@
    "name": "mezii",
    "playlist_id": "PLKgCS7YPYuWc",
    "prosettings": {
-    "checked_at": 1796043253.343411,
+    "checked_at": 1798636447.7205558,
     "cvars": {
      "cl_bob_lower_amt": "5",
      "cl_bobamt_lat": "0.4",
@@ -9523,7 +9523,7 @@
      "cl_crosshair_thickness": "2",
      "cl_crosshaircolor_a": "255",
      "cl_crosshaircolor_b": "255",
-     "cl_crosshaircolor_g": "229",
+     "cl_crosshaircolor_g": "246",
      "cl_crosshaircolor_r": "0",
      "cl_crosshairdot": "0",
      "cl_crosshairoutline_a": "255",
@@ -9560,7 +9560,7 @@
      "Earphones": "AceZone STAGE-01",
      "Headset": "ASUS ROG Delta II White",
      "Keyboard": "ASUS ROG Falchion Ace 75 HE White",
-     "Monitor": "ZOWIE XL2566K",
+     "Monitor": "ASUS ROG Swift PG259QWS Ace",
      "Mouse": "VAXEE NP-01S V3 Deep Purple",
      "Mousepad": "ASUS ROG Hone Control Ace Vitality Edition"
     },
@@ -13842,7 +13842,7 @@
    "benched": false,
    "country": "Türkiye",
    "crosshair": "CSW5wCD8kh6etzoHYNMZ22OoXvKNWFcVAaqs26vJ3ajFpK",
-   "crosshair_at": 1797533727.837792,
+   "crosshair_at": 1798655680.1756895,
    "demand": 233.9,
    "hltv_team": "Eternal Fire",
    "name": "soulfly",
@@ -16034,7 +16034,7 @@
    "name": "910",
    "playlist_id": "PLKvRN6BKieGg",
    "prosettings": {
-    "checked_at": 1796056102.2837188,
+    "checked_at": 1798648438.586162,
     "cvars": {
      "cl_crosshair_drawoutline": "0",
      "cl_crosshair_dynamic_maxdist_splitratio": "1",
