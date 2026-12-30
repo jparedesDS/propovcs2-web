@@ -24,7 +24,7 @@ def test_names_per_language():
     assert name("Germany", "ru") == "Германия"
     assert name("Brazil", "pt-br") == "Brasil"
     assert name("France", "zh-hans") == "法国"
-    assert name("Kosovo", "es") == "Kosovo"
+    assert name("Kosovo", "es") == "Kosovo" and name("Kosovo", "ru") == "Косово"
     assert name("Atlantis", "es") == "Atlantis"  # unknown: as given
 
 

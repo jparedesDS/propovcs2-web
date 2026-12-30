@@ -33,9 +33,9 @@ def iso(country: str) -> str:
 
 @lru_cache(maxsize=None)
 def name(country: str, lang: str) -> str:
-    """The country's name in the site language; Kosovo and unknown ones as given."""
+    """The country's name in the site language; unknown ones as given."""
     code = iso(country)
-    if not code or code == "xk":
+    if not code:
         return country
     found = Locale.parse(LOCALES.get(lang, "en")).territories.get(code.upper())
     return found or country

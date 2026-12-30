@@ -88,6 +88,23 @@ def test_a_changed_style_has_a_new_address(tmp_path):
         assert f'"/assets/{name}?v={version}"' in read(out, page)
 
 
+def test_a_black_crosshair_has_a_paler_tile():
+    from propovcs2site.crosshair import crosshair_dark
+    black = {"cl_crosshaircolor": "5", "cl_crosshaircolor_r": "0", "cl_crosshaircolor_g": "0", "cl_crosshaircolor_b": "0",
+             "cl_crosshair_drawoutline": "0"}
+    assert crosshair_dark(black)
+    assert not crosshair_dark(black | {"cl_crosshaircolor_g": "255"})
+    light = {"cl_crosshair_drawoutline": "1", "cl_crosshairoutline_r": "0", "cl_crosshairoutline_g": "255",
+             "cl_crosshairoutline_b": "255"}
+    assert not crosshair_dark(black | light)
+    assert crosshair_dark(black | light | {"cl_crosshairoutline_g": "0", "cl_crosshairoutline_b": "0"})
+
+
+def test_the_privacy_page_says_where_it_is(tmp_path):
+    out = build(tmp_path)
+    assert '<p class="crumb"><a href="/es/">' in read(out, "es/privacy/index.html")
+
+
 def box_of(page, key):
     box = page[re.search(rf'<article class="mod[^"]*" id="{key}"', page).start():]
     return box[:box.index("</article>")]

@@ -163,6 +163,15 @@ def crosshair_svg(cvars: dict[str, str], size: int = 64, zoom: float = 48) -> st
             f'viewBox="0 0 {size} {size}" role="img">{"".join(shapes)}</svg>')
 
 
+def crosshair_dark(cvars: dict[str, str]) -> bool:
+    """A black crosshair with no light outline: it needs a paler tile to be seen."""
+    colours = [_colour(cvars)]
+    if _num(cvars, "cl_crosshair_drawoutline") >= 1:
+        colours.append("#{:02x}{:02x}{:02x}".format(*(
+            max(0, min(255, int(_num(cvars, f"cl_crosshairoutline_{k}")))) for k in "rgb")))
+    return all(int(c[i:i + 2], 16) < 60 for c in colours for i in (1, 3, 5))
+
+
 def crosshair_style(cvars: dict[str, str]) -> str:
     """"dot", "small", "classic" or "large" (CS2's default size, 5, is large)."""
     size = _num(cvars, "cl_crosshairsize") if "cl_crosshairsize" in cvars else 5.0

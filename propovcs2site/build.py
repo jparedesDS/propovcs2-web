@@ -22,7 +22,7 @@ from propovcs2site.compat import norm
 from propovcs2site import i18n
 from propovcs2site.compat import SiteConfig
 from propovcs2site.check import problems
-from propovcs2site.crosshair import crosshair_style, crosshair_svg, decode
+from propovcs2site.crosshair import crosshair_dark, crosshair_style, crosshair_svg, decode
 from propovcs2site.mods import MODS
 from propovcs2site.data import PlayerPage, SiteData, console_line, preview_cvars, teams
 
@@ -285,7 +285,7 @@ class _Site:
         self.env.policies["json.dumps_kwargs"] = {"ensure_ascii": False, "sort_keys": True}
         self.env.globals.update(
             amazon_link=lambda product: amazon_link(product, cfg.amazon_tag),
-            console_line=console_line, crosshair_svg=crosshair_svg,
+            console_line=console_line, crosshair_svg=crosshair_svg, crosshair_dark=crosshair_dark,
             code_view=lambda code: preview_cvars(decode(code)),
             crosshair_style=crosshair_style, gear_icons=GEAR_ICONS,
             trophy_icons=TROPHY_ICONS, json_ld=_json_ld, lang_names=i18n.LANG_NAMES,
