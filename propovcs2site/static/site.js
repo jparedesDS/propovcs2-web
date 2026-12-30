@@ -130,17 +130,6 @@
       }, {threshold: .6});
       once.observe(box);
     }
-    // Chosen in the menu of maps: the line moves over to show that one.
-    document.querySelectorAll('.maps [data-side]').forEach(function (link) {
-      var show = function () {
-        var from = +range.value, side = +link.getAttribute('data-side');
-        stop();
-        if (calm) put(side);
-        else glide(500, 900, function (part) { return from + (side - from) * part * part * (3 - 2 * part); });
-      };
-      link.addEventListener('click', show);
-      if (location.hash === link.hash) show();
-    });
   });
 
   // The way back to the menu of maps, while the menu is out of sight.

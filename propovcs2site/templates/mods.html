@@ -3,14 +3,18 @@
 {% block description %}{{ t('desc_mods') }}{% endblock %}
 {% block og_image %}{{ site_base }}/assets/mods/{{ mods[0].picture }}{% endblock %}
 {% block main %}
+{# a long name of a map can break after its _ #}
+{% macro broken(name) %}{{ name | replace('_', '_<wbr>' | safe) }}{% endmacro %}
 <p class="crumb"><a href="{{ prefix }}/">{{ t('home') }}</a> / {{ t('nav_mods') }}</p>
 <div class="maphead" id="maps">
   <h1>{{ t('mods_title') }}</h1>
   <nav class="maps" aria-label="{{ t('mods_title') }}">
-  {% for m in mods + twins | list %}
-    <a href="#{{ m.key }}"{% if m in twins %} data-side="{{ 82 if m == twins[0] else 18 }}"{% endif %}><img src="/assets/mods/{{ m.picture }}" width="800" height="450" alt=""><b>{{ m.name }}</b><small{% if m.url %} class="out"{% endif %}>{{ t('mod_free') if m.url else t('mod_soon') }}</small></a>
+  {% for m in mods %}
+    <a href="#{{ m.key }}"><img src="/assets/mods/{{ m.picture }}" width="800" height="450" alt=""><b>{{ m.name }}</b><small{% if m.url %} class="out"{% endif %}>{{ t('mod_free') if m.url else t('mod_soon') }}</small></a>
   {% endfor %}
-    <div class="next"><i aria-hidden="true">?</i><small>{{ t('mod_soon') }}</small></div>
+  {% for pair in twins %}{% set out = pair.maps[0].url or pair.maps[1].url %}
+    <a href="#{{ pair.key }}"><img src="/assets/mods/{{ pair.key }}-both.webp" width="480" height="270" alt=""><b>{{ broken(pair.maps[0].name) }}</b><small{% if out %} class="out"{% endif %}>{{ t('mod_free') if out else t('mod_soon') }} · {{ t('mod_two') }}</small></a>
+  {% endfor %}
   </nav>
 </div>
 {% for m in mods %}
@@ -51,28 +55,29 @@
   {% if m.shots %}<div class="shots">{% for shot in m.shots %}<img src="/assets/mods/{{ shot }}" width="960" height="540" alt="{{ m.name }}" loading="lazy">{% endfor %}</div>{% endif %}
 </article>
 {% endfor %}
-<section class="twins" id="{{ twins[0].key }}">
-  <div class="intro" id="{{ twins[1].key }}">
+{% for pair in twins %}{% set one, two = pair.maps %}
+<section class="twins" id="{{ pair.key }}">
+  <div class="intro" id="{{ two.key }}">
     <div>
-      <h2>{{ t('twins_title') }}</h2>
-      <p>{{ t('twins_text') }}</p>
+      <h2>{{ t('twins_' ~ pair.key ~ '_title') }}</h2>
+      <p>{{ t('twins_' ~ pair.key ~ '_text') }}</p>
     </div>
-    <div class="stats"><div><b>68</b><span>{{ t('twins_grenades') }}</span></div><div><b>5v5</b></div><div><b>2</b><span>{{ t('twins_awps') }}</span></div></div>
+    <div class="stats">{% for n, what in pair.figures %}<div><b>{{ n }}</b>{% if what %}<span>{{ t(what) }}</span>{% endif %}</div>{% endfor %}</div>
   </div>
   <div class="compare" data-compare>
-    <img src="/assets/mods/{{ twins[0].key }}.webp" width="1600" height="900" alt="{{ twins[0].name }}" loading="lazy">
-    <img class="over" src="/assets/mods/{{ twins[1].key }}.webp" width="1600" height="900" alt="{{ twins[1].name }}" loading="lazy">
+    <img src="/assets/mods/{{ one.key }}.webp" width="1600" height="900" alt="{{ one.name }}" loading="lazy">
+    <img class="over" src="/assets/mods/{{ two.key }}.webp" width="1600" height="900" alt="{{ two.name }}" loading="lazy">
     <span class="cut"></span>
-    <span class="name">{{ twins[0].name }}</span><span class="name right">{{ twins[1].name }}</span>
-    <input type="range" min="0" max="100" step="0.5" value="50" aria-label="{{ t('twins_drag') }}: {{ twins[0].name }} / {{ twins[1].name }}">
+    <span class="name">{{ pair.labels[0] or one.name }}</span><span class="name right">{{ pair.labels[1] or two.name }}</span>
+    <input type="range" min="0" max="100" step="0.5" value="50" aria-label="{{ t('twins_drag') }}: {{ one.name }} / {{ two.name }}">
     <span class="knob" aria-hidden="true">‹ ›</span>
   </div>
   <div class="pair">
-  {% for m in twins %}
+  {% for m in pair.maps %}
     <article>
       <video data-clip muted loop playsinline controls preload="none" width="800" height="450" poster="/assets/mods/{{ m.picture }}" src="/assets/mods/{{ m.clip }}" aria-label="{{ m.name }}"></video>
       <div class="label">{% if m.url %}{{ t('mod_new') }} · {{ t('mod_free') }}{% else %}{{ t('mod_soon') }}{% endif %}</div>
-      <h3>{{ m.name }}</h3>
+      <h3>{{ broken(m.name) }}</h3>
       <p class="line">{{ t('mod_' ~ m.key ~ '_line') }}</p>
       <p>{{ t('mod_' ~ m.key ~ '_text') }}</p>
       {% if m.url %}<a class="pv big" href="{{ m.url }}" rel="noopener" target="_blank">{{ icon('steam') | safe }} {{ t('mod_play') }}</a>{% endif %}
@@ -80,6 +85,7 @@
   {% endfor %}
   </div>
 </section>
+{% endfor %}
 <p class="dim more">{{ t('mods_more') }}</p>
 <a href="#maps" class="tomaps" hidden>↑ {{ t('mods_back') }}</a>
 {% endblock %}
