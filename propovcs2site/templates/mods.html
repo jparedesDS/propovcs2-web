@@ -33,5 +33,34 @@
 {% endif %}
 {% if m.shots %}<div class="shots">{% for shot in m.shots %}<img src="/assets/mods/{{ shot }}" width="960" height="540" alt="{{ m.name }}" loading="lazy">{% endfor %}</div>{% endif %}
 {% endfor %}
+<section class="twins">
+  <div class="intro">
+    <div>
+      <h2>{{ t('twins_title') }}</h2>
+      <p>{{ t('twins_text') }}</p>
+    </div>
+    <div class="stats"><div><b>68</b><span>{{ t('twins_grenades') }}</span></div><div><b>5v5</b></div><div><b>2</b><span>{{ t('twins_awps') }}</span></div></div>
+  </div>
+  <div class="compare" data-compare>
+    <img src="/assets/mods/{{ twins[0].key }}.webp" width="1600" height="900" alt="{{ twins[0].name }}" loading="lazy">
+    <img class="over" src="/assets/mods/{{ twins[1].key }}.webp" width="1600" height="900" alt="{{ twins[1].name }}" loading="lazy">
+    <span class="cut"></span>
+    <span class="name">{{ twins[0].name }}</span><span class="name right">{{ twins[1].name }}</span>
+    <input type="range" min="0" max="100" step="0.5" value="50" aria-label="{{ t('twins_drag') }}: {{ twins[0].name }} / {{ twins[1].name }}">
+    <span class="knob" aria-hidden="true">‹ ›</span>
+  </div>
+  <div class="pair">
+  {% for m in twins %}
+    <article>
+      <video data-clip muted loop playsinline controls preload="none" width="800" height="450" poster="/assets/mods/{{ m.picture }}" src="/assets/mods/{{ m.clip }}" aria-label="{{ m.name }}"></video>
+      <div class="label">{% if m.url %}{{ t('mod_new') }} · {{ t('mod_free') }}{% else %}{{ t('mod_soon') }}{% endif %}</div>
+      <h3>{{ m.name }}</h3>
+      <p class="line">{{ t('mod_' ~ m.key ~ '_line') }}</p>
+      <p>{{ t('mod_' ~ m.key ~ '_text') }}</p>
+      {% if m.url %}<a class="pv big" href="{{ m.url }}" rel="noopener" target="_blank">{{ icon('steam') | safe }} {{ t('mod_play') }}</a>{% endif %}
+    </article>
+  {% endfor %}
+  </div>
+</section>
 <p class="dim more">{{ t('mods_more') }}</p>
 {% endblock %}

@@ -104,6 +104,29 @@
     clips.forEach(function (clip) { watcher.observe(clip); });
   }
 
+  // Two maps from the same camera: drag to compare. The first time it is seen the line
+  // moves by itself, so it is plain that it can be dragged.
+  document.querySelectorAll('[data-compare]').forEach(function (box) {
+    var range = box.querySelector('input'), touched = false;
+    var cut = function (value) { box.style.setProperty('--p', value); };
+    range.addEventListener('input', function () { touched = true; cut(range.value); });
+    range.addEventListener('pointerdown', function () { touched = true; });
+    if (!window.IntersectionObserver || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var once = new IntersectionObserver(function (entries) {
+      if (!entries[0].isIntersecting) return;
+      once.disconnect();
+      var start = performance.now();
+      requestAnimationFrame(function step(now) {
+        var part = Math.max(0, Math.min((now - start) / 2600, 1));
+        if (touched) return;
+        range.value = 50 + 32 * Math.sin(part * 2 * Math.PI) * (1 - part * .3);
+        cut(range.value);
+        if (part < 1) requestAnimationFrame(step);
+      });
+    }, {threshold: .6});
+    once.observe(box);
+  });
+
   // The mobile menu.
   document.querySelectorAll('[data-menu]').forEach(function (button) {
     button.addEventListener('click', function () { button.closest('.top').classList.toggle('open'); });
