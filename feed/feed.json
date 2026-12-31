@@ -4857,9 +4857,9 @@
    "demand": 76.0,
    "hltv_team": "1win",
    "name": "ArtFr0st",
-   "playlist_id": "",
+   "playlist_id": "PLP2TyN_SpRmQ",
    "prosettings": {
-    "checked_at": 1797586465.491275,
+    "checked_at": 1798754111.6377752,
     "cvars": {
      "cl_bob_lower_amt": "21",
      "cl_bobamt_lat": "0.33",
@@ -10885,7 +10885,7 @@
    "country": "China",
    "crosshair": "CSRabttav5pE5XaLjAadiKUR2en27bnBbRRPmYJ2U7mLXJ",
    "crosshair_at": 1793765729.8458433,
-   "demand": 91.2,
+   "demand": 125.8,
    "hltv_team": "TYLOO",
    "name": "Zero",
    "playlist_id": "",
@@ -11448,7 +11448,7 @@
    "country": "Russia",
    "crosshair": "CSDoHL8A3iPTm5U8X9qR5ACf8hf5mUeARbKBEBpmzpATzh",
    "crosshair_at": 1798473276.8284626,
-   "demand": 4.4,
+   "demand": 3.7,
    "hltv_team": "PARIVISION",
    "name": "FL1T",
    "playlist_id": "PLD917FFc_t24",
@@ -11626,7 +11626,7 @@
    "country": "Russia",
    "crosshair": "CSjD5zy43TAXHmGcCvZYiAaABqMZZhnknAqfoC9NB2xOym",
    "crosshair_at": 1797159567.5234745,
-   "demand": 54.3,
+   "demand": 56.8,
    "hltv_team": "1win",
    "name": "nafany",
    "playlist_id": "",
@@ -22083,6 +22083,17 @@
   }
  ],
  "povs": [
+  {
+   "crosshair_code": "CS6VF559N3E6AiUdPmcFbN7hfVtherDfidThwzyZ2PCLKb",
+   "event": "",
+   "map": "de_mirage",
+   "published_at": 1798758855.597344,
+   "source": "faceit",
+   "steamid": "76561198156778414",
+   "title": "ArtFr0st 4K BLIND | CS2 POV (36-22, 1.63 Rating) Mirage | FACEIT 3,618 ELO | 31 Dec. 2026",
+   "views": 0,
+   "youtube_id": "yTo_Lx3Ke_A"
+  },
   {
    "crosshair_code": "CSW5wCD8kh6etzoHYNMZ22OoXvKNWFcVAaqs26vJ3ajFpK",
    "event": "",
