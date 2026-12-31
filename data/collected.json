@@ -1,6 +1,41 @@
 {
  "changes": [
   {
+   "at": 1798701312.92354,
+   "key": "Monitor",
+   "name": "xfl0ud",
+   "new": "ASUS ROG Swift PG259QWS Ace",
+   "old": "ZOWIE XL2566X+"
+  },
+  {
+   "at": 1798701312.92354,
+   "key": "Sensitivity",
+   "name": "Krabeni",
+   "new": "0.86",
+   "old": "0.82"
+  },
+  {
+   "at": 1798701312.92354,
+   "key": "eDPI",
+   "name": "Krabeni",
+   "new": "688",
+   "old": "656"
+  },
+  {
+   "at": 1798701312.92354,
+   "key": "Monitor",
+   "name": "Krabeni",
+   "new": "ASUS ROG Swift PG259QWS Ace",
+   "old": "ZOWIE XL2586X+"
+  },
+  {
+   "at": 1798701312.92354,
+   "key": "Monitor",
+   "name": "dziugss",
+   "new": "ASUS ROG Swift PG259QWS Ace",
+   "old": "ZOWIE XL2546K"
+  },
+  {
    "at": 1798682710.4617982,
    "key": "brightness",
    "name": "donk",
@@ -2064,41 +2099,6 @@
    "name": "tomaszin",
    "new": "Wooting 80HE+ Frost",
    "old": "Logitech G Pro X TKL RAPID Magenta"
-  },
-  {
-   "at": 1797251166.1639261,
-   "key": "Mouse",
-   "name": "JBOEN",
-   "new": "Logitech G Pro X Superlight 2 Cyan",
-   "old": "Logitech G Pro X Superlight 2 Black"
-  },
-  {
-   "at": 1797251166.1639261,
-   "key": "Monitor",
-   "name": "JBOEN",
-   "new": "ZOWIE XL2566X+",
-   "old": "ZOWIE XL2546K"
-  },
-  {
-   "at": 1797251166.1639261,
-   "key": "Mousepad",
-   "name": "JBOEN",
-   "new": "SteelSeries QcK Performance Speed",
-   "old": "Aura Gaming Gear Speed"
-  },
-  {
-   "at": 1797251166.1639261,
-   "key": "Keyboard",
-   "name": "JBOEN",
-   "new": "Logitech G Pro X2 RAPID White",
-   "old": "Logitech G Pro X TKL RAPID Black"
-  },
-  {
-   "at": 1797249985.0293686,
-   "key": "Keyboard",
-   "name": "Vexite",
-   "new": "Wooting 80HE+ Frost",
-   "old": "Logitech G715"
   }
  ],
  "gone": [
@@ -6592,7 +6592,7 @@
    },
    "modified": 1798677028.0,
    "prosettings": {
-    "checked_at": 1798682710.4617982,
+    "checked_at": 1798701312.92354,
     "cvars": {
      "cl_bob_lower_amt": "5",
      "cl_bobamt_lat": "0.33",
@@ -6681,7 +6681,7 @@
    },
    "tried": {
     "cybershoke": 1798634085.8669386,
-    "prosettings": 1798682710.4617982
+    "prosettings": 1798701312.92354
    }
   },
   "dumau": {
@@ -7011,9 +7011,9 @@
     "steamid": "76561199100725838",
     "updated": "2026-11-10"
    },
-   "modified": 1797755181.0,
+   "modified": 1798690847.0,
    "prosettings": {
-    "checked_at": 1798202286.504456,
+    "checked_at": 1798701312.92354,
     "cvars": {
      "cl_crosshair_drawoutline": "0",
      "cl_crosshair_dynamic_maxdist_splitratio": "1",
@@ -7067,7 +7067,7 @@
      "Earphones": "AceZone STAGE-01",
      "Headset": "Logitech G PRO X 2 Headset Black",
      "Keyboard": "Logitech G Pro X2 RAPID Black",
-     "Monitor": "ZOWIE XL2546K",
+     "Monitor": "ASUS ROG Swift PG259QWS Ace",
      "Mouse": "Logitech G Pro X Superlight 2 Dex Black",
      "Mousepad": "Artisan Ninja FX Zero Soft Black"
     },
@@ -7097,7 +7097,7 @@
    },
    "tried": {
     "cybershoke": 1798637737.2738903,
-    "prosettings": 1798202286.504456
+    "prosettings": 1798701312.92354
    }
   },
   "el1an": {
@@ -13170,9 +13170,9 @@
     "at": 1798281234.5576346,
     "code": "CSFqhePMHiJq3OjYBiXv7VUdGRMZ4w7kVPqcUORzTtQ24T"
    },
-   "modified": 1796394527.0,
+   "modified": 1798690812.0,
    "prosettings": {
-    "checked_at": 1798109609.922486,
+    "checked_at": 1798701312.92354,
     "cvars": {
      "cl_crosshair_drawoutline": "0",
      "cl_crosshair_dynamic_maxdist_splitratio": "0.3",
@@ -13226,7 +13226,7 @@
      "Earphones": "Razer Moray Green (Unreleased)",
      "Headset": "Logitech G Pro X3 LIGHTSPEED Headset Black",
      "Keyboard": "Logitech G Pro X2 RAPID Black",
-     "Monitor": "ZOWIE XL2586X+",
+     "Monitor": "ASUS ROG Swift PG259QWS Ace",
      "Mouse": "ZOWIE FK2-EW",
      "Mousepad": "SteelSeries QcK Large Black"
     },
@@ -13242,11 +13242,11 @@
      "NVIDIA Reflex": "Disabled",
      "Resolution": "1280x960",
      "Scaling Mode": "Stretched",
-     "Sensitivity": "0.82",
+     "Sensitivity": "0.86",
      "V-Sync": "Disabled",
      "Windows Sensitivity": "6",
      "Zoom Sensitivity": "1",
-     "eDPI": "656.00"
+     "eDPI": "688.00"
     },
     "socials": {
      "steam": "https://steamcommunity.com/id/Auloni/",
@@ -13256,7 +13256,7 @@
    },
    "tried": {
     "cybershoke": 1798421932.802652,
-    "prosettings": 1798109609.922486
+    "prosettings": 1798701312.92354
    }
   },
   "krimbo": {
@@ -18572,7 +18572,7 @@
    },
    "modified": 1798666531.0,
    "prosettings": {
-    "checked_at": 1798682710.4617982,
+    "checked_at": 1798701312.92354,
     "cvars": {
      "cl_crosshair_drawoutline": "0",
      "cl_crosshair_dynamic_maxdist_splitratio": "1",
@@ -18638,7 +18638,7 @@
    },
    "tried": {
     "cybershoke": 1798565729.513318,
-    "prosettings": 1798682710.4617982
+    "prosettings": 1798701312.92354
    }
   },
   "naf": {
@@ -28560,9 +28560,9 @@
     "steamid": "76561198178209109",
     "updated": "2026-12-10"
    },
-   "modified": 1796394506.0,
+   "modified": 1798690623.0,
    "prosettings": {
-    "checked_at": 1798202286.504456,
+    "checked_at": 1798701312.92354,
     "cvars": {
      "cl_bob_lower_amt": "14",
      "cl_bobamt_lat": "0.4",
@@ -28620,7 +28620,7 @@
      "Earphones": "AceZone STAGE-01",
      "Headset": "Logitech G PRO X 2 Headset Black",
      "Keyboard": "Wooting 60HE v2 Silver",
-     "Monitor": "ZOWIE XL2566X+",
+     "Monitor": "ASUS ROG Swift PG259QWS Ace",
      "Mouse": "Pulsar eS Xlite",
      "Mousepad": "ZOWIE G-SR III"
     },
@@ -28651,7 +28651,7 @@
    },
    "tried": {
     "cybershoke": 1798665399.426225,
-    "prosettings": 1798202286.504456
+    "prosettings": 1798701312.92354
    }
   },
   "xielo": {
@@ -29405,7 +29405,7 @@
    },
    "modified": 1798615616.0,
    "prosettings": {
-    "checked_at": 1798608453.6112263,
+    "checked_at": 1798701312.92354,
     "cvars": {
      "cl_bob_lower_amt": "10",
      "cl_bobamt_lat": "0.33",
@@ -29490,7 +29490,7 @@
    },
    "tried": {
     "cybershoke": 1798594948.8138807,
-    "prosettings": 1798609360.792621
+    "prosettings": 1798701312.92354
    }
   },
   "zanto": {
@@ -30305,7 +30305,7 @@
    }
   }
  },
- "sitemap": 1798677028.0,
+ "sitemap": 1798691275.0,
  "videos_at": 1798634085.8669386,
  "views": {}
 }
