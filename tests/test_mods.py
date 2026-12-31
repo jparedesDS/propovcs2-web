@@ -58,7 +58,8 @@ def test_the_classics_are_back_and_the_last_button_is_the_authors_workshop(tmp_p
         assert says in title and "1.6" in title and "Source" in title and "GO" in title
         menu = page[page.index('class="maps"'):]
         last = menu[:menu.index("</nav>")].rsplit("<a ", 1)[1]
-        assert 'href="https://steamcommunity.com/id/xhito/myworkshopfiles/?appid=730"' in last and "xhito" in last
+        assert 'href="https://steamcommunity.com/id/xhito/myworkshopfiles/?appid=730"' in last
+        assert "xhito" not in re.sub(r"<[^>]*>", "", "<a " + last)  # its name is "More mods"
         assert 'id="tennis"' not in page and "3866267780" not in page  # only its CS2 version
 
 
