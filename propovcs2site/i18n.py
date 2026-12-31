@@ -37,7 +37,7 @@ TEXTS: dict[str, tuple[str, str, str, str, str, str]] = {
     "mod_new": ("New", "Новинка", "Novo", "Nuevo", "新图", "新圖"),
     "mod_free": ("Free", "Бесплатно", "Grátis", "Gratis", "免费", "免費"),
     "mod_soon": ("Coming soon", "Скоро", "Em breve", "Próximamente", "即将推出", "即將推出"),
-    "mod_play": ("Play free on Steam", "Играть бесплатно в Steam", "Jogar grátis na Steam", "Jugar gratis en Steam", "在 Steam 免费玩", "在 Steam 免費玩"),
+    "mod_play": ("Steam Workshop", "Мастерская Steam", "Oficina Steam", "Workshop de Steam", "Steam 创意工坊", "Steam 工作坊"),
     "mod_see": ("See the map", "О карте", "Ver o mapa", "Ver el mapa", "查看地图", "查看地圖"),
     "mod_close": ("Close", "Закрыть", "Fechar", "Cerrar", "关闭", "關閉"),
     "mod_modes": ("modes", "режимов", "modos", "modos", "种模式", "種模式"),

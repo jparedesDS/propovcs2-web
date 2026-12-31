@@ -62,7 +62,7 @@ def test_the_classics_are_back_and_the_last_button_is_the_authors_workshop(tmp_p
         assert "xhito" not in re.sub(r"<[^>]*>", "", "<a " + last)  # its name is "More mods"
         assert 'id="tennis"' not in page  # only its CS2 version, with a small button to the exact copy
         assert 'class="classic" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3866267780"' in page
-        assert page.count("3866267780") == 1 and "<b>he_tennis</b>" in page and "tennis-classic.webp" in page
+        assert page.count("3866267780") == 1 and "he_tennis<b>1.6</b>" in page and "tennis-classic.webp" in page
 
 
 def test_all_about_a_map_is_in_its_own_box(tmp_path):

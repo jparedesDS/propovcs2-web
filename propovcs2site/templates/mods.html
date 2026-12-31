@@ -34,7 +34,8 @@
     <p class="line">{{ t('mod_' ~ m.key ~ '_line') }}</p>
     <p>{{ t('mod_' ~ m.key ~ '_text') }}</p>
     {% if m.figures %}<div class="stats">{% for n, what in m.figures %}<div><b>{{ n }}</b>{% if what %}<span>{{ t(what) }}</span>{% endif %}</div>{% endfor %}</div>{% endif %}
-    {% if m.url %}<a class="pv big" href="{{ m.url }}" rel="noopener" target="_blank">{{ icon('steam') | safe }} {{ t('mod_play') }}</a>{% if m.classic %} <a class="classic" href="{{ m.classic_url }}" rel="noopener" target="_blank"><img src="/assets/mods/{{ m.classic[2] }}" width="144" height="80" alt="" loading="lazy"><span>{{ t('mod_classic') }}<b>{{ m.classic[0] }}</b></span></a>{% endif %}{% if not m.ladder %}{{ how() }}{% endif %}{% endif %}
+    {% if m.url %}{% if m.classic %}<div class="versions">{% endif %}<a class="pv big" href="{{ m.url }}" rel="noopener" target="_blank">{{ icon('steam') | safe }} {{ t('mod_play') }}</a>{% if m.classic %}
+    <a class="classic" href="{{ m.classic_url }}" title="{{ t('mod_classic') }}" rel="noopener" target="_blank"><img src="/assets/mods/{{ m.classic[2] }}" width="256" height="160" alt="" loading="lazy">{{ m.classic[0] }}<b>1.6</b></a></div>{% endif %}{% if not m.ladder %}{{ how() }}{% endif %}{% endif %}
   </div>
   {% if m.ladder %}
   <div class="beside">
