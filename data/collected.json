@@ -1,6 +1,13 @@
 {
  "changes": [
   {
+   "at": 1798682710.4617982,
+   "key": "brightness",
+   "name": "donk",
+   "new": "87%",
+   "old": "93%"
+  },
+  {
    "at": 1798665399.426225,
    "key": "viewmodel",
    "name": "shg",
@@ -2092,13 +2099,6 @@
    "name": "Vexite",
    "new": "Wooting 80HE+ Frost",
    "old": "Logitech G715"
-  },
-  {
-   "at": 1797249985.0293686,
-   "key": "Mouse",
-   "name": "luchov",
-   "new": "ZOWIE EC2-EW",
-   "old": "Logitech G Pro X Superlight 2 White"
   }
  ],
  "gone": [
@@ -6590,9 +6590,9 @@
     "steamid": "76561198386265483",
     "updated": "2026-12-29"
    },
-   "modified": 1798385576.0,
+   "modified": 1798677028.0,
    "prosettings": {
-    "checked_at": 1798550367.4607203,
+    "checked_at": 1798682710.4617982,
     "cvars": {
      "cl_bob_lower_amt": "5",
      "cl_bobamt_lat": "0.33",
@@ -6643,7 +6643,7 @@
      "setting.videocfg_texture_detail": "0",
      "viewmodel_fov": "68",
      "viewmodel_offset_x": "2.5",
-     "viewmodel_offset_y": "1",
+     "viewmodel_offset_y": "0",
      "viewmodel_offset_z": "-1.5"
     },
     "gear": {
@@ -6657,7 +6657,7 @@
     "parser": 2,
     "settings": {
      "Aspect Ratio": "4:3",
-     "Brightness": "93%",
+     "Brightness": "87%",
      "DPI": "800",
      "Display Mode": "Fullscreen",
      "Hz": "1000",
@@ -6681,7 +6681,7 @@
    },
    "tried": {
     "cybershoke": 1798634085.8669386,
-    "prosettings": 1798550367.4607203
+    "prosettings": 1798682710.4617982
    }
   },
   "dumau": {
@@ -10377,7 +10377,7 @@
     "code": "CSDnEmzG2nnusXh2PzbNvL8uW6n3xRGDi2dMcBsGpJyLnR"
    },
    "cybershoke": {
-    "checked_at": 1798604271.5293128,
+    "checked_at": 1798682710.4617982,
     "code": "CSFymG7rihpZwUbvzM27R3i3ca7bnKNC6HVQCJADTeOSsc",
     "cvars": {
      "cl_crosshair_drawoutline": "0",
@@ -10513,7 +10513,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1798604271.5293128,
+    "cybershoke": 1798682710.4617982,
     "prosettings": 1798212936.5955887
    }
   },
@@ -11346,7 +11346,7 @@
     "code": "CSCXSjwpYSrvE2sTk5qkD7FL85Vd5XwF4f47UXThknzxYC"
    },
    "cybershoke": {
-    "checked_at": 1798604271.5293128,
+    "checked_at": 1798682710.4617982,
     "code": "CSAqsTBdJ2SiuALaL3vUu5YEXjx2yVFF6ZNtm4aQ7wkWmU",
     "cvars": {
      "cl_crosshair_drawoutline": "0",
@@ -11478,7 +11478,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1798604271.5293128,
+    "cybershoke": 1798682710.4617982,
     "prosettings": 1797886535.1958914
    }
   },
@@ -18572,7 +18572,7 @@
    },
    "modified": 1798666531.0,
    "prosettings": {
-    "checked_at": 1798675143.2386663,
+    "checked_at": 1798682710.4617982,
     "cvars": {
      "cl_crosshair_drawoutline": "0",
      "cl_crosshair_dynamic_maxdist_splitratio": "1",
@@ -18638,7 +18638,7 @@
    },
    "tried": {
     "cybershoke": 1798565729.513318,
-    "prosettings": 1798675143.2386663
+    "prosettings": 1798682710.4617982
    }
   },
   "naf": {
@@ -22947,7 +22947,7 @@
     "code": "CSBxKrcaLUVjhUmOKLuKNiNL9ZnKVo475iaKFOGKEDDO3Z"
    },
    "cybershoke": {
-    "checked_at": 1798604271.5293128,
+    "checked_at": 1798682710.4617982,
     "code": "CSpZkFBEPNnF9DVwL562iX26GXNnfTwKyDvcCR3naTqmTW",
     "cvars": {
      "cl_crosshair_drawoutline": "0",
@@ -23085,7 +23085,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1798604271.5293128,
+    "cybershoke": 1798682710.4617982,
     "prosettings": 1797886535.1958914
    }
   },
@@ -26098,7 +26098,7 @@
     "code": "CSHMaMsuZ4tkuSMkpx6ajXU9XyuWcjcxMG5nKQKj8STPGH"
    },
    "cybershoke": {
-    "checked_at": 1798604271.5293128,
+    "checked_at": 1798682710.4617982,
     "code": "CSFd266iKbVXabnrPvBMRWo3xcNuXhvwOAOZavRSTcExSZ",
     "cvars": {
      "cl_crosshair_drawoutline": "0",
@@ -26232,7 +26232,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1798604271.5293128,
+    "cybershoke": 1798682710.4617982,
     "prosettings": 1798498612.5025902
    }
   },
@@ -30305,7 +30305,7 @@
    }
   }
  },
- "sitemap": 1798666602.0,
+ "sitemap": 1798677028.0,
  "videos_at": 1798634085.8669386,
  "views": {}
 }
