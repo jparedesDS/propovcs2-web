@@ -4852,8 +4852,8 @@
   {
    "benched": false,
    "country": "Russia",
-   "crosshair": "CSfDpqj5JymFfjtW94a9rVKj6AhAh5cQ5fRVWATf2brZFL",
-   "crosshair_at": 1797159567.5234745,
+   "crosshair": "CS6VF559N3E6AiUdPmcFbN7hfVtherDfidThwzyZ2PCLKb",
+   "crosshair_at": 1798754080.9906096,
    "demand": 76.0,
    "hltv_team": "1win",
    "name": "ArtFr0st",
@@ -15694,7 +15694,7 @@
    "team": "FaZe"
   },
   {
-   "benched": false,
+   "benched": true,
    "country": "Ukraine",
    "crosshair": "CSAEKdatyxyWi78fN5TjTKEMyJ3P59VHNqrVAW7yuKT4PF",
    "crosshair_at": 1797796497.974712,
