@@ -60,7 +60,9 @@ def test_the_classics_are_back_and_the_last_button_is_the_authors_workshop(tmp_p
         last = menu[:menu.index("</nav>")].rsplit("<a ", 1)[1]
         assert 'href="https://steamcommunity.com/id/xhito/myworkshopfiles/?appid=730"' in last
         assert "xhito" not in re.sub(r"<[^>]*>", "", "<a " + last)  # its name is "More mods"
-        assert 'id="tennis"' not in page and "3866267780" not in page  # only its CS2 version
+        assert 'id="tennis"' not in page  # only its CS2 version, with a small button to the exact copy
+        assert 'class="classic" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3866267780"' in page
+        assert page.count("3866267780") == 1 and "<b>he_tennis</b>" in page and "tennis-classic.webp" in page
 
 
 def test_all_about_a_map_is_in_its_own_box(tmp_path):
@@ -131,7 +133,8 @@ def test_each_map_has_its_own_box_and_button(tmp_path, key, name, workshop, says
     page = read(build(tmp_path), "mods/index.html")
     box = box_of(page, key)
     assert f"<h2>{name}</h2>" in box and f"/assets/mods/{key}.mp4" in box and says in box
-    assert box.count("steamcommunity") == box.count(f"?id={workshop}") == page.count(f"?id={workshop}") == 1
+    assert box.count(f"?id={workshop}") == page.count(f"?id={workshop}") == 1
+    assert box.count("steamcommunity") == (2 if key == "tennis_cs2" else 1)  # and its 1.6 copy
     assert box.count('<div class="stats"><div><b>') == 1 and "Coming soon" not in box
     assert box.count("<li>") == 2 and "WARM UP" not in box  # WARM UP is the LAB's
     assert "github.com" not in page  # their repos are private: a link would be a 404
