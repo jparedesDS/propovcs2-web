@@ -23,7 +23,7 @@ from propovcs2site import i18n
 from propovcs2site.compat import SiteConfig
 from propovcs2site.check import problems
 from propovcs2site.crosshair import crosshair_dark, crosshair_style, crosshair_svg, decode
-from propovcs2site.mods import MODS
+from propovcs2site.mods import AUTHOR_URL, MODS
 from propovcs2site.data import PlayerPage, SiteData, console_line, preview_cvars, teams
 
 HERE = Path(__file__).resolve().parent
@@ -532,7 +532,7 @@ def build(data: SiteData, cfg: SiteConfig, out: Path, fonts_dir: Path,
         site.page("videos.html", lang, "videos/", nav="videos",
                   povs=sorted((v for p in players for v in p.povs), key=lambda v: -v.published)[:24],
                   by_steam=_owners(players), **common)
-        site.page("mods.html", lang, "mods/", nav="mods", mods=MODS, **common)
+        site.page("mods.html", lang, "mods/", nav="mods", mods=MODS, mods_author=AUTHOR_URL, **common)
         site.page("ladder.html", lang, "ladder/", nav="ladder", lab=MODS[0],
                   ladder_url=cfg.ladder_url.rstrip("/"),
                   ladder_texts={key: i18n.t(lang, "ladder_say_" + key) for key in LADDER_SAYS}, **common)

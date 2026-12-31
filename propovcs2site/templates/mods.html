@@ -7,11 +7,12 @@
 {% macro broken(name) %}{{ name | replace('_', '_<wbr>' | safe) }}{% endmacro %}
 <p class="crumb"><a href="{{ prefix }}/">{{ t('home') }}</a> / {{ t('nav_mods') }}</p>
 <div class="maphead" id="maps">
-  <h1>{{ t('mods_title') }}</h1>
-  <nav class="maps" aria-label="{{ t('mods_title') }}">
+  <div><h1>{{ t('mods_title') }}</h1><p>{{ t('mods_lead') }}</p></div>
+  <nav class="maps" aria-label="{{ t('mods_back') }}">
   {% for m in mods %}
     <a href="#{{ m.key }}"><img src="/assets/mods/{{ m.picture }}" width="800" height="450" alt=""><b>{{ broken(m.name) }}</b><small{% if m.url %} class="out"{% endif %}>{{ t('mod_free') if m.url else t('mod_soon') }}</small></a>
   {% endfor %}
+    <a href="{{ mods_author }}" rel="noopener" target="_blank"><i>{{ icon('steam') | safe }}</i><b>{{ t('mods_author') }}</b><small class="out">{{ t('mods_all') }}</small></a>
   </nav>
 </div>
 {% for m in mods %}

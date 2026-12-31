@@ -40,13 +40,26 @@ def test_a_menu_of_pictures_goes_to_each_map_and_back(tmp_path):
     menu = page[page.index('class="maps"'):]
     menu = menu[:menu.index("</nav>")]
     goes = re.findall(r'href="#([\w-]+)"', menu)
-    assert goes == ["lab", "tennis", "tennis_cs2", "scoutz"] and menu.count("<img") == 4
-    assert menu.count("Gratis") == 4
+    assert goes == ["lab", "tennis_cs2", "scoutz"] and menu.count("<img") == 3
+    assert menu.count("Gratis") == 3
     assert "Próximamente" not in menu and page.index('class="maps"') < page.index('class="mod"')
     for key in goes + ["maps"]:
         assert page.count(f'id="{key}"') == 1
     back = page[page.index('class="tomaps"') - 20:]
     assert 'href="#maps"' in back[:120] and "hidden" in back[:120]  # shown once the menu is out of sight
+
+
+def test_the_classics_are_back_and_the_last_button_is_the_authors_workshop(tmp_path):
+    out = build(tmp_path)
+    for lang, says in (("", "classics"), ("ru/", "Классика"), ("pt-br/", "clássicos"), ("es/", "clásicos"),
+                       ("zh-hans/", "经典"), ("zh-hant/", "經典")):
+        page = read(out, lang + "mods/index.html")
+        title = re.search(r"<h1>(.*?)</h1>", page).group(1)
+        assert says in title and "1.6" in title and "Source" in title and "GO" in title
+        menu = page[page.index('class="maps"'):]
+        last = menu[:menu.index("</nav>")].rsplit("<a ", 1)[1]
+        assert 'href="https://steamcommunity.com/id/xhito/myworkshopfiles/?appid=730"' in last and "xhito" in last
+        assert 'id="tennis"' not in page and "3866267780" not in page  # only its CS2 version
 
 
 def test_all_about_a_map_is_in_its_own_box(tmp_path):
@@ -111,7 +124,6 @@ def box_of(page, key):
 
 
 @pytest.mark.parametrize("key, name, workshop, says", [
-    ("tennis", "he_<wbr>tennis", "3866267780", "exact copy"),
     ("tennis_cs2", "he_<wbr>tennis_<wbr>cs2", "3866268084", "graphics of CS2"),
     ("scoutz", "scoutzknivez_<wbr>gravity_<wbr>v2", "3866585646", "Original map by Joey.")])
 def test_each_map_has_its_own_box_and_button(tmp_path, key, name, workshop, says):
