@@ -199,6 +199,13 @@
   {
    "at": 1798675200.0,
    "key": "Crosshair",
+   "name": "X5G7V",
+   "new": "CSkDqPfrinvSDjawKwaGWfT6LO86TKe6t4E7E9eOzbrZFL",
+   "old": "CSwXddhGqBrC2XxYXWX3zbDnCz8e3MnDOyhaN7XKRe3Wab"
+  },
+  {
+   "at": 1798675200.0,
+   "key": "Crosshair",
    "name": "M1key",
    "new": "CSJdVByuCrNATviYf39hGfWTRxc9G7qj7Rmqm9ySGWO72a",
    "old": "CSiDnZBAGGG7h4sbNXouhFjP8RZmKL63RyYpVutHodzbjb"
@@ -2092,13 +2099,6 @@
    "name": "khaN",
    "new": "Razer Viper V4 Pro Green",
    "old": "ZOWIE U2-DW Black"
-  },
-  {
-   "at": 1797256647.2726371,
-   "key": "Keyboard",
-   "name": "khaN",
-   "new": "Razer Huntsman V3 Pro TKL 8KHz Green",
-   "old": "ICONIKA ERF80HE EMO"
   }
  ],
  "gone": [
@@ -6143,7 +6143,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1798145716.2090518,
+    "cybershoke": 1798825998.217495,
     "prosettings": 1798448124.0253515
    }
   },
@@ -22460,7 +22460,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1798145716.2090518,
+    "cybershoke": 1798825998.217495,
     "prosettings": 1797907890.4731915
    }
   },
@@ -23864,7 +23864,7 @@
     "code": "CSwsrPjhyAGJkhyx9R3JZAMT5pfb5OsEZEHuuOmejEeMxK"
    },
    "cybershoke": {
-    "checked_at": 1798665399.426225,
+    "checked_at": 1798825998.217495,
     "code": "CSfpvGv4YAeB6v3oF2H4vx97Kk3NYaTZSwaxMGH4aRfH5S",
     "cvars": {
      "cl_crosshair_drawoutline": "0",
@@ -24003,7 +24003,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1798665399.426225,
+    "cybershoke": 1798825998.217495,
     "prosettings": 1797990192.5823784
    }
   },
@@ -24022,7 +24022,7 @@
     "code": "CSTZQvfkG3MQWwAdEpiomvymOTJUqjcuET2EwLWuJ9uN3Z"
    },
    "cybershoke": {
-    "checked_at": 1798665399.426225,
+    "checked_at": 1798825998.217495,
     "code": "CSTZQvfkG3MQWwAdEpiomvymOTJUqjcuET2EwLWuJ9uN3Z",
     "cvars": {
      "cl_crosshair_drawoutline": "0",
@@ -24159,7 +24159,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1798665399.426225,
+    "cybershoke": 1798825998.217495,
     "prosettings": 1797990192.5823784
    }
   },
@@ -24319,7 +24319,7 @@
     "code": "CSa56pHWwTJeZtMrqYbfb3fK62quyZEBG8Ko3zLpmfR5mS"
    },
    "cybershoke": {
-    "checked_at": 1798665399.426225,
+    "checked_at": 1798825998.217495,
     "code": "CSPcAnLrXSCaMZS5oOrSuGuYKEftky4FOnayy5QjqGXtja",
     "cvars": {
      "cl_crosshair_drawoutline": "0",
@@ -24368,7 +24368,7 @@
     "updated": "2026-12-08"
    },
    "tried": {
-    "cybershoke": 1798665399.426225
+    "cybershoke": 1798825998.217495
    }
   },
   "spinx": {
@@ -25736,7 +25736,7 @@
     "code": "CSQSPHowUnbDzW7mjc3xAJAYcbGcDXCTwawyoZubGQYhVP"
    },
    "cybershoke": {
-    "checked_at": 1798665399.426225,
+    "checked_at": 1798825998.217495,
     "code": "CSOkp22kEMEzefXtKa8hrGTS4Giz8UUSyUGm663LbZKGih",
     "cvars": {
      "cl_crosshair_drawoutline": "0",
@@ -25869,7 +25869,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1798665399.426225,
+    "cybershoke": 1798825998.217495,
     "prosettings": 1798249348.4340062
    }
   },
@@ -26977,7 +26977,7 @@
     "code": "CSjTF2DLLCufs9J8Lzm8nCi4ar3VA6RkD95ZYAAAChaQVQ"
    },
    "cybershoke": {
-    "checked_at": 1798665399.426225,
+    "checked_at": 1798825998.217495,
     "code": "CSzajUrFz2CxKHQ3NGk3BpdkaWRbpCjxNQGJ8HeAkBpbqE",
     "cvars": {
      "cl_crosshair_drawoutline": "0",
@@ -27110,7 +27110,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1798665399.426225,
+    "cybershoke": 1798825998.217495,
     "prosettings": 1797990192.5823784
    }
   },
@@ -27290,7 +27290,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1798163066.415944,
+    "cybershoke": 1798825998.217495,
     "prosettings": 1798544151.0844917
    }
   },
@@ -27874,12 +27874,12 @@
   },
   "x5g7v": {
    "crosshair": {
-    "at": 1798588800.0,
-    "code": "CSwXddhGqBrC2XxYXWX3zbDnCz8e3MnDOyhaN7XKRe3Wab"
+    "at": 1798675200.0,
+    "code": "CSkDqPfrinvSDjawKwaGWfT6LO86TKe6t4E7E9eOzbrZFL"
    },
    "cybershoke": {
-    "checked_at": 1798675143.2386663,
-    "code": "CScZnfztMPCCQSpxBq77D5q9n6cdsb7X8x6KyRbhUSRUPH",
+    "checked_at": 1798825998.217495,
+    "code": "CSiVGAueSMXFts34ttfzDenyk3YTPHx5vwXsVdo7Lnb9Rc",
     "cvars": {
      "cl_crosshair_drawoutline": "0",
      "cl_crosshair_dynamic_maxdist_splitratio": "1",
@@ -27887,14 +27887,14 @@
      "cl_crosshair_dynamic_splitalpha_outermod": "1",
      "cl_crosshair_dynamic_splitdist": "3",
      "cl_crosshair_dynamic_spread_limit": "227",
-     "cl_crosshair_gap": "2",
+     "cl_crosshair_gap": "1",
      "cl_crosshair_length": "2",
      "cl_crosshair_recoil": "0",
      "cl_crosshair_t": "0",
      "cl_crosshair_thickness": "3",
      "cl_crosshairalpha": "255",
-     "cl_crosshaircolor_a": "255",
-     "cl_crosshaircolor_b": "145",
+     "cl_crosshaircolor_a": "246",
+     "cl_crosshaircolor_b": "40",
      "cl_crosshaircolor_g": "255",
      "cl_crosshaircolor_r": "0",
      "cl_crosshairdot": "0",
@@ -27924,10 +27924,10 @@
      "zoom_sensitivity_ratio": "1"
     },
     "steamid": "76561198197951546",
-    "updated": "2026-12-30"
+    "updated": "2026-12-31"
    },
    "tried": {
-    "cybershoke": 1798675143.2386663
+    "cybershoke": 1798825998.217495
    }
   },
   "xant3r": {
@@ -29288,7 +29288,7 @@
     "code": "CSAEKdatyxyWi78fN5TjTKEMyJ3P59VHNqrVAW7yuKT4PF"
    },
    "cybershoke": {
-    "checked_at": 1798675143.2386663,
+    "checked_at": 1798825998.217495,
     "code": "CS8VjOphiWaKPGZow2YTBJXFPxTny7oGPjBJR3EiGUEbbX",
     "cvars": {
      "cl_crosshair_drawoutline": "0",
@@ -29337,7 +29337,7 @@
     "updated": "2026-12-13"
    },
    "tried": {
-    "cybershoke": 1798675143.2386663
+    "cybershoke": 1798825998.217495
    }
   },
   "z1nny": {
@@ -30103,7 +30103,7 @@
     "code": "CSDDxaz49McWqkVaHKeQ6KWhRuCJiVnM9B36N3EiGUEbbX"
    },
    "cybershoke": {
-    "checked_at": 1798675143.2386663,
+    "checked_at": 1798825998.217495,
     "code": "CSDDxaz49McWqkVaHKeQ6KWhRuCJiVnM9B36N3EiGUEbbX",
     "cvars": {
      "cl_crosshair_drawoutline": "0",
@@ -30152,7 +30152,7 @@
     "updated": "2026-12-18"
    },
    "tried": {
-    "cybershoke": 1798675143.2386663
+    "cybershoke": 1798825998.217495
    }
   },
   "zywoo": {
