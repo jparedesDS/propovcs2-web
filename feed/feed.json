@@ -1,6 +1,13 @@
 {
  "changes": [
   {
+   "at": 1798823826.1488595,
+   "key": "Monitor",
+   "name": "NertZ",
+   "new": "ASUS ROG Swift PG259QWS Ace",
+   "old": "ZOWIE XL2566K"
+  },
+  {
    "at": 1798798444.3042176,
    "key": "Keyboard",
    "name": "m0NESY",
@@ -2092,13 +2099,6 @@
    "name": "NertZ",
    "new": "ZOWIE EC2-EW (Unreleased)",
    "old": "ZOWIE EC2-DW Black"
-  },
-  {
-   "at": 1795004053.7054658,
-   "key": "Mousepad",
-   "name": "NertZ",
-   "new": "Artisan Ninja FX Zero XSoft Black",
-   "old": "ZOWIE G-SR III"
   }
  ],
  "daily": {
@@ -3455,7 +3455,7 @@
    "name": "NertZ",
    "playlist_id": "PLC-GMZM4tXEI",
    "prosettings": {
-    "checked_at": 1797166725.51196,
+    "checked_at": 1798823826.1468592,
     "cvars": {
      "cl_bob_lower_amt": "5",
      "cl_bobamt_lat": "0.33",
@@ -3513,7 +3513,7 @@
      "Earphones": "Sennheiser IE 100 Pro Black",
      "Headset": "Logitech G Pro X Headset",
      "Keyboard": "Logitech G Pro X2 RAPID White",
-     "Monitor": "ZOWIE XL2566K",
+     "Monitor": "ASUS ROG Swift PG259QWS Ace",
      "Mouse": "ZOWIE EC2-EW",
      "Mousepad": "Artisan Ninja FX Zero XSoft Black"
     },
@@ -22083,6 +22083,17 @@
   }
  ],
  "povs": [
+  {
+   "crosshair_code": "CSdp5HFntw4fQHz5fdMHqNeHunFWBoXb5jYq7JkaHHvirA",
+   "event": "",
+   "map": "de_mirage",
+   "published_at": 1798824600.0,
+   "source": "faceit",
+   "steamid": "76561198319723208",
+   "title": "HUASOPEEK CS2 POV ⚡ 2x 4K | Mirage (24-15, 1.65 Rating) | FACEIT 3,305 ELO | 31 Dec. 2026",
+   "views": 0,
+   "youtube_id": "WXXMVHTo888"
+  },
   {
    "crosshair_code": "CS6VF559N3E6AiUdPmcFbN7hfVtherDfidThwzyZ2PCLKb",
    "event": "",
