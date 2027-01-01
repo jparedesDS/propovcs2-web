@@ -30,7 +30,7 @@ def test_the_mods_page_in_every_language(tmp_path):
         assert page.count(f'href="{WORKSHOP}"') == 1 and "PROPOVCS2 LAB" in page and "AIMLAB" not in page
         for mode in ("GRID", "SIX", "MICRO", "REFLEX", "MOTION", "TRACKING", "SPRAY", "STRAFE"):
             assert f"<b>{mode}</b>" in page
-        assert not re.search(r">(mod|lab|tennis|scoutz)s?_\w+<", page)  # a text with no translation
+        assert not re.search(r">(mod|lab|soccer|tennis|scoutz)s?_\w+<", page)  # a text with no translation
         assert f'href="/{lang}mods/"' in read(out, lang + "index.html")
     assert "https://propovcs2.com/es/mods/" in read(out, "sitemap.xml")
 
@@ -40,8 +40,8 @@ def test_a_menu_of_pictures_goes_to_each_map_and_back(tmp_path):
     menu = page[page.index('class="maps"'):]
     menu = menu[:menu.index("</nav>")]
     goes = re.findall(r'href="#([\w-]+)"', menu)
-    assert goes == ["lab", "tennis_cs2", "scoutz"] and menu.count("<img") == 3
-    assert menu.count("Gratis") == 3
+    assert goes == ["lab", "soccer", "tennis_cs2", "scoutz"] and menu.count("<img") == 4
+    assert menu.count("Gratis") == 4
     assert "Próximamente" not in menu and page.index('class="maps"') < page.index('class="mod"')
     for key in goes + ["maps"]:
         assert page.count(f'id="{key}"') == 1
@@ -127,6 +127,7 @@ def box_of(page, key):
 
 
 @pytest.mark.parametrize("key, name, workshop, says", [
+    ("soccer", "PRO POV SOCCER", "3867986753", "Original mod by OneEyed."),
     ("tennis_cs2", "he_<wbr>tennis_<wbr>cs2", "3866268084", "graphics of CS2"),
     ("scoutz", "scoutzknivez_<wbr>gravity_<wbr>v2", "3866585646", "Original map by Joey.")])
 def test_each_map_has_its_own_box_and_button(tmp_path, key, name, workshop, says):

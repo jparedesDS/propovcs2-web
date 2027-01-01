@@ -1,5 +1,5 @@
-"""The maps the channel makes for CS2 (/mods/, 30/12/2026), the newest one out first: it is
-the one the notice announces. A map with no `workshop` id yet shows as "coming soon"; to
+"""The maps the channel makes for CS2 (/mods/, 30/12/2026), the first one is the
+one the notice announces. A map with no `workshop` id yet shows as "coming soon"; to
 publish it, write its id here. Its texts are in i18n: mod_<key>_line and mod_<key>_text."""
 
 from __future__ import annotations
@@ -42,6 +42,8 @@ MODS = [
         figures=(("8", "mod_modes"), ("5", "mod_levels"), ("12", "mod_guns")),
         modes=("GRID", "SIX", "MICRO", "REFLEX", "MOTION", "TRACKING", "SPRAY", "STRAFE"),
         shots=("lab-ladder.webp", "lab-lives.webp", "lab-guns.webp"), ladder=True),
+    Mod("soccer", "PRO POV SOCCER", "soccer.jpg", workshop="3867986753", clip="soccer.mp4",
+        figures=(("5v5", ""), ("15", "mod_goals"), ("1:1", "mod_scale"))),
     # Only the CS2 version of each classic (owner, 31/12/2026): the exact copy is a small button in its box.
     Mod("tennis_cs2", "he_tennis_cs2", "tennis_cs2.jpg", workshop="3866268084", clip="tennis_cs2.mp4",
         figures=(("68", "mod_grenades"), ("5v5", ""), ("2", "mod_awps")),
