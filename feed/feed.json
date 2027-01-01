@@ -3448,8 +3448,8 @@
   {
    "benched": false,
    "country": "Israel",
-   "crosshair": "CSw3CaWmBcxS4tZpp7HSRmxQzQUkEyLP26WZeSfdVHvisb",
-   "crosshair_at": 1797159567.5234745,
+   "crosshair": "CSFwLzoJLnjYqL4PFSWbfBcEKPeJfA7VQaHn896YmiaYCW",
+   "crosshair_at": 1798823806.7287781,
    "demand": 117.2,
    "hltv_team": "G2",
    "name": "NertZ",
@@ -4019,9 +4019,9 @@
    "demand": 17.5,
    "hltv_team": "Legacy",
    "name": "HUASOPEEK",
-   "playlist_id": "",
+   "playlist_id": "PLQ1Oj_M9FoFg",
    "prosettings": {
-    "checked_at": 1797588835.6992168,
+    "checked_at": 1798812930.6660345,
     "cvars": {
      "cl_crosshair_drawoutline": "0",
      "cl_crosshair_dynamic_maxdist_splitratio": "0.3",
