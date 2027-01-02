@@ -71,23 +71,25 @@
     });
   }
 
-  // The newest map's notice: once a visit, never again once closed or followed. On a small
-  // screen it waits for the cookies answer, so the two never cover the page together.
+  // The newest map's notice, on every page until its box "don't show this again" is ticked:
+  // closing it is only for the page in view. On a small screen it waits for the cookies
+  // answer, so the two never cover the page together.
   var promo = document.getElementById('promo');
   if (promo) {
-    var which = promo.getAttribute('data-promo'), gone = false;
-    var seen = function (box) { try { return window[box].getItem('promo') === which; } catch (e) { return false; } };
-    var mark = function (box) { try { window[box].setItem('promo', which); } catch (e) {} };
+    var which = promo.getAttribute('data-promo'), never = promo.querySelector('[data-promo-never]'), gone = false;
+    try { gone = localStorage.getItem('promo-never') === which; } catch (e) {}
     var offer = function () {
-      if (gone || (consent && !consent.hidden && window.innerWidth < 920)) return;
-      promo.hidden = false;
-      mark('sessionStorage');
+      if (!gone && !(consent && !consent.hidden && window.innerWidth < 920)) promo.hidden = false;
     };
-    var dismiss = function () { gone = true; promo.hidden = true; mark('localStorage'); };
-    if (!seen('localStorage') && !seen('sessionStorage')) {
-      setTimeout(offer, 1200);
-      if (consent) consent.addEventListener('click', function () { setTimeout(offer, 500); });
-    }
+    var dismiss = function () { gone = true; promo.hidden = true; };
+    setTimeout(offer, 1200);
+    if (consent) consent.addEventListener('click', function () { setTimeout(offer, 500); });
+    never.addEventListener('change', function () {
+      try {
+        if (never.checked) localStorage.setItem('promo-never', which);
+        else localStorage.removeItem('promo-never');
+      } catch (e) {}
+    });
     promo.addEventListener('click', function (event) { if (event.target.closest('[data-promo-close], a')) dismiss(); });
     document.addEventListener('keydown', function (event) { if (event.key === 'Escape' && !promo.hidden) dismiss(); });
   }
