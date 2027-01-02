@@ -38,9 +38,10 @@ AUTHOR_URL = "https://steamcommunity.com/id/xhito/myworkshopfiles/?appid=730"
 
 MODS = [
     Mod("lab", "PROPOVCS2 LAB", "lab.jpg", workshop="3866184653", clip="lab.mp4",
-        figures=(("8", "mod_modes"), ("5", "mod_levels"), ("12", "mod_guns")),
-        modes=("GRID", "SIX", "MICRO", "REFLEX", "MOTION", "TRACKING", "SPRAY", "STRAFE"),
-        shots=("lab-modes.webp", "lab-guns.webp", "lab-exit.webp")),
+        figures=(("12", "mod_modes"), ("5", "mod_levels"), ("12", "mod_guns")),
+        modes=("GRID", "SIX", "MICRO", "REFLEX", "SPIDER", "MOTION", "TRACKING", "SPRAY",
+               "STRAFE", "PEEK", "AWP FLICK", "AWP HOLD"),
+        shots=("lab-awp.webp", "lab-warmup.webp", "lab-flux.webp")),
     Mod("soccer", "PRO POV SOCCER", "soccer.jpg", workshop="3867986753", clip="soccer.mp4",
         figures=(("5v5", ""), ("15", "mod_goals"), ("1:1", "mod_scale"))),
     # Only the CS2 version of each classic (owner, 31/12/2026): the exact copy is a small button in its box.

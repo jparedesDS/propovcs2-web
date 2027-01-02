@@ -28,9 +28,10 @@ def test_the_mods_page_in_every_language(tmp_path):
     for lang in ("", "ru/", "pt-br/", "es/", "zh-hans/", "zh-hant/"):
         page = read(out, lang + "mods/index.html")
         assert page.count(f'href="{WORKSHOP}"') == 1 and "PROPOVCS2 LAB" in page and "AIMLAB" not in page
-        for mode in ("GRID", "SIX", "MICRO", "REFLEX", "MOTION", "TRACKING", "SPRAY", "STRAFE"):
+        for mode in ("GRID", "SIX", "MICRO", "REFLEX", "SPIDER", "MOTION", "TRACKING", "SPRAY", "STRAFE", "PEEK",
+                     "AWP FLICK", "AWP HOLD"):
             assert f"<b>{mode}</b>" in page
-        assert not re.search(r">(mod|lab|soccer|tennis|scoutz)s?_\w+<", page)  # a text with no translation
+        assert not re.search(r">(mod|lab|soccer|tennis|scoutz)s?_[\w ]+<", page)  # a text with no translation
         assert f'href="/{lang}mods/"' in read(out, lang + "index.html")
     assert "https://propovcs2.com/es/mods/" in read(out, "sitemap.xml")
 
@@ -69,16 +70,16 @@ def test_all_about_a_map_is_in_its_own_box(tmp_path):
     page = read(build(tmp_path), "mods/index.html")
     box = box_of(page, "lab")
     assert "How to play" in box and box.count("<li>") == 3
-    assert "<b>GRID</b>" in box and "<b>STRAFE</b>" in box and "lab-modes.webp" in box and "lab-exit.webp" in box
+    assert "<b>GRID</b>" in box and "<b>STRAFE</b>" in box and "lab-awp.webp" in box and "lab-flux.webp" in box
 
 
 def test_the_labs_box_is_as_short_as_the_others(tmp_path):
     """The modes and the pictures are under a bar that opens them: a <details> right before their section, with no script (owner, 30/12/2026)."""
     box = box_of(read(build(tmp_path), "mods/index.html"), "lab")
-    order = [box.index(x) for x in ("steamcommunity", "How to play", "The eight modes", "</details>\n  <section>", "<b>GRID</b>")]
+    order = [box.index(x) for x in ("steamcommunity", "How to play", "The twelve modes", "</details>\n  <section>", "<b>GRID</b>")]
     assert order == sorted(order)
     assert re.findall(r'<a href="(/assets/mods/[\w.-]+)" target="_blank"><img src="\1"', box[order[-1]:]) == [
-        "/assets/mods/lab-modes.webp", "/assets/mods/lab-guns.webp", "/assets/mods/lab-exit.webp"]
+        "/assets/mods/lab-awp.webp", "/assets/mods/lab-warmup.webp", "/assets/mods/lab-flux.webp"]
 
 
 def test_the_menu_calls_the_section_workshop(tmp_path):
