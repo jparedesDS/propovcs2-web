@@ -173,6 +173,10 @@ def test_the_notice_is_on_the_pages_people_enter_by(tmp_path):
         notice = page[page.index('id="promo"'):]
         notice = notice[:notice.index("</aside>")]
         assert "hidden" in notice and WORKSHOP in notice and "mods/" in notice and "data-promo-close" in notice
+        # Its clip, quiet, and the box that ends it.
+        assert 'data-clip muted loop playsinline preload="none"' in notice and "/assets/mods/lab.mp4" in notice
+        assert "data-promo-never" in notice
+    assert "No volver a mostrar" in read(out, "es/index.html")
     # Not where the map already is, nor over the privacy page.
     for rel in ("mods/index.html", "privacy/index.html", "404.html"):
         assert 'id="promo"' not in read(out, rel)

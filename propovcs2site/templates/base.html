@@ -81,13 +81,14 @@
 {% if newest_mod and nav and nav != 'mods' %}
 <aside id="promo" hidden data-promo="{{ newest_mod.workshop }}" aria-label="{{ newest_mod.name }}">
   <button type="button" class="x" data-promo-close aria-label="{{ t('mod_close') }}">×</button>
-  <img src="/assets/mods/{{ newest_mod.key }}-play.webp" width="720" height="360" alt="" loading="lazy">
+  <video data-clip muted loop playsinline preload="none" width="1280" height="720" poster="/assets/mods/{{ newest_mod.key }}-play.webp" src="/assets/mods/{{ newest_mod.clip }}" aria-hidden="true" tabindex="-1"></video>
   <div class="in">
     <div class="label">{{ t('mod_new') }} · {{ t('mod_free') }}</div>
     <b>{{ newest_mod.name }}</b>
     <p>{{ t('mod_' ~ newest_mod.key ~ '_notice') }}</p>
   </div>
   <div class="btns"><a class="pv" href="{{ newest_mod.url }}" rel="noopener" target="_blank">{{ icon('steam') | safe }} {{ t('mod_play') }}</a><a class="cp" href="{{ prefix }}/mods/">{{ t('mod_see') }}</a></div>
+  <label class="never"><input type="checkbox" data-promo-never> {{ t('mod_never') }}</label>
 </aside>
 {% endif %}
 {% if ga_id %}

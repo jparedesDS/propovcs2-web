@@ -39,6 +39,7 @@ TEXTS: dict[str, tuple[str, str, str, str, str, str]] = {
     "mod_soon": ("Coming soon", "Скоро", "Em breve", "Próximamente", "即将推出", "即將推出"),
     "mod_play": ("Steam Workshop", "Мастерская Steam", "Oficina Steam", "Workshop de Steam", "Steam 创意工坊", "Steam 工作坊"),
     "mod_see": ("See the map", "О карте", "Ver o mapa", "Ver el mapa", "查看地图", "查看地圖"),
+    "mod_never": ("Don't show this again", "Больше не показывать", "Não mostrar de novo", "No volver a mostrar", "不再显示", "不再顯示"),
     "mod_close": ("Close", "Закрыть", "Fechar", "Cerrar", "关闭", "關閉"),
     "mod_modes": ("modes", "режимов", "modos", "modos", "种模式", "種模式"),
     "mod_levels": ("levels", "уровней", "níveis", "niveles", "个等级", "個等級"),
