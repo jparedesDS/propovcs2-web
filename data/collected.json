@@ -1,6 +1,13 @@
 {
  "changes": [
   {
+   "at": 1798854987.1158423,
+   "key": "hud",
+   "name": "huNter-",
+   "new": "hud_color 3; hud_scaling 1",
+   "old": "hud_color 9; hud_scaling 0.95"
+  },
+  {
    "at": 1798848261.7342389,
    "key": "hud",
    "name": "MoDo",
@@ -2092,13 +2099,6 @@
    "name": "hypex",
    "new": "ASUS ROG Hone Control Ace Vitality Edition",
    "old": "ZOWIE G-SR III"
-  },
-  {
-   "at": 1797257125.434515,
-   "key": "Keyboard",
-   "name": "hypex",
-   "new": "ASUS ROG Falchion Ace HFX Black",
-   "old": "Wooting 80HE Black"
   }
  ],
  "gone": [
@@ -9913,6 +9913,55 @@
     "at": 1797159567.5234745,
     "code": "CS2FiEE2R8adYwabVpOWsYLQUnGORd6o2A7PZbeiLZKGhF"
    },
+   "cybershoke": {
+    "checked_at": 1798854987.1158423,
+    "code": "CSUknMHiC5AHCpeRpY4WuaRsBcTLTdGEWpeo9anm2fWUMT",
+    "cvars": {
+     "cl_crosshair_drawoutline": "0",
+     "cl_crosshair_dynamic_maxdist_splitratio": "0.3",
+     "cl_crosshair_dynamic_splitalpha_innermod": "1",
+     "cl_crosshair_dynamic_splitalpha_outermod": "0.5",
+     "cl_crosshair_dynamic_splitdist": "6",
+     "cl_crosshair_dynamic_spread_limit": "227",
+     "cl_crosshair_gap": "2",
+     "cl_crosshair_length": "2",
+     "cl_crosshair_recoil": "0",
+     "cl_crosshair_t": "0",
+     "cl_crosshair_thickness": "2",
+     "cl_crosshairalpha": "255",
+     "cl_crosshaircolor_a": "255",
+     "cl_crosshaircolor_b": "255",
+     "cl_crosshaircolor_g": "255",
+     "cl_crosshaircolor_r": "0",
+     "cl_crosshairdot": "0",
+     "cl_crosshairoutline_a": "255",
+     "cl_crosshairoutline_b": "0",
+     "cl_crosshairoutline_g": "0",
+     "cl_crosshairoutline_r": "0",
+     "cl_crosshairsize": "2",
+     "cl_crosshairstyle": "4",
+     "cl_crosshairthickness": "1",
+     "cl_hud_color": "3",
+     "cl_hud_radar_scale": "1",
+     "cl_radar_always_centered": "1",
+     "cl_radar_icon_scale_min": "0.6",
+     "cl_radar_rotate": "1",
+     "cl_radar_scale": "0.7",
+     "cl_radar_square_with_scoreboard": "1",
+     "hud_scaling": "1.000",
+     "m_pitch": "0.022",
+     "m_yaw": "0.022",
+     "sensitivity": "1.09",
+     "viewmodel_fov": "68",
+     "viewmodel_offset_x": "2.5",
+     "viewmodel_offset_y": "0",
+     "viewmodel_offset_z": "-1.5",
+     "viewmodel_presetpos": "2",
+     "zoom_sensitivity_ratio": "1"
+    },
+    "steamid": "76561198012872053",
+    "updated": "2026-12-31"
+   },
    "modified": 1797362208.0,
    "prosettings": {
     "checked_at": 1798212936.5955887,
@@ -9999,7 +10048,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1798225101.4976187,
+    "cybershoke": 1798854987.1158423,
     "prosettings": 1798212936.5955887
    }
   },
@@ -26694,7 +26743,7 @@
     }
    },
    "tried": {
-    "cybershoke": 1798225101.4976187,
+    "cybershoke": 1798854987.1158423,
     "prosettings": 1798547692.7544057
    }
   },
@@ -29416,7 +29465,7 @@
    },
    "modified": 1798833345.0,
    "prosettings": {
-    "checked_at": 1798848261.7342389,
+    "checked_at": 1798854987.1158423,
     "cvars": {
      "cl_bob_lower_amt": "10",
      "cl_bobamt_lat": "0.33",
@@ -29501,7 +29550,7 @@
    },
    "tried": {
     "cybershoke": 1798594948.8138807,
-    "prosettings": 1798848261.7342389
+    "prosettings": 1798854987.1158423
    }
   },
   "zanto": {
