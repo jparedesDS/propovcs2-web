@@ -1,6 +1,20 @@
 {
  "changes": [
   {
+   "at": 1798895649.6803088,
+   "key": "Crosshair",
+   "name": "TeSeS",
+   "new": "CSiueEZGhe7cBS3eoAhmRfnPuyZPEPmWeNJhLYQ5BEzYCW",
+   "old": "CS7OUHLFkK5XZqANxWHXh4tKymopbbFjjPwO2veyqEOPLX"
+  },
+  {
+   "at": 1798895649.6803088,
+   "key": "Crosshair",
+   "name": "Altekz",
+   "new": "CS8JZeN59V7PbLpLXVUs2GV4ZkXTNRfxdGF6dXsfxtqpzA",
+   "old": "CSepLVoksm3C6LSyXD889ffQ6rawDimQ7fqJkkaAaJhO9C"
+  },
+  {
    "at": 1798880518.069091,
    "key": "viewmodel",
    "name": "donk",
@@ -2085,20 +2099,6 @@
    "name": "s1n",
    "new": "ASUS ROG Swift PG259QWS Ace",
    "old": "ZOWIE XL2586X"
-  },
-  {
-   "at": 1797257924.8391008,
-   "key": "Keyboard",
-   "name": "s1n",
-   "new": "Wooting 60HE v2 Silver",
-   "old": "Wooting 80HE Black"
-  },
-  {
-   "at": 1797257924.8391008,
-   "key": "Headset",
-   "name": "shalfey",
-   "new": "ASUS ROG Delta II Black",
-   "old": "HyperX Cloud Alpha S Black"
   }
  ],
  "gone": [
@@ -2892,8 +2892,8 @@
   },
   "altekz": {
    "crosshair": {
-    "at": 1797447328.667637,
-    "code": "CSepLVoksm3C6LSyXD889ffQ6rawDimQ7fqJkkaAaJhO9C"
+    "at": 1798895649.6803088,
+    "code": "CS8JZeN59V7PbLpLXVUs2GV4ZkXTNRfxdGF6dXsfxtqpzA"
    },
    "tried": {
     "cybershoke": 1798557721.7243767
@@ -11083,7 +11083,7 @@
    },
    "modified": 1798892771.0,
    "prosettings": {
-    "checked_at": 1798893293.4137108,
+    "checked_at": 1798895708.871345,
     "cvars": {
      "cl_bob_lower_amt": "15",
      "cl_bobamt_lat": "0.33",
@@ -11168,7 +11168,7 @@
    },
    "tried": {
     "cybershoke": 1798552515.7258554,
-    "prosettings": 1798893293.4137108
+    "prosettings": 1798895708.871345
    }
   },
   "jba": {
@@ -14313,7 +14313,7 @@
   "l1hang": {
    "modified": 1798892784.0,
    "prosettings": {
-    "checked_at": 1798893293.4137108,
+    "checked_at": 1798895708.871345,
     "cvars": {
      "cl_crosshair_drawoutline": "0",
      "cl_crosshair_dynamic_maxdist_splitratio": "0",
@@ -14395,7 +14395,7 @@
    },
    "tried": {
     "cybershoke": 1798565455.4029632,
-    "prosettings": 1798893293.4137108
+    "prosettings": 1798895708.871345
    }
   },
   "lake": {
@@ -16440,7 +16440,7 @@
   },
   "martinezsa": {
    "crosshair": {
-    "at": 1797796497.974712,
+    "at": 1798895652.6679955,
     "code": "CSTKDLLmAs5RDh9wPdBrZsyMWxZqpimRcaikESKxXdzbiA"
    },
    "cybershoke": {
@@ -17297,7 +17297,7 @@
    },
    "modified": 1798892763.0,
    "prosettings": {
-    "checked_at": 1798893293.4137108,
+    "checked_at": 1798895708.871345,
     "cvars": {
      "cl_crosshair_drawoutline": "0",
      "cl_crosshair_dynamic_maxdist_splitratio": "0.3",
@@ -17372,7 +17372,7 @@
    },
    "tried": {
     "cybershoke": 1798565729.513318,
-    "prosettings": 1798893293.4137108
+    "prosettings": 1798895708.871345
    }
   },
   "meyern": {
@@ -26214,8 +26214,8 @@
   },
   "teses": {
    "crosshair": {
-    "at": 1796482587.330715,
-    "code": "CS7OUHLFkK5XZqANxWHXh4tKymopbbFjjPwO2veyqEOPLX"
+    "at": 1798895649.6803088,
+    "code": "CSiueEZGhe7cBS3eoAhmRfnPuyZPEPmWeNJhLYQ5BEzYCW"
    },
    "modified": 1796984190.0,
    "prosettings": {
