@@ -81,7 +81,7 @@
 {% if newest_mod and nav and nav != 'mods' %}
 <aside id="promo" hidden data-promo="{{ newest_mod.workshop }}" aria-label="{{ newest_mod.name }}">
   <button type="button" class="x" data-promo-close aria-label="{{ t('mod_close') }}">×</button>
-  <video data-clip muted loop playsinline preload="none" width="1280" height="720" poster="/assets/mods/{{ newest_mod.key }}-play.webp" src="/assets/mods/{{ newest_mod.clip }}" aria-hidden="true" tabindex="-1"></video>
+  <button type="button" class="clip" data-clip-button aria-label="{{ t('mod_clip') }}"><video data-clip muted loop playsinline preload="none" width="1280" height="720" poster="/assets/mods/{{ newest_mod.key }}-play.webp" src="/assets/mods/{{ newest_mod.clip }}" aria-hidden="true" tabindex="-1"></video><span class="go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span></button>
   <div class="in">
     <div class="label">{{ t('mod_new') }} · {{ t('mod_free') }}</div>
     <b>{{ newest_mod.name }}</b>
