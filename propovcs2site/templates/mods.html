@@ -16,11 +16,7 @@
   </nav>
 </div>
 {% for m in mods %}
-{% macro how() %}
-    <h3>{{ t('mod_how') }}</h3>
-    <ol class="steps">{# the third is about the LAB's buttons #}{% for n in ((1, 2, 3) if m.modes else (1, 2)) %}<li>{{ t('mod_step_' ~ n, name=m.name) }}</li>{% endfor %}</ol>
-{% endmacro %}
-<article class="mod{% if m.ladder %} three{% endif %}" id="{{ m.key }}">
+<article class="mod{% if m.modes %} more-in{% endif %}" id="{{ m.key }}">
   <div class="pic">
   {% if m.clip %}
     <video data-clip muted loop playsinline controls preload="none" width="1280" height="720" poster="/assets/mods/{{ m.picture }}" src="/assets/mods/{{ m.clip }}" aria-label="{{ m.name }}"></video>
@@ -35,15 +31,10 @@
     <p>{{ t('mod_' ~ m.key ~ '_text') }}</p>
     {% if m.figures %}<div class="stats">{% for n, what in m.figures %}<div><b>{{ n }}</b>{% if what %}<span>{{ t(what) }}</span>{% endif %}</div>{% endfor %}</div>{% endif %}
     {% if m.url %}{% if m.classic %}<div class="versions">{% endif %}<a class="pv big" href="{{ m.url }}" rel="noopener" target="_blank">{{ icon('steam') | safe }} {{ t('mod_play') }}</a>{% if m.classic %}
-    <a class="classic" href="{{ m.classic_url }}" title="{{ t('mod_classic') }}" rel="noopener" target="_blank"><img src="/assets/mods/{{ m.classic[2] }}" width="256" height="160" alt="" loading="lazy">{{ m.classic[0] }}<b>1.6</b></a></div>{% endif %}{% if not m.ladder %}{{ how() }}{% endif %}{% endif %}
+    <a class="classic" href="{{ m.classic_url }}" title="{{ t('mod_classic') }}" rel="noopener" target="_blank"><img src="/assets/mods/{{ m.classic[2] }}" width="256" height="160" alt="" loading="lazy">{{ m.classic[0] }}<b>1.6</b></a></div>{% endif %}
+    <h3>{{ t('mod_how') }}</h3>
+    <ol class="steps">{# the third is about the LAB's buttons #}{% for n in ((1, 2, 3) if m.modes else (1, 2)) %}<li>{{ t('mod_step_' ~ n, name=m.name) }}</li>{% endfor %}</ol>{% endif %}
   </div>
-  {% if m.ladder %}
-  <div class="beside">
-    <div>{{ how() }}</div>
-    <div><h3>LADDER MODE <span class="label">{{ t('mod_new') }}</span></h3>
-    <p>{{ t('mod_ladder_text') }} <a href="{{ prefix }}/ladder/">{{ t('mod_ladder_go') }} →</a></p></div>
-  </div>
-  {% endif %}
   {% if m.modes %}
   <details class="unfold"><summary><b>{{ t('mod_modes_title') }}</b> <small>{{ m.modes | join(' · ') }}</small></summary></details>
   <section>

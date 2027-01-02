@@ -256,23 +256,6 @@ details.fold[open] > summary::after { content: "▴"; }
 .bar { display: none; }
 
 /* our CS2 maps, and the newest one's notice */
-/* LADDER MODE: the code, the table and how it works. */
-.climb { background: #1D1E22 url(/assets/ladder/head.png) right bottom / calc((100% - 440px) / .545) auto no-repeat; color: var(--bone); border-radius: 20px; padding: 26px 26px 22px; box-shadow: 0 14px 30px rgba(0,0,0,.2); }
-.climb .label { color: var(--yellow); } .climb h1 { margin: 8px 0 18px; max-width: 480px; line-height: 1.1; }
-#ladder { max-width: 380px; display: grid; gap: 6px; } #ladder label { font-weight: 600; font-size: 14px; }
-#ladder input { width: 100%; box-sizing: border-box; background: #0B0C0E; color: var(--bone); border: 2px solid #5A5C63; border-radius: 10px; padding: 10px 12px; font: 600 17px system-ui, "Segoe UI", sans-serif; margin-bottom: 6px; } #ladder input::placeholder { color: #6F7178; }
-#ladder #code { font: 700 24px Mono, monospace; letter-spacing: .04em; text-transform: uppercase; } #ladder input:focus { outline: none; border-color: var(--yellow); } #ladder input[aria-invalid] { border-color: #FF6B5E; }
-#ladder .pv { height: 48px; font-size: 16px; margin-top: 2px; } #ladder .pv:disabled { opacity: .55; cursor: default; }
-#ladder p { margin: 4px 0 0; font-size: 13px; color: #CFCBC2; } #ladder #ladder-say { min-height: 22px; font-size: 15px; font-weight: 600; color: var(--bone); } #ladder #ladder-say.bad { color: #FF9A90; } #ladder #ladder-say.good { color: var(--yellow); }
-.rungs { background: var(--card); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; } .rungs .none { margin: 0; padding: 34px 20px; text-align: center; font-size: 17px; font-weight: 600; }
-.rungs table { width: 100%; border-collapse: collapse; } .rungs th { text-align: left; font: 700 11px Mono, monospace; letter-spacing: .06em; text-transform: uppercase; color: var(--dim); padding: 12px 14px 8px; } .rungs td { padding: 9px 14px; border-top: 1px solid var(--line2); }
-.rungs .n { font: 900 22px/1 Shoulders, sans-serif; width: 44px; } .rungs .who { font-weight: 600; font-size: 16px; overflow-wrap: anywhere; } .rungs .lv { font: 900 22px/1 Shoulders, sans-serif; white-space: nowrap; }
-.rungs .lv i { display: inline-block; vertical-align: middle; width: var(--ball); height: var(--ball); margin: 0 calc((22px - var(--ball)) / 2 + 8px) 0 calc((22px - var(--ball)) / 2); border-radius: 50%; background: var(--yellow); box-shadow: inset 0 0 0 1px var(--yellow2); }
-.rungs .pt, .rungs .dt { font: 700 14px Mono, monospace; white-space: nowrap; } .rungs .dt { color: var(--dim); font-weight: 500; font-size: 12.5px; } .rungs .tick { color: #9A6B00; margin-left: 6px; }
-#mine td { background: var(--yellow); color: var(--graphite); border-color: var(--yellow2); } #mine .lv i { background: var(--graphite); box-shadow: none; } #mine .tick { color: inherit; } .far td { border-top: 8px double var(--line); }
-.mod.ladder-how { margin-top: 34px; } .ladder-how .about h2 { font-size: clamp(30px, 4vw, 42px); } .ladder-how ul { margin: 0 0 18px; padding: 0; list-style: none; display: grid; gap: 9px; color: #CFCBC2; } .ladder-how li { padding-left: 20px; position: relative; } .ladder-how li::before { content: ""; position: absolute; left: 0; top: .45em; width: 10px; height: 10px; border-radius: 50%; background: var(--yellow); }
-.ladder-how li:nth-child(2)::before { transform: scale(.8); } .ladder-how li:nth-child(3)::before { transform: scale(.62); } .ladder-how li:nth-child(4)::before { transform: scale(.46); }
-.ladder-how figure { grid-column: 1 / -1; margin: 0; } .ladder-how figure img { display: block; width: 100%; height: auto; border-radius: 12px; } .ladder-how figcaption { font-size: 13px; color: var(--stone); padding: 8px 6px 0; }
 /* The exact 1.6 copy of a map: a button in the green of the CS 1.6 menus, its picture fading into it. */
 .versions { display: flex; flex-wrap: wrap; gap: 8px 10px; }
 .classic { display: inline-flex; align-items: center; gap: 9px; height: 40px; overflow: hidden; padding-right: 11px; border: 1px solid #7C8770; border-radius: 10px; background: linear-gradient(#5D6A52, #434D3B); box-shadow: inset 0 1px 0 rgba(255,255,255,.22), inset 0 -2px 0 rgba(0,0,0,.28); color: #EEF1E4; font: 700 14px/1 system-ui, "Segoe UI", sans-serif; text-decoration: none; white-space: nowrap; }
@@ -298,7 +281,7 @@ details.fold[open] > summary::after { content: "▴"; }
 .mod h2 { margin: 6px 0 8px; font-size: clamp(32px, 4.4vw, 46px); overflow-wrap: anywhere; } .mod .line { font-size: 18px; font-weight: 600; margin: 0 0 8px; } .mod p { color: #CFCBC2; margin: 0 0 16px; } .mod .line { color: var(--bone); }
 .mod .stats span { color: var(--stone); } .mod .pv svg, #promo .pv svg { width: 16px; height: 16px; }
 .mod > section { grid-column: 1 / -1; min-width: 0; } .mod h3 { margin: 0 0 10px; font-size: 24px; }
-/* Each box fits on a screen (owner, 30/12/2026). The LADDER page's box is a section.mod: it keeps its size. */
+/* Each box fits on a screen (owner, 30/12/2026). */
 article.mod { gap: 16px 24px; padding: 16px; } article.mod .about { padding: 0 6px 0 0; } article.mod h2 { margin: 2px 0 4px; font-size: clamp(30px, 3.6vw, 40px); }
 article.mod p { margin-bottom: 8px; font-size: 15px; line-height: 1.45; } article.mod .line { font-size: 17px; margin-bottom: 4px; } article.mod .stats { margin-bottom: 10px; } article.mod .about h3 { margin: 16px 0 6px; font-size: 20px; }
 .steps { list-style: none; counter-reset: step; margin: 0; padding: 0; display: grid; gap: 4px; }
@@ -309,16 +292,13 @@ article.mod p { margin-bottom: 8px; font-size: 15px; line-height: 1.45; } articl
 .modes > div { border: 2px solid rgba(241,239,232,.34); border-radius: 6px; padding: 8px 12px 9px; min-width: 0; }
 .modes b { font: 900 20px/1 Shoulders, sans-serif; } .mod .modes p { margin: 3px 0 0; font-size: 13px; line-height: 1.35; }
 .shots { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 8px; } .shots a { border-radius: 8px; overflow: hidden; } .shots a:hover, .shots a:focus-visible { outline: 3px solid var(--yellow); } .shots img { display: block; width: 100%; height: auto; }
-@media (min-width: 761px) and (max-width: 1000px) { .three .beside { grid-column: 1 / -1; grid-template-columns: 1fr 1fr; gap: 24px; } .three .unfold { grid-column: 1 / -1; } }
-/* The LAB has more to say in a box as tall as the others': LADDER MODE at the right of the Steam
-   button, and the modes and pictures under a bar that opens them (the section after it). */
-.beside { display: grid; gap: 14px; min-width: 0; } article.mod .beside h3 { margin: 0 0 6px; font-size: 20px; } article.mod .beside p { margin: 0; font-size: 14px; line-height: 1.4; } .beside .label { margin-left: 6px; vertical-align: middle; } .beside a { color: var(--yellow); font-weight: 700; white-space: nowrap; }
+/* The LAB has more to say in a box as tall as the others': its modes and pictures are under a bar
+   below the clip, which opens them (the section after it). */
 .unfold summary { display: block; border: 2px solid rgba(241,239,232,.34); border-radius: 8px; padding: 8px 34px 8px 12px; position: relative; cursor: pointer; } .unfold summary:hover, .unfold summary:focus-visible { border-color: var(--yellow); outline: none; } .unfold summary::-webkit-details-marker { display: none; }
 .unfold b { display: block; font: 900 18px/1.1 Shoulders, sans-serif; text-transform: uppercase; } .unfold small { display: block; margin-top: 3px; font: 700 9.5px/1.5 Mono, monospace; letter-spacing: -.03em; color: var(--stone); } .unfold summary::after { content: ""; position: absolute; right: 14px; top: calc(50% - 7px); width: 9px; height: 9px; border: solid var(--yellow); border-width: 0 3px 3px 0; transform: rotate(45deg); } .unfold[open] summary::after { transform: translateY(5px) rotate(225deg); } .unfold:not([open]) + section { display: none; }
 @media (min-width: 1001px) {
   article.mod { grid-template-columns: minmax(0, 1fr) minmax(0, 1.04fr); min-height: 364px; }
-  article.three { grid-template: auto 1fr / minmax(0, 45fr) minmax(0, 27fr) minmax(0, 28fr); } article.three { row-gap: 8px; } .three .stats { gap: 4px 14px; } .three .stats b { font-size: 26px; } .three .stats span { font-size: 10px; letter-spacing: 0; margin-left: 4px; }
-  .three .about, .three .beside { grid-row: 1 / 3; } .three .about { grid-column: 2; } .three .beside { grid-column: 3; } .three .unfold { grid-column: 1; grid-row: 2; align-self: start; } .three > section { margin-top: 8px; }
+  article.more-in { grid-template: auto 1fr / minmax(0, .84fr) minmax(0, 1.04fr); row-gap: 8px; } .more-in .about { grid-row: 1 / 3; grid-column: 2; } .more-in .unfold { grid-column: 1; grid-row: 2; align-self: start; } .more-in > section { margin-top: 8px; }
 }
 .more { margin: 18px 0 0; font-size: 15px; }
 #promo { position: fixed; right: 16px; bottom: 16px; width: 340px; background: var(--graphite); color: var(--bone); border-radius: 18px; overflow: hidden; z-index: 26; box-shadow: 0 18px 44px rgba(0,0,0,.42); border: 1px solid var(--graphite3); animation: promo .35s ease-out; }
@@ -367,8 +347,7 @@ article.mod p { margin-bottom: 8px; font-size: 15px; line-height: 1.45; } articl
   .povs .vid p { margin-top: 0; }
   .cmd { grid-template-columns: 1fr auto; } .cmd b { grid-column: 1 / -1; padding: 0; }
   .gears, .two, .chs { grid-template-columns: minmax(0, 1fr); }
-  .mod { grid-template-columns: minmax(0, 1fr); gap: 14px; padding: 12px; } .mod .about { padding: 0 6px 8px; } article.mod { padding: 12px; } article.mod .about, .beside { padding: 0 4px; } .modes { grid-template-columns: repeat(2, minmax(0, 1fr)); } .modes > div { padding: 7px 10px 8px; }
-  .climb { padding: 16px 16px 18px; background-size: auto 140px; background-position: right top; } .climb h1 { margin: 104px 0 14px; } #ladder { max-width: none; } #ladder #code { font-size: 22px; }
+  .mod { grid-template-columns: minmax(0, 1fr); gap: 14px; padding: 12px; } .mod .about { padding: 0 6px 8px; } article.mod { padding: 12px; } article.mod .about { padding: 0 4px; } .modes { grid-template-columns: repeat(2, minmax(0, 1fr)); } .modes > div { padding: 7px 10px 8px; }
   .rungs th { padding: 10px 6px 6px; font-size: 9.5px; letter-spacing: 0; } .rungs td { padding: 9px 6px; } .rungs th:first-child, .rungs td:first-child { padding-left: 12px; } .rungs .n { width: 26px; font-size: 19px; } .rungs .who { font-size: 14.5px; } .rungs .pt { font-size: 12.5px; } .rungs .dt { font-size: 10.5px; } .rungs .lv { font-size: 19px; }
   .maphead { margin-top: 12px; } .maps { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; } .maps a { display: grid; grid-template-columns: 68px minmax(0, 1fr); column-gap: 8px; align-content: center; padding: 5px; } .maps img, .maps i { grid-row: 1 / 3; } .maps a:last-child:nth-child(odd) { grid-column: 1 / -1; } .maps b { margin: 0 0 3px; align-self: end; } .maps small { margin: 0; font-size: 9.5px; }
   .versions { display: grid; width: max-content; max-width: 100%; }
