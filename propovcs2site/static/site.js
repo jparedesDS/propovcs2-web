@@ -94,12 +94,26 @@
     document.addEventListener('keydown', function (event) { if (event.key === 'Escape' && !promo.hidden) dismiss(); });
   }
 
-  // A map's clip plays while it is on the screen (not for who asked for less motion).
-  var clips = document.querySelectorAll('[data-clip]');
-  if (clips.length && window.IntersectionObserver && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  // The notice's clip: a click stops or starts it, and an arrow shows on it while it stands
+  // still (a phone saving battery does not let it start).
+  var button = document.querySelector('[data-clip-button]');
+  if (button) {
+    var notice = button.querySelector('video'), still = function () { button.classList.toggle('still', notice.paused); };
+    notice.addEventListener('play', still);
+    notice.addEventListener('pause', still);
+    button.addEventListener('click', function () {
+      if (notice.paused) { var start = notice.play(); if (start) start.catch(still); } else notice.pause();
+    });
+  }
+
+  // A map's clip plays while it is on the screen. For who asked for less motion, only the
+  // notice's: many players turn Windows' animations off for speed, and saw a dead picture.
+  var less = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var clips = document.querySelectorAll(less ? '[data-clip-button] [data-clip]' : '[data-clip]');
+  if (clips.length && window.IntersectionObserver) {
     var watcher = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
-        if (entry.isIntersecting) { var playing = entry.target.play(); if (playing) playing.catch(function () {}); }
+        if (entry.isIntersecting) { var playing = entry.target.play(); if (playing) playing.catch(function () { if (entry.target === notice) still(); }); }
         else entry.target.pause();
       });
     }, {threshold: .4});

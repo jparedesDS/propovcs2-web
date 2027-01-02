@@ -304,7 +304,9 @@ article.mod p { margin-bottom: 8px; font-size: 15px; line-height: 1.45; } articl
 #promo { position: fixed; right: 16px; bottom: 16px; width: 340px; background: var(--graphite); color: var(--bone); border-radius: 18px; overflow: hidden; z-index: 26; box-shadow: 0 18px 44px rgba(0,0,0,.42); border: 1px solid var(--graphite3); animation: promo .35s ease-out; }
 @keyframes promo { from { opacity: 0; transform: translateY(24px); } }
 @media (prefers-reduced-motion: reduce) { #promo { animation: none; } }
-#promo > video { display: block; width: 100%; height: auto; background: #0B0C0E; }
+#promo .clip { display: block; position: relative; width: 100%; padding: 0; border: 0; border-radius: 0; background: #0B0C0E; cursor: pointer; } #promo .clip video { display: block; width: 100%; height: auto; }
+#promo .clip:focus-visible { outline: 3px solid var(--yellow); outline-offset: -3px; }
+#promo .go { position: absolute; left: 50%; top: 50%; width: 54px; height: 54px; margin: -27px 0 0 -27px; display: none; place-items: center; border-radius: 999px; background: var(--yellow); color: #0B0C0E; } #promo .go svg { width: 30px; height: 30px; } #promo .still .go { display: grid; }
 #promo .in { padding: 14px 16px 0; min-width: 0; } #promo b { display: block; font: 900 30px/1 Shoulders, sans-serif; margin: 5px 0; } #promo p { margin: 0; font-size: 14px; color: #CFCBC2; }
 #promo .btns { padding: 14px 16px 10px; gap: 8px; }
 #promo .never { display: flex; align-items: center; gap: 8px; padding: 2px 16px 12px; font-size: 13px; color: #CFCBC2; cursor: pointer; } #promo .never input { width: 16px; height: 16px; margin: 0; accent-color: var(--yellow); cursor: pointer; } #promo .pv { flex: 1 1 auto; height: 38px; } #promo .cp { height: 38px; background: none; border-color: var(--graphite3); color: var(--bone); }
@@ -356,7 +358,7 @@ article.mod p { margin-bottom: 8px; font-size: 15px; line-height: 1.45; } articl
   .mod .stats { gap: 4px 14px; } .mod .stats b { font-size: 26px; } .mod .stats span { font-size: 10.5px; letter-spacing: 0; margin-left: 4px; }
   #consent { left: 10px; right: 10px; bottom: 10px; justify-content: space-between; } body:has(.bar) #consent { bottom: 80px; }
   #promo { left: 10px; right: 10px; bottom: 10px; width: auto; display: grid; grid-template-columns: 132px minmax(0, 1fr); } body:has(.bar) #promo { bottom: 84px; }
-  #promo > video { height: 100%; min-height: 0; object-fit: cover; object-position: 50% 50%; } #promo .in { padding: 12px 44px 0 12px; } #promo b { font-size: 24px; } #promo p { font-size: 13px; } #promo .btns { grid-column: 1 / -1; padding: 12px 12px 6px; } #promo .never { grid-column: 1 / -1; padding: 4px 12px 10px; }
+  #promo .clip { height: 100%; } #promo .clip video { position: absolute; inset: 0; height: 100%; object-fit: cover; } #promo .in { padding: 12px 44px 0 12px; } #promo b { font-size: 24px; } #promo p { font-size: 13px; } #promo .btns { grid-column: 1 / -1; padding: 12px 12px 6px; } #promo .never { grid-column: 1 / -1; padding: 4px 12px 10px; }
   .bar { display: flex; gap: 8px; position: fixed; left: 0; right: 0; bottom: 0; padding: 10px 12px 18px; background: rgba(255,255,255,.96); border-top: 1px solid var(--line); z-index: 25; }
   .bar .pv, .bar .cp { flex: 1; height: 44px; font-size: 14px; border-radius: 12px; }
 }
