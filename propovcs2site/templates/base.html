@@ -24,7 +24,7 @@
 <link rel="preload" href="/assets/fonts/BigShouldersDisplay-Black.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{{ asset('site.css') }}">
 {% block head %}{% endblock %}
-{% if maps_hidden and nav in ('mods', 'ladder') %}<meta name="robots" content="noindex">
+{% if maps_hidden and nav == 'mods' %}<meta name="robots" content="noindex">
 {% endif %}</head>
 <body>
 <header class="top">
@@ -37,7 +37,6 @@
       <a href="{{ prefix }}/videos/"{% if nav == 'videos' %} class="on"{% endif %}>{{ t('nav_videos') }}</a>
       {% if not maps_hidden %}
       <a href="{{ prefix }}/mods/"{% if nav == 'mods' %} class="on"{% endif %}>{{ t('nav_mods') }}</a>
-      <a href="{{ prefix }}/ladder/"{% if nav == 'ladder' %} class="on"{% endif %}>{{ t('nav_ladder') }}</a>
       {% endif %}
     </nav>
     <details class="langs">
@@ -79,7 +78,7 @@
   <p class="small">{{ t('source_settings') }} · <a href="{{ '/es/privacy/' if lang == 'es' else '/privacy/' }}">{{ t('privacy') }}</a>{% if ga_id %} · <a href="#" data-consent-reset>Cookies</a>{% endif %}</p>
   </div>
 </footer>
-{% if newest_mod and nav and nav not in ('mods', 'ladder') %}
+{% if newest_mod and nav and nav != 'mods' %}
 <aside id="promo" hidden data-promo="{{ newest_mod.workshop }}" aria-label="{{ newest_mod.name }}">
   <button type="button" class="x" data-promo-close aria-label="{{ t('mod_close') }}">×</button>
   <img src="/assets/mods/{{ newest_mod.key }}-play.webp" width="720" height="360" alt="" loading="lazy">

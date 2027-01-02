@@ -67,8 +67,6 @@ class SiteConfig:
         default_factory=lambda: ["en", "ru", "pt-br", "es", "zh-hans", "zh-hant"])
     amazon_tag: str = ""
     comments_url: str = ""
-    # The scores of LADDER MODE (ladder/ in this repo); empty: the page says it is down.
-    ladder_url: str = ""
     # Cloudflare Web Analytics' site token (public: it goes in the pages); empty: none.
     analytics_token: str = ""
     # Google Analytics 4's measurement ID (G-…, public); it only runs once the visitor

@@ -113,6 +113,7 @@ CHANNEL = "https://www.youtube.com/@Pro.POV.CS2"
 # Removed pages (14/12/2026) -> the kept page they lead to (same language).
 REDIRECTS = {"compare/": "", "teams/": "", "mouse-settings/": "", "video-settings/": "",
              "changes/": "",
+             "ladder/": "mods/",  # 02/01/2027: LADDER MODE is out of the map
              "players/": ""}  # 29/12/2026: it was home again, at a second address
 
 
@@ -341,14 +342,14 @@ class _Site:
         player's photo path on the site."""
         assets = self.out / "assets"
         (assets / "fonts").mkdir(parents=True, exist_ok=True)
-        for name in ("site.css", "site.js", "ladder.js"):
+        for name in ("site.css", "site.js"):
             shutil.copyfile(HERE / "static" / name, assets / name)
             self.written.append(f"assets/{name}")
         fonts = HERE / "static" / "fonts"  # WOFF2 of branding/source/fonts (a third the size)
         for font in sorted(fonts.glob("*.woff2")) + sorted(fonts.glob("OFL*.txt")):
             shutil.copyfile(font, assets / "fonts" / font.name)
             self.written.append(f"assets/fonts/{font.name}")
-        for folder in ("mods", "ladder"):
+        for folder in ("mods",):
             shutil.copytree(HERE / "static" / folder, assets / folder)
             self.written += [f"assets/{folder}/{f.name}" for f in sorted((assets / folder).iterdir())]
         from propovcs2site.countries import iso
@@ -494,11 +495,6 @@ If the site is useful to you, you can support my work on Ko-fi or Buy Me a Coffe
 """
 
 
-# What static/ladder.js says; the errors have the names the service gives them.
-LADDER_SAYS = ("empty", "table_down", "sending", "done", "not_best", "review", "pro", "bad_code",
-               "used", "impossible", "bad_name", "slow", "down")
-
-
 def build(data: SiteData, cfg: SiteConfig, out: Path, fonts_dir: Path,
           links: list[str] | tuple[str, ...] = (), trophies_dir: Path | None = None,
           logos_dir: Path | None = None) -> list[str]:
@@ -533,9 +529,6 @@ def build(data: SiteData, cfg: SiteConfig, out: Path, fonts_dir: Path,
                   povs=sorted((v for p in players for v in p.povs), key=lambda v: -v.published)[:24],
                   by_steam=_owners(players), **common)
         site.page("mods.html", lang, "mods/", nav="mods", mods=MODS, mods_author=AUTHOR_URL, **common)
-        site.page("ladder.html", lang, "ladder/", nav="ladder", lab=MODS[0],
-                  ladder_url=cfg.ladder_url.rstrip("/"),
-                  ladder_texts={key: i18n.t(lang, "ladder_say_" + key) for key in LADDER_SAYS}, **common)
         for player in players:
             updated = max(player.code_source[1], player.commands_source[1], player.last_pov)
             site.page("player.html", lang, f"players/{player.slug}/", nav="players", p=player,
@@ -550,7 +543,7 @@ def build(data: SiteData, cfg: SiteConfig, out: Path, fonts_dir: Path,
                           target=f"{i18n.prefix(lang)}/?team={quote_plus(team.name)}")
     for player in players:
         site.write_cfg(player)
-    paths = ["", "crosshairs/", "gear/", "videos/"] + ([] if MODS[0].waiting else ["mods/", "ladder/"])
+    paths = ["", "crosshairs/", "gear/", "videos/"] + ([] if MODS[0].waiting else ["mods/"])
     paths += [f"players/{p.slug}/" for p in players if not empty_page(p)]
     site.page("404.html", "en", "", rel="404.html", players=players)
     privacy = ["privacy/"] + (["es/privacy/"] if "es" in site.langs else [])

@@ -69,19 +69,16 @@ def test_all_about_a_map_is_in_its_own_box(tmp_path):
     page = read(build(tmp_path), "mods/index.html")
     box = box_of(page, "lab")
     assert "How to play" in box and box.count("<li>") == 3
-    assert "<b>GRID</b>" in box and "<b>STRAFE</b>" in box and "lab-ladder.webp" in box and "lab-lives.webp" in box
-    assert "<h3>LADDER MODE" in box and 'href="/ladder/"' in box
+    assert "<b>GRID</b>" in box and "<b>STRAFE</b>" in box and "lab-modes.webp" in box and "lab-exit.webp" in box
 
 
 def test_the_labs_box_is_as_short_as_the_others(tmp_path):
-    """LADDER MODE is beside the Steam button; the modes and the pictures, under a bar that opens
-    them: a <details> right before their section, with no script (owner, 30/12/2026)."""
+    """The modes and the pictures are under a bar that opens them: a <details> right before their section, with no script (owner, 30/12/2026)."""
     box = box_of(read(build(tmp_path), "mods/index.html"), "lab")
-    order = [box.index(x) for x in ("steamcommunity", 'class="beside"', "How to play", "<h3>LADDER MODE",
-                                    'href="/ladder/"', "The eight modes", "</details>\n  <section>", "<b>GRID</b>")]
+    order = [box.index(x) for x in ("steamcommunity", "How to play", "The eight modes", "</details>\n  <section>", "<b>GRID</b>")]
     assert order == sorted(order)
     assert re.findall(r'<a href="(/assets/mods/[\w.-]+)" target="_blank"><img src="\1"', box[order[-1]:]) == [
-        "/assets/mods/lab-ladder.webp", "/assets/mods/lab-lives.webp", "/assets/mods/lab-guns.webp"]
+        "/assets/mods/lab-modes.webp", "/assets/mods/lab-guns.webp", "/assets/mods/lab-exit.webp"]
 
 
 def test_the_menu_calls_the_section_workshop(tmp_path):
@@ -99,7 +96,7 @@ def test_the_logo_is_the_name_in_yellow_and_com_outside(tmp_path):
 
 def test_a_changed_style_has_a_new_address(tmp_path):
     out = build(tmp_path)
-    for name, page in (("site.css", "index.html"), ("site.js", "es/mods/index.html"), ("ladder.js", "ladder/index.html")):
+    for name, page in (("site.css", "index.html"), ("site.js", "es/mods/index.html")):
         version = hashlib.sha256(read(out, f"assets/{name}").encode()).hexdigest()[:8]
         assert f'"/assets/{name}?v={version}"' in read(out, page)
 
@@ -161,11 +158,10 @@ def test_the_maps_pages_are_hidden_while_steam_reviews_the_map(tmp_path, monkeyp
     monkeypatch.setattr(builder, "MODS", [replace(builder.MODS[0], waiting=True)])
     out = build(tmp_path)
     home = read(out, "es/index.html")
-    assert 'id="promo"' not in home and "/mods/" not in home and "/ladder/" not in home
-    assert "/mods/" not in read(out, "sitemap.xml") and "/ladder/" not in read(out, "sitemap.xml")
+    assert 'id="promo"' not in home and "/mods/" not in home
+    assert "/mods/" not in read(out, "sitemap.xml")
     # Their addresses still work: the map and its Steam page lead to them.
-    for rel in ("es/mods/index.html", "es/ladder/index.html"):
-        assert '<meta name="robots" content="noindex">' in read(out, rel)
+    assert '<meta name="robots" content="noindex">' in read(out, "es/mods/index.html")
     assert "noindex" not in home
 
 
@@ -179,3 +175,21 @@ def test_the_notice_is_on_the_pages_people_enter_by(tmp_path):
     # Not where the map already is, nor over the privacy page.
     for rel in ("mods/index.html", "privacy/index.html", "404.html"):
         assert 'id="promo"' not in read(out, rel)
+
+
+def test_ladder_mode_is_gone_and_its_address_goes_to_the_maps(tmp_path):
+    """The owner took it out of the map (02/01/2027); the older map still shows propovcs2.com/ladder."""
+    out = build(tmp_path)
+    for lang in ("", "ru/", "pt-br/", "es/", "zh-hans/", "zh-hant/"):
+        assert f"url=/{lang}mods/" in read(out, lang + "ladder/index.html")
+    for file in out.rglob("*"):
+        if file.suffix in (".html", ".xml", ".js", ".css") and file.parent.name != "ladder":
+            text = file.read_text(encoding="utf-8")
+            assert "LADDER" not in text and "/ladder" not in text and "ladder." not in text, file
+    assert not (out / "assets/ladder").exists()
+
+
+def test_capitals_lead_to_the_page(tmp_path):
+    page = read(build(tmp_path), "404.html")
+    assert "location.pathname.toLowerCase()" in page and "to !== location.pathname" in page  # no loop
+    assert "workshop" in page  # the menu's name for /mods/
