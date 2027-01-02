@@ -11025,29 +11025,29 @@
     "at": 1793765729.8458433,
     "code": "CSjopb9MTCdAsHoMcQxVFbmiRXXaDmJ2QOvQ5B46p6OVPH"
    },
-   "modified": 1797748014.0,
+   "modified": 1798892771.0,
    "prosettings": {
-    "checked_at": 1798547692.7544057,
+    "checked_at": 1798892808.388836,
     "cvars": {
      "cl_bob_lower_amt": "15",
      "cl_bobamt_lat": "0.33",
      "cl_bobamt_vert": "0.14",
      "cl_bobcycle": "0.98",
      "cl_crosshair_drawoutline": "0",
-     "cl_crosshair_dynamic_maxdist_splitratio": "0",
-     "cl_crosshair_dynamic_splitalpha_innermod": "0.1",
-     "cl_crosshair_dynamic_splitalpha_outermod": "1",
-     "cl_crosshair_dynamic_splitdist": "3",
+     "cl_crosshair_dynamic_maxdist_splitratio": "0.3",
+     "cl_crosshair_dynamic_splitalpha_innermod": "1",
+     "cl_crosshair_dynamic_splitalpha_outermod": "0.5",
+     "cl_crosshair_dynamic_splitdist": "7",
      "cl_crosshair_dynamic_spread_limit": "227",
-     "cl_crosshair_gap": "2",
-     "cl_crosshair_length": "3",
+     "cl_crosshair_gap": "1",
+     "cl_crosshair_length": "2",
      "cl_crosshair_recoil": "0",
      "cl_crosshair_screen_height": "960",
      "cl_crosshair_sniper_width": "0",
      "cl_crosshair_t": "0",
      "cl_crosshair_thickness": "2",
-     "cl_crosshaircolor_a": "255",
-     "cl_crosshaircolor_b": "145",
+     "cl_crosshaircolor_a": "200",
+     "cl_crosshaircolor_b": "154",
      "cl_crosshaircolor_g": "255",
      "cl_crosshaircolor_r": "0",
      "cl_crosshairdot": "0",
@@ -11057,7 +11057,7 @@
      "cl_crosshairoutline_r": "0",
      "cl_hud_color": "9",
      "cl_hud_radar_scale": "1",
-     "cl_ironsight_dot_scale": "1",
+     "cl_ironsight_dot_scale": "2",
      "cl_ironsight_usecrosshaircolor": "0",
      "cl_radar_always_centered": "1",
      "cl_radar_rotate": "1",
@@ -11112,7 +11112,7 @@
    },
    "tried": {
     "cybershoke": 1798552515.7258554,
-    "prosettings": 1798547692.7544057
+    "prosettings": 1798892808.388836
    }
   },
   "jba": {
@@ -14197,9 +14197,9 @@
    }
   },
   "l1hang": {
-   "modified": 1797582386.0,
+   "modified": 1798892784.0,
    "prosettings": {
-    "checked_at": 1797968233.701324,
+    "checked_at": 1798892808.388836,
     "cvars": {
      "cl_crosshair_drawoutline": "0",
      "cl_crosshair_dynamic_maxdist_splitratio": "0",
@@ -14216,7 +14216,7 @@
      "cl_crosshair_thickness": "2",
      "cl_crosshaircolor_a": "255",
      "cl_crosshaircolor_b": "255",
-     "cl_crosshaircolor_g": "249",
+     "cl_crosshaircolor_g": "255",
      "cl_crosshaircolor_r": "0",
      "cl_crosshairdot": "0",
      "cl_crosshairoutline_a": "255",
@@ -14281,7 +14281,7 @@
    },
    "tried": {
     "cybershoke": 1798565455.4029632,
-    "prosettings": 1797968233.701324
+    "prosettings": 1798892808.388836
    }
   },
   "lake": {
@@ -17181,15 +17181,15 @@
     "at": 1793765729.8458433,
     "code": "CSimZYJzBPDFor5ZNXtZo9KpMcUGFzqOOpNV7Di4co3sRd"
    },
-   "modified": 1797747999.0,
+   "modified": 1798892763.0,
    "prosettings": {
-    "checked_at": 1798249348.4340062,
+    "checked_at": 1798892808.388836,
     "cvars": {
      "cl_crosshair_drawoutline": "0",
      "cl_crosshair_dynamic_maxdist_splitratio": "0.3",
      "cl_crosshair_dynamic_splitalpha_innermod": "1",
      "cl_crosshair_dynamic_splitalpha_outermod": "0.5",
-     "cl_crosshair_dynamic_splitdist": "6",
+     "cl_crosshair_dynamic_splitdist": "7",
      "cl_crosshair_dynamic_spread_limit": "227",
      "cl_crosshair_gap": "2",
      "cl_crosshair_length": "3",
@@ -17197,9 +17197,9 @@
      "cl_crosshair_screen_height": "960",
      "cl_crosshair_sniper_width": "1",
      "cl_crosshair_t": "0",
-     "cl_crosshair_thickness": "2",
+     "cl_crosshair_thickness": "1",
      "cl_crosshaircolor_a": "255",
-     "cl_crosshaircolor_b": "160",
+     "cl_crosshaircolor_b": "154",
      "cl_crosshaircolor_g": "255",
      "cl_crosshaircolor_r": "0",
      "cl_crosshairdot": "0",
@@ -17258,7 +17258,7 @@
    },
    "tried": {
     "cybershoke": 1798565729.513318,
-    "prosettings": 1798249348.4340062
+    "prosettings": 1798892808.388836
    }
   },
   "meyern": {
@@ -30404,7 +30404,7 @@
    }
   }
  },
- "sitemap": 1798885588.0,
+ "sitemap": 1798892793.0,
  "videos_at": 1798880518.069091,
  "views": {}
 }
